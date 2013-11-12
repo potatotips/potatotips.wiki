@@ -36,10 +36,12 @@ https://info.cookpad.com/location/
 |[@tmokita](https://twitter.com/tmokita)||
 |[@novi_](https://twitter.com/novi_)||
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|
+|[@__gfx__](https://twitter.com/__gfx__)||
 |[@vvakame](https://twitter.com/vvakame)||
 |[@sonson_twit](https://twitter.com/sonson_twit)||
 |[@jarinosuke](https://twitter.com/jarinosuke)||
 |[@dealforest](https://twitter.com/dealforest)||
+|[@hotchpotch](https://twitter.com/hotchpotch)||
 |[@hotchpotch](https://twitter.com/hotchpotch)||
 |[@k_katsumi](https://twitter.com/k_katsumi)||
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||
@@ -50,8 +52,6 @@ https://info.cookpad.com/location/
 |[@kaa](https://twitter.com/kaa)||
 |[@koogawa](https://twitter.com/koogawa)||
 |[@hotchemi](https://twitter.com/hotchemi)||
-|[@hotchpotch](https://twitter.com/hotchpotch)||
-|[@__gfx__](https://twitter.com/__gfx__)||
 
 `#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
 
