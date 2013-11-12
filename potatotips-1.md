@@ -14,6 +14,10 @@ https://info.cookpad.com/location/
 
 ※ 当日は5Fのラウンジに直接お越しください（受け付けで電話などは必要ありません）
 
+## ハッシュタグ
+
+[#potatotips](https://twitter.com/#potatotips)
+
 ## 持ち物
 - ５分で発表できるTips
 - Tipsプレゼン用のPC（Mini DisplayPort - VGAアダプタ は現地にございます）
