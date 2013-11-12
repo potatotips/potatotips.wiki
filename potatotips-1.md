@@ -23,14 +23,16 @@ https://info.cookpad.com/location/
 
 ## 発表者一覧
 
-※ 発表順はあらかじめランダムに決めさせていただきました
+※ 発表順はあらかじめランダムに決めさせていただきました（はじめの３名は練習を兼ねてクックパッドメンバー固定）
 
 |発表者|内容|
 |------|------|
+|[@sys1yagi](https://twitter.com/sys1yagi)||
+|[@7gano](https://twitter.com/7gano)||
+|[@tokorom](https://twitter.com/tokorom)||
 |[@himara2](https://twitter.com/himara2)||
 |[@_ishkawa](https://twitter.com/_ishkawa)||
 |[@mhidaka](https://twitter.com/mhidaka)||
-|[@tokorom](https://twitter.com/tokorom)||
 |[@tmokita](https://twitter.com/tmokita)||
 |[@novi_](https://twitter.com/novi_)||
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|
@@ -38,7 +40,6 @@ https://info.cookpad.com/location/
 |[@sonson_twit](https://twitter.com/sonson_twit)||
 |[@jarinosuke](https://twitter.com/jarinosuke)||
 |[@dealforest](https://twitter.com/dealforest)||
-|[@sys1yagi](https://twitter.com/sys1yagi)||
 |[@k_katsumi](https://twitter.com/k_katsumi)||
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||
@@ -48,7 +49,6 @@ https://info.cookpad.com/location/
 |[@kaa](https://twitter.com/kaa)||
 |[@koogawa](https://twitter.com/koogawa)||
 |[@hotchemi](https://twitter.com/hotchemi)||
-|[@7gano](https://twitter.com/7gano)||
 
 `#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
 
