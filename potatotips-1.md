@@ -31,25 +31,25 @@ https://info.cookpad.com/location/
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|氷|
 |[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon||
-|[@_ishkawa](https://twitter.com/_ishkawa)|||
+|[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
-|[@tmokita](https://twitter.com/tmokita)|||
-|[@novi_](https://twitter.com/novi_)|||
+|[@tmokita](https://twitter.com/tmokita)||iOS|
+|[@novi_](https://twitter.com/novi_)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|Android|
 |[@ __gfx__](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
 |[@vvakame](https://twitter.com/vvakame)||Android|
-|[@sonson_twit](https://twitter.com/sonson_twit)|||
-|[@jarinosuke](https://twitter.com/jarinosuke)|||
-|[@dealforest](https://twitter.com/dealforest)|||
-|[@hotchpotch](https://twitter.com/hotchpotch)|||
-|[@k_katsumi](https://twitter.com/k_katsumi)|||
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|||
+|[@sonson_twit](https://twitter.com/sonson_twit)||iOS|
+|[@jarinosuke](https://twitter.com/jarinosuke)||iOS|
+|[@dealforest](https://twitter.com/dealforest)||iOS|
+|[@hotchpotch](https://twitter.com/hotchpotch)||iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
-|[@umekun123](https://twitter.com/umekun123)|||
-|[@nofrmm](https://twitter.com/nofrmm)|||
+|[@umekun123](https://twitter.com/umekun123)||iOS|
+|[@nofrmm](https://twitter.com/nofrmm)||iOS|
 |[@keiji_ariyama](https://twitter.com/keiji_ariyama)||Android|
 |[@kaa](https://twitter.com/kaa)||Android|
-|[@koogawa](https://twitter.com/koogawa)|||
+|[@koogawa](https://twitter.com/koogawa)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 
 `#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
