@@ -54,7 +54,7 @@ https://info.cookpad.com/location/
 |[@k_katsumi](https://twitter.com/k_katsumi)|UITextView bug/workaround. Introduce some minor features.|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|AVSpeechSynthesizerとロケール|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
-|[@umekun123](https://twitter.com/umekun123)||iOS|
+|[@umekun123](https://twitter.com/umekun123)|５分でわかるiOS7のiAd新機能|iOS|
 |[@nofrmm](https://twitter.com/nofrmm)||iOS|
 |[@keiji_ariyama](https://twitter.com/keiji_ariyama)||Android|
 |[@kaa](https://twitter.com/kaa)||Android|
