@@ -35,7 +35,7 @@ https://info.cookpad.com/location/
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
 |[@novi_](https://twitter.com/novi_)||iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|ジャバ|
 |[@ __gfx__](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
 |[@vvakame](https://twitter.com/vvakame)||Android|
 |[@sonson_twit](https://twitter.com/sonson_twit)||iOS|
