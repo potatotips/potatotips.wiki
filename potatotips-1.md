@@ -30,7 +30,7 @@ https://info.cookpad.com/location/
 |[@sys1yagi](https://twitter.com/sys1yagi)|No More 手書きViewHolder|Android|
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|氷|
-|[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon||
+|[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon|iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
