@@ -59,7 +59,7 @@ https://info.cookpad.com/location/
 |[@keiji_ariyama](https://twitter.com/keiji_ariyama)||Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@koogawa](https://twitter.com/koogawa)|iOSでジオコーディング|iOS|
-|[@hotchemi](https://twitter.com/hotchemi)||Android|
+|[@hotchemi](https://twitter.com/hotchemi)|New Android Bootstrap|Android|
 
 `#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
 
