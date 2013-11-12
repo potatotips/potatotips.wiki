@@ -49,6 +49,8 @@ https://info.cookpad.com/location/
 |[@kaa](https://twitter.com/kaa)||
 |[@koogawa](https://twitter.com/koogawa)||
 |[@hotchemi](https://twitter.com/hotchemi)||
+|[@hotchpotch](https://twitter.com/hotchpotch)||
+|[@__gfx__](https://twitter.com/__gfx__)||
 
 `#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
 
