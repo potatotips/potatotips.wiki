@@ -37,7 +37,7 @@ https://info.cookpad.com/location/
 |[@novi_](https://twitter.com/novi_)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|ジャバ|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
-|[@vvakame](https://twitter.com/vvakame)||Android|
+|[@vvakame](https://twitter.com/vvakame)|OpenGrokについて適当に話す！|Android|
 |[@sonson_twit](https://twitter.com/sonson_twit)||iOS|
 |[@jarinosuke](https://twitter.com/jarinosuke)||iOS|
 |[@dealforest](https://twitter.com/dealforest)||iOS|
