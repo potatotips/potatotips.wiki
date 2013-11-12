@@ -28,8 +28,8 @@ https://info.cookpad.com/location/
 |発表者|内容|属性
 |------|------|------|
 |[@sys1yagi](https://twitter.com/sys1yagi)|No More 手書きViewHolder|Android|
-|[@7gano](https://twitter.com/7gano)|||
-|[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!||
+|[@7gano](https://twitter.com/7gano)||iOS|
+|[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|氷|
 |[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon||
 |[@_ishkawa](https://twitter.com/_ishkawa)|||
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
