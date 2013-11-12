@@ -40,6 +40,7 @@ https://info.cookpad.com/location/
 |[@sonson_twit](https://twitter.com/sonson_twit)||
 |[@jarinosuke](https://twitter.com/jarinosuke)||
 |[@dealforest](https://twitter.com/dealforest)||
+|[@hotchpotch](https://twitter.com/hotchpotch)||
 |[@k_katsumi](https://twitter.com/k_katsumi)||
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||
