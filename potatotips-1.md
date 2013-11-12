@@ -42,7 +42,7 @@ https://info.cookpad.com/location/
 |[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon|iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
-|[@tmokita](https://twitter.com/tmokita)||iOS|
+|[@tmokita](https://twitter.com/tmokita)|ユーザービリティ向上ネタ|iOS|
 |[@novi_](https://twitter.com/novi_)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|ジャバ|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
