@@ -30,7 +30,7 @@ https://info.cookpad.com/location/
 |[@sys1yagi](https://twitter.com/sys1yagi)||
 |[@7gano](https://twitter.com/7gano)||
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|
-|[@himara2](https://twitter.com/himara2)||
+|[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon|
 |[@_ishkawa](https://twitter.com/_ishkawa)||
 |[@mhidaka](https://twitter.com/mhidaka)||
 |[@tmokita](https://twitter.com/tmokita)||
