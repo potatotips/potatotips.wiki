@@ -25,32 +25,32 @@ https://info.cookpad.com/location/
 
 ※ 発表順はあらかじめランダムに決めさせていただきました（はじめの３名は練習を兼ねてクックパッドメンバー固定）
 
-|発表者|内容|
-|------|------|
-|[@sys1yagi](https://twitter.com/sys1yagi)|No More 手書きViewHolder|
-|[@7gano](https://twitter.com/7gano)||
-|[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|
-|[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon|
-|[@_ishkawa](https://twitter.com/_ishkawa)||
-|[@mhidaka](https://twitter.com/mhidaka)||
-|[@tmokita](https://twitter.com/tmokita)||
-|[@novi_](https://twitter.com/novi_)||
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|
-|[@__gfx__](https://twitter.com/__gfx__)||
-|[@vvakame](https://twitter.com/vvakame)||
-|[@sonson_twit](https://twitter.com/sonson_twit)||
-|[@jarinosuke](https://twitter.com/jarinosuke)||
-|[@dealforest](https://twitter.com/dealforest)||
-|[@hotchpotch](https://twitter.com/hotchpotch)||
-|[@k_katsumi](https://twitter.com/k_katsumi)||
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||
-|[@tomorrowkey](https://twitter.com/tomorrowkey)||
-|[@umekun123](https://twitter.com/umekun123)||
-|[@nofrmm](https://twitter.com/nofrmm)||
-|[@keiji_ariyama](https://twitter.com/keiji_ariyama)||
-|[@kaa](https://twitter.com/kaa)||
-|[@koogawa](https://twitter.com/koogawa)||
-|[@hotchemi](https://twitter.com/hotchemi)||
+|発表者|内容|属性
+|------|------|------|
+|[@sys1yagi](https://twitter.com/sys1yagi)|No More 手書きViewHolder|Android|
+|[@7gano](https://twitter.com/7gano)|||
+|[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!||
+|[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon||
+|[@_ishkawa](https://twitter.com/_ishkawa)|||
+|[@mhidaka](https://twitter.com/mhidaka)|||
+|[@tmokita](https://twitter.com/tmokita)|||
+|[@novi_](https://twitter.com/novi_)|||
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...||
+|[@__gfx__](https://twitter.com/__gfx__)|||
+|[@vvakame](https://twitter.com/vvakame)|||
+|[@sonson_twit](https://twitter.com/sonson_twit)|||
+|[@jarinosuke](https://twitter.com/jarinosuke)|||
+|[@dealforest](https://twitter.com/dealforest)|||
+|[@hotchpotch](https://twitter.com/hotchpotch)|||
+|[@k_katsumi](https://twitter.com/k_katsumi)|||
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|||
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|||
+|[@umekun123](https://twitter.com/umekun123)|||
+|[@nofrmm](https://twitter.com/nofrmm)|||
+|[@keiji_ariyama](https://twitter.com/keiji_ariyama)||Android|
+|[@kaa](https://twitter.com/kaa)|||
+|[@koogawa](https://twitter.com/koogawa)|||
+|[@hotchemi](https://twitter.com/hotchemi)|||
 
 `#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
 
