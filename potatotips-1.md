@@ -45,7 +45,7 @@ https://info.cookpad.com/location/
 |[@hotchemi](https://twitter.com/hotchemi)||
 |[@7gano](https://twitter.com/7gano)||
 
-
+`#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
