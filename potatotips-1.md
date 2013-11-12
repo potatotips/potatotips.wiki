@@ -27,7 +27,7 @@ https://info.cookpad.com/location/
 
 |発表者|内容|
 |------|------|
-|[@sys1yagi](https://twitter.com/sys1yagi)||
+|[@sys1yagi](https://twitter.com/sys1yagi)|No More 手書きViewHolder|
 |[@7gano](https://twitter.com/7gano)||
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|
 |[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon|
