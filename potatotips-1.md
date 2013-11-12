@@ -41,7 +41,7 @@ https://info.cookpad.com/location/
 |[@sonson_twit](https://twitter.com/sonson_twit)||iOS|
 |[@jarinosuke](https://twitter.com/jarinosuke)||iOS|
 |[@dealforest](https://twitter.com/dealforest)||iOS|
-|[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|iOS/Android|
+|[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|ルビースト|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
