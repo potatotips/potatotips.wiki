@@ -1,4 +1,5 @@
-# potatotips （iOS Androidアプリ開発Tips共有会） 第１回
+----------
+# potatotips (iOS/Android開発Tips共有会) 第１回
 
 ## 開催日時
 2013年11月13日（水曜日）19:00〜
