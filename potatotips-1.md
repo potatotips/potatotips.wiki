@@ -44,7 +44,7 @@ https://info.cookpad.com/location/
 |[@mhidaka](https://twitter.com/mhidaka)|Androidのデザインを5分で。|Android|
 |[@tmokita](https://twitter.com/tmokita)|ユーザービリティ向上ネタ|iOS|
 |[@novi_](https://twitter.com/novi_)||iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|ジャバ|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|[Development, Staging, Production...](http://rejasupotaro.github.io/blog/2013/11/12/20/)|ジャバ|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
 |[@vvakame](https://twitter.com/vvakame)|OpenGrokについて適当に話す！|Android|
 |[@sonson_twit](https://twitter.com/sonson_twit)||iOS|
