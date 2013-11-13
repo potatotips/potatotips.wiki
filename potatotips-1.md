@@ -41,7 +41,7 @@ https://info.cookpad.com/location/
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|氷|
 |[@himara2](https://twitter.com/himara2)|[5分で分かるiBeacon](http://www.slideshare.net/himaratsu/potatotips-ibeacon)|iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)|[UINavigationBarの隅々までタップしたい](https://speakerdeck.com/ishkawa/uinavigationbarfalseyu-madetatupusitai)|iOS|
-|[@mhidaka](https://twitter.com/mhidaka)|Androidのデザインを5分で。|Android|
+|[@mhidaka](https://twitter.com/mhidaka)|[Anroid Design Guide 3つのポイント](http://www.slideshare.net/mhidaka/anroid-design-guide-3point)|Android|
 |[@tmokita](https://twitter.com/tmokita)|ユーザービリティ向上ネタ|iOS|
 |[@novi_](https://twitter.com/novi_)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[Development, Staging, Production...](http://rejasupotaro.github.io/blog/2013/11/12/20/)|ジャバ|
