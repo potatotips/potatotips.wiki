@@ -48,7 +48,7 @@ https://info.cookpad.com/location/
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
 |[@vvakame](https://twitter.com/vvakame)|OpenGrokについて適当に話す！|Android|
 |[@sonson_twit](https://twitter.com/sonson_twit)|UIActivityを悪用する|iOS|
-|[@jarinosuke](https://twitter.com/jarinosuke)|Switching Icon.png depending on each enviroment|iOS|
+|[@jarinosuke](https://twitter.com/jarinosuke)|[Switching Icon.png depending on each enviroment](https://speakerdeck.com/jarinosuke/switching-icon-dot-png-depending-on-each-environment)|iOS|
 |[@dealforest](https://twitter.com/dealforest)||iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|ルビースト|
 |[@k_katsumi](https://twitter.com/k_katsumi)|UITextView bugs/workaround.|iOS|
