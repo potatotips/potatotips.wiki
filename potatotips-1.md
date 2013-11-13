@@ -43,13 +43,13 @@ https://info.cookpad.com/location/
 |[@_ishkawa](https://twitter.com/_ishkawa)|[UINavigationBarの隅々までタップしたい](https://speakerdeck.com/ishkawa/uinavigationbarfalseyu-madetatupusitai)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|[Anroid Design Guide 3つのポイント](http://www.slideshare.net/mhidaka/anroid-design-guide-3point)|Android|
 |[@tmokita](https://twitter.com/tmokita)|ユーザービリティ向上ネタ|iOS|
-|[@novi_](https://twitter.com/novi_)||iOS|
+|[@novi_](https://twitter.com/novi_)|callback tips|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[Development, Staging, Production...](http://rejasupotaro.github.io/blog/2013/11/12/20/)|ジャバ|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
 |[@vvakame](https://twitter.com/vvakame)|OpenGrokについて適当に話す！|Android|
 |[@sonson_twit](https://twitter.com/sonson_twit)|UIActivityを悪用する|iOS|
 |[@jarinosuke](https://twitter.com/jarinosuke)|[Switching Icon.png depending on each enviroment](https://speakerdeck.com/jarinosuke/switching-icon-dot-png-depending-on-each-environment)|iOS|
-|[@dealforest](https://twitter.com/dealforest)||iOS|
+|[@dealforest](https://twitter.com/dealforest)|[Debugger の Tips](https://speakerdeck.com/dealforest/debugger-false-tips)|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|ルビースト|
 |[@k_katsumi](https://twitter.com/k_katsumi)|UITextView bugs/workaround.|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[AVSpeechSynthesizerとロケール](http://www.slideshare.net/toyship/avspeech-synthesizer)|iOS|
