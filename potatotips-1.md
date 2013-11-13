@@ -37,7 +37,7 @@ https://info.cookpad.com/location/
 |発表者|内容|属性
 |------|------|------|
 |[@sys1yagi](https://twitter.com/sys1yagi)|No More 手書きViewHolder|Android|
-|[@7gano](https://twitter.com/7gano)|No More いろんなサイズの画像(スノーマンから始めよう)|iOS|
+|[@7gano](https://twitter.com/7gano)|[No More いろんなサイズの画像(スノーマンから始めよう)](https://gist.github.com/7gano/9248eb3565e01e58ab53)|iOS|
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|氷|
 |[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon|iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
