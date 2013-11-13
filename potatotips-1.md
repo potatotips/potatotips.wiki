@@ -51,7 +51,7 @@ https://info.cookpad.com/location/
 |[@jarinosuke](https://twitter.com/jarinosuke)|[Switching Icon.png depending on each enviroment](https://speakerdeck.com/jarinosuke/switching-icon-dot-png-depending-on-each-environment)|iOS|
 |[@dealforest](https://twitter.com/dealforest)|[Debugger の Tips](https://speakerdeck.com/dealforest/debugger-false-tips)|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|ルビースト|
-|[@k_katsumi](https://twitter.com/k_katsumi)|UITextView bugs/workaround.|iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|[iOS 7 compatibility issues (UITextView)](https://speakerdeck.com/kishikawakatsumi/ios-7-compatibility-issues-uitextview)|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[AVSpeechSynthesizerとロケール](http://www.slideshare.net/toyship/avspeech-synthesizer)|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|[Android SDK Toolsのおさらい](http://www.slideshare.net/tomorrowkey/android-sdk-tools)|Android|
 |[@umekun123](https://twitter.com/umekun123)|[５分でわかるiOS7のiAdとTips](https://speakerdeck.com/umekun123/5fen-tewakaruios7falseiadtotips)|iOS|
