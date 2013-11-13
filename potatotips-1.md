@@ -9,7 +9,7 @@
 
 ## ハッシュタグ
 
-[#potatotips](https://twitter.com/search?q=%23potatotips&src=typd)
+[#potatotips](https://twitter.com/#potatotips)
 
 ## 会場
 クックパッド オフィス 5F  
@@ -17,10 +17,6 @@
 https://info.cookpad.com/location/
 
 ※ 当日は5Fのラウンジに直接お越しください（受け付けで電話などは必要ありません）
-
-## ハッシュタグ
-
-[#potatotips](https://twitter.com/#potatotips)
 
 ## 持ち物
 - ５分で発表できるTips
