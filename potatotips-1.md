@@ -40,7 +40,7 @@ https://info.cookpad.com/location/
 |[@7gano](https://twitter.com/7gano)|[No More いろんなサイズの画像(スノーマンから始めよう)](https://gist.github.com/7gano/9248eb3565e01e58ab53)|iOS|
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|氷|
 |[@himara2](https://twitter.com/himara2)|[5分で分かるiBeacon](http://www.slideshare.net/himaratsu/potatotips-ibeacon)|iOS|
-|[@_ishkawa](https://twitter.com/_ishkawa)|UINavigationBarの隅々までタップしたい|iOS|
+|[@_ishkawa](https://twitter.com/_ishkawa)|[UINavigationBarの隅々までタップしたい](https://speakerdeck.com/ishkawa/uinavigationbarfalseyu-madetatupusitai)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|Androidのデザインを5分で。|Android|
 |[@tmokita](https://twitter.com/tmokita)|ユーザービリティ向上ネタ|iOS|
 |[@novi_](https://twitter.com/novi_)||iOS|
