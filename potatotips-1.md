@@ -53,7 +53,7 @@ https://info.cookpad.com/location/
 |[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|ルビースト|
 |[@k_katsumi](https://twitter.com/k_katsumi)|UITextView bugs/workaround.|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|AVSpeechSynthesizerとロケール|iOS|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|Android SDK Toolsのおさらい|Android|
 |[@umekun123](https://twitter.com/umekun123)|５分でわかるiOS7のiAd|iOS|
 |[@nofrmm](https://twitter.com/nofrmm)||iOS|
 |[@keiji_ariyama](https://twitter.com/keiji_ariyama)||Android|
