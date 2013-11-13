@@ -47,7 +47,7 @@ https://info.cookpad.com/location/
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[Development, Staging, Production...](http://rejasupotaro.github.io/blog/2013/11/12/20/)|ジャバ|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
 |[@vvakame](https://twitter.com/vvakame)|OpenGrokについて適当に話す！|Android|
-|[@sonson_twit](https://twitter.com/sonson_twit)||iOS|
+|[@sonson_twit](https://twitter.com/sonson_twit)|UIActivityを悪用する|iOS|
 |[@jarinosuke](https://twitter.com/jarinosuke)||iOS|
 |[@dealforest](https://twitter.com/dealforest)||iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|ルビースト|
