@@ -58,7 +58,7 @@ https://info.cookpad.com/location/
 |[@nofrmm](https://twitter.com/nofrmm)|HIGのないデザイン実装|iOS|
 |[@keiji_ariyama](https://twitter.com/keiji_ariyama)||Android|
 |[@kaa](https://twitter.com/kaa)|Fireworks is dead -fireworksが終了して5か月が経ちました-|Android|
-|[@koogawa](https://twitter.com/koogawa)|iOSでジオコーディング|iOS|
+|[@koogawa](https://twitter.com/koogawa)|[iOSでジオコーディング](http://www.slideshare.net/koogawa/ios-14784368)|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[New Android Bootstrap](https://gist.github.com/hotchemi/7442929)|Android|
 
 `#potatotips` というハッシュタグ付きで資料のリンクをツイートしていただけたら更新します！
