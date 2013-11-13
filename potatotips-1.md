@@ -52,7 +52,7 @@ https://info.cookpad.com/location/
 |[@dealforest](https://twitter.com/dealforest)||iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)|Data synchronization API|ルビースト|
 |[@k_katsumi](https://twitter.com/k_katsumi)|UITextView bugs/workaround.|iOS|
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|AVSpeechSynthesizerとロケール(http://www.slideshare.net/toyship/avspeech-synthesizer)|iOS|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[AVSpeechSynthesizerとロケール](http://www.slideshare.net/toyship/avspeech-synthesizer)|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|[Android SDK Toolsのおさらい](http://www.slideshare.net/tomorrowkey/android-sdk-tools)|Android|
 |[@umekun123](https://twitter.com/umekun123)|５分でわかるiOS7のiAd|iOS|
 |[@nofrmm](https://twitter.com/nofrmm)|HIGのないデザイン実装|iOS|
