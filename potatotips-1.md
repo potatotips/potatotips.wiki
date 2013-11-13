@@ -57,7 +57,7 @@ https://info.cookpad.com/location/
 |[@umekun123](https://twitter.com/umekun123)|５分でわかるiOS7のiAd|iOS|
 |[@nofrmm](https://twitter.com/nofrmm)|HIGのないデザイン実装|iOS|
 |[@keiji_ariyama](https://twitter.com/keiji_ariyama)||Android|
-|[@kaa](https://twitter.com/kaa)||Android|
+|[@kaa](https://twitter.com/kaa)|Fireworks is dead -fireworksが終了して5か月が経ちました-|Android|
 |[@koogawa](https://twitter.com/koogawa)|iOSでジオコーディング|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|New Android Bootstrap|Android|
 
