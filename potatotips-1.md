@@ -41,7 +41,7 @@ https://info.cookpad.com/location/
 |[@tokorom](https://twitter.com/tokorom)|Downloadable Storyboards!|氷|
 |[@himara2](https://twitter.com/himara2)|5分で分かるiBeacon|iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
-|[@mhidaka](https://twitter.com/mhidaka)||Android|
+|[@mhidaka](https://twitter.com/mhidaka)|Androidのデザインを5分で。|Android|
 |[@tmokita](https://twitter.com/tmokita)|ユーザービリティ向上ネタ|iOS|
 |[@novi_](https://twitter.com/novi_)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|development, staging, production...|ジャバ|
