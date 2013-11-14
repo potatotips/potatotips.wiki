@@ -42,7 +42,7 @@ https://info.cookpad.com/location/
 |[@himara2](https://twitter.com/himara2)|[5分で分かるiBeacon](http://www.slideshare.net/himaratsu/potatotips-ibeacon)|iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)|[UINavigationBarの隅々までタップしたい](https://speakerdeck.com/ishkawa/uinavigationbarfalseyu-madetatupusitai)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|[Anroid Design Guide 3つのポイント](http://www.slideshare.net/mhidaka/anroid-design-guide-3point)|Android|
-|[@tmokita](https://twitter.com/tmokita)|ユーザービリティ向上ネタ|iOS|
+|[@tmokita](https://twitter.com/tmokita)|[ユーザービリティ向上ネタ](http://tmokita.net/blog/?p=1387)|iOS|
 |[@novi_](https://twitter.com/novi_)|callback tips|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[Development, Staging, Production...](http://rejasupotaro.github.io/blog/2013/11/12/20/)|ジャバ|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
