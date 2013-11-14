@@ -45,7 +45,7 @@ https://info.cookpad.com/location/
 |[@tmokita](https://twitter.com/tmokita)|[ユーザービリティ向上ネタ](http://tmokita.net/blog/?p=1387)|iOS|
 |[@novi_](https://twitter.com/novi_)|callback tips|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[Development, Staging, Production...](http://rejasupotaro.github.io/blog/2013/11/12/20/)|ジャバ|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！|Android|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|なんでもonDismissをハンドルしたい！[android-ToastOnDismiss](https://github.com/gfx/android-ToastOnDismiss)|Android|
 |[@vvakame](https://twitter.com/vvakame)|OpenGrokについて適当に話す！|Android|
 |[@sonson_twit](https://twitter.com/sonson_twit)|UIActivityを悪用する|iOS|
 |[@jarinosuke](https://twitter.com/jarinosuke)|[Switching Icon.png depending on each enviroment](https://speakerdeck.com/jarinosuke/switching-icon-dot-png-depending-on-each-environment)|iOS|
