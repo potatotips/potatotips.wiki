@@ -1,7 +1,7 @@
 ----------
 # potatotips (iOS/Android開発Tips共有会) 第2回
 
-![](http://www.fastpic.jp/images.php?file=0492528353.jpg)
+![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
 
 ## 開催日時
 2013年12月11日（水曜日）19:00〜
