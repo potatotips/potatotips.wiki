@@ -54,7 +54,7 @@ https://info.cookpad.com/location/
 |[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
-||||
+|[@akisutesama](https://twitter.com/akisutesama)|||
 ||||
 ||||
 ||||
