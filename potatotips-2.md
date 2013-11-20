@@ -5,8 +5,8 @@
 
 ## 参加者募集中！
 
-   - (iOSな人はコチラ）[http://atnd.org/events/45647]
-   - (Androidな人はコチラ）[http://atnd.org/events/45648]
+   - [iOSな人はコチラ](http://atnd.org/events/45647)
+   - [Androidな人はコチラ](http://atnd.org/events/45648)
 
 ## 開催日時
 2013年12月11日（水曜日）19:00〜
