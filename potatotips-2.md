@@ -34,6 +34,7 @@ https://info.cookpad.com/location/
 |発表者|内容|属性
 |------|------|------|
 |[@sys1yagi](https://twitter.com/sys1yagi)|  |Androidライブラリおじさん|
+|[@shu223](https://twitter.com/shu223)|  | iOS |
 |  |  |  |
 
 ## 欠席のご連絡
