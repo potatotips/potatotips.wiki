@@ -27,7 +27,9 @@ https://info.cookpad.com/location/
 
 ## 参加者
 
-- 募集開始目前！
+- 募集中
+   - (iOSな人はコチラ）[http://atnd.org/events/45647]
+   - (Androidな人はコチラ）[http://atnd.org/events/45648]
 
 ## 発表予定者一覧
 
