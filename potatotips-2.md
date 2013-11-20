@@ -1,7 +1,7 @@
 ----------
 # potatotips (iOS/Android開発Tips共有会) 第2回
 
-![](hhttp://pbs.twimg.com/media/BY8Uv4ACQAADdKb.jpg)
+![](http://pbs.twimg.com/media/BY8Uv4ACQAADdKb.jpg)
 
 ## 開催日時
 2013年12月11日（水曜日）19:00〜
