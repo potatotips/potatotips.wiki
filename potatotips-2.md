@@ -45,15 +45,15 @@ https://info.cookpad.com/location/
 |[@goando](https://twitter.com/goando)|  | デザイナ |
 |[@7gano](https://twitter.com/7gano)|  | ROLLCAKER |
 |[@corosuke_k](https://twitter.com/corosuke_k)|  | iOS |
-|[@shobyshoby](https://twitter.com/shobyshoby)|  | iOS |
+|[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 | iOS |
 |[@tmokita](https://twitter.com/tmokita)|  | iOS |
 |[@k_katsumi](https://twitter.com/k_katsumi)|  | iOS |
 |[@huin](https://twitter.com/huin)|  | iOS |
-||||
-||||
-||||
-||||
-||||
+|[@zaki50](https://twitter.com/zaki50)||Android|
+|[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
+|[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
+|[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
+|[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
 ||||
 ||||
 ||||
