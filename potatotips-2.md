@@ -27,7 +27,7 @@ https://info.cookpad.com/location/
 
 ## 参加者
 
-- 募集中
+- 募集開始目前！
 
 ## 発表予定者一覧
 
