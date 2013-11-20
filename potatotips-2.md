@@ -36,7 +36,18 @@ https://info.cookpad.com/location/
 |[@sys1yagi](https://twitter.com/sys1yagi)|  |Androidライブラリおじさん|
 |[@shu223](https://twitter.com/shu223)|  | iOS |
 |[@goando](https://twitter.com/goando)|  | デザイナ |
-|  |  |  |
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
