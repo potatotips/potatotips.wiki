@@ -66,5 +66,16 @@ https://info.cookpad.com/location/
 
 iOS x 2名、Android x 2名を選抜予定。
 
+|発表候補者|内容|属性
+|------|------|------|
+|[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|  |Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|  |Android|
+|[@kaa](https://twitter.com/kaa)||Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)||ジャバ|
+|[@7gano](https://twitter.com/7gano)|  |iOS|
+|[@tokorom](https://twitter.com/tokorom)|  |iOS|
+
+
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
