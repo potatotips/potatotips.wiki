@@ -42,27 +42,27 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性
 |------|------|------|
-|[八木さん](https://twitter.com/sys1yagi)||Androidライブラリおじさん|
-|[つつみさん](https://twitter.com/shu223)||iOS|
-|[Go Andoさん](https://twitter.com/goando)||デザイナ|
-|[永野さん](https://twitter.com/7gano)||ROLLCAKER|
-|[岸川さん](https://twitter.com/k_katsumi)||iOS|
-|[akisuteさん](https://twitter.com/akisutesama)|||
+|[@sys1yagi](https://twitter.com/sys1yagi)||Androidライブラリおじさん|
+|[@shu223](https://twitter.com/shu223)||iOS|
+|[@goando](https://twitter.com/goando)||デザイナ|
+|[@7gano](https://twitter.com/7gano)||ROLLCAKER|
+|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
+|[@akisutesama](https://twitter.com/akisutesama)|||
 
 ### 応募枠
 
 |発表者|内容|属性
 |------|------|------|
-|[@corosuke_kさん](https://twitter.com/corosuke_k)||iOS|
-|[@shobyshobyさん](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
-|[@tmokitaさん](https://twitter.com/tmokita)||iOS|
-|[@huinさん](https://twitter.com/huin)||iOS|
-|[U-sayさん](http://atnd.org/users/143246)|動画処理系のAPIかGPUImage|iOS|
-|[@zaki50さん](https://twitter.com/zaki50)||Android|
-|[@fkmさん](https://twitter.com/fkm)|おしごとてきなはなし|Android|
-|[@chun_ryoさん](https://twitter.com/chun_ryo)|WebView系|Android|
-|[@korodroidさん](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
-|[@yuichi_arakiさん](https://twitter.com/yuichi_araki)||Android|
+|[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
+|[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
+|[@tmokita](https://twitter.com/tmokita)||iOS|
+|[@huin](https://twitter.com/huin)||iOS|
+|[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
+|[@zaki50](https://twitter.com/zaki50)||Android|
+|[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
+|[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
+|[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
+|[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
