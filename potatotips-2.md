@@ -38,16 +38,14 @@ https://info.cookpad.com/location/
 
 ## 発表予定者一覧
 
-### 予約枠
+### ゲスト
 
 |発表者|内容|属性
 |------|------|------|
-|[@sys1yagi](https://twitter.com/sys1yagi)||Androidライブラリおじさん|
 |[@shu223](https://twitter.com/shu223)||iOS|
 |[@goando](https://twitter.com/goando)||デザイナ|
-|[@7gano](https://twitter.com/7gano)||ROLLCAKER|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
-|[@akisutesama](https://twitter.com/akisutesama)|||
+|[@akisutesama](https://twitter.com/akisutesama)||Hybrid|
 
 ### 応募枠
 
@@ -63,6 +61,10 @@ https://info.cookpad.com/location/
 |[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
+
+### クックパッドメンバー
+
+iOS x 2名、Android x 2名を選抜予定。
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
