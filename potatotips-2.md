@@ -65,7 +65,7 @@ iOS x 2名、Android x 2名を選抜予定。
 |発表候補者|内容|属性
 |------|------|------|
 |[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Xamarinでお手軽Android app|Moner|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Monoでお手軽Android app|Moner|
 |[@sys1yagi](https://twitter.com/sys1yagi)|  |Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)||ジャバ|
