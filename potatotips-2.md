@@ -49,7 +49,7 @@ https://info.cookpad.com/location/
 |[岸川さん](https://twitter.com/k_katsumi)||iOS|
 |[akisuteさん](https://twitter.com/akisutesama)|||
 
-### 一般応募枠
+### 応募枠
 
 |発表者|内容|属性
 |------|------|------|
