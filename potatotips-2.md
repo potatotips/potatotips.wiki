@@ -53,15 +53,15 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性
 |------|------|------|
-|[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
-|[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
-|[@tmokita](https://twitter.com/tmokita)||iOS|
-|[@huin](https://twitter.com/huin)||iOS|
-|[@zaki50](https://twitter.com/zaki50)||Android|
-|[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
-|[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
-|[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
-|[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
-
+|[@corosuke_kさん](https://twitter.com/corosuke_k)||iOS|
+|[@shobyshobyさん](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
+|[@tmokitaさん](https://twitter.com/tmokita)||iOS|
+|[@huinさん](https://twitter.com/huin)||iOS|
+|[@zaki50さん](https://twitter.com/zaki50)||Android|
+|[@fkmさん](https://twitter.com/fkm)|おしごとてきなはなし|Android|
+|[@chun_ryoさん](https://twitter.com/chun_ryo)|WebView系|Android|
+|[@korodroidさん](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
+|[@yuichi_arakiさん](https://twitter.com/yuichi_araki)||Android|
+|[U-sayさん](http://atnd.org/users/143246)||iOS|
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
