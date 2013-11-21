@@ -57,11 +57,12 @@ https://info.cookpad.com/location/
 |[@shobyshobyさん](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
 |[@tmokitaさん](https://twitter.com/tmokita)||iOS|
 |[@huinさん](https://twitter.com/huin)||iOS|
+|[U-sayさん](http://atnd.org/users/143246)|動画処理系のAPIかGPUImage|iOS|
 |[@zaki50さん](https://twitter.com/zaki50)||Android|
 |[@fkmさん](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@chun_ryoさん](https://twitter.com/chun_ryo)|WebView系|Android|
 |[@korodroidさん](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@yuichi_arakiさん](https://twitter.com/yuichi_araki)||Android|
-|[U-sayさん](http://atnd.org/users/143246)||iOS|
+
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
