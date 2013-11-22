@@ -42,6 +42,7 @@ https://info.cookpad.com/location/
 |[@goando](https://twitter.com/goando)||デザイナ|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||Hybrid|
+|[@9re](https://twitter.com/9re)|ANE,Cocos2D-x+lua-binding|Hybrid|
 
 ### 応募枠
 
