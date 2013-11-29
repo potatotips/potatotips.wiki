@@ -3,11 +3,6 @@
 
 ![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
 
-## 参加者募集中！
-
-   - [iOSな人はコチラ](http://atnd.org/events/45647)
-   - [Androidな人はコチラ](http://atnd.org/events/45648)
-
 ## 開催日時
 **2013年12月11日（水）19:00〜21:00**  
 ※ 18:45頃から会場に入れます
