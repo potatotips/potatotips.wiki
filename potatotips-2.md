@@ -41,6 +41,7 @@ https://info.cookpad.com/location/
 |[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
 |[@sys1yagi](https://twitter.com/sys1yagi)|  |Android|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
+|[@ngsw_taro](https://twitter.com/ngsw_taro)|SecureRandomの話|Android|
 |[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
 |[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
 |[@7gano](https://twitter.com/7gano)|  |iOS|
