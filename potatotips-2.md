@@ -34,13 +34,14 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
+|[@tokorom](https://twitter.com/tokorom)|  |iOS|
+|[@kaa](https://twitter.com/kaa)||Android|
 |[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
 |[@huin](https://twitter.com/huin)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Objective-CでRAII便利最高|iOS|
 |[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
-|[@tokorom](https://twitter.com/tokorom)|  |iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
 |[@sys1yagi](https://twitter.com/sys1yagi)|Butter Knife便利最高！！！！|Androidライブラリおじさん|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
@@ -50,7 +51,6 @@ https://info.cookpad.com/location/
 |[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
 |[@7gano](https://twitter.com/7gano)|  |iOS|
 |[@zaki50](https://twitter.com/zaki50)||Android|
-|[@kaa](https://twitter.com/kaa)||Android|
 |[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|ActiveAndroidの初期化時間を短くする|ジャバ|
 |[@y_310](https://twitter.com/y_310)|xctoolで爆速テスト|iOS|
