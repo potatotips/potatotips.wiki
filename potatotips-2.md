@@ -26,6 +26,8 @@ https://info.cookpad.com/location/
 - 軽食とお飲物（ビールも有り）の準備がございます
 
 ## 参加者
+- [【第2回】potatotips (iOS/Android開発Tips共有会) 【iOS枠】](http://atnd.org/events/45647)
+- [【第2回】potatotips (iOS/Android開発Tips共有会) 【Android枠】](http://atnd.org/events/45648)
 
 ## 発表者一覧
 
