@@ -43,6 +43,7 @@ https://info.cookpad.com/location/
 |[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
 |[@sys1yagi](https://twitter.com/sys1yagi)|Butter Knife便利最高！！！！|Androidライブラリおじさん|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
+|[@_nkmrh](https://twitter.com/_nkmrh)|カスタムトランジション|iOS|
 |[@ngsw_taro](https://twitter.com/ngsw_taro)|SecureRandomの話|Android|
 |[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
 |[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
