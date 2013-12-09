@@ -41,7 +41,7 @@ https://info.cookpad.com/location/
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@tokorom](https://twitter.com/tokorom)|  |iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
-|[@sys1yagi](https://twitter.com/sys1yagi)|  |Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|Butter Knife便利最高！！！！|Androidライブラリおじさん|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
 |[@ngsw_taro](https://twitter.com/ngsw_taro)|SecureRandomの話|Android|
 |[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
