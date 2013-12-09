@@ -27,47 +27,32 @@ https://info.cookpad.com/location/
 
 ## 参加者
 
-## 発表予定者一覧
+## 発表者一覧
 
-### ゲスト
-
-|発表者|内容|属性
+|発表者|内容|属性|
 |------|------|------|
-|[@shu223](https://twitter.com/shu223)||iOS|
-|[@goando](https://twitter.com/goando)||デザイナ|
-|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
-|[@akisutesama](https://twitter.com/akisutesama)||Hybrid|
-|[@9re](https://twitter.com/9re)|ANE,Cocos2D-x+lua-binding|Hybrid|
-
-### 応募枠
-
-|発表者|内容|属性
-|------|------|------|
-|[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
-|[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
+|[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
 |[@huin](https://twitter.com/huin)||iOS|
-|[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
-|[@zaki50](https://twitter.com/zaki50)||Android|
-|[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
-|[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
-|[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
-|[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
-
-### クックパッドメンバー
-
-iOS x 2名、Android x 2名を選抜予定。
-
-|発表候補者|内容|属性
-|------|------|------|
-|[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Monoでお手軽Android app|Moner|
-|[@sys1yagi](https://twitter.com/sys1yagi)|  |Android|
-|[@kaa](https://twitter.com/kaa)||Android|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)||ジャバ|
-|[@7gano](https://twitter.com/7gano)|  |iOS|
+|[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
+|[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@tokorom](https://twitter.com/tokorom)|  |iOS|
-
+|[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
+|[@sys1yagi](https://twitter.com/sys1yagi)|  |Android|
+|[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
+|[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
+|[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
+|[@7gano](https://twitter.com/7gano)|  |iOS|
+|[@zaki50](https://twitter.com/zaki50)||Android|
+|[@kaa](https://twitter.com/kaa)||Android|
+|[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|ActiveAndroidの初期化時間を短くする|ジャバ|
+|[@akisutesama](https://twitter.com/akisutesama)||Hybrid|
+|[@goando](https://twitter.com/goando)||デザイナ|
+|[@shu223](https://twitter.com/shu223)||iOS|
+|[@9re](https://twitter.com/9re)|ANE,Cocos2D-x+lua-binding|Hybrid|
+|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
