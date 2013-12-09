@@ -36,7 +36,7 @@ https://info.cookpad.com/location/
 |[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
 |[@huin](https://twitter.com/huin)||iOS|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Monoでお手軽Android app|Moner|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Objective-CでRAII便利最高|iOS|
 |[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@tokorom](https://twitter.com/tokorom)|  |iOS|
