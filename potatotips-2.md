@@ -52,7 +52,7 @@ https://info.cookpad.com/location/
 |[@7gano](https://twitter.com/7gano)|  |iOS|
 |[@zaki50](https://twitter.com/zaki50)||Android|
 |[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|ActiveAndroidの初期化時間を短くする|ジャバ|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|ActiveAndroidの初期化にかかる時間を4分の1にする|ジャバ|
 |[@y_310](https://twitter.com/y_310)|xctoolで爆速テスト|iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||Hybrid|
 |[@goando](https://twitter.com/goando)||デザイナ|
