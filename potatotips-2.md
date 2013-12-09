@@ -30,6 +30,7 @@ https://info.cookpad.com/location/
 - [【第2回】potatotips (iOS/Android開発Tips共有会) 【Android枠】](http://atnd.org/events/45648)
 
 ## 発表者一覧
+※ 発表順はあらかじめランダムに決めさせていただきました（はじめの2名はクックパッドメンバー固定）
 
 |発表者|内容|属性|
 |------|------|------|
