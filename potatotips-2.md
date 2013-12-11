@@ -49,7 +49,7 @@ https://info.cookpad.com/location/
 |[@ngsw_taro](https://twitter.com/ngsw_taro)|SecureRandomの話|Android|
 |[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
 |[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
-|[@7gano](https://twitter.com/7gano)|  |iOS|
+|[@7gano](https://twitter.com/7gano)|～時には起こせよエクセプション|iOS|
 |[@zaki50](https://twitter.com/zaki50)||Android|
 |[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|ActiveAndroidの初期化にかかる時間を4分の1にする|ジャバ|
