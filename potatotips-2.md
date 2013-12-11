@@ -35,7 +35,7 @@ https://info.cookpad.com/location/
 |発表者|内容|属性|
 |------|------|------|
 |[@tokorom](https://twitter.com/tokorom)|たぶんiOS 7でカバレッジ取る話をする|iOS|
-|[@kaa](https://twitter.com/kaa)||Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|[ActiveAndroidの初期化にかかる時間を4分の1にする](https://github.com/rejasupotaro/rejasupotaro.github.io/blob/source/source/_posts/2013-12-05-23.markdown)|ジャバ|
 |[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Objective-CでRAII便利最高|iOS|
@@ -50,7 +50,7 @@ https://info.cookpad.com/location/
 |[@7gano](https://twitter.com/7gano)|～時には起こせよエクセプション|iOS|
 |[@zaki50](https://twitter.com/zaki50)||Android|
 |[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|[ActiveAndroidの初期化にかかる時間を4分の1にする](https://github.com/rejasupotaro/rejasupotaro.github.io/blob/source/source/_posts/2013-12-05-23.markdown)|ジャバ|
+|[@kaa](https://twitter.com/kaa)||Android|
 |[@y_310](https://twitter.com/y_310)|xctoolで爆速テスト|iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||Hybrid|
 |[@goando](https://twitter.com/goando)||デザイナ|
