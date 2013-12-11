@@ -40,7 +40,7 @@ https://info.cookpad.com/location/
 |[@tmokita](https://twitter.com/tmokita)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Objective-CでRAII便利最高|iOS|
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
-|[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
+|[@hotchpotch](https://twitter.com/hotchpotch)| XXXKit ~ それははしかのような物 ~ |ルビースト|
 |[@sys1yagi](https://twitter.com/sys1yagi)|ViewStickerを作りました|Androidライブラリおじさん|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
 |[@_nkmrh](https://twitter.com/_nkmrh)|カスタムトランジション|iOS|
