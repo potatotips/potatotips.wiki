@@ -34,7 +34,7 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
-|[@tokorom](https://twitter.com/tokorom)|たぶんiOS 7でカバレッジ取る話をする|iOS|
+|[@tokorom](https://twitter.com/tokorom)|[Xcode 5 & iOS 7でカバレッジを取る話](https://speakerdeck.com/tokorom/code-coverage-for-xcode-5-and-ios-7)|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[ActiveAndroidの初期化にかかる時間を4分の1にする](https://github.com/rejasupotaro/rejasupotaro.github.io/blob/source/source/_posts/2013-12-05-23.markdown)|ジャバ|
 |[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
