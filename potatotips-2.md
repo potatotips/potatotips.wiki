@@ -34,7 +34,7 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
-|[@tokorom](https://twitter.com/tokorom)|  |iOS|
+|[@tokorom](https://twitter.com/tokorom)|たぶんiOS 7でカバレッジ取る話をする|iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
