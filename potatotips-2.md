@@ -42,7 +42,7 @@ https://info.cookpad.com/location/
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@hotchpotch](https://twitter.com/hotchpotch)| XXXKit ~ それははしかのような物 ~ |ルビースト|
 |[@sys1yagi](https://twitter.com/sys1yagi)|ViewStickerを作りました|Androidライブラリおじさん|
-|[@yuseinishiyama](https://twitter.com/yuseinishiyama)|動画処理系のAPIかGPUImage|iOS|
+|[@yuseinishiyama](https://twitter.com/yuseinishiyama)|Video Editing in iOS|iOS|
 |[@_nkmrh](https://twitter.com/_nkmrh)|カスタムトランジション|iOS|
 |[@ngsw_taro](https://twitter.com/ngsw_taro)|SecureRandomの話|Android|
 |[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
