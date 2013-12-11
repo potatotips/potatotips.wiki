@@ -38,9 +38,7 @@ https://info.cookpad.com/location/
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
-|[@huin](https://twitter.com/huin)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Objective-CでRAII便利最高|iOS|
-|[@yuichi_araki](https://twitter.com/yuichi_araki)||Android|
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@hotchpotch](https://twitter.com/hotchpotch)|  |ルビースト|
 |[@sys1yagi](https://twitter.com/sys1yagi)|Butter Knife便利最高！！！！|Androidライブラリおじさん|
