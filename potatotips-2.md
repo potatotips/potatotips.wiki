@@ -47,7 +47,7 @@ https://info.cookpad.com/location/
 |[@ngsw_taro](https://twitter.com/ngsw_taro)|SecureRandomの話|Android|
 |[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
 |[@chun_ryo](https://twitter.com/chun_ryo)|AppOpsの光と闇|Android|
-|[@7gano](https://twitter.com/7gano)|～時には起こせよエクセプション|iOS|
+|[@7gano](https://twitter.com/7gano)|[～時には起こせよエクセプション](http://www.slideshare.net/7gano/ss-29104311)|iOS|
 |[@zaki50](https://twitter.com/zaki50)|Custom Lint Checkの話する|Android|
 |[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
