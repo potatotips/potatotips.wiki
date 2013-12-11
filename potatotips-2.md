@@ -46,9 +46,9 @@ https://info.cookpad.com/location/
 |[@_nkmrh](https://twitter.com/_nkmrh)|カスタムトランジション|iOS|
 |[@ngsw_taro](https://twitter.com/ngsw_taro)|SecureRandomの話|Android|
 |[@shobyshoby](https://twitter.com/shobyshoby)| リジェクト回避 |iOS|
-|[@chun_ryo](https://twitter.com/chun_ryo)|WebView系|Android|
+|[@chun_ryo](https://twitter.com/chun_ryo)|AppOpsの光と闇|Android|
 |[@7gano](https://twitter.com/7gano)|～時には起こせよエクセプション|iOS|
-|[@zaki50](https://twitter.com/zaki50)||Android|
+|[@zaki50](https://twitter.com/zaki50)|Custom Lint Checkの話する|Android|
 |[@corosuke_k](https://twitter.com/corosuke_k)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@y_310](https://twitter.com/y_310)|xctoolで爆速テスト|iOS|
