@@ -56,7 +56,7 @@ https://info.cookpad.com/location/
 |[@goando](https://twitter.com/goando)||デザイナ|
 |[@shu223](https://twitter.com/shu223)||iOS|
 |[@9re](https://twitter.com/9re)|ANE,Cocos2D-x+lua-binding|Hybrid|
-|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|Make UI with JavaScript|iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
