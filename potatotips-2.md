@@ -38,7 +38,7 @@ https://info.cookpad.com/location/
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[ActiveAndroidの初期化にかかる時間を4分の1にする](https://github.com/rejasupotaro/rejasupotaro.github.io/blob/source/source/_posts/2013-12-05-23.markdown)|ジャバ|
 |[@fkm](https://twitter.com/fkm)|おしごとてきなはなし|Android|
 |[@tmokita](https://twitter.com/tmokita)||iOS|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Objective-CでRAII便利最高|iOS|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[Objective-CでRAII便利最高](https://gist.github.com/gfx/01bf4c3bcc7c9cf5acbf)|iOS|
 |[@korodroid](https://twitter.com/korodroid)|クロスプラットフォーム開発のTips|Android|
 |[@hotchpotch](https://twitter.com/hotchpotch)| [XXXKit ~ それははしかのような物 ~](http://secondlife.hatenablog.jp/entry/2013/12/11/220052) |ルビースト|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[ViewStickerを作りました](http://www.slideshare.net/bs_yagi/potato02)|Androidライブラリおじさん|
