@@ -1,26 +1,41 @@
 ----------
 # potatotips (iOS/Android開発Tips共有会) 第3回
 
-![xxx](xxx)
+![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
 
 ## 開催日時
-**2014年1月15日（水）xx:00〜xx:00**  
-※ xx:xx頃から会場に入れます
+**2014年1月15日（水）19:00〜21:00**  
+※ 18:45頃から会場に入れます
 
 ## ハッシュタグ
 
 [#potatotips](https://twitter.com/#potatotips)
 
 ## 会場
+ヤフー株式会社オフィス
+東京ミッドタウン・タワー11F（都営大江戸線・日比谷線 六本木駅より直結） 
+
+※ 当日は2Fのヤフー専用受付にお越しください。2Fに行くにはミッドタウン1Fからエスカレーターであがります。
 
 ## 持ち物
 - ５分で発表できるTips
 - Tipsプレゼン用のPC（Mini DisplayPort - VGAアダプタ は現地にございます）
 
+※ インターネット(無線LAN)がご利用になれます
+
 ## お食事
+- 軽食とお飲物（ビールも有り）の準備がございます
 
 ## 参加者
+- [【第3回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/4563/)
 
 ## 発表者一覧
 
+|発表者|内容|属性|
+|------|------|------|
+|[@taketo1024](https://twitter.com/taketo1024)| |iOS|
+|[@paming](https://twitter.com/paming)| |iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
+
 ## 欠席のご連絡
+rhiramat@yahoo-corp.jp までご一報ください
