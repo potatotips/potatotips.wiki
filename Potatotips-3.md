@@ -34,7 +34,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@taketo1024](https://twitter.com/taketo1024)| |iOS|
-|[@paming](https://twitter.com/paming)| |iOS|
+|[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
 
 ## 欠席のご連絡
