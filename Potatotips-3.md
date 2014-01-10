@@ -36,6 +36,17 @@
 |[@taketo1024](https://twitter.com/taketo1024)| |iOS|
 |[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
+|[@SCENEE](https://twitter.com/SCENEE)| |iOS|
+|[@hoshi_gaki](https://twitter.com/hoshi_gaki)| |iOS|
+|[@yimajo](https://twitter.com/yimajo)|mitmproxyを使ったtips|iOS|
+|[hosokawa](http://d.hatena.ne.jp/anton0825/)| |iOS|
+|[azu](https://github.com/azu)|CoreDataのモデル生成/mogeneratorについて|iOS|
+|[@tarotaro4](https://twitter.com/tarotaro4)| |Android|
+|[@tq_ne_jp](https://twitter.com/tq_ne_jp)| |Android|
+|[@_mochicon_](https://twitter.com/_mochicon_)| |Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)| |Android|
+|[@](https://twitter.com/)| |Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|レビューを良くするための工夫|Android|
 
 ## 欠席のご連絡
 rhiramat@yahoo-corp.jp までご一報ください
