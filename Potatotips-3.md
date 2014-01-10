@@ -47,5 +47,6 @@
 |[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レビューを良くするための工夫|Android|
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
+|[@tokorom](https://twitter.com/tokorom)| |iOS|
 ## 欠席のご連絡
 rhiramat@yahoo-corp.jp までご一報ください
