@@ -33,7 +33,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[@taketo1024](https://twitter.com/taketo1024)| |iOS|
+|[@taketo1024](https://twitter.com/taketo1024)|下位互換コードをストイックに隠して美しく|iOS|
 |[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
 |[@SCENEE](https://twitter.com/SCENEE)| |iOS|
