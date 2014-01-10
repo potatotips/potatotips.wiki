@@ -44,8 +44,7 @@
 |[@tarotaro4](https://twitter.com/tarotaro4)| |Android|
 |[@tq_ne_jp](https://twitter.com/tq_ne_jp)| |Android|
 |[@_mochicon_](https://twitter.com/_mochicon_)| |Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)| |Android|
-|[@](https://twitter.com/)| |Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レビューを良くするための工夫|Android|
 
 ## 欠席のご連絡
