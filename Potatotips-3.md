@@ -41,7 +41,7 @@
 |[@yimajo](https://twitter.com/yimajo)|mitmproxyを使ったtips|iOS|
 |[hosokawa](http://d.hatena.ne.jp/anton0825/)| |iOS|
 |[azu](https://github.com/azu)|CoreDataのモデル生成/mogeneratorについて|iOS|
-|[@tarotaro4](https://twitter.com/tarotaro4)| |Android|
+|[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ100%を目指せ！？ |Android|
 |[@tq_ne_jp](https://twitter.com/tq_ne_jp)| |Android|
 |[@_mochicon_](https://twitter.com/_mochicon_)| |Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
