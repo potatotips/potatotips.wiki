@@ -38,7 +38,7 @@
 |[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
 |[@SCENEE](https://twitter.com/SCENEE)| |iOS|
 |[@hoshi_gaki](https://twitter.com/hoshi_gaki)| |iOS|
-|[@yimajo](https://twitter.com/yimajo)|mitmproxyを使ったtips|iOS|
+|[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
 |[hosokawa](http://d.hatena.ne.jp/anton0825/)| |iOS|
 |[azu](https://github.com/azu)|CoreDataのモデル生成/mogeneratorについて|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ100%を目指せ！？ |Android|
