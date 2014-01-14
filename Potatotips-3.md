@@ -41,7 +41,7 @@
 |[@shoma2da](https://twitter.com/shoma2da)|アプリでもオブジェクト指向エクササイズ|Android|
 |[@SCENEE](https://twitter.com/SCENEE)| |iOS|
 |[taqoo_negishi](https://twitter.com/tq_ne_jp)| |Android|
-|[akira108](https://twitter.com/hoshi_gaki)| |iOS|
+|[akira108](https://twitter.com/hoshi_gaki)|iOS 7 なMessage Appの作り方|iOS|
 |[sakebook](https://twitter.com/sakebook)| |Android|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
