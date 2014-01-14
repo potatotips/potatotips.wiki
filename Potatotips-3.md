@@ -43,7 +43,6 @@
 |[azu](https://github.com/azu)|CoreDataのモデル生成/mogeneratorについて|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ100%を目指せ！？ |Android|
 |[@tq_ne_jp](https://twitter.com/tq_ne_jp)| |Android|
-|[@_mochicon_](https://twitter.com/_mochicon_)| |Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レビューを良くするための工夫|Android|
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
