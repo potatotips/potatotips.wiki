@@ -48,5 +48,8 @@
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
 |[@tokorom](https://twitter.com/tokorom)|xctestコマンドを飼いならしてやったよ|iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Gradleの共通ルーチンをテストする（後編）|Android|
+|[@shoma2da](https://twitter.com/shoma2da)|アプリでもオブジェクト指向エクササイズ|Android|
+
+
 ## 欠席のご連絡
 rhiramat@yahoo-corp.jp までご一報ください
