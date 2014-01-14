@@ -31,25 +31,27 @@
 
 ## 発表者一覧
 
+※ 発表順はあらかじめランダムに決めさせていただきました（はじめの4名はヤフーメンバー固定）
+
 |発表者|内容|属性|
 |------|------|------|
 |[@taketo1024](https://twitter.com/taketo1024)|下位互換コード隠蔽のストイシズム|iOS|
-|[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
-|[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
-|[@SCENEE](https://twitter.com/SCENEE)| |iOS|
-|[@hoshi_gaki](https://twitter.com/hoshi_gaki)| |iOS|
-|[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
-|[hosokawa](http://d.hatena.ne.jp/anton0825/)| |iOS|
-|[azu](https://github.com/azu)|CoreDataのモデル生成/mogeneratorについて|iOS|
-|[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ100%を目指せ！？ |Android|
-|[@tq_ne_jp](https://twitter.com/tq_ne_jp)| |Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|レビューを良くするための工夫|Android|
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
+|[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
+|[@shoma2da](https://twitter.com/shoma2da)|アプリでもオブジェクト指向エクササイズ|Android|
+|[@SCENEE](https://twitter.com/SCENEE)| |iOS|
+|[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ100%を目指せ！？ |Android|
+|[akira108](https://twitter.com/hoshi_gaki)| |iOS|
+|[taqoo_negishi](https://twitter.com/tq_ne_jp)| |Android|
+|[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
+|[sakebook](https://twitter.com/sakebook)| |Android|
+|[hosokawa](http://d.hatena.ne.jp/anton0825/)| |iOS|
+|[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
+|[azu](https://github.com/azu)|CoreDataのモデル生成/mogeneratorについて|iOS|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|レビューを良くするための工夫|Android|
 |[@tokorom](https://twitter.com/tokorom)|xctestコマンドを飼いならしてやったよ|iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Gradleの共通ルーチンをテストする（後編）|Android|
-|[@shoma2da](https://twitter.com/shoma2da)|アプリでもオブジェクト指向エクササイズ|Android|
-
+|[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
 
 ## 欠席のご連絡
 rhiramat@yahoo-corp.jp までご一報ください
