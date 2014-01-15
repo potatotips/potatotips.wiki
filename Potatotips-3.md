@@ -47,7 +47,7 @@
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)|[Secrets of launch arguments](https://speakerdeck.com/kishikawakatsumi/secrets-of-launch-arguments-ios)|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ8%を目指せ（消費税連携！？） |Android|
-|[@tokorom](https://twitter.com/tokorom)|xctestコマンドを飼いならしてやったよ|iOS|
+|[@tokorom](https://twitter.com/tokorom)|[xctestコマンドを知っていますか？](https://speakerdeck.com/tokorom/do-you-know-xctest-command)|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[KotlinでAndroidアプリ開発！(後編)](http://www.slideshare.net/bs_yagi/potato03)|Android|
 |[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Gradleの共通ルーチンをテストする（後編）|Android|
