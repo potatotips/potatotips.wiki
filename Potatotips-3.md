@@ -46,7 +46,7 @@
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)|[Secrets of launch arguments](https://speakerdeck.com/kishikawakatsumi/secrets-of-launch-arguments-ios)|iOS|
-|[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ100%を目指せ！？ |Android|
+|[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ8%を目指せ（消費税連携！？） |Android|
 |[@tokorom](https://twitter.com/tokorom)|xctestコマンドを飼いならしてやったよ|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
 |[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
