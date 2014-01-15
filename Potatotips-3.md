@@ -40,7 +40,7 @@
 |[hosokawa](http://d.hatena.ne.jp/anton0825/)| |iOS|
 |[@shoma2da](https://twitter.com/shoma2da)|アプリでもオブジェクト指向エクササイズ|Android|
 |[@SCENEE](https://twitter.com/SCENEE)| |iOS|
-|[taqoo_negishi](https://twitter.com/tq_ne_jp)| |Android|
+|[taqoo_negishi](https://twitter.com/tq_ne_jp)|Fitting 解像度対応β|Android|
 |[akira108](https://twitter.com/hoshi_gaki)|iOS 7 なMessage Appの作り方|iOS|
 |[sakebook](https://twitter.com/sakebook)| |Android|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
