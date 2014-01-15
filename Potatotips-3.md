@@ -51,7 +51,7 @@
 |[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
 |[@paming](https://twitter.com/paming)|死んだオブジェクトの生まれ故郷を探す|iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|Gradleの共通ルーチンをテストする（後編）|Android|
-|[azu](https://github.com/azu)|CoreDataのモデル生成/mogeneratorについて|iOS|
+|[azu](https://github.com/azu)|mogeneratorでモデルクラス作成|iOS|
 
 ## 欠席のご連絡
 rhiramat@yahoo-corp.jp までご一報ください
