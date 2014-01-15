@@ -45,7 +45,7 @@
 |[sakebook](https://twitter.com/sakebook)|ちょっと優しい入力項目|Android|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
-|[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|Secrets of launch arguments|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|TDDでアプリ開発。カバレッジ100%を目指せ！？ |Android|
 |[@tokorom](https://twitter.com/tokorom)|xctestコマンドを飼いならしてやったよ|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|KotlinでAndroidアプリ開発！(後編)|Android|
