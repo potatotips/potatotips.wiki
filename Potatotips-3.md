@@ -36,7 +36,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@taketo1024](https://twitter.com/taketo1024)|下位互換コード隠蔽のストイシズム|iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|レビューを良くするための工夫|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|アプリの評価を良くするための工夫|Android|
 |[hosokawa](http://d.hatena.ne.jp/anton0825/)| |iOS|
 |[@shoma2da](https://twitter.com/shoma2da)|アプリでもオブジェクト指向エクササイズ|Android|
 |[@SCENEE](https://twitter.com/SCENEE)| |iOS|
