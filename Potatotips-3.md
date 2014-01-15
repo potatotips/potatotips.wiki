@@ -42,7 +42,7 @@
 |[@SCENEE](https://twitter.com/SCENEE)| |iOS|
 |[taqoo_negishi](https://twitter.com/tq_ne_jp)|Fitting 解像度対応β|Android|
 |[akira108](https://twitter.com/hoshi_gaki)|iOS 7 なMessage Appの作り方|iOS|
-|[sakebook](https://twitter.com/sakebook)| |Android|
+|[sakebook](https://twitter.com/sakebook)|ちょっと優しい入力項目|Android|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOS7対応は間違っている|iOS|
 |[@kobito_kaba](https://twitter.com/kobito_kaba)|Reflectionを使おう、というお話|Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)| |iOS|
