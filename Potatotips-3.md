@@ -36,7 +36,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@taketo1024](https://twitter.com/taketo1024)|[下位互換コード隠蔽のストイシズム](https://www.slideshare.net/taketo1024/ss-30036615)|iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|アプリの評価を良くするための工夫|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|[アプリの評価を良くするということについて考える](http://rejasupotaro.github.io/blog/2014/01/16/29/)|Android|
 |[hosokawa](http://d.hatena.ne.jp/anton0825/)|[便利なSyntax及びUnicodeを使ってアイコンを出す方法](http://hosokawa0825.github.io/slides/iOSTips/#/) |iOS|
 |[@shoma2da](https://twitter.com/shoma2da)|[アプリでもオブジェクト指向エクササイズ](http://www.slideshare.net/shoma2da/potatotips3-shoma2da)|Android|
 |[@SCENEE](https://twitter.com/SCENEE)|[Provisioning Profileファイルを活用してみる！Tips](http://www.slideshare.net/shin2ya/20140115-potatotips3-scenee)|iOS|
