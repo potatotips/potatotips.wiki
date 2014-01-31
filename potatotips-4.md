@@ -1,0 +1,41 @@
+----------
+# potatotips (iOS/Android開発Tips共有会) 第4回
+
+![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
+
+## 開催日時
+**2014年3月12日（水）19:00〜21:00**  
+※ 18:45頃から会場に入れます
+
+## ハッシュタグ
+
+[#potatotips](https://twitter.com/#potatotips)
+
+## 会場
+クックパッド オフィス 5F  
+（南北線・都営三田線　白金台駅より徒歩約6分 JR目黒駅より徒歩約14分）  
+https://info.cookpad.com/location/
+
+※ 当日は5Fのラウンジに直接お越しください（受け付けで電話などは必要ありません）
+
+## 持ち物
+
+- ５分で発表できるTips
+- Tipsプレゼン用のPC（Mini DisplayPort - VGAアダプタ は現地にございます）
+
+## お食事
+- 軽食とお飲物（ビールも有り）の準備がございます
+
+## 参加者
+- 【第4回】potatotips (iOS/Android開発Tips共有会) 【iOS枠】
+- 【第4回】potatotips (iOS/Android開発Tips共有会) 【Android枠】
+
+## 発表者一覧
+
+|発表者|内容|属性|
+|------|------|------|
+|[@7gano](https://twitter.com/7gano)|[～時には起こせよエクセプション](http://www.slideshare.net/7gano/ss-29104311)|iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|Make UI with JavaScript|iOS|
+
+## 欠席のご連絡
+device@cookpad.com までご一報ください
