@@ -30,8 +30,7 @@ https://info.cookpad.com/location/
 - 軽食とお飲物（ビールも有り）の準備がございます
 
 ## 参加者
-- 【第4回】potatotips (iOS/Android開発Tips共有会) 【iOS枠】
-- 【第4回】potatotips (iOS/Android開発Tips共有会) 【Android枠】
+- [【第4回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/5037/)
 
 ## 発表者一覧
 
