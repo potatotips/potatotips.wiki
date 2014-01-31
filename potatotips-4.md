@@ -34,8 +34,8 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
-|[@7gano](https://twitter.com/7gano)|[～時には起こせよエクセプション](http://www.slideshare.net/7gano/ss-29104311)|iOS|
-|[@k_katsumi](https://twitter.com/k_katsumi)|Make UI with JavaScript|iOS|
+|[@7gano](https://twitter.com/7gano)||iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
