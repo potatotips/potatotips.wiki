@@ -41,6 +41,7 @@ https://info.cookpad.com/location/
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
