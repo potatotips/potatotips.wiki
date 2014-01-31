@@ -40,7 +40,7 @@ https://info.cookpad.com/location/
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@akisutesama](https://twitter.com/akisutesama)|||
 |[@chun_ryo](https://twitter.com/chun_ryo)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)|iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |[@cutmail](https://twitter.com/cutmail)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@androhi](https://twitter.com/androhi)||Android|
