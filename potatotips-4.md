@@ -37,6 +37,7 @@ https://info.cookpad.com/location/
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
