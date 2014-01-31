@@ -4,6 +4,9 @@
 ![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
 
 ## 開催日時
+
+ [【第4回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/5037/)
+
 **2014年2月12日（水）19:00〜21:00**  
 ※ 18:45頃から会場に入れます
 
