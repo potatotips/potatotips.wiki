@@ -42,8 +42,13 @@ https://info.cookpad.com/location/
 |[@chun_ryo](https://twitter.com/chun_ryo)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |[@cutmail](https://twitter.com/cutmail)||iOS|
+|[@himara2](https://twitter.com/himara2)||iOS|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@androhi](https://twitter.com/androhi)||Android|
+|[@sumio_tym](https://twitter.com/sumio_tym)||Android|
+|[@ichigotake](https://twitter.com/ichigotake)||Android|
+|[@mhidaka](https://twitter.com/mhidaka)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|この日までに何かあれをあれする|Android|
