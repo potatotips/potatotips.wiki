@@ -51,7 +51,7 @@ https://info.cookpad.com/location/
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|この日までに何かあれをあれする|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|GitHub活動を通して個人のキャリアを積みつつ仕事の成果を出したい|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
