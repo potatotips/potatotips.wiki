@@ -38,7 +38,7 @@ https://info.cookpad.com/location/
 |------|------|------|
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
-|[@akisutesama](https://twitter.com/akisutesama)|||
+|[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@chun_ryo](https://twitter.com/chun_ryo)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |[@cutmail](https://twitter.com/cutmail)||iOS|
