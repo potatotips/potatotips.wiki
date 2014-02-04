@@ -48,7 +48,7 @@ https://info.cookpad.com/location/
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@androhi](https://twitter.com/androhi)||Android|
 |[@sumio_tym](https://twitter.com/sumio_tym)||Android|
-|[@ichigotake](https://twitter.com/ichigotake)||Android|
+|[@ichigotake](https://twitter.com/ichigotake)|端末内に複数のビルドフレーバーを共存させる|Android|
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
