@@ -44,6 +44,7 @@ https://info.cookpad.com/location/
 |[@cutmail](https://twitter.com/cutmail)||iOS|
 |[@himara2](https://twitter.com/himara2)||iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
+|[@taketo1024](https://twitter.com/taketo1024)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@androhi](https://twitter.com/androhi)||Android|
 |[@sumio_tym](https://twitter.com/sumio_tym)||Android|
