@@ -44,7 +44,7 @@ https://info.cookpad.com/location/
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@himara2](https://twitter.com/himara2)||iOS|
 |[@androhi](https://twitter.com/androhi)||Android|
-|[@tokorom](https://twitter.com/tokorom)|TableViewでセクションごとにController分ける話か|iOS|
+|[@tokorom](https://twitter.com/tokorom)|TableViewでセクションごとにController分ける話か別の話|iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
 |[@7gano](https://twitter.com/7gano)||iOS|
