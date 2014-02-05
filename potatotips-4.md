@@ -39,7 +39,7 @@ https://info.cookpad.com/location/
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|端末内に複数のビルドフレーバーを共存させる|Android|
 |[@chun_ryo](https://twitter.com/chun_ryo)||iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|GitHub活動を通して個人のキャリアを積みつつ仕事の成果を出したい|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|GitHub活動を通して個人のキャリアを積みつつ仕事の成果を出したい(震え声)|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@himara2](https://twitter.com/himara2)||iOS|
