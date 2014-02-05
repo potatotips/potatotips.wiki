@@ -45,6 +45,7 @@ https://info.cookpad.com/location/
 |[@himara2](https://twitter.com/himara2)||iOS|
 |[@androhi](https://twitter.com/androhi)||Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
+|[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
@@ -52,7 +53,6 @@ https://info.cookpad.com/location/
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
 |[@cutmail](https://twitter.com/cutmail)||iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
-|[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
 
 ## 欠席のご連絡
