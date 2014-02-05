@@ -45,6 +45,7 @@ https://info.cookpad.com/location/
 |[@himara2](https://twitter.com/himara2)||iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
 |[@koogawa](https://twitter.com/koogawa)||iOS|
+|[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@androhi](https://twitter.com/androhi)||Android|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
