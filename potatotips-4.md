@@ -36,24 +36,24 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
-|[@7gano](https://twitter.com/7gano)||iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
-|[@akisutesama](https://twitter.com/akisutesama)||iOS|
-|[@chun_ryo](https://twitter.com/chun_ryo)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
-|[@cutmail](https://twitter.com/cutmail)||iOS|
-|[@himara2](https://twitter.com/himara2)||iOS|
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
-|[@koogawa](https://twitter.com/koogawa)||iOS|
-|[@tokorom](https://twitter.com/tokorom)||iOS|
-|[@hotchemi](https://twitter.com/hotchemi)||Android|
-|[@androhi](https://twitter.com/androhi)||Android|
-|[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
 |[@ichigotake](https://twitter.com/ichigotake)|端末内に複数のビルドフレーバーを共存させる|Android|
-|[@mhidaka](https://twitter.com/mhidaka)||Android|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
+|[@chun_ryo](https://twitter.com/chun_ryo)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|GitHub活動を通して個人のキャリアを積みつつ仕事の成果を出したい|Android|
+|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
+|[@hotchemi](https://twitter.com/hotchemi)||Android|
+|[@himara2](https://twitter.com/himara2)||iOS|
+|[@androhi](https://twitter.com/androhi)||Android|
+|[@tokorom](https://twitter.com/tokorom)||iOS|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
+|[@7gano](https://twitter.com/7gano)||iOS|
+|[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
+|[@koogawa](https://twitter.com/koogawa)||iOS|
+|[@mhidaka](https://twitter.com/mhidaka)||Android|
+|[@cutmail](https://twitter.com/cutmail)||iOS|
+|[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
+|[@akisutesama](https://twitter.com/akisutesama)||iOS|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
