@@ -46,7 +46,7 @@ https://info.cookpad.com/location/
 |[@androhi](https://twitter.com/androhi)||Android|
 |[@tokorom](https://twitter.com/tokorom)|TableViewでセクションごとにController分ける話か別の話|iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||iOS|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|VH generator|Android|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|ListView/ViewHolderのベストプラクティスを考えてみた|Android|
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
 |[@koogawa](https://twitter.com/koogawa)||iOS|
