@@ -51,7 +51,7 @@ https://info.cookpad.com/location/
 |[@sys1yagi](https://twitter.com/sys1yagi)|この日までに何かライブラリ作って公開する|Android|
 |[@koogawa](https://twitter.com/koogawa)||iOS|
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
-|[@cutmail](https://twitter.com/cutmail)||iOS|
+|[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を出す方法|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)||iOS|
 
