@@ -41,7 +41,7 @@ https://info.cookpad.com/location/
 |[@chun_ryo](https://twitter.com/chun_ryo)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|GitHub活動を通して個人のキャリアを積みつつ仕事の成果を出したい(震え声)|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|UIAppearanceを通してカスタムViewクラスを弄りつつ仕事の成果を出す方法|iOS|
-|[@hotchemi](https://twitter.com/hotchemi)|アプリの評価を良くするということについて考える･続|Android|
+|[@hotchemi](https://twitter.com/hotchemi)|[アプリの評価を良くするということについて考える･続](https://speakerdeck.com/hotchemi/apurifalseping-jia-woliang-kusurutoiukotonituitekao-eru-sok)|Android|
 |[@himara2](https://twitter.com/himara2)||iOS|
 |[@androhi](https://twitter.com/androhi)|AndroidGradlePlugin(0.7.3以降)でndk-buildする方法|Android|
 |[@tokorom](https://twitter.com/tokorom)|TableViewでセクションごとにController分ける話か別の話|iOS|
