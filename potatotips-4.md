@@ -51,7 +51,7 @@ https://info.cookpad.com/location/
 |[@sys1yagi](https://twitter.com/sys1yagi)|メモリリーク この未知なるもの|Android|
 |[@koogawa](https://twitter.com/koogawa)|AppStore申請Tips（開発ネタじゃなくてスミマセン!）|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
-|[@cutmail](https://twitter.com/cutmail)|Integrate with Moves App|iOS|
+|[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|XcodeのBotを使ってみよう|iOS|
 
