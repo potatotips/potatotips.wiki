@@ -48,7 +48,7 @@ https://info.cookpad.com/location/
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[ListView/ViewHolderのベストプラクティスを考えてみた](http://www.slideshare.net/gorof/generationg-viewholder-pattern-with-gradle)|Android|
 |[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)| The end of confusion of callback between activity and fragment. |Android|
-|[@koogawa](https://twitter.com/koogawa)|AppStore申請Tips（開発ネタじゃなくてスミマセン!）|iOS|
+|[@koogawa](https://twitter.com/koogawa)|[AppStore申請Tips（開発ネタじゃなくてスミマセン!）](http://www.slideshare.net/koogawa/app-store-tips)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|AndroidのExtarnalStorageまとめ|Android|
 |[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
