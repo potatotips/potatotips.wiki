@@ -38,6 +38,7 @@ https://info.cookpad.com/location/
 |------|------|------|
 |[@k_katsumi](https://twitter.com/k_katsumi)|日付フォーマットのパフォーマンス|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorの自動化に関するTips|Android|
+|[@chun_ryo](https://twitter.com/chun_ryo)|iOS7でのUITableViewのUI破綻と回避策|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|GitHub活動を通して個人のキャリアを積みつつ仕事の成果を出したい(震え声)|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|UIAppearanceを通してカスタムViewクラスを弄りつつ仕事の成果を出す方法|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[アプリの評価を良くするということについて考える･続](https://speakerdeck.com/hotchemi/apurifalseping-jia-woliang-kusurutoiukotonituitekao-eru-sok)|Android|
@@ -52,7 +53,7 @@ https://info.cookpad.com/location/
 |[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|XcodeのBotを使ってみよう|iOS|
-|[@chun_ryo](https://twitter.com/chun_ryo)|iOS7でのUITableViewのUI破綻と回避策|iOS|
+
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
