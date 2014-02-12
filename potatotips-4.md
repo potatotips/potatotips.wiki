@@ -49,7 +49,7 @@ https://info.cookpad.com/location/
 |[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)| The end of confusion of callback between activity and fragment. |Android|
 |[@koogawa](https://twitter.com/koogawa)|AppStore申請Tips（開発ネタじゃなくてスミマセン!）|iOS|
-|[@mhidaka](https://twitter.com/mhidaka)||Android|
+|[@mhidaka](https://twitter.com/mhidaka)|AndroidのExtarnalStorageまとめ|Android|
 |[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|XcodeのBotを使ってみよう|iOS|
