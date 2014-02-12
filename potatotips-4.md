@@ -47,7 +47,7 @@ https://info.cookpad.com/location/
 |[@tokorom](https://twitter.com/tokorom)|TableViewでセクションごとにController分ける話か別の話|iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[ListView/ViewHolderのベストプラクティスを考えてみた](http://www.slideshare.net/gorof/generationg-viewholder-pattern-with-gradle)|Android|
 |[@akisutesama](https://twitter.com/akisutesama)||iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)| The end of confusion of callback between activity and fragment. |Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|[The end of confusion of callback between activity and fragment.](http://www.slideshare.net/bs_yagi/04-31119281)|Android|
 |[@koogawa](https://twitter.com/koogawa)|[AppStore申請Tips（開発ネタじゃなくてスミマセン!）](http://www.slideshare.net/koogawa/app-store-tips)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|AndroidのExtarnalStorageまとめ|Android|
 |[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
