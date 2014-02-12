@@ -48,7 +48,7 @@ https://info.cookpad.com/location/
 |[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|ListView/ViewHolderのベストプラクティスを考えてみた|Android|
 |[@7gano](https://twitter.com/7gano)||iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|メモリリーク この未知なるもの|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)| The end of confusion of callback between activity and fragment. |Android|
 |[@koogawa](https://twitter.com/koogawa)|AppStore申請Tips（開発ネタじゃなくてスミマセン!）|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)||Android|
 |[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
