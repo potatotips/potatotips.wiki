@@ -52,7 +52,7 @@ https://info.cookpad.com/location/
 |[@mhidaka](https://twitter.com/mhidaka)|AndroidのExtarnalStorageまとめ|Android|
 |[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|XcodeのBotを使ってみよう|iOS|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[XcodeのBotを使ってみよう](http://www.toyship.org/archives/1519)|iOS|
 
 
 ## 欠席のご連絡
