@@ -50,7 +50,7 @@ https://info.cookpad.com/location/
 |[@sys1yagi](https://twitter.com/sys1yagi)|[The end of confusion of callback between activity and fragment.](http://www.slideshare.net/bs_yagi/04-31119281)|Android|
 |[@koogawa](https://twitter.com/koogawa)|[AppStore申請Tips（開発ネタじゃなくてスミマセン!）](http://www.slideshare.net/koogawa/app-store-tips)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|AndroidのExtarnalStorageまとめ|Android|
-|[@cutmail](https://twitter.com/cutmail)|コーディング規約を緩く守りつつ仕事の成果を残す方法|iOS|
+|[@cutmail](https://twitter.com/cutmail)|[コーディング規約を緩く守りつつ仕事の成果を残す方法](https://speakerdeck.com/cutmail/kodeingugui-yue-wohuan-kushou-ritutushi-shi-falsecheng-guo-wochu-sufang-fa)|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[XcodeのBotを使ってみよう](http://www.toyship.org/archives/1519)|iOS|
 
