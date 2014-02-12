@@ -51,7 +51,7 @@ https://info.cookpad.com/location/
 |[@koogawa](https://twitter.com/koogawa)|[AppStore申請Tips（開発ネタじゃなくてスミマセン!）](http://www.slideshare.net/koogawa/app-store-tips)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|AndroidのExtarnalStorageまとめ|Android|
 |[@cutmail](https://twitter.com/cutmail)|[コーディング規約を緩く守りつつ仕事の成果を残す方法](https://speakerdeck.com/cutmail/kodeingugui-yue-wohuan-kushou-ritutushi-shi-falsecheng-guo-wochu-sufang-fa)|iOS|
-|[@sumio_tym](https://twitter.com/sumio_tym)|EspressoのUsageTrackerについて|Android|
+|[@sumio_tym](https://twitter.com/sumio_tym)|[EspressoのUsageTrackerについて](https://speakerdeck.com/sumio/espressofalseusagetrackernituite)|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|XcodeのBotを使ってみよう（[資料](http://www.slideshare.net/toyship/xcode-bot)[詳細ブログ](http://www.toyship.org/archives/1519)）|iOS|
 
 
