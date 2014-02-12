@@ -43,7 +43,7 @@ https://info.cookpad.com/location/
 |[@ninjinkun](https://twitter.com/ninjinkun)|UIAppearanceを通してカスタムViewクラスを弄りつつ仕事の成果を出す方法|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[アプリの評価を良くするということについて考える･続](https://speakerdeck.com/hotchemi/apurifalseping-jia-woliang-kusurutoiukotonituitekao-eru-sok)|Android|
 |[@himara2](https://twitter.com/himara2)||iOS|
-|[@androhi](https://twitter.com/androhi)|AndroidGradlePlugin(0.7.3以降)でndk-buildする方法|Android|
+|[@androhi](https://twitter.com/androhi)|[AndroidGradlePlugin(0.7.3以降)でndk-buildする方法](https://speakerdeck.com/androhi/androidstudio-x-ndk)|Android|
 |[@tokorom](https://twitter.com/tokorom)|TableViewでセクションごとにController分ける話か別の話|iOS|
 |[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|ListView/ViewHolderのベストプラクティスを考えてみた|Android|
