@@ -44,9 +44,8 @@ https://info.cookpad.com/location/
 |[@hotchemi](https://twitter.com/hotchemi)|[アプリの評価を良くするということについて考える･続](https://speakerdeck.com/hotchemi/apurifalseping-jia-woliang-kusurutoiukotonituitekao-eru-sok)|Android|
 |[@himara2](https://twitter.com/himara2)|[AppSwitcherでアプリをユーザーファーストに](http://www.slideshare.net/himaratsu/appswitcher)|iOS|
 |[@androhi](https://twitter.com/androhi)|[AndroidGradlePlugin(0.7.3以降)でndk-buildする方法](https://speakerdeck.com/androhi/androidstudio-x-ndk)|Android|
-|[@tokorom](https://twitter.com/tokorom)|TableViewでセクションごとにController分ける話か別の話|iOS|
+|[@tokorom](https://twitter.com/tokorom)|[TableViewでセクションごとにController分ける話か別の話](https://speakerdeck.com/tokorom/uitableviewfalsezhong-shen-wofen-ge-sitemimasenka)|iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[ListView/ViewHolderのベストプラクティスを考えてみた](http://www.slideshare.net/gorof/generationg-viewholder-pattern-with-gradle)|Android|
-|[@akisutesama](https://twitter.com/akisutesama)||iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[The end of confusion of callback between activity and fragment.](http://www.slideshare.net/bs_yagi/04-31119281)|Android|
 |[@koogawa](https://twitter.com/koogawa)|[AppStore申請Tips（開発ネタじゃなくてスミマセン!）](http://www.slideshare.net/koogawa/app-store-tips)|iOS|
 |[@mhidaka](https://twitter.com/mhidaka)|[AndroidのExtarnalStorageまとめ](http://d.hatena.ne.jp/hdk_embedded/20140212/1392206381)|Android|
