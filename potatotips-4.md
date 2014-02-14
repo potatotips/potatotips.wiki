@@ -36,7 +36,7 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
-|[@k_katsumi](https://twitter.com/k_katsumi)|日付フォーマットのパフォーマンス|iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|[日付フォーマットのパフォーマンス](http://d.hatena.ne.jp/KishikawaKatsumi/20140214/1392372659)|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|[ProductFlavorの自動化に関するTips](https://gist.github.com/ichigotake/8952787)|Android|
 |[@chun_ryo](https://twitter.com/chun_ryo)|iOS7でのUITableViewのUI破綻と回避策|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|[GitHub活動を通して個人のキャリアを積みつつ仕事の成果を出したい(震え声)](http://rejasupotaro.github.io/2014/02/11/36.html)|Android|
