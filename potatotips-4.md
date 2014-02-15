@@ -51,7 +51,7 @@ https://info.cookpad.com/location/
 |[@mhidaka](https://twitter.com/mhidaka)|[AndroidのExtarnalStorageまとめ](http://d.hatena.ne.jp/hdk_embedded/20140212/1392206381)|Android|
 |[@cutmail](https://twitter.com/cutmail)|[コーディング規約を緩く守りつつ仕事の成果を残す方法](https://speakerdeck.com/cutmail/kodeingugui-yue-wohuan-kushou-ritutushi-shi-falsecheng-guo-wochu-sufang-fa)|iOS|
 |[@sumio_tym](https://twitter.com/sumio_tym)|[EspressoのUsageTrackerについて](https://speakerdeck.com/sumio/espressofalseusagetrackernituite)|Android|
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|XcodeのBotを使ってみよう（[資料](http://www.slideshare.net/toyship/xcode-bot)[詳細ブログ](http://www.toyship.org/archives/1519)）|iOS|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|XcodeのBotを使ってみよう（[資料](http://www.slideshare.net/toyship/xcode-bot)/[詳細ブログ](http://www.toyship.org/archives/1519)）|iOS|
 
 
 ## 欠席のご連絡
