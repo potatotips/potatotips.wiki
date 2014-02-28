@@ -48,6 +48,22 @@ https://info.cookpad.com/location/
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@misyobun](https://twitter.com/misyobun)||Android|
+|[@ichigotake](https://twitter.com/ichigotake)||Android|
+|[@fkm](https://twitter.com/fkm)||Android|
+|[@bina1204](https://twitter.com/bina1204)||Android|
+|[@yanzm](https://twitter.com/yanzm)||Android|
+|[@dagezi](https://twitter.com/dagezi)||Android|
+|[@laiso](https://twitter.com/laiso)||iOS|
+|[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
+|[@yimajo](https://twitter.com/yimajo)||iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
+|[hosokawa-san](https://twitter.com/)||iOS|
+|[sano-san](https://twitter.com/)||iOS|
+|[rei_kubonaga-san](https://twitter.com/)||iOS|
+
+
+
+
 
 
 ## 欠席のご連絡
