@@ -34,12 +34,21 @@ https://info.cookpad.com/location/
 
 ## 発表者一覧
 
+順番はまだ決まっていません。
+
 |発表者|内容|属性|
 |------|------|------|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)||Android|
+|[@kaa](https://twitter.com/kaa)||Android|
+|[mito-san](https://twitter.com/)||iOS|
+|[nakamura-san](https://twitter.com/)||iOS|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
+|[@hotchemi](https://twitter.com/hotchemi)||Android|
+|[@misyobun](https://twitter.com/misyobun)||Android|
+
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
