@@ -48,7 +48,7 @@ https://info.cookpad.com/location/
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@misyobun](https://twitter.com/misyobun)||Android|
-|[@ichigotake](https://twitter.com/ichigotake)||Android|
+|[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorを有効活用する方策を考えてみる|Android|
 |[@fkm](https://twitter.com/fkm)||Android|
 |[@bina1204](https://twitter.com/bina1204)||Android|
 |[@yanzm](https://twitter.com/yanzm)||Android|
