@@ -41,7 +41,7 @@ https://info.cookpad.com/location/
 |[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)||Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|Parcelableをシンプルにする|Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[mito-san](https://twitter.com/)||iOS|
 |[nakamura-san](https://twitter.com/)||iOS|
