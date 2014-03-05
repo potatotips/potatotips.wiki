@@ -59,8 +59,8 @@ https://info.cookpad.com/location/
 |[hosokawa-san](https://twitter.com/)||iOS|
 |[sano-san](https://twitter.com/)||iOS|
 |[rei_kubonaga-san](https://twitter.com/)||iOS|
-
-
+|[@tarotaro4](https://twitter.com/tarotaro4)||Android|
+|[@wasnot_aa](https://twitter.com/wasnot_aa)||Android|
 
 
 
