@@ -47,7 +47,7 @@ https://info.cookpad.com/location/
 |[nakamura-san](https://twitter.com/)||iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@misyobun](https://twitter.com/misyobun)||Android|
-|[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorを有効活用する方策を考えてみる|Android|
+|[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
 |[@fkm](https://twitter.com/fkm)||Android|
 |[@bina1204](https://twitter.com/bina1204)||Android|
 |[@yanzm](https://twitter.com/yanzm)||Android|
