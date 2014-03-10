@@ -45,7 +45,7 @@ https://info.cookpad.com/location/
 |[@yanzm](https://twitter.com/yanzm)||Android|
 |[@laiso](https://twitter.com/laiso)||iOS|
 |[@fkm](https://twitter.com/fkm)||Android|
-|[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
+|[@nakajijapan](https://twitter.com/nakajijapan)|簡単に動画を編集したい|iOS|
 |[@bina1204](https://twitter.com/bina1204)||Android|
 |[@yimajo](https://twitter.com/yimajo)||iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
