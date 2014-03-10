@@ -38,7 +38,6 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|Parcelableをシンプルにする|Android|
