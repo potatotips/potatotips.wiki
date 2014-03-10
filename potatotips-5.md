@@ -38,32 +38,29 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
-|[@tokorom](https://twitter.com/tokorom)||iOS|
-|[mito-san](https://twitter.com/)||iOS|
-|[nakamura-san](https://twitter.com/)||iOS|
-|[@laiso](https://twitter.com/laiso)||iOS|
-|[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
-|[@yimajo](https://twitter.com/yimajo)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
-|[hosokawa-san](https://twitter.com/)||iOS|
-|[sano-san](https://twitter.com/)||iOS|
-|[rei_kubonaga-san](https://twitter.com/)||iOS|
-|[@slightair](https://twitter.com/slightair)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)|Parcelableをシンプルにする|Android|
+|[rei_kubonaga-san](https://twitter.com/)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
-|[@misyobun](https://twitter.com/misyobun)||Android|
-|[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
-|[@fkm](https://twitter.com/fkm)||Android|
-|[@bina1204](https://twitter.com/bina1204)||Android|
+|[hosokawa-san](https://twitter.com/)||iOS|
 |[@yanzm](https://twitter.com/yanzm)||Android|
-|[@dagezi](https://twitter.com/dagezi)||Android|
+|[@laiso](https://twitter.com/laiso)||iOS|
+|[@fkm](https://twitter.com/fkm)||Android|
+|[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
+|[@bina1204](https://twitter.com/bina1204)||Android|
+|[@yimajo](https://twitter.com/yimajo)||iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
+|[sano-san](https://twitter.com/)||iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)||Android|
-
-
-
+|[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
+|[@dagezi](https://twitter.com/dagezi)||Android|
+|[nakamura-san](https://twitter.com/)||iOS|
+|[@sys1yagi](https://twitter.com/sys1yagi)|Parcelableをシンプルにする|Android|
+|[@tokorom](https://twitter.com/tokorom)||iOS|
+|[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
+|[mito-san](https://twitter.com/)||iOS|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
+|[@slightair](https://twitter.com/slightair)||iOS|
+|[@misyobun](https://twitter.com/misyobun)||Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
