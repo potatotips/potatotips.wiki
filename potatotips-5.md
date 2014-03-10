@@ -47,7 +47,7 @@ https://info.cookpad.com/location/
 |[@fkm](https://twitter.com/fkm)||Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)|簡単に動画を編集したい|iOS|
 |[@bina1204](https://twitter.com/bina1204)||Android|
-|[@yimajo](https://twitter.com/yimajo)||iOS|
+|[@yimajo](https://twitter.com/yimajo)|やはりお前らのiOSアプリアクセス解析SDKの組み込み方も間違っているかもしれない|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[sano-san](https://twitter.com/)||iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)||Android|
