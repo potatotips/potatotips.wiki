@@ -39,7 +39,7 @@ https://info.cookpad.com/location/
 |発表者|内容|属性|
 |------|------|------|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|Parcelableをシンプルにする|Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[mito-san](https://twitter.com/)||iOS|
