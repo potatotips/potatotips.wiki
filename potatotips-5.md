@@ -60,7 +60,7 @@ https://info.cookpad.com/location/
 |[mito-san](https://twitter.com/)||iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@slightair](https://twitter.com/slightair)||iOS|
-|[@misyobun](https://twitter.com/misyobun)||Android|
+|[@misyobun](https://twitter.com/misyobun)|アノテーションでちょっとだけ楽する話|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
