@@ -55,7 +55,7 @@ https://info.cookpad.com/location/
 |[@laiso](https://twitter.com/laiso)||iOS|
 |[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
 |[@yimajo](https://twitter.com/yimajo)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[hosokawa-san](https://twitter.com/)||iOS|
 |[sano-san](https://twitter.com/)||iOS|
 |[rei_kubonaga-san](https://twitter.com/)||iOS|
