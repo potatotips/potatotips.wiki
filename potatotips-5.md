@@ -59,7 +59,7 @@ https://info.cookpad.com/location/
 |[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
 |[mito-san](https://twitter.com/)||iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|Android Studioのプラグインを使ってみた|Android|
-|[@slightair](https://twitter.com/slightair)||iOS|
+|[@slightair](https://twitter.com/slightair)|斧を使ってみた|iOS|
 |[@misyobun](https://twitter.com/misyobun)|アノテーションでちょっとだけ楽する話|Android|
 
 ## 欠席のご連絡
