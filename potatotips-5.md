@@ -43,7 +43,7 @@ https://info.cookpad.com/location/
 |[@kaa](https://twitter.com/kaa)||Android|
 |[hosokawa-san](https://twitter.com/)||iOS|
 |[@yanzm](https://twitter.com/yanzm)||Android|
-|[@laiso](https://twitter.com/laiso)||iOS|
+|[@laiso](https://twitter.com/laiso)|MVVM for iOS|iOS|
 |[@fkm](https://twitter.com/fkm)|ささやき - えいしょう - いのり - ねんじろ|Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)|簡単に動画を編集したい|iOS|
 |[@bina1204](https://twitter.com/bina1204)||Android|
