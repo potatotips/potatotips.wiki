@@ -58,7 +58,7 @@ https://info.cookpad.com/location/
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
 |[mito-san](https://twitter.com/)||iOS|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|Android Studioのプラグインを使ってみた|Android|
 |[@slightair](https://twitter.com/slightair)||iOS|
 |[@misyobun](https://twitter.com/misyobun)|アノテーションでちょっとだけ楽する話|Android|
 
