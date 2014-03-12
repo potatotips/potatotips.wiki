@@ -47,7 +47,7 @@ https://info.cookpad.com/location/
 |[@bina1204](https://twitter.com/bina1204)||Android|
 |[@yimajo](https://twitter.com/yimajo)|ジョブズも成仏するTips考えたったwww|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|設定アプリの他の設定を削除することなく「開発者向けオプション」だけを削除する方法（要root)|Android|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|iOS|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[iOS simulatorでもcolored logcatしたい！](http://d.hatena.ne.jp/gfx/20140312/1394634400)|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
 |[@nowsprinting](https://twitter.com/nowsprinting)|テストフィクスチャを整える（主にCoreData)|iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
