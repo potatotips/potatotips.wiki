@@ -38,7 +38,7 @@ https://info.cookpad.com/location/
 |------|------|------|
 |[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
 |[rei_kubonaga-san](https://twitter.com/)||iOS|
-|[@kaa](https://twitter.com/kaa)||Android|
+|[@kaa](https://twitter.com/kaa)|MBaaSをつかってみた|Android|
 |[hosokawa-san](https://twitter.com/)||iOS|
 |[@yanzm](https://twitter.com/yanzm)||Android|
 |[@laiso](https://twitter.com/laiso)|MVVM for iOS|iOS|
