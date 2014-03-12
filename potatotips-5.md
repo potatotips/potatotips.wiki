@@ -53,7 +53,7 @@ https://info.cookpad.com/location/
 |[sano-san](https://twitter.com/)||iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)||Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
-|[@dagezi](https://twitter.com/dagezi)||Android|
+|[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
 |[nakamura-san](https://twitter.com/)||iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
