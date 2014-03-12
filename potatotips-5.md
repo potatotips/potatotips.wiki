@@ -54,7 +54,7 @@ https://info.cookpad.com/location/
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
 |[nakamura-san](https://twitter.com/)||iOS|
-|[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
+|[@ichigotake](https://twitter.com/ichigotake)|モジュール管理でビルド高速化！|Android|
 |[@tokorom](https://twitter.com/tokorom)|clangのtoolでiOSアプリ開発環境をパワーアップ！|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|Android Studioのプラグインを使ってみた|Android|
 |[@y_310](https://twitter.com/y_310)|NSUserDefaultsの中身を見る|iOS|
