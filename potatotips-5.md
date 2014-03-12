@@ -58,7 +58,7 @@ https://info.cookpad.com/location/
 |[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
-|[mito-san](https://twitter.com/)||iOS|
+|[@y_310](https://twitter.com/y_310)|NSUserDefaultsの中身を見る|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|Android Studioのプラグインを使ってみた|Android|
 |[@slightair](https://twitter.com/slightair)|斧を使ってみた|iOS|
 |[@misyobun](https://twitter.com/misyobun)|アノテーションでちょっとだけ楽する話|Android|
