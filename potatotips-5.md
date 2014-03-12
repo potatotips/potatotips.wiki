@@ -53,7 +53,7 @@ https://info.cookpad.com/location/
 |[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
-|[nakamura-san](https://twitter.com/_nkmrh)|のびる物体を作ってみた|iOS|
+|[@nakamura-san](https://twitter.com/_nkmrh)|のびる物体を作ってみた|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|[モジュール管理でビルド高速化！](http://www.slideshare.net/ichigotake/potatotips-5-bakusokucompile)|Android|
 |[@tokorom](https://twitter.com/tokorom)|clangのtoolでiOSアプリ開発環境をパワーアップ！|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|Android Studioのプラグインを使ってみた|Android|
