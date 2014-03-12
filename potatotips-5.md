@@ -49,7 +49,7 @@ https://info.cookpad.com/location/
 |[@tarotaro4](https://twitter.com/tarotaro4)|設定アプリの他の設定を削除することなく「開発者向けオプション」だけを削除する方法（要root)|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[iOS simulatorでもcolored logcatしたい！](http://d.hatena.ne.jp/gfx/20140312/1394634400)|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
-|[@nowsprinting](https://twitter.com/nowsprinting)|テストフィクスチャを整える（主にCoreData)|iOS|
+|[@nowsprinting](https://twitter.com/nowsprinting)|[テストフィクスチャTips（主にCoreData）](http://www.slideshare.net/nowsprinting/20130312-potatotips-5)|iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|[JLRoutesについて](https://speakerdeck.com/ninjinkun/jlroutesnituite)|iOS|
 |[@dagezi](https://twitter.com/dagezi)|[強制アップデートさせてみた](http://www.slideshare.net/dagezi/lolcat-32220935) ([source](https://gist.github.com/dagezi/9507492))|Android|
