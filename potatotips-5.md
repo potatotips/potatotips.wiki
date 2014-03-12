@@ -51,7 +51,7 @@ https://info.cookpad.com/location/
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
 |[@nowsprinting](https://twitter.com/nowsprinting)|テストフィクスチャを整える（主にCoreData)|iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
-|[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)|[JLRoutesについて](https://speakerdeck.com/ninjinkun/jlroutesnituite)|iOS|
 |[@dagezi](https://twitter.com/dagezi)|[強制アップデートさせてみた](http://www.slideshare.net/dagezi/lolcat-32220935) ([source](https://gist.github.com/dagezi/9507492))|Android|
 |[@nakamura-san](https://twitter.com/_nkmrh)|のびる物体を作ってみた|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|[モジュール管理でビルド高速化！](http://www.slideshare.net/ichigotake/potatotips-5-bakusokucompile)|Android|
