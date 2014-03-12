@@ -52,7 +52,7 @@ https://info.cookpad.com/location/
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
-|[@wasnot_aa](https://twitter.com/wasnot_aa)||Android|
+|[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
 |[nakamura-san](https://twitter.com/)||iOS|
