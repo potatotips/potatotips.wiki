@@ -38,6 +38,7 @@ https://info.cookpad.com/location/
 
 |発表者|内容|属性|
 |------|------|------|
+|[@nowsprinting](https://twitter.com/nowsprinting)||iOS|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|Android|
 |[rei_kubonaga-san](https://twitter.com/)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
