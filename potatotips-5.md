@@ -34,11 +34,8 @@ https://info.cookpad.com/location/
 
 ## 発表者一覧
 
-順番はまだ決まっていません。
-
 |発表者|内容|属性|
 |------|------|------|
-|[@nowsprinting](https://twitter.com/nowsprinting)||iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
 |[rei_kubonaga-san](https://twitter.com/)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
@@ -52,6 +49,7 @@ https://info.cookpad.com/location/
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
+|[@nowsprinting](https://twitter.com/nowsprinting)|テストフィクスチャを整える（主にCoreData)|iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
