@@ -52,7 +52,7 @@ https://info.cookpad.com/location/
 |[@nowsprinting](https://twitter.com/nowsprinting)|テストフィクスチャを整える（主にCoreData)|iOS|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
-|[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
+|[@dagezi](https://twitter.com/dagezi)|[強制アップデートさせてみた](http://www.slideshare.net/dagezi/lolcat-32220935) ([source](https://gist.github.com/dagezi/9507492))|Android|
 |[@nakamura-san](https://twitter.com/_nkmrh)|のびる物体を作ってみた|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|[モジュール管理でビルド高速化！](http://www.slideshare.net/ichigotake/potatotips-5-bakusokucompile)|Android|
 |[@tokorom](https://twitter.com/tokorom)|[clangのtoolでiOSアプリ開発環境をパワーアップ！](https://speakerdeck.com/tokorom/clangfalsetoolwozhi-jie-kou-iteiosapurikai-fa-wopawaatupu)|iOS|
