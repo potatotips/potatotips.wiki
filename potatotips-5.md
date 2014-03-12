@@ -39,7 +39,7 @@ https://info.cookpad.com/location/
 |発表者|内容|属性|
 |------|------|------|
 |[@nowsprinting](https://twitter.com/nowsprinting)||iOS|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
 |[rei_kubonaga-san](https://twitter.com/)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[hosokawa-san](https://twitter.com/)||iOS|
@@ -50,18 +50,18 @@ https://info.cookpad.com/location/
 |[@bina1204](https://twitter.com/bina1204)||Android|
 |[@yimajo](https://twitter.com/yimajo)|ジョブズも成仏するTips考えたったwww|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|iOS simulatorでもcolored logcatしたい！|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)||Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
 |[nakamura-san](https://twitter.com/)||iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
-|[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
-|[@y_310](https://twitter.com/y_310)|NSUserDefaultsの中身を見る|iOS|
+|[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|Android Studioのプラグインを使ってみた|Android|
-|[@slightair](https://twitter.com/slightair)|斧を使ってみた|iOS|
+|[@y_310](https://twitter.com/y_310)|NSUserDefaultsの中身を見る|iOS|
 |[@misyobun](https://twitter.com/misyobun)|アノテーションでちょっとだけ楽する話|Android|
+|[@slightair](https://twitter.com/slightair)|斧を使ってみた|iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
