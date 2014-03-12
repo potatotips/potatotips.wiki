@@ -54,7 +54,7 @@ https://info.cookpad.com/location/
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[@dagezi](https://twitter.com/dagezi)||Android|
 |[nakamura-san](https://twitter.com/)||iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|ProductFlavorとモジュール管理で開発高速化！|Android|
 |[mito-san](https://twitter.com/)||iOS|
