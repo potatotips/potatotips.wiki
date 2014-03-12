@@ -50,7 +50,7 @@ https://info.cookpad.com/location/
 |[@bina1204](https://twitter.com/bina1204)||Android|
 |[@yimajo](https://twitter.com/yimajo)|ジョブズも成仏するTips考えたったwww|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
-|[sano-san](https://twitter.com/)||iOS|
+|[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
 |[@wasnot_aa](https://twitter.com/wasnot_aa)||Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|JLRoutesについて|iOS|
 |[@dagezi](https://twitter.com/dagezi)|強制アップデートさせてみた|Android|
