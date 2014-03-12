@@ -37,7 +37,7 @@ https://info.cookpad.com/location/
 |発表者|内容|属性|
 |------|------|------|
 |[@sys1yagi](https://twitter.com/sys1yagi)|AndroidのHTTPSを覗く ~Genymotion編~|Android|
-|[rei_kubonaga-san](https://twitter.com/)||iOS|
+|[@kubonagarei](https://twitter.com/kubonagarei)|wantedlyのアニメーションの事例|iOS|
 |[@kaa](https://twitter.com/kaa)|MBaaSをつかってみた|Android|
 |[hosokawa-san](https://twitter.com/)||iOS|
 |[@yanzm](https://twitter.com/yanzm)||Android|
