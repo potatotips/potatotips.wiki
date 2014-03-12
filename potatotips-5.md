@@ -41,7 +41,7 @@ https://info.cookpad.com/location/
 |[@kaa](https://twitter.com/kaa)|MBaaSをつかってみた|Android|
 |[hosokawa-san](https://twitter.com/)||iOS|
 |[@yanzm](https://twitter.com/yanzm)||Android|
-|[@laiso](https://twitter.com/laiso)|MVVM for iOS|iOS|
+|[@laiso](https://twitter.com/laiso)|[MVVM for iOS](http://lai.so/slide/2014/potatotips5/)|iOS|
 |[@fkm](https://twitter.com/fkm)|ささやき - えいしょう - いのり - ねんじろ|Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)|簡単に動画を編集したい|iOS|
 |[@bina1204](https://twitter.com/bina1204)||Android|
