@@ -58,7 +58,7 @@ https://info.cookpad.com/location/
 |[@tokorom](https://twitter.com/tokorom)|[clangのtoolでiOSアプリ開発環境をパワーアップ！](https://speakerdeck.com/tokorom/clangfalsetoolwozhi-jie-kou-iteiosapurikai-fa-wopawaatupu)|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|[Android Studioのプラグインを使ってみた](http://www.slideshare.net/tomorrowkey/android-studio-plugin)|Android|
 |[@y_310](https://twitter.com/y_310)|NSUserDefaultsの中身を見る|iOS|
-|[@misyobun](https://twitter.com/misyobun)|アノテーションでちょっとだけ楽する話|Android|
+|[@misyobun](https://twitter.com/misyobun)|[アノテーションでちょっとだけ楽する話](https://speakerdeck.com/misyobun/afalsetesiyondetiyotutodakele-suruhua)|Android|
 |[@slightair](https://twitter.com/slightair)|斧を使ってみた|iOS|
 
 ## 欠席のご連絡
