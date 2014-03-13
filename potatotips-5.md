@@ -50,7 +50,7 @@ https://info.cookpad.com/location/
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[iOS simulatorでもcolored logcatしたい！](http://d.hatena.ne.jp/gfx/20140312/1394634400)|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
 |[@nowsprinting](https://twitter.com/nowsprinting)|[テストフィクスチャTips（主にCoreData）](http://www.slideshare.net/nowsprinting/20130312-potatotips-5)|iOS|
-|[@wasnot_aa](https://twitter.com/wasnot_aa)|GCMが届かなくて困る|Android|
+|[@wasnot_aa](https://twitter.com/wasnot_aa)|[GCMが届かなくて困る](https://speakerdeck.com/wasnot/potatotips-5)|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|[JLRoutesについて](https://speakerdeck.com/ninjinkun/jlroutesnituite)|iOS|
 |[@dagezi](https://twitter.com/dagezi)|[強制アップデートさせてみた](http://www.slideshare.net/dagezi/lolcat-32220935) ([source](https://gist.github.com/dagezi/9507492))|Android|
 |[@nakamura-san](https://twitter.com/_nkmrh)|のびる物体を作ってみた|iOS|
