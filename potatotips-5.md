@@ -43,7 +43,7 @@ https://info.cookpad.com/location/
 |[@yanzm](https://twitter.com/yanzm)||Android|
 |[@laiso](https://twitter.com/laiso)|[MVVM for iOS](http://lai.so/slide/2014/potatotips5/)|iOS|
 |[@fkm](https://twitter.com/fkm)|ささやき - えいしょう - いのり - ねんじろ|Android|
-|[@nakajijapan](https://twitter.com/nakajijapan)|簡単に動画を編集したい|iOS|
+|[@nakajijapan](https://twitter.com/nakajijapan)|[簡単に動画を編集したい](https://speakerdeck.com/nakajijapan/dong-hua-wojian-dan-nibian-ji-surufang-fa)|iOS|
 |[@bina1204](https://twitter.com/bina1204)||Android|
 |[@yimajo](https://twitter.com/yimajo)|ジョブズも成仏するTips考えたったwww|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|設定アプリの他の設定を削除することなく「開発者向けオプション」だけを削除する方法（要root)|Android|
