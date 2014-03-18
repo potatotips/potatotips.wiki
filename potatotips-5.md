@@ -45,7 +45,7 @@ https://info.cookpad.com/location/
 |[@fkm](https://twitter.com/fkm)|ささやき - えいしょう - いのり - ねんじろ|Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)|[簡単に動画を編集したい](https://speakerdeck.com/nakajijapan/dong-hua-wojian-dan-nibian-ji-surufang-fa)|iOS|
 |[@bina1204](https://twitter.com/bina1204)||Android|
-|[@yimajo](https://twitter.com/yimajo)|ジョブズも成仏するTips考えたったwww|iOS|
+|[@yimajo](https://twitter.com/yimajo)|[ジョブズも成仏するTips考えたったwww](http://www.slideshare.net/YoshinoriImajo/tipswww)|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|[設定アプリの他の設定を削除することなく「開発者向けオプション」だけを削除する方法（要root)](http://www.slideshare.net/tkawashita/20140312-potatotips-no5)|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[iOS simulatorでもcolored logcatしたい！](http://d.hatena.ne.jp/gfx/20140312/1394634400)|iOS|
 |[@hotchpotch](https://twitter.com/hotchpotch)||Mobile First|
