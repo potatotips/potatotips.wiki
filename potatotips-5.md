@@ -54,7 +54,7 @@ https://info.cookpad.com/location/
 |[@ninjinkun](https://twitter.com/ninjinkun)|[JLRoutesについて](https://speakerdeck.com/ninjinkun/jlroutesnituite)|iOS|
 |[@dagezi](https://twitter.com/dagezi)|[強制アップデートさせてみた](http://www.slideshare.net/dagezi/lolcat-32220935) ([source](https://gist.github.com/dagezi/9507492))|Android|
 |[@nakamura-san](https://twitter.com/_nkmrh)|のびる物体を作ってみた|iOS|
-|[@ichigotake](https://twitter.com/ichigotake)|[モジュール管理でビルド高速化！](http://www.slideshare.net/ichigotake/potatotips-5-bakusokucompile)|Android|
+|[@ichigotake](https://twitter.com/ichigotake)|[モジュール管理でビルド高速化！](http://ichigotake.hateblo.jp/entry/2014/03/15/011924)|Android|
 |[@tokorom](https://twitter.com/tokorom)|[clangのtoolでiOSアプリ開発環境をパワーアップ！](https://speakerdeck.com/tokorom/clangfalsetoolwozhi-jie-kou-iteiosapurikai-fa-wopawaatupu)|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|[Android Studioのプラグインを使ってみた](http://www.slideshare.net/tomorrowkey/android-studio-plugin)|Android|
 |[@y_310](https://twitter.com/y_310)|[NSUserDefaultsの中身を見る](https://speakerdeck.com/y310/nsuserdefaultsfalsezhong-shen-wojian-ru)|iOS|
