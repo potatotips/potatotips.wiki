@@ -1,0 +1,46 @@
+----------
+# potatotips (iOS/Android開発Tips共有会) 第6回
+
+![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
+
+## 開催日時
+
+ [【第6回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/5362/)
+
+**2014年4月9日（水）19:00〜21:00**  
+※ 18:45頃から会場に入れます
+
+## ハッシュタグ
+
+[#potatotips](https://twitter.com/#potatotips)
+
+## 会場
+update me!
+
+## 持ち物
+
+- ５分で発表できるTips
+- Tipsプレゼン用のPC（Mini DisplayPort - VGAアダプタ は現地にございます）
+
+## お食事
+- 軽食とお飲物（ビールも有り）の準備がございます
+
+## 参加者
+- [【第6回】potatotips (iOS/Android開発Tips共有会)]()
+
+## 発表者一覧
+
+|発表者|内容|属性|
+|------|------|------|
+|[@sys1yagi](https://twitter.com/sys1yagi)|[]()|Android|
+|[@kaa](https://twitter.com/kaa)||Android|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[]()|iOS|
+|[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|[]()|Android|
+|[@y_310](https://twitter.com/y_310)|[]()|iOS|
+|[@slightair](https://twitter.com/slightair)||iOS|
+|nakamura-san||iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
+
+## 欠席のご連絡
+device@cookpad.com までご一報ください
