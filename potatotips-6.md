@@ -41,6 +41,7 @@ update me!
 |[@slightair](https://twitter.com/slightair)||iOS|
 |nakamura-san||iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
+|[@7gano](https://twitter.com/7gano)||iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
