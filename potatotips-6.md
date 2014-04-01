@@ -5,7 +5,7 @@
 
 ## 開催日時
 
- [【第6回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/5362/)
+ [【第6回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/5803/)
 
 **2014年4月9日（水）19:00〜21:00**  
 ※ 18:45頃から会場に入れます
