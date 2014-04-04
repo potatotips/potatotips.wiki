@@ -39,7 +39,7 @@ update me!
 |nakamura-san||iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@7gano](https://twitter.com/7gano)||iOS|
-|[@SCENEE](https://twitter.com/scenee)||iOS|
+|[@SCENEE](https://twitter.com/scenee)|CarPlay Tips(予定)|iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
