@@ -31,7 +31,7 @@ update me!
 |------|------|------|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[]()|Android|
 |[@kaa](https://twitter.com/kaa)||Android|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[]()|iOS|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[]()|Android|
 |[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|[]()|Android|
 |[@y_310](https://twitter.com/y_310)|[]()|iOS|
