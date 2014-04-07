@@ -42,7 +42,7 @@ update me!
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
 |[@y_310](https://twitter.com/y_310)|[]()|iOS|
-|[@slightair](https://twitter.com/slightair)||iOS|
+|[@slightair](https://twitter.com/slightair)|ゲームのプレイ動画を気軽にシェアしてもらいたい!|iOS|
 |nakamura||iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@7gano](https://twitter.com/7gano)||iOS|
