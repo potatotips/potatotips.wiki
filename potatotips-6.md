@@ -29,7 +29,7 @@ update me!
 
 |発表者|内容|属性|
 |------|------|------|
-|[@sys1yagi](https://twitter.com/sys1yagi)|[]()|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話]()|Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|[]()|Android|
