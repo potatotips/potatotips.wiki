@@ -50,7 +50,7 @@ update me!
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
 |[@modocache](https://twitter.com/modocache)||iOS|
 |masaichi||iOS|
-|[@yimajo](https://twitter.com/yimajo)||iOS|
+|[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
 |[@fm_tonakai](https://twitter.com/fm_tonakai)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |hosokawa||iOS|
