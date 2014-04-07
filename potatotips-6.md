@@ -33,6 +33,7 @@ update me!
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|[]()|Android|
+|[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
 |[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
 |[@y_310](https://twitter.com/y_310)|[]()|iOS|
 |[@slightair](https://twitter.com/slightair)||iOS|
