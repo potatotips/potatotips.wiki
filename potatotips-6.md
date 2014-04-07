@@ -54,6 +54,7 @@ update me!
 |[@fm_tonakai](https://twitter.com/fm_tonakai)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |hosokawa||iOS|
+|[@koogawa](https://twitter.com/koogawa)||iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
