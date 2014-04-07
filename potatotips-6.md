@@ -32,7 +32,7 @@ update me!
 |[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話]()|Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)|[]()|Android|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|UUID|Android|
 |[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
 |[@misyobun](https://twitter.com/misyobun)||Android|
 |[@sakebook](https://twitter.com/sakebook)||Android|
