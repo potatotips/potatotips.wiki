@@ -48,7 +48,7 @@ update me!
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@SCENEE](https://twitter.com/scenee)|CarPlay Tips(予定)|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
-|[@modocache](https://twitter.com/modocache)||iOS|
+|[@modocache](https://twitter.com/modocache)|Building Future-Proof APIs for UI Components（仮）|iOS|
 |@masaichi|CoreDataでNSExpressionを使って副問い合わせをする|iOS|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
 |[@fm_tonakai](https://twitter.com/fm_tonakai)||iOS|
