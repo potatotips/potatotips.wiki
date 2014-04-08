@@ -34,7 +34,7 @@ update me!
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|UUID|Android|
 |[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
-|[@misyobun](https://twitter.com/misyobun)||Android|
+|[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
 |[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@youten_redo](https://twitter.com/youten_redo)||Android|
