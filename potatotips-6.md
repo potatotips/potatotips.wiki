@@ -52,7 +52,7 @@ update me!
 |@masaichi|CoreDataでNSExpressionを使って関連を検索|iOS|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
 |[@fm_tonakai](https://twitter.com/fm_tonakai)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
 |hosokawa||iOS|
 |[@koogawa](https://twitter.com/koogawa)|UIKit DynamicsとCoreMotionを組み合わせて物体を転がしてみた|iOS|
 
