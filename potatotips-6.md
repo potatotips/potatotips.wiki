@@ -35,7 +35,7 @@ update me!
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|UUID|Android|
 |[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
 |[@misyobun](https://twitter.com/misyobun)||Android|
-|[@sakebook](https://twitter.com/sakebook)||Android|
+|[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@youten_redo](https://twitter.com/youten_redo)||Android|
 |[@rukiadia](https://twitter.com/rukiadia)||Android|
