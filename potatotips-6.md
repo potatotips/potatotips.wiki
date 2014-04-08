@@ -49,7 +49,7 @@ update me!
 |[@SCENEE](https://twitter.com/scenee)|CarPlay Tips(予定)|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
 |[@modocache](https://twitter.com/modocache)||iOS|
-|@masaichi|CoreDataでNSExpressionを使って関連を検索|iOS|
+|@masaichi|CoreDataでNSExpressionを使って副問い合わせをする|iOS|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
 |[@fm_tonakai](https://twitter.com/fm_tonakai)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
