@@ -46,7 +46,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
 |[@tokorom](https://twitter.com/tokorom)|[え!? Storyboard使ってるのにそんな画面遷移のしかたしてるのですか!?](https://speakerdeck.com/tokorom/e-storyboardshi-tuterufalsenisonnahua-mian-qian-yi-falsesikatasiterufalsedesuka)|iOS|
 |[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)|[SDWebImageを1年間使ってみた](https://speakerdeck.com/ninjinkun/sdwebimagewo1nian-ban-shi-tutemita)|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
 |[@fm_tonakai](https://twitter.com/fm_tonakai)|StoryboardでUIを使いまわす|iOS|
