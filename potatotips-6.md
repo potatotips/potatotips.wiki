@@ -35,7 +35,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@slightair](https://twitter.com/slightair)|[ゲームのプレイ動画を気軽にシェアしてもらう](https://speakerdeck.com/slightair/gemufalsepureidong-hua-woqi-qing-nisieasitemorau)|iOS|
 |[@koogawa](https://twitter.com/koogawa)|UIKit DynamicsとCoreMotionを組み合わせて物体を転がしてみた|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|admobのGoogle Play Service対応|Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話](https://speakerdeck.com/sys1yagi/memoririkuwoqi-qing-nique-ren-suruleakcheckerfalsehua)|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話](https://speakerdeck.com/sys1yagi/memoririkuwoqi-qing-nique-ren-suruleakcheckerfalsehua) [Github](https://github.com/sys1yagi/leak-checker)|Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)|リリース前の安全確認|iOS|
 |[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
