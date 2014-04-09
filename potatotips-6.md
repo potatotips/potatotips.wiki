@@ -15,7 +15,10 @@
 [#potatotips](https://twitter.com/#potatotips)
 
 ## 会場
-update me!
+
+UIEvolution株式会社 恵比寿オフィス
+
+東京都渋谷区東3-13-11 フロンティア恵比寿3F
 
 ## 持ち物
 
