@@ -40,7 +40,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
 |[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
 |[@tarotaro4](https://twitter.com/tarotaro4)|admobのGoogle Play Service対応|Android|
-|[@youten_redo](https://twitter.com/youten_redo)||Android|
+|[@youten_redo](https://twitter.com/youten_redo)|[Android BLE Stability](http://www.slideshare.net/youten_redo/android-ble-stability)|Android|
 |[@rukiadia](https://twitter.com/rukiadia)||Android|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
