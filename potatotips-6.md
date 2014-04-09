@@ -51,7 +51,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@SCENEE](https://twitter.com/scenee)|Xcode5.1 and Clang 3.5 Tips + CarPlay|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
-|[@modocache](https://twitter.com/modocache)|Building Future-Proof APIs for UI Components（仮）|iOS|
+|[@modocache](https://twitter.com/modocache)|成長できるUIコンポーネント：「パラメータ・オブジェクト」パターンで変化可能なAPIを作る|iOS|
 |@masaichi|CoreDataでSUBQUERY構文を使って副問い合わせをする|iOS|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
 |[@fm_tonakai](https://twitter.com/fm_tonakai)|StoryboardでUIを使いまわす|iOS|
