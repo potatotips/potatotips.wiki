@@ -49,7 +49,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
-|[@fm_tonakai](https://twitter.com/fm_tonakai)|StoryboardでUIを使いまわす|iOS|
+|[@fm_tonakai](https://twitter.com/fm_tonakai)|[StoryboardでUIを使いまわす](http://www.slideshare.net/fmtonakai/storyboardui)|iOS|
 |[@y_310](https://twitter.com/y_310)|[AutoFlight 〜簡単セットアップで自動ビルド〜](https://gist.github.com/y310/10244018)|iOS|
 |[@modocache](https://twitter.com/modocache)|[OSSのUIコンポーネント作るならそんなダサいAPIやめときな](http://modocache.svbtle.com/ios-ui-component-api-design)|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[デバッグ時の カスタム Quick Look機能](http://www.toyship.org/archives/1740)|iOS|
