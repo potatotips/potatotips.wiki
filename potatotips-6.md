@@ -43,7 +43,7 @@ update me!
 |[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
 |[@y_310](https://twitter.com/y_310)|[]()|iOS|
 |[@slightair](https://twitter.com/slightair)|ゲームのプレイ動画を気軽にシェアしてもらう|iOS|
-|nakamura||iOS|
+|[@_nkmrh](https://twitter.com/_nkmrh)|リリース前の安全確認|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
 |[@7gano](https://twitter.com/7gano)||iOS|
 |[@SCENEE](https://twitter.com/scenee)|Xcode5.1 and Clang 3.5 Tips + CarPlay|iOS|
