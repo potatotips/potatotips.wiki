@@ -54,7 +54,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@modocache](https://twitter.com/modocache)|成長できるUIコンポーネント：「パラメータ・オブジェクト」パターンで変化可能なAPIを作る|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
 |[@SCENEE](https://twitter.com/scenee)|Xcode5.1 and Clang 3.5 Tips + CarPlay|iOS|
-|[@kaa](https://twitter.com/kaa)||Android|
+|[@kaa](https://twitter.com/kaa)|flintoを使ってみよう|Android|
 
 
 ## 欠席のご連絡
