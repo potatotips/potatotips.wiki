@@ -46,7 +46,7 @@ update me!
 |nakamura||iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
 |[@7gano](https://twitter.com/7gano)||iOS|
-|[@SCENEE](https://twitter.com/scenee)|Xcode5.1 Tips + CarPlay|iOS|
+|[@SCENEE](https://twitter.com/scenee)|Xcode5.1 and Clang 3.5 Tips + CarPlay|iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
 |[@modocache](https://twitter.com/modocache)|Building Future-Proof APIs for UI Components（仮）|iOS|
 |@masaichi|CoreDataでNSExpressionを使って副問い合わせをする|iOS|
