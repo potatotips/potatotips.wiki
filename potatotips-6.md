@@ -34,7 +34,7 @@ UIEvolution株式会社 恵比寿オフィス
 |------|------|------|
 |[@slightair](https://twitter.com/slightair)|[ゲームのプレイ動画を気軽にシェアしてもらう](https://speakerdeck.com/slightair/gemufalsepureidong-hua-woqi-qing-nisieasitemorau)|iOS|
 |[@koogawa](https://twitter.com/koogawa)|UIKit DynamicsとCoreMotionを組み合わせて物体を転がしてみた|iOS|
-|[@tarotaro4](https://twitter.com/tarotaro4)|admobのGoogle Play Service対応|Android|
+|[@tarotaro4](https://twitter.com/tarotaro4)|[admobのGoogle Play Service対応](http://www.slideshare.net/tkawashita/20140409-potatotips-no6forslideshare)|Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話](https://speakerdeck.com/sys1yagi/memoririkuwoqi-qing-nique-ren-suruleakcheckerfalsehua)->[Github](https://github.com/sys1yagi/leak-checker)|Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)|リリース前の安全確認|iOS|
 |[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
@@ -46,7 +46,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
 |[@tokorom](https://twitter.com/tokorom)|[え!? Storyboard使ってるのにそんな画面遷移のしかたしてるのですか!?](https://speakerdeck.com/tokorom/e-storyboardshi-tuterufalsenisonnahua-mian-qian-yi-falsesikatasiterufalsedesuka)|iOS|
 |[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)|[SDWebImageを1年間使ってみた](https://speakerdeck.com/ninjinkun/sdwebimagewo1nian-ban-shi-tutemita)|iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
 |[@fm_tonakai](https://twitter.com/fm_tonakai)|StoryboardでUIを使いまわす|iOS|
