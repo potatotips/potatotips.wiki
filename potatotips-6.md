@@ -32,32 +32,30 @@ UIEvolution株式会社 恵比寿オフィス
 
 |発表者|内容|属性|
 |------|------|------|
-|[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話]()|Android|
-|[@kaa](https://twitter.com/kaa)||Android|
-|[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)|UUID|Android|
-|[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
-|[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
-|[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
-|[@tarotaro4](https://twitter.com/tarotaro4)|admobのGoogle Play Service対応|Android|
-|[@youten_redo](https://twitter.com/youten_redo)|[Android BLE Stability](http://www.slideshare.net/youten_redo/android-ble-stability)|Android|
-|[@rukiadia](https://twitter.com/rukiadia)||Android|
-|[@hotchemi](https://twitter.com/hotchemi)||Android|
-|[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
-|[@y_310](https://twitter.com/y_310)|[]()|iOS|
 |[@slightair](https://twitter.com/slightair)|ゲームのプレイ動画を気軽にシェアしてもらう|iOS|
-|[@_nkmrh](https://twitter.com/_nkmrh)|リリース前の安全確認|iOS|
-|[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
-|[@7gano](https://twitter.com/7gano)||iOS|
-|[@SCENEE](https://twitter.com/scenee)|Xcode5.1 and Clang 3.5 Tips + CarPlay|iOS|
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
-|[@modocache](https://twitter.com/modocache)|成長できるUIコンポーネント：「パラメータ・オブジェクト」パターンで変化可能なAPIを作る|iOS|
-|@masaichi|CoreDataでSUBQUERY構文を使って副問い合わせをする|iOS|
-|[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
-|[@fm_tonakai](https://twitter.com/fm_tonakai)|StoryboardでUIを使いまわす|iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
-|hosokawa||iOS|
 |[@koogawa](https://twitter.com/koogawa)|UIKit DynamicsとCoreMotionを組み合わせて物体を転がしてみた|iOS|
+|[@tarotaro4](https://twitter.com/tarotaro4)|admobのGoogle Play Service対応|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話]()|Android|
+|[@_nkmrh](https://twitter.com/_nkmrh)|リリース前の安全確認|iOS|
+|[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
+|[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
+|[@youten_redo](https://twitter.com/youten_redo)|[Android BLE Stability](http://www.slideshare.net/youten_redo/android-ble-stability)|Android|
+|@masaichi|CoreDataでSUBQUERY構文を使って副問い合わせをする|iOS|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|UUID|Android|
+|[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
+|[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
+|[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
+|[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
+|[@fm_tonakai](https://twitter.com/fm_tonakai)|StoryboardでUIを使いまわす|iOS|
+|[@y_310](https://twitter.com/y_310)|[]()|iOS|
+|[@modocache](https://twitter.com/modocache)|成長できるUIコンポーネント：「パラメータ・オブジェクト」パターンで変化可能なAPIを作る|iOS|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|デバッグ時の カスタム Quick Look機能|iOS|
+|[@SCENEE](https://twitter.com/scenee)|Xcode5.1 and Clang 3.5 Tips + CarPlay|iOS|
+|[@kaa](https://twitter.com/kaa)||Android|
+
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
