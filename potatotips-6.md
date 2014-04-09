@@ -32,7 +32,7 @@ UIEvolution株式会社 恵比寿オフィス
 
 |発表者|内容|属性|
 |------|------|------|
-|[@slightair](https://twitter.com/slightair)|ゲームのプレイ動画を気軽にシェアしてもらう|iOS|
+|[@slightair](https://twitter.com/slightair)|[ゲームのプレイ動画を気軽にシェアしてもらう](https://speakerdeck.com/slightair/gemufalsepureidong-hua-woqi-qing-nisieasitemorau)|iOS|
 |[@koogawa](https://twitter.com/koogawa)|UIKit DynamicsとCoreMotionを組み合わせて物体を転がしてみた|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|admobのGoogle Play Service対応|Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話](https://speakerdeck.com/sys1yagi/memoririkuwoqi-qing-nique-ren-suruleakcheckerfalsehua)|Android|
