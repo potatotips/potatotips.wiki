@@ -39,7 +39,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@_nkmrh](https://twitter.com/_nkmrh)|リリース前の安全確認|iOS|
 |[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
-|[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
+|[@yimajo](https://twitter.com/yimajo)|[やはりお前らのCoreDataの使い方も間違っている](http://www.slideshare.net/YoshinoriImajo/core-data-33316537)|iOS|
 |[@youten_redo](https://twitter.com/youten_redo)|[Android BLE Stability](http://www.slideshare.net/youten_redo/android-ble-stability)|Android|
 |@masaichi|CoreDataでSUBQUERY構文を使って副問い合わせをする|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|<a href="http://www.slideshare.net/tomorrowkey/uuid">UUID</a>|Android|
