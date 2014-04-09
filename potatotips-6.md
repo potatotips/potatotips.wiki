@@ -44,7 +44,7 @@ UIEvolution株式会社 恵比寿オフィス
 |@masaichi|CoreDataでSUBQUERY構文を使って副問い合わせをする|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|UUID|Android|
 |[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
-|[@tokorom](https://twitter.com/tokorom)|[]()|iOS|
+|[@tokorom](https://twitter.com/tokorom)|[え!? Storyboard使ってるのにそんな画面遷移のしかたしてるのですか!?](https://speakerdeck.com/tokorom/e-storyboardshi-tuterufalsenisonnahua-mian-qian-yi-falsesikatasiterufalsedesuka)|iOS|
 |[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)|An idea for removing NSNull from JSON|iOS|
