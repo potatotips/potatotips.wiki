@@ -36,7 +36,7 @@ update me!
 |[@ichigotake](https://twitter.com/ichigotake)|兄弟アプリのロジック共通化とビルド高速化の実験|Android|
 |[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
 |[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
-|[@tarotaro4](https://twitter.com/tarotaro4)||Android|
+|[@tarotaro4](https://twitter.com/tarotaro4)|admobのGoogle Play Service対応|Android|
 |[@youten_redo](https://twitter.com/youten_redo)||Android|
 |[@rukiadia](https://twitter.com/rukiadia)||Android|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
