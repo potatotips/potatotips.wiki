@@ -51,7 +51,7 @@ update me!
 |[@modocache](https://twitter.com/modocache)|Building Future-Proof APIs for UI Components（仮）|iOS|
 |@masaichi|CoreDataでNSExpressionを使って副問い合わせをする|iOS|
 |[@yimajo](https://twitter.com/yimajo)|やはりお前らのCoreDataの使い方も間違っている(仮)|iOS|
-|[@fm_tonakai](https://twitter.com/fm_tonakai)||iOS|
+|[@fm_tonakai](https://twitter.com/fm_tonakai)|StoryboardでUIを使いまわす|iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
 |hosokawa||iOS|
 |[@koogawa](https://twitter.com/koogawa)|UIKit DynamicsとCoreMotionを組み合わせて物体を転がしてみた|iOS|
