@@ -37,7 +37,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@tarotaro4](https://twitter.com/tarotaro4)|[admobのGoogle Play Service対応](http://www.slideshare.net/tkawashita/20140409-potatotips-no6forslideshare)|Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[メモリリークを気軽に確認するLeakCheckerの話](https://speakerdeck.com/sys1yagi/memoririkuwoqi-qing-nique-ren-suruleakcheckerfalsehua)->[Github](https://github.com/sys1yagi/leak-checker)|Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)|リリース前の安全確認|iOS|
-|[@sakebook](https://twitter.com/sakebook)|インストールリファラでハマった話|Android|
+|[@sakebook](https://twitter.com/sakebook)|(http://www.slideshare.net/sakebook/ss-33317546)[インストールリファラでハマった話]|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)| AbstractAccountAuthenticatorについて少々|Android|
 |[@yimajo](https://twitter.com/yimajo)|[やはりお前らのCoreDataの使い方も間違っている](http://www.slideshare.net/YoshinoriImajo/core-data-33316537)|iOS|
 |[@youten_redo](https://twitter.com/youten_redo)|[Android BLE Stability](http://www.slideshare.net/youten_redo/android-ble-stability)|Android|
