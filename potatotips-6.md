@@ -43,7 +43,7 @@ UIEvolution株式会社 恵比寿オフィス
 |[@youten_redo](https://twitter.com/youten_redo)|[Android BLE Stability](http://www.slideshare.net/youten_redo/android-ble-stability)|Android|
 |@masaichi|CoreDataでSUBQUERY構文を使って副問い合わせをする|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|<a href="http://www.slideshare.net/tomorrowkey/uuid">UUID</a>|Android|
-|[@misyobun](https://twitter.com/misyobun)|aarの配備をちょっとだけ楽する話|Android|
+|[@misyobun](https://twitter.com/misyobun)|[aarの配備をちょっとだけ楽する話](https://speakerdeck.com/misyobun/aarfalsepei-bei-wotiyotutodakele-suruhua)|Android|
 |[@tokorom](https://twitter.com/tokorom)|[え!? Storyboard使ってるのにそんな画面遷移のしかたしてるのですか!?](https://speakerdeck.com/tokorom/e-storyboardshi-tuterufalsenisonnahua-mian-qian-yi-falsesikatasiterufalsedesuka)|iOS|
 |[@nakajijapan](https://twitter.com/nakajijapan)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|SDWebImageを1年間使ってみた|iOS|
