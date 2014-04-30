@@ -51,11 +51,11 @@
 |吉藤さん||iOS|
 |里山さん||Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
-|[@kaa](https://twitter.com/kaa)||Android|
 |[@y_310](https://twitter.com/y_310)||iOS|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@slightair](https://twitter.com/slightair)||iOS|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
+|[@kaa](https://twitter.com/kaa)||Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
