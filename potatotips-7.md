@@ -1,0 +1,65 @@
+----------
+# potatotips (iOS/Android開発Tips共有会) 第7回
+
+![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
+
+## 開催日時
+
+ [【第7回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/5803/)
+
+**2014年5月15日（水）19:00〜21:00**  
+※ 入館受け付けは 18:30 開始
+
+## ハッシュタグ
+
+[#potatotips](https://twitter.com/#potatotips)
+
+## 会場
+
+株式会社DeNA ヒカリエ11F 受付
+
+会場内では無線LANと電源が利用可能です。
+
+## 会場への入館フロー
+入館受け付けは 18:30 開始（⇐イベント開始30分前）です。
+オフィスフロア入り口である11Fにお越しください。ヒカリエビル内の地下フロアやJRとの連絡通路がある2Fなどに、11Fへのエレベータが数カ所設置されています。
+当日11Fには、本イベント用の特設受付をご用意しておりますので、そちらへお越し頂き、その後は受付の案内に従ってください。
+(※オフィス総合受付の側に設置します)
+ヒカリエ入館に伴うセキュリティ上の観点で11F特設受付にて名刺を1枚いただきます。
+
+名刺には事前にconnpass申し込み時のアカウントをご記入ください。
+名刺をお持ちで無い方は受付で芳名帳に記入をお願いいたします。
+
+遅れてきた方は、エントランスに掲示してある連絡先までご一報ください。迎えに参ります。
+
+## 持ち物
+
+- ５分で発表できるTips
+- Tipsプレゼン用のPC（Mini DisplayPort - VGAアダプタ は現地にございます）
+
+## お食事
+- 軽食とお飲物の準備がございます
+
+## 発表者一覧
+
+|発表者|内容|属性|
+|------|------|------|
+|沖津さん||iOS|
+|ノブリンさん||iOS|
+|長田さん||iOS|
+|山内さん||iOS|
+|松前さん||iOS|
+|吉藤さん||iOS|
+|里山さん||Android|
+|[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
+|[@kaa](https://twitter.com/kaa)||Android|
+|[@y_310](https://twitter.com/y_310)||iOS|
+|[@tokorom](https://twitter.com/tokorom)||iOS|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
+|[@slightair](https://twitter.com/slightair)||iOS|
+|[@sys1yagi](https://twitter.com/sys1yagi)||Android|
+|[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
+
+## 欠席のご連絡
+device@cookpad.com までご一報ください
