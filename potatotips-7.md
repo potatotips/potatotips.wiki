@@ -57,7 +57,7 @@
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)||Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれほどモダンか|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
