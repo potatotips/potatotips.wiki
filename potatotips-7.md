@@ -46,7 +46,7 @@
 |ノブリンさん||iOS|
 |長田さん||iOS|
 |山内さん||iOS|
-|松前さん||iOS|
+|[@kenmaz](https://twitter.com/kenmaz)||iOS|
 |吉藤さん||iOS|
 |里山さん||Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
