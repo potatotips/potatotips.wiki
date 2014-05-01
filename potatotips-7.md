@@ -42,7 +42,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|沖津さん||iOS|
+|[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
 |ノブリンさん||iOS|
 |長田さん||iOS|
 |山内さん||iOS|
