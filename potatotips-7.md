@@ -7,7 +7,7 @@
 
  [【第7回】potatotips (iOS/Android開発Tips共有会)](http://connpass.com/event/6199/)
 
-**2014年5月15日（水）19:00〜21:00**  
+**2014年5月15日（木）19:00〜21:00**  
 ※ 18:30から受付を開始します
 
 ## ハッシュタグ
@@ -43,11 +43,11 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
-|ノブリンさん||iOS|
+|[@feb19](https://twitter.com/feb19)||iOS|
 |長田さん||iOS|
-|山内さん||iOS|
+|[@sea__mountain](https://twitter.com/sea__mountain)||iOS|
 |[@kenmaz](https://twitter.com/kenmaz)||iOS|
-|吉藤さん||iOS|
+|[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
 |里山さん||Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
 |[@y_310](https://twitter.com/y_310)||iOS|
