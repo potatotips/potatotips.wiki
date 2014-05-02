@@ -42,6 +42,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
+|[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
 |[@feb19](https://twitter.com/feb19)||iOS|
