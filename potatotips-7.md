@@ -63,5 +63,7 @@
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれほどモダンか|Android|
 |[@ichigotake](https://twitter.com/ichigotake)|ビギナーに教える時に考えてる事|Android|
+|[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
+
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
