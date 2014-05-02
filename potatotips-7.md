@@ -1,7 +1,7 @@
 ----------
 # potatotips (iOS/Android開発Tips共有会) 第7回
 
-![](https://dl.dropboxusercontent.com/u/54255753/blog/201312/potatotips_2.jpg)
+![](http://image.itmedia.co.jp/news/articles/1204/18/dena01.jpg)
 
 ## 開催日時
 
