@@ -53,7 +53,7 @@
 |[@y_310](https://twitter.com/y_310)||iOS|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@slightair](https://twitter.com/slightair)||iOS|
-|[@hotchemi](https://twitter.com/hotchemi)||iOS|
+|[@hotchemi](https://twitter.com/hotchemi)||Android|
 |里山さん||Android|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@kaa](https://twitter.com/kaa)||Android|
