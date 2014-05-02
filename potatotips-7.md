@@ -42,17 +42,19 @@
 
 |発表者|内容|属性|
 |------|------|------|
+|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
 |[@feb19](https://twitter.com/feb19)||iOS|
 |長田さん||iOS|
 |[@sea__mountain](https://twitter.com/sea__mountain)||iOS|
 |[@kenmaz](https://twitter.com/kenmaz)||iOS|
 |[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
-|里山さん||Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
 |[@y_310](https://twitter.com/y_310)||iOS|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@slightair](https://twitter.com/slightair)||iOS|
+|[@hotchemi](https://twitter.com/hotchemi)||iOS|
+|里山さん||Android|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)||Android|
