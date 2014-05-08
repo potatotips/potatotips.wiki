@@ -59,7 +59,7 @@
 |里山さん||Android|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
 |[@kaa](https://twitter.com/kaa)||Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)||Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|faucetというライブラリを作っている(当日までにできるかなー?)|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)||Android|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれほどモダンか|Android|
 |[@ichigotake](https://twitter.com/ichigotake)|ビギナーに教える時に考えてる事|Android|
