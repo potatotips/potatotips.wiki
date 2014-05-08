@@ -51,9 +51,6 @@
 |[@kenmaz](https://twitter.com/kenmaz)||iOS|
 |[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
-|[@y_310](https://twitter.com/y_310)||iOS|
-|[@tokorom](https://twitter.com/tokorom)||iOS|
-|[@slightair](https://twitter.com/slightair)||iOS|
 |[@dagezi](https://twitter.com/dagezi)||Android|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |里山さん||Android|
