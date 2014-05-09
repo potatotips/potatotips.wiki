@@ -53,6 +53,7 @@
 |[@kenmaz](https://twitter.com/kenmaz)||iOS|
 |[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
+|[@KeithYokoma](https://twitter.com/KeithYokoma)||Android|
 |[@dagezi](https://twitter.com/dagezi)||Android|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |里山さん||Android|
