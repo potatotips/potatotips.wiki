@@ -42,7 +42,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|sonson||iOS|
+|[@sonson_twit]((https://twitter.com/sonson_twit))|無限に開ける自作Popover|iOS|
 |[@jeffsuke]((https://twitter.com/jeffsuke))||iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
