@@ -57,7 +57,7 @@
 |[@dagezi](https://twitter.com/dagezi)||Android|
 |[@hotchemi](https://twitter.com/hotchemi)||Android|
 |里山さん||Android|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)||Android|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@sys1yagi](https://twitter.com/sys1yagi)|faucetというライブラリを作っている(当日までにできるかなー?)|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
