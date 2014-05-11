@@ -45,7 +45,7 @@
 |[@sonson_twit]((https://twitter.com/sonson_twit))|無限に開ける自作Popover|iOS|
 |[@jeffsuke]((https://twitter.com/jeffsuke))||iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)||iOS|
+|[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
 |[@feb19](https://twitter.com/feb19)||iOS|
 |長田さん||iOS|
