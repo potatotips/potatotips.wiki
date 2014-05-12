@@ -47,7 +47,7 @@
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
-|[@feb19](https://twitter.com/feb19)||iOS|
+|[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
 |長田さん||iOS|
 |[@sea__mountain](https://twitter.com/sea__mountain)||iOS|
 |[@kenmaz](https://twitter.com/kenmaz)||iOS|
