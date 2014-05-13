@@ -62,7 +62,7 @@
 |[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
-|[@hotchemi](https://twitter.com/hotchemi)||Android|
+|[@hotchemi](https://twitter.com/hotchemi)|Progress Implementations|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
 
 ## 欠席のご連絡
