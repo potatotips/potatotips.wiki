@@ -43,7 +43,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|無限に開ける自作Popover|iOS|
-|[@jeffsuke]((https://twitter.com/jeffsuke))||iOS|
+|[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
 |[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
