@@ -44,7 +44,7 @@
 |------|------|------|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
 |[@sea__mountain](https://twitter.com/sea__mountain)||iOS|
-|[@ichigotake](https://twitter.com/ichigotake)|ビギナーに教える時に考えてる事|Android|
+|[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
 |長田さん||iOS|
