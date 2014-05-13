@@ -42,28 +42,28 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[@sonson_twit]((https://twitter.com/sonson_twit))|無限に開ける自作Popover|iOS|
-|[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
-|[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
-|[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
-|[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
-|長田さん||iOS|
-|[@sea__mountain](https://twitter.com/sea__mountain)||iOS|
-|[@kenmaz](https://twitter.com/kenmaz)||iOS|
-|[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
-|[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
-|[@KeithYokoma](https://twitter.com/KeithYokoma)||Android|
-|[@dagezi](https://twitter.com/dagezi)||Android|
-|[@hotchemi](https://twitter.com/hotchemi)||Android|
-|里山さん||Android|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
-|[@kaa](https://twitter.com/kaa)||Android|
-|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
+|[@sea__mountain](https://twitter.com/sea__mountain)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|ビギナーに教える時に考えてる事|Android|
+|[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
+|[@kaa](https://twitter.com/kaa)||Android|
+|長田さん||iOS|
+|里山さん||Android|
+|[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
+|[@dagezi](https://twitter.com/dagezi)||Android|
+|[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
 |[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
+|[@sonson_twit]((https://twitter.com/sonson_twit))|無限に開ける自作Popover|iOS|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
+|[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
+|[@KeithYokoma](https://twitter.com/KeithYokoma)||Android|
+|[@kenmaz](https://twitter.com/kenmaz)||iOS|
+|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
+|[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
+|[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
+|[@hotchemi](https://twitter.com/hotchemi)||Android|
+|[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
