@@ -59,7 +59,7 @@
 |[@KeithYokoma](https://twitter.com/KeithYokoma)||Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
-|[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
+|[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|Progress Implementations|Android|
