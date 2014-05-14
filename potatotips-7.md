@@ -56,7 +56,7 @@
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
 |[@kenmaz](https://twitter.com/kenmaz)||iOS|
-|[@KeithYokoma](https://twitter.com/KeithYokoma)||Android|
+|[@KeithYokoma](https://twitter.com/KeithYokoma)|ノハナのアプリを爆速で動くようにした話|Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
