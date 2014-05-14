@@ -47,7 +47,7 @@
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
-|長田さん||iOS|
+|@i110||ICTutorialOverlay|
 |里山さん||Android|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
 |[@dagezi](https://twitter.com/dagezi)||Android|
