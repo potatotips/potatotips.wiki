@@ -49,21 +49,20 @@
 |[@kaa](https://twitter.com/kaa)||Android|
 |長田さん||iOS|
 |里山さん||Android|
-|[@_ishkawa](https://twitter.com/_ishkawa)||iOS|
-|[@dagezi](https://twitter.com/dagezi)||Android|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
-|[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
+|[@dagezi](https://twitter.com/dagezi)||Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|無限に開ける自作Popover|iOS|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
+|[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
-|[@KeithYokoma](https://twitter.com/KeithYokoma)||Android|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
 |[@kenmaz](https://twitter.com/kenmaz)||iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
+|[@KeithYokoma](https://twitter.com/KeithYokoma)||Android|
 |[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)||iOS|
-|[@hotchemi](https://twitter.com/hotchemi)|Progress Implementations|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
+|[@hotchemi](https://twitter.com/hotchemi)|Progress Implementations|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
