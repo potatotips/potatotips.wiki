@@ -43,7 +43,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
-|[@sea__mountain](https://twitter.com/sea__mountain)||iOS|
+|[@sea__mountain](https://twitter.com/sea__mountain)|Xcode Tips よせあつめ|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
