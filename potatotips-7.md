@@ -51,7 +51,7 @@
 |里山さん||Android|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)||iOS|
 |[@dagezi](https://twitter.com/dagezi)||Android|
-|[@sonson_twit]((https://twitter.com/sonson_twit))|無限に開ける自作Popover|iOS|
+|[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
 |[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
