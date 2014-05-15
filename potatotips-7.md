@@ -45,7 +45,7 @@
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
 |[@i110](https://twitter.com/i110)|ICTutorialOverlay|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
-|[@sea__mountain](https://twitter.com/sea__mountain)|Xcode Tips よせあつめ|iOS|
+|[@sea__mountain](https://twitter.com/sea__mountain)|[Xcode Tips よせあつめ](http://sea-mountain.hatenablog.jp/entry/2014/05/15/193445)|iOS|
 |[@kaa](https://twitter.com/kaa)|Androidのアニメーションしょぼくない|Android|
 |[@okitsu](https://twitter.com/okitsu)|[笑顔があつまる インスタレーション Smile:D](https://speakerdeck.com/okitsutakatomo/smile-d)|iOS|
 |[@ns_twt](https://twitter.com/ns_twt)|[Androidエンジニアの憂鬱](http://www.slideshare.net/nsface/potatotips)|Android|
