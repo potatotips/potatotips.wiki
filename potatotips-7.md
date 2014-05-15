@@ -47,7 +47,7 @@
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@sea__mountain](https://twitter.com/sea__mountain)|[Xcode Tips よせあつめ](http://sea-mountain.hatenablog.jp/entry/2014/05/15/193445)|iOS|
 |[@kaa](https://twitter.com/kaa)|Androidのアニメーションしょぼくない|Android|
-|[@okitsu](https://twitter.com/okitsu)|[笑顔があつまる インスタレーション Smile:D](https://speakerdeck.com/okitsutakatomo/smile-d)|iOS|
+|[@okitsu](https://twitter.com/okitsu)|[笑顔があつまる インスタレーション Smile:D](https://speakerdeck.com/okitsutakatomo/xiao-yan-gaatumaruinsutaresiyon-smile-d-number-potatotips7)|iOS|
 |[@ns_twt](https://twitter.com/ns_twt)|[Androidエンジニアの憂鬱](http://www.slideshare.net/nsface/potatotips)|Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
 |[@dagezi](https://twitter.com/dagezi)|いまさら Travis-CI|Android|
