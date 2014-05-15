@@ -63,6 +63,7 @@
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@slightair](https://twitter.com/slightair)|UITableViewCell の highlighted|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
+|[@scenee](https://twitter.com/scenee)|Box C String Tip|iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
