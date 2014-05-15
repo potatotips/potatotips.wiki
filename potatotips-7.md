@@ -45,25 +45,24 @@
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
 |[@sea__mountain](https://twitter.com/sea__mountain)|Xcode Tips よせあつめ|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
-|[@_nkmrh](https://twitter.com/_nkmrh)||iOS|
-|[@kaa](https://twitter.com/kaa)||Android|
 |[@i110](https://twitter.com/i110)|ICTutorialOverlay|iOS|
-|里山さん||Android|
+|[@kaa](https://twitter.com/kaa)||Android|
 |[@okitsu](https://www.facebook.com/okitsu.takatomo)|C4 Framework|iOS|
-|[@dagezi](https://twitter.com/dagezi)||Android|
+|里山さん||Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
-|[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
+|[@dagezi](https://twitter.com/dagezi)||Android|
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
+|[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
 |[@kenmaz](https://twitter.com/kenmaz)|だいすきStoryboard|iOS|
-|[@KeithYokoma](https://twitter.com/KeithYokoma)|[ノハナのアプリを爆速で動くようにした話](http://bit.ly/RTnkjj)|Android|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
+|[@KeithYokoma](https://twitter.com/KeithYokoma)|[ノハナのアプリを爆速で動くようにした話](http://bit.ly/RTnkjj)|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
-|[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@slightair](https://twitter.com/slightair)||iOS|
+|[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
