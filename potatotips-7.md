@@ -50,7 +50,7 @@
 |[@okitsu](https://twitter.com/okitsu)|笑顔があつまる インスタレーション Smile:D|iOS|
 |里山さん||Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
-|[@dagezi](https://twitter.com/dagezi)||Android|
+|[@dagezi](https://twitter.com/dagezi)|いまさら Travis-CI|Android|
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
 |[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
 |[@kenmaz](https://twitter.com/kenmaz)|だいすきStoryboard|iOS|
