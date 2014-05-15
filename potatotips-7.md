@@ -43,7 +43,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
-|[@i110](https://twitter.com/i110)|ICTutorialOverlay|iOS|
+|[@i110](https://twitter.com/i110)|[ICTutorialOverlay](http://www.slideshare.net/ichitonagata/ictutorialoverlay-a-utility-for-making-overlay-tutorial)|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@sea__mountain](https://twitter.com/sea__mountain)|[Xcode Tips よせあつめ](http://sea-mountain.hatenablog.jp/entry/2014/05/15/193445)|iOS|
 |[@kaa](https://twitter.com/kaa)|Androidのアニメーションしょぼくない|Android|
