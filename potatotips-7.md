@@ -59,7 +59,7 @@
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[ノハナのアプリを爆速で動くようにした話](http://bit.ly/RTnkjj)|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[Faucet ~Fight against memory leak~](https://speakerdeck.com/sys1yagi/faucet-fight-against-memory-leak)|Android|
-|[@tokorom](https://twitter.com/tokorom)||iOS|
+|[@tokorom](https://twitter.com/tokorom)|[agvtoolで超かっこよくバージョニングできますか？](https://speakerdeck.com/tokorom/agvtooldechao-katukoyokubaziyoningudekimasuka)|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@slightair](https://twitter.com/slightair)|UITableViewCell の highlighted|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
