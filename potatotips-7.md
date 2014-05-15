@@ -47,7 +47,7 @@
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@i110](https://twitter.com/i110)|ICTutorialOverlay|iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
-|[@okitsu](https://www.facebook.com/okitsu.takatomo)|C4 Framework|iOS|
+|[@okitsu](https://www.facebook.com/okitsu.takatomo)|笑顔があつまる インスタレーション Smile:D|iOS|
 |里山さん||Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
 |[@dagezi](https://twitter.com/dagezi)||Android|
