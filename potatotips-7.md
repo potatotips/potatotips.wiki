@@ -51,7 +51,7 @@
 |[@ns_twt](https://twitter.com/ns_twt)|[Androidエンジニアの憂鬱](http://www.slideshare.net/nsface/potatotips)|Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
 |[@dagezi](https://twitter.com/dagezi)|[いまさら Travis-CI](http://dagezi.github.io/potatotips7/#/) ([src](https://github.com/dagezi/potatotips7/blob/gh-pages/content.md))|Android|
-|[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
+|[@feb19](https://twitter.com/feb19)|[UIAppearanceハマった](http://www.slideshare.net/feb19/ui-appearance)|iOS|
 |[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)|[テスト、考えてますか？](http://www.slideshare.net/KazuMatsu/potatotips-7-20140515)|Test|
 |[@kenmaz](https://twitter.com/kenmaz)|だいすきStoryboard|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|<a href="http://blog.tomorrowkey.jp/2014-05-15/my-build-system-crow-meow/">ぼくのビルドはにゃあとなく</a>|Android|
