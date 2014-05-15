@@ -54,7 +54,7 @@
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
 |[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)|[テスト、考えてますか？](http://www.slideshare.net/KazuMatsu/potatotips-7-20140515)|Test|
 |[@kenmaz](https://twitter.com/kenmaz)|だいすきStoryboard|iOS|
-|[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
+|[@tomorrowkey](https://twitter.com/tomorrowkey)|<a href="http://blog.tomorrowkey.jp/2014-05-15/my-build-system-crow-meow/">ぼくのビルドはにゃあとなく</a>|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[ノハナのアプリを爆速で動くようにした話](http://bit.ly/RTnkjj)|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
