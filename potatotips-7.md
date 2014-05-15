@@ -57,11 +57,11 @@
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
 |[@kenmaz](https://twitter.com/kenmaz)|だいすきStoryboard|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|ノハナのアプリを爆速で動くようにした話|Android|
-|[@ninjinkun](https://twitter.com/ninjinkun)|コードレビュー|iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
+|[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
 
 ## 欠席のご連絡
