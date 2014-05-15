@@ -43,9 +43,9 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|assertをめっちゃ活用する|Android|
-|[@sea__mountain](https://twitter.com/sea__mountain)|Xcode Tips よせあつめ|iOS|
-|[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@i110](https://twitter.com/i110)|ICTutorialOverlay|iOS|
+|[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
+|[@sea__mountain](https://twitter.com/sea__mountain)|Xcode Tips よせあつめ|iOS|
 |[@kaa](https://twitter.com/kaa)||Android|
 |[@okitsu](https://twitter.com/okitsu)|笑顔があつまる インスタレーション Smile:D|iOS|
 |里山さん||Android|
