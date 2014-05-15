@@ -48,7 +48,7 @@
 |[@sea__mountain](https://twitter.com/sea__mountain)|Xcode Tips よせあつめ|iOS|
 |[@kaa](https://twitter.com/kaa)|Androidのアニメーションしょぼくない|Android|
 |[@okitsu](https://twitter.com/okitsu)|[笑顔があつまる インスタレーション Smile:D](https://speakerdeck.com/okitsutakatomo/smile-d)|iOS|
-|[@ns.face](https://www.facebook.com/ns.face)|[Androidエンジニアの憂鬱](http://www.slideshare.net/nsface/potatotips)|Android|
+|[@ns_twt](https://twitter.com/ns_twt)|[Androidエンジニアの憂鬱](http://www.slideshare.net/nsface/potatotips)|Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
 |[@dagezi](https://twitter.com/dagezi)|いまさら Travis-CI|Android|
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
