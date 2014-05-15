@@ -61,7 +61,7 @@
 |[@sys1yagi](https://twitter.com/sys1yagi)|[Faucet ~Fight against memory leak~](https://speakerdeck.com/sys1yagi/faucet-fight-against-memory-leak)|Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
-|[@slightair](https://twitter.com/slightair)||iOS|
+|[@slightair](https://twitter.com/slightair)|UITableViewCell の highlighted|iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
 
 ## 欠席のご連絡
