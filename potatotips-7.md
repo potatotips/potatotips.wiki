@@ -63,6 +63,7 @@
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
+|[@slightair](https://twitter.com/slightair)||iOS|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
