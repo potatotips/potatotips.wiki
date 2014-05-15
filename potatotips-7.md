@@ -46,7 +46,7 @@
 |[@i110](https://twitter.com/i110)|ICTutorialOverlay|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
 |[@sea__mountain](https://twitter.com/sea__mountain)|Xcode Tips よせあつめ|iOS|
-|[@kaa](https://twitter.com/kaa)||Android|
+|[@kaa](https://twitter.com/kaa)|Androidのアニメーションしょぼくない|Android|
 |[@okitsu](https://twitter.com/okitsu)|[笑顔があつまる インスタレーション Smile:D](https://speakerdeck.com/okitsutakatomo/smile-d)|iOS|
 |里山さん||Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
