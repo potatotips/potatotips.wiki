@@ -50,7 +50,7 @@
 |[@okitsu](https://twitter.com/okitsu)|[笑顔があつまる インスタレーション Smile:D](https://speakerdeck.com/okitsutakatomo/xiao-yan-gaatumaruinsutaresiyon-smile-d-number-potatotips7)|iOS|
 |[@ns_twt](https://twitter.com/ns_twt)|[Androidエンジニアの憂鬱](http://www.slideshare.net/nsface/potatotips)|Android|
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
-|[@dagezi](https://twitter.com/dagezi)|いまさら Travis-CI|Android|
+|[@dagezi](https://twitter.com/dagezi)|[いまさら Travis-CI](http://dagezi.github.io/potatotips7/#/) ([src](https://github.com/dagezi/potatotips7/blob/gh-pages/content.md))|Android|
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
 |[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)|[テスト、考えてますか？](http://www.slideshare.net/KazuMatsu/potatotips-7-20140515)|Test|
 |[@kenmaz](https://twitter.com/kenmaz)|だいすきStoryboard|iOS|
