@@ -58,7 +58,7 @@
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[ノハナのアプリを爆速で動くようにした話](http://bit.ly/RTnkjj)|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|Faucet ~Fight against memory leak~|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|[Faucet ~Fight against memory leak~](https://speakerdeck.com/sys1yagi/faucet-fight-against-memory-leak)|Android|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@slightair](https://twitter.com/slightair)||iOS|
