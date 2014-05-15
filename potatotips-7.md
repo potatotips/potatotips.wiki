@@ -62,7 +62,7 @@
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|レトロラムダはどれ程モダンか|Android|
 |[@jeffsuke]((https://twitter.com/jeffsuke))|本気で手を抜くGoogle Analytics|iOS|
-|[@hotchemi](https://twitter.com/hotchemi)|Progress Implementations|Android|
+|[@hotchemi](https://twitter.com/hotchemi)|[Progress Implementations](https://speakerdeck.com/hotchemi/progress-implementations)|Android|
 
 ## 欠席のご連絡
 device@cookpad.com までご一報ください
