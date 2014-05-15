@@ -53,7 +53,7 @@
 |[@dagezi](https://twitter.com/dagezi)|[いまさら Travis-CI](http://dagezi.github.io/potatotips7/#/) ([src](https://github.com/dagezi/potatotips7/blob/gh-pages/content.md))|Android|
 |[@feb19](https://twitter.com/feb19)|[UIAppearanceハマった](http://www.slideshare.net/feb19/ui-appearance)|iOS|
 |[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)|[テスト、考えてますか？](http://www.slideshare.net/KazuMatsu/potatotips-7-20140515)|Test|
-|[@kenmaz](https://twitter.com/kenmaz)|[だいすきStoryboard](https://dl.dropboxusercontent.com/u/6024578/DeNA/potatotips/2014-05-15_potatotips.pdf)|iOS|
+|[@kenmaz](https://twitter.com/kenmaz)|[だいすきStoryboard](http://www.slideshare.net/kenmaz/storyboard-34726644)|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|<a href="http://blog.tomorrowkey.jp/2014-05-15/my-build-system-crow-meow/">ぼくのビルドはにゃあとなく</a>|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[ノハナのアプリを爆速で動くようにした話](http://bit.ly/RTnkjj)|Android|
