@@ -52,7 +52,7 @@
 |[@sonson_twit]((https://twitter.com/sonson_twit))|同時操作を防ぐために|iOS|
 |[@dagezi](https://twitter.com/dagezi)|いまさら Travis-CI|Android|
 |[@feb19](https://twitter.com/feb19)|UIAppearanceハマった|iOS|
-|[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)||Android?|
+|[@Kazu_cocoa](https://twitter.com/Kazu_cocoa)|テスト、考えてますか？|Test|
 |[@kenmaz](https://twitter.com/kenmaz)|だいすきStoryboard|iOS|
 |[@tomorrowkey](https://twitter.com/tomorrowkey)|ぼくのビルドはにゃあとなく|Android|
 |[@hrk_ys](https://twitter.com/hrk_ys)|デザイナと仲良くするTips|iOS|
