@@ -44,7 +44,7 @@
 |------|------|------|
 |[@\_\_gfx\_\_](https://twitter.com/__gfx__)|[君は Power Assert を知っているか](http://d.hatena.ne.jp/gfx/20140515/1400167899)|Android|
 |[@i110](https://twitter.com/i110)|[ICTutorialOverlay](http://www.slideshare.net/ichitonagata/ictutorialoverlay-a-utility-for-making-overlay-tutorial)|iOS|
-|[@ichigotake](https://twitter.com/ichigotake)|趣味プログラマな非エンジニアにアプリ開発を教える|Android|
+|[@ichigotake](https://twitter.com/ichigotake)|[趣味プログラマな非エンジニアにアプリ開発を教える](http://www.slideshare.net/ichigotake/application-development-shareforbeginner)|Android|
 |[@sea__mountain](https://twitter.com/sea__mountain)|[Xcode Tips よせあつめ](http://sea-mountain.hatenablog.jp/entry/2014/05/15/193445)|iOS|
 |[@kaa](https://twitter.com/kaa)|Androidのアニメーションしょぼくない|Android|
 |[@okitsu](https://twitter.com/okitsu)|[笑顔があつまる インスタレーション Smile:D](https://speakerdeck.com/okitsutakatomo/xiao-yan-gaatumaruinsutaresiyon-smile-d-number-potatotips7)|iOS|
