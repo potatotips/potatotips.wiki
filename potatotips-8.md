@@ -39,6 +39,7 @@
 |------|------|------|
 |[@saku2saku](https://twitter.com/saku2saku)||iOS|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
+|[@ichigotake](https://twitter.com/ichigotake)|DartでWEBアプリ所感|Android|
 
 ## 欠席のご連絡
 connpass上でご連絡をお願いします。
