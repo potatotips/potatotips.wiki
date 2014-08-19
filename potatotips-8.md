@@ -47,7 +47,7 @@
 |hosokawa||iOS|
 |azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
 |Keisuke Kimura||iOS|
-|__gfx__||Android|
+|\__gfx_\_||Android|
 |ninjinkun||Android|
 |hydrakecat||Android|
 |sakebook||Android|
