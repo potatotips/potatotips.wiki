@@ -37,7 +37,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[saku2saku](https://twitter.com/saku2saku)||iOS|
+|[saku2saku](https://twitter.com/saku2saku)|Xcode で gulp を使うお話|iOS|
 |[tokorom](https://twitter.com/tokorom)|Swift関連のなにか|iOS|
 |Jeffsuke||iOS|
 |kishikawa katsumi||iOS|
@@ -53,6 +53,7 @@
 |sakebook||Android|
 |kaiinui||Android|
 |dagezi||Android|
+|Shungho Arai|Account Manager and Sync Adapter|Android|
 
 ## 欠席のご連絡
 connpass上でご連絡をお願いします。
