@@ -37,8 +37,8 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[@saku2saku](https://twitter.com/saku2saku)||iOS|
-|[@tokorom](https://twitter.com/tokorom)||iOS|
+|[saku2saku](https://twitter.com/saku2saku)||iOS|
+|[tokorom](https://twitter.com/tokorom)|Swift関連のなにか|iOS|
 |Jeffsuke||iOS|
 |kishikawa katsumi||iOS|
 |Jeffsuke||iOS|
