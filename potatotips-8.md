@@ -51,7 +51,7 @@
 |ninjinkun||Android|
 |hydrakecat||Android|
 |sakebook||Android|
-|kaiinui||Android|
+|kaiinui|Annotation で Java でも黒魔術|Android|
 |dagezi||Android|
 |Shungho Arai|Account Manager and Sync Adapter|Android|
 
