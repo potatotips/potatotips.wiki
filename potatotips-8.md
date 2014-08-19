@@ -33,12 +33,26 @@
 ## お食事
 - ビールと軽食の準備がございます
 
-## 発表者一覧
+## 発表者一覧（敬称略）
 
 |発表者|内容|属性|
 |------|------|------|
 |[@saku2saku](https://twitter.com/saku2saku)||iOS|
 |[@tokorom](https://twitter.com/tokorom)||iOS|
+|Jeffsuke||iOS|
+|kishikawa katsumi||iOS|
+|Jeffsuke||iOS|
+|shoby||iOS|
+|nakajijapan||iOS|
+|hosokawa||iOS|
+|azu||iOS|
+|Keisuke Kimura||iOS|
+|__gfx__||Android|
+|ninjinkun||Android|
+|hydrakecat||Android|
+|sakebook||Android|
+|kaiinui||Android|
+|dagezi||Android|
 
 ## 欠席のご連絡
 connpass上でご連絡をお願いします。
