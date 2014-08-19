@@ -43,7 +43,7 @@
 |kishikawa katsumi||iOS|
 |Jeffsuke||iOS|
 |shoby||iOS|
-|nakajijapan||iOS|
+|nakajijapan|CloudKitについて|iOS|
 |hosokawa||iOS|
 |azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
 |Keisuke Kimura||iOS|
