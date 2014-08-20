@@ -48,7 +48,7 @@
 |Keisuke Kimura||iOS|
 |\__gfx_\_||Android|
 |shoby||iOS|
-|ninjinkun||Android|
+|ninjinkun|Picassoを半年使ってみた|Android|
 |hosokawa||iOS|
 |__chocomelon|誰もしたがらない話をしたい 翻訳リソース編|Android|
 |azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
