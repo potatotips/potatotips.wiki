@@ -47,7 +47,7 @@
 |sakebook||Android|
 |Keisuke Kimura||iOS|
 |\__gfx_\_|リリースエンジニアリング辛くねって話|Android|
-|shoby||iOS|
+|shoby|SQLiteで高速全文検索 〜日本語編〜|iOS|
 |ninjinkun|Picassoを半年使ってみた|Android|
 |hosokawa||iOS|
 |__chocomelon|誰もしたがらない話をしたい 翻訳リソース編|Android|
