@@ -52,7 +52,7 @@
 |hosokawa||iOS|
 |__chocomelon|誰もしたがらない話をしたい 翻訳リソース編|Android|
 |azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
-|dagezi||Android|
+|dagezi|Offlineのススメ|Android|
 |nakajijapan|CloudKitについて|iOS|
 
 
