@@ -40,21 +40,21 @@
 |[saku2saku](https://twitter.com/saku2saku)|Xcode で gulp を使うお話|iOS|
 |Shungho Arai|Account Manager and Sync Adapter|Android|
 |[tokorom](https://twitter.com/tokorom)|Swiftのライブラリの使い方/作り方|iOS|
+|kaiinui|Annotation で Java でも黒魔術|Android|
 |Jeffsuke||iOS|
+|hydrakecat||Android|
 |kishikawa katsumi||iOS|
-|Jeffsuke||iOS|
-|shoby||iOS|
-|nakajijapan|CloudKitについて|iOS|
-|hosokawa||iOS|
-|azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
+|sakebook||Android|
 |Keisuke Kimura||iOS|
 |\__gfx_\_||Android|
+|shoby||iOS|
 |ninjinkun||Android|
-|hydrakecat||Android|
-|sakebook||Android|
-|kaiinui|Annotation で Java でも黒魔術|Android|
-|dagezi||Android|
+|hosokawa||iOS|
 |__chocomelon||Android|
+|azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
+|dagezi||Android|
+|nakajijapan|CloudKitについて|iOS|
+
 
 ## 欠席のご連絡
 connpass上でご連絡をお願いします。
