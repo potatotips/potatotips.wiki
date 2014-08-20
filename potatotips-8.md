@@ -43,7 +43,7 @@
 |[kaiinui](https://twitter.com/_kaiinui)|[†黒魔術†](https://speakerdeck.com/kaiinui/black-magic-in-java)|Android|
 |hydrakecat||Android|
 |kishikawa katsumi|Today Extension Tips（調査結果）|iOS|
-|sakebook|GooglePlay Developer APIを使ってみた|Android|
+|sakebook|[GooglePlay Developer APIを使ってみた](http://www.slideshare.net/sakebook/google-play-developer-api)|Android|
 |Keisuke Kimura||iOS|
 |\__gfx_\_|アプリのリリースしてますか|Android|
 |shoby|SQLiteで高速全文検索 〜日本語編〜|iOS|
