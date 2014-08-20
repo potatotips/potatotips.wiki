@@ -41,7 +41,6 @@
 |Shungho Arai|Account Manager and Sync Adapter|Android|
 |[tokorom](https://twitter.com/tokorom)|[Swiftのライブラリの使い方/作り方](https://speakerdeck.com/tokorom/li-yong-siyou)|iOS|
 |[kaiinui](https://twitter.com/_kaiinui)|[†黒魔術†](https://speakerdeck.com/kaiinui/black-magic-in-java)|Android|
-|Jeffsuke||iOS|
 |hydrakecat||Android|
 |kishikawa katsumi|Today Extension Tips（調査結果）|iOS|
 |sakebook|GooglePlay Developer APIを使ってみた|Android|
@@ -54,7 +53,7 @@
 |azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
 |dagezi|Offlineのススメ|Android|
 |nakajijapan|CloudKitについて|iOS|
-
+|sonson||iOS|
 
 ## 欠席のご連絡
 connpass上でご連絡をお願いします。
