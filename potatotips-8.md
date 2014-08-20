@@ -44,7 +44,7 @@
 |Jeffsuke||iOS|
 |hydrakecat||Android|
 |kishikawa katsumi||iOS|
-|sakebook||Android|
+|sakebook|GooglePlay Developer APIを使ってみた|Android|
 |Keisuke Kimura||iOS|
 |\__gfx_\_|アプリのリリースしてますか|Android|
 |shoby|SQLiteで高速全文検索 〜日本語編〜|iOS|
