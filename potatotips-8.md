@@ -54,6 +54,7 @@
 |kaiinui|Annotation で Java でも黒魔術|Android|
 |dagezi||Android|
 |Shungho Arai|Account Manager and Sync Adapter|Android|
+|__chocomelon||Android|
 
 ## 欠席のご連絡
 connpass上でご連絡をお願いします。
