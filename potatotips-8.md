@@ -45,7 +45,7 @@
 |kishikawa katsumi|Today Extension Tips（調査結果）|iOS|
 |sakebook|[GooglePlay Developer APIを使ってみた](http://www.slideshare.net/sakebook/google-play-developer-api)|Android|
 |Keisuke Kimura||iOS|
-|\__gfx_\_|アプリのリリースしてますか|Android|
+|\__gfx_\_|[アプリのリリースしてますか](https://speakerdeck.com/gfx/androidapurifalseririsusitemasuka-number-potatotips)|Android|
 |shoby|SQLiteで高速全文検索 〜日本語編〜|iOS|
 |ninjinkun|[Picassoを半年使ってみた](https://speakerdeck.com/ninjinkun/picassowoban-nian-shi-tutemita)|Android|
 |hosokawa|[Run Script Tips](http://hosokawa0825.github.io/slides/RunScriptTips/#/)|iOS|
