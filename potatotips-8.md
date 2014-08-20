@@ -46,7 +46,7 @@
 |kishikawa katsumi||iOS|
 |sakebook||Android|
 |Keisuke Kimura||iOS|
-|\__gfx_\_|リリースエンジニアリング辛くねって話|Android|
+|\__gfx_\_|アプリのリリースしてますか|Android|
 |shoby|SQLiteで高速全文検索 〜日本語編〜|iOS|
 |ninjinkun|Picassoを半年使ってみた|Android|
 |hosokawa||iOS|
