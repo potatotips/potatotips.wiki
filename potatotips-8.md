@@ -1,7 +1,7 @@
 ----------
 # potatotips (iOS/Android開発Tips共有会) 第8回
 
-![](https://drive.google.com/folderview?id=0B7IQQc3lrgyLb3VFX3drWmJISUk&usp=sharing)
+![](https://lh5.googleusercontent.com/G0YaMDEX6S5PLc-w5kKvzUlLzEgUdbnCgvqilU9gDKYIwLV9ugToOVNPETg2B5TeFmfwSg=w1326-h641)
 
 ## イベントページ
 
