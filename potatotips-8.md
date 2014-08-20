@@ -9,7 +9,7 @@
 
 ## 主催
 
-![Retty株式会社様](http://corp.retty.me/)
+[Retty株式会社様](http://corp.retty.me/)
 
 ## 開催日時
 
@@ -46,7 +46,7 @@
 |kishikawa katsumi||iOS|
 |sakebook||Android|
 |Keisuke Kimura||iOS|
-|\__gfx_\_||Android|
+|\__gfx_\_|リリースエンジニアリング辛くねって話|Android|
 |shoby||iOS|
 |ninjinkun|Picassoを半年使ってみた|Android|
 |hosokawa||iOS|
