@@ -39,7 +39,7 @@
 |------|------|------|
 |[saku2saku](https://twitter.com/saku2saku)|Xcode で gulp を使うお話|iOS|
 |Shungho Arai|Account Manager and Sync Adapter|Android|
-|[tokorom](https://twitter.com/tokorom)|Swiftのライブラリの使い方/作り方|iOS|
+|[tokorom](https://twitter.com/tokorom)|[Swiftのライブラリの使い方/作り方](https://speakerdeck.com/tokorom/li-yong-siyou)|iOS|
 |kaiinui|Annotation で Java でも黒魔術|Android|
 |Jeffsuke||iOS|
 |hydrakecat||Android|
