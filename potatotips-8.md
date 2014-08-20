@@ -38,7 +38,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[saku2saku](https://twitter.com/saku2saku)|Xcode で gulp を使うお話|iOS|
-|[tokorom](https://twitter.com/tokorom)|Swift関連のなにか|iOS|
+|[tokorom](https://twitter.com/tokorom)|Swiftのライブラリの使い方/作り方|iOS|
 |Jeffsuke||iOS|
 |kishikawa katsumi||iOS|
 |Jeffsuke||iOS|
