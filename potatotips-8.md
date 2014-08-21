@@ -52,7 +52,7 @@
 |[__chocomelon](https://twitter.com/__chocomelon)|[誰もしたがらない話をしたい 翻訳リソース編](https://speakerdeck.com/chocomelonchan/shui-mohua-tagaranaihua-wositai-fan-yi-risosubian)|Android|
 |azu|[Objective-CでのPromiseと非同期処理](http://azu.github.io/slide/potatotips/promisekit.html "Objective-CでのPromiseと非同期処理")|iOS|
 |dagezi|[Offlineのススメ](http://dagezi.github.io/potatotips8/#/) ([src](https://github.com/dagezi/potatotips8))|Android|
-|nakajijapan|CloudKitについて|iOS|
+|nakajijapan|[Introducing CloudKit](https://speakerdeck.com/nakajijapan/introducing-cloudkit)|iOS|
 |sonson||iOS|
 
 ## 欠席のご連絡
