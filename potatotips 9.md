@@ -20,6 +20,7 @@
 |tomonobu_sato||iOS|
 |ninjinkun||Android|
 |cutmail||Android|
+|tsurutan623||Android|
 ||||
 
 
