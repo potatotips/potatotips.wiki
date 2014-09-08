@@ -18,9 +18,22 @@
 |発表者|内容|属性|
 |------|------|------|
 |tomonobu_sato||iOS|
+|yimajo||iOS|
+|hayashi311||iOS|
+|shin_en||iOS|
+|ferasyasin||iOS|
+|kitasuke||iOS|
+|k_katsumi||iOS|
 |ninjinkun||Android|
 |cutmail||Android|
 |tsurutan623||Android|
+|yanzm||Android|
+|wasabeef||Android|
+|rejasupotaro||Android|
+|kaiinui||Android|
+|__gfx__||Android|
+|KeithYokoma||Android|
+|sumio_tym||Android|
 ||||
 
 
