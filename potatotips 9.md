@@ -32,7 +32,7 @@
 |rejasupotaro||Android|
 |kaiinui||Android|
 |__gfx__||Android|
-|KeithYokoma||Android|
+|KeithYokoma|Typeface|Android|
 |sumio_tym||Android|
 ||||
 
