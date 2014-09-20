@@ -25,7 +25,7 @@
 |kitasuke||iOS|
 |k_katsumi||iOS|
 |ninjinkun||Android|
-|cutmail||Android|
+|cutmail|Logging|Android|
 |tsurutan623||Android|
 |yanzm||Android|
 |wasabeef||Android|
