@@ -20,7 +20,7 @@
 |tomonobu_sato||iOS|
 |yimajo||iOS|
 |hayashi311||iOS|
-|shin_en||iOS|
+|shin_en|CIKernel?|iOS|
 |ferasyasin||iOS|
 |kitasuke||iOS|
 |k_katsumi||iOS|
