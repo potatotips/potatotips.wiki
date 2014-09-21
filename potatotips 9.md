@@ -17,7 +17,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|tomonobu_sato||iOS|
+|tomonobu_sato|App ExtensionでCocoaPods管理しているライブラリを使用する方法|iOS|
 |yimajo||iOS|
 |hayashi311||iOS|
 |shin_en|CIKernel?|iOS|
