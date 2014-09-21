@@ -29,7 +29,7 @@
 |tsurutan623||Android|
 |yanzm||Android|
 |wasabeef||Android|
-|rejasupotaro||Android|
+|rejasupotaro|どういうログを取るかということだけに集中したい|Android|
 |kaiinui||Android|
 |__gfx__||Android|
 |KeithYokoma|Typeface|Android|
