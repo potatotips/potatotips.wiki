@@ -20,7 +20,7 @@
 |tomonobu_sato|App ExtensionでCocoaPods管理しているライブラリを使用する方法|iOS|
 |yimajo||iOS|
 |hayashi311||iOS|
-|shin_en|CIKernel?|iOS|
+|shin_en|iOS8での画像処理＋α|iOS|
 |ferasyasin||iOS|
 |kitasuke||iOS|
 |k_katsumi||iOS|
