@@ -18,7 +18,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |tomonobu_sato|App ExtensionでCocoaPods管理しているライブラリを使用する方法|iOS|
-|yimajo||iOS|
+|yimajo|iOSアプリ開発の現場で訊いてきたTips|iOS|
 |hayashi311||iOS|
 |shin_en|iOS8での画像処理＋α|iOS|
 |ferasyasin||iOS|
