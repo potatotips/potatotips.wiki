@@ -19,7 +19,7 @@
 |------|------|------|
 |tomonobu_sato|App ExtensionでCocoaPods管理しているライブラリを使用する方法|iOS|
 |yimajo|iOSアプリ開発の現場で訊いてきたTips|iOS|
-|hayashi311||iOS|
+|hayashi311|IB_DESIGNABLE|iOS|
 |_shingt|iOS8での画像処理＋α|iOS|
 |ferasyasin||iOS|
 |kitasuke||iOS|
