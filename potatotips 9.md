@@ -31,7 +31,7 @@
 |wasabeef||Android|
 |rejasupotaro|どういうログを取るかということだけに集中したい|Android|
 |kaiinui||Android|
-|__gfx__||Android|
+|__gfx__|Introduction to Gradle 2.0|Android|
 |KeithYokoma|Typeface|Android|
 |sumio_tym|PowerMock w/ Robolectric|Android|
 ||||
