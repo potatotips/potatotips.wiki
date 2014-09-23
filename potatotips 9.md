@@ -33,7 +33,7 @@
 |kaiinui||Android|
 |__gfx__||Android|
 |KeithYokoma|Typeface|Android|
-|sumio_tym||Android|
+|sumio_tym|PowerMock w/ Robolectric|Android|
 ||||
 
 
