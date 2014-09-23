@@ -28,7 +28,7 @@
 |cutmail|Logging|Android|
 |tsurutan623||Android|
 |yanzm||Android|
-|wasabeef||Android|
+|wasabeef|Dagger|Android|
 |rejasupotaro|どういうログを取るかということだけに集中したい|Android|
 |kaiinui||Android|
 |__gfx__|Introduction to Gradle 2.0|Android|
