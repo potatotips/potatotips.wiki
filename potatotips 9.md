@@ -25,7 +25,7 @@
 |kitasuke|UIテスト|iOS|
 |k_katsumi|Let's build Custom Keyboard|iOS|
 |ninjinkun|ScrollFullScreen|Android|
-|cutmail|Androidのログ出力をいい感じにする|Android|
+|cutmail|[Androidのログ出力をいい感じにする](https://speakerdeck.com/cutmail/androidfalseroguchu-li-woiigan-zinisuru-number-potatotips-9)|Android|
 |tsurutan623||Android|
 |yanzm|ArrayFilter|Android|
 |wasabeef|[Dagger](https://speakerdeck.com/wasabeef/dagger)|Android|
