@@ -22,7 +22,7 @@
 |hayashi311|IB_DESIGNABLE|iOS|
 |_shingt|iOS8での画像処理＋α|iOS|
 |ferasyasin||iOS|
-|kitasuke|UIテスト|iOS|
+|kitasuke|[UIテスト](http://www.slideshare.net/kitasuke/iosui)|iOS|
 |k_katsumi|Let's build Custom Keyboard|iOS|
 |ninjinkun|ScrollFullScreen|Android|
 |cutmail|[Androidのログ出力をいい感じにする](https://speakerdeck.com/cutmail/androidfalseroguchu-li-woiigan-zinisuru-number-potatotips-9)|Android|
