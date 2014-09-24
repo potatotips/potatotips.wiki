@@ -28,7 +28,7 @@
 |cutmail|Androidのログ出力をいい感じにする|Android|
 |tsurutan623||Android|
 |yanzm|ArrayFilter|Android|
-|wasabeef|Dagger|Android|
+|wasabeef|[Dagger](https://speakerdeck.com/wasabeef/dagger)|Android|
 |rejasupotaro|どういうログを取るかということだけに集中したい|Android|
 |kaiinui||Android|
 |__gfx__|Introduction to Gradle 2.0|Android|
