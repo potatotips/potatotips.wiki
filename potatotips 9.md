@@ -27,7 +27,7 @@
 |ninjinkun|ScrollFullScreen|Android|
 |cutmail|Androidのログ出力をいい感じにする|Android|
 |tsurutan623||Android|
-|yanzm||Android|
+|yanzm|ArrayFilter|Android|
 |wasabeef|Dagger|Android|
 |rejasupotaro|どういうログを取るかということだけに集中したい|Android|
 |kaiinui||Android|
