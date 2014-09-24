@@ -19,7 +19,7 @@
 |------|------|------|
 |tomonobu_sato|[App ExtensionでCocoaPods管理しているライブラリを使用する方法](https://speakerdeck.com/tmnb/app-extensiondecocoapodsguan-li-siteiruraiburariwoshi-yong-surufang)|iOS|
 |yimajo|[iOSアプリ開発の現場で訊いてきたTips](http://www.slideshare.net/YoshinoriImajo/iostips-39479533)|iOS|
-|hayashi311|IB_DESIGNABLE|iOS|
+|hayashi311|[Interface BuilderでカスタムViewのレンダリング](https://speakerdeck.com/hayashi311/interface-builderdekasutamuviewfalseraiburendaringu)|iOS|
 |_shingt|[iOS8での画像処理＋α](http://www.slideshare.net/shinenshin1/ios8-39478053)|iOS|
 |ferasyasin||iOS|
 |kitasuke|[UIテスト](http://www.slideshare.net/kitasuke/iosui)|iOS|
