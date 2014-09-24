@@ -22,7 +22,7 @@
 |hayashi311|IB_DESIGNABLE|iOS|
 |_shingt|iOS8での画像処理＋α|iOS|
 |ferasyasin||iOS|
-|kitasuke||iOS|
+|kitasuke|UIテスト|iOS|
 |k_katsumi|Let's build Custom Keyboard|iOS|
 |ninjinkun|ScrollFullScreen|Android|
 |cutmail|Androidのログ出力をいい感じにする|Android|
