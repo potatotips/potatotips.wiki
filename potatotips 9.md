@@ -33,7 +33,7 @@
 |kaiinui||Android|
 |\_\_gfx\_\_|[Introduction to Gradle 2.0](https://speakerdeck.com/gfx/introduction-to-gradle-2-dot-0)|Android|
 |KeithYokoma|[Typeface](https://speakerdeck.com/keithyokoma/typeface)|Android|
-|sumio_tym|PowerMock w/ Robolectric|Android|
+|sumio_tym|[RobolectricでもPowerMockを使う](https://speakerdeck.com/sumio/robolectric-with-powermock-for-android-studio)|Android|
 ||||
 
 
