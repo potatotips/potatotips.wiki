@@ -23,7 +23,7 @@
 |_shingt|iOS8での画像処理＋α|iOS|
 |ferasyasin||iOS|
 |kitasuke||iOS|
-|k_katsumi||iOS|
+|k_katsumi|Let's build Custom Keyboard|iOS|
 |ninjinkun|ScrollFullScreen|Android|
 |cutmail|Androidのログ出力をいい感じにする|Android|
 |tsurutan623||Android|
