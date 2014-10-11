@@ -17,7 +17,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|hotchemi||Android|
+|hotchemi|Maven + You|Android|
 |jeffsuke||iOS|
 ||||
 
