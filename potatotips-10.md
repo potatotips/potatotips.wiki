@@ -20,6 +20,7 @@
 |hotchemi|Maven + You|Android|
 |jeffsuke||iOS|
 |ichigotake|機能実装のビルド時間を減らしたい|Android|
+|hayashi311|シンボルフォント|iOS|
 ||||
 
 
