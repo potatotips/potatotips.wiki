@@ -19,7 +19,7 @@
 |------|------|------|
 |hotchemi|Maven + You|Android|
 |jeffsuke||iOS|
-|ichigotake|単一の機能実装をする際のビルド時間を減らしたい|Android|
+|ichigotake|機能実装のビルド時間を減らしたい|Android|
 ||||
 
 
