@@ -21,6 +21,7 @@
 |jeffsuke||iOS|
 |ichigotake|機能実装のビルド時間を減らしたい|Android|
 |hayashi311|シンボルフォント|iOS|
+|wasabeef_jp|Realm for Android|Android|
 ||||
 
 
