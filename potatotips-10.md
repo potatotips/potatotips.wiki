@@ -17,7 +17,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|hotchemi|Maven + You|Android|
+|hotchemi|[Maven + You](https://speakerdeck.com/hotchemi/maven-plus-you)|Android|
 |jeffsuke||iOS|
 |ichigotake|機能実装のビルド時間を減らしたい|Android|
 |hayashi311|シンボルフォント|iOS|
