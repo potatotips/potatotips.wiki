@@ -18,10 +18,19 @@
 |発表者|内容|属性|
 |------|------|------|
 |hotchemi|[Maven + You](https://speakerdeck.com/hotchemi/maven-plus-you)|Android|
-|jeffsuke||iOS|
+|dealforest||iOS|
 |ichigotake|機能実装のビルド時間を減らしたい|Android|
 |hayashi311|シンボルフォント|iOS|
 |wasabeef_jp|Realm for Android|Android|
+|kishikawakatsumi||iOS|
+|operando||Android|
+|niwatako||iOS|
+|hkurokawa||Android|
+|yuseinishiyama||iOS|
+|nein37||Android|
+|jeffsuke||iOS|
+|ninjinkun||Android|
+|kitasuke|Share Extension|iOS|
 ||||
 
 
