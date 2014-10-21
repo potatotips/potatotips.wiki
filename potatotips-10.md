@@ -28,7 +28,7 @@
 |hkurokawa||Android|
 |yuseinishiyama||iOS|
 |nein37||Android|
-|jeffsuke||iOS|
+|jeffsuke|たのしいAutolayout（仮）|iOS|
 |ninjinkun||Android|
 |kitasuke|Share Extension|iOS|
 ||||
