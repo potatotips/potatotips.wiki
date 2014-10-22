@@ -27,7 +27,7 @@
 |niwatako|もしiOS8のカスタムキーボードがガジェットのSDKを搭載したら|iOS|
 |hkurokawa||Android|
 |yuseinishiyama||iOS|
-|nein37||Android|
+|nein37|Androidアプリのタブレット向けレイアウト|Android|
 |jeffsuke|たのしいAutolayout（仮）|iOS|
 |ninjinkun||Android|
 |kitasuke|Today & Share ExtensionのTips|iOS|
