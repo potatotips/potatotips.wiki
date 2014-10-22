@@ -22,7 +22,7 @@
 |ichigotake|[機能実装のビルド時間を減らしたい](http://www.slideshare.net/ichigotake/android-studioreducebuildtimes)|Android|
 |hayashi311|シンボルフォント|iOS|
 |hotchemi|[Maven + You](https://speakerdeck.com/hotchemi/maven-plus-you)|Android|
-|kishikawakatsumi||iOS|
+|kishikawakatsumi|リリース作業の自動化について [資料1] (http://d.hatena.ne.jp/KishikawaKatsumi/20141022/1413963656)、[資料2](https://speakerdeck.com/kishikawakatsumi/automated-releasing-ios-app-with-travis-ci)|iOS|
 |operando||Android|
 |niwatako|もしiOS8のカスタムキーボードがガジェットのSDKを搭載したら|iOS|
 |hkurokawa||Android|
