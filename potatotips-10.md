@@ -17,7 +17,6 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|wasabeef_jp|Realm for Android|Android|
 |dealforest|[Adhock 配布時の効率的なデバッグについて](https://speakerdeck.com/dealforest/adhock-pei-bu-shi-falsexiao-lu-de-natehatukunituitekao-etemita)|iOS|
 |ichigotake|[機能実装のビルド時間を減らしたい](http://www.slideshare.net/ichigotake/android-studioreducebuildtimes)|Android|
 |hayashi311|[アセット管理とシンボルフォント](https://speakerdeck.com/hayashi311/asetutomanezimentotosinboruhuontofalsehua)|iOS|
@@ -31,8 +30,7 @@
 |jeffsuke|たのしいAutolayout（仮）|iOS|
 |ninjinkun|[Square、Fragmentやめるってよ](http://ninjinkun.hatenablog.com/entry/2014/10/16/234611)|Android|
 |kitasuke|[Today & Share ExtensionのTips](http://www.slideshare.net/kitasuke/today-s)|iOS|
-||||
-
+|wasabeef_jp|Realm for Android|Android|
 
 ## 欠席のご連絡
 
