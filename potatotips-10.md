@@ -18,7 +18,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |wasabeef_jp|Realm for Android|Android|
-|dealforest|Adhock 配布時の効率的なデバッグについて|iOS|
+|dealforest|[Adhock 配布時の効率的なデバッグについて](https://speakerdeck.com/dealforest/adhock-pei-bu-shi-falsexiao-lu-de-natehatukunituitekao-etemita)|iOS|
 |ichigotake|[機能実装のビルド時間を減らしたい](http://www.slideshare.net/ichigotake/android-studioreducebuildtimes)|Android|
 |hayashi311|シンボルフォント|iOS|
 |hotchemi|[Maven + You](https://speakerdeck.com/hotchemi/maven-plus-you)|Android|
