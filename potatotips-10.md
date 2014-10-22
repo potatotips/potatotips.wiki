@@ -19,7 +19,7 @@
 |------|------|------|
 |hotchemi|[Maven + You](https://speakerdeck.com/hotchemi/maven-plus-you)|Android|
 |dealforest||iOS|
-|ichigotake|機能実装のビルド時間を減らしたい|Android|
+|ichigotake|[機能実装のビルド時間を減らしたい](http://www.slideshare.net/ichigotake/android-studioreducebuildtimes)|Android|
 |hayashi311|シンボルフォント|iOS|
 |wasabeef_jp|Realm for Android|Android|
 |kishikawakatsumi||iOS|
