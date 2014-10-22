@@ -29,7 +29,7 @@
 |yuseinishiyama|Build Your Own Color Pallet|iOS|
 |nein37|[Androidアプリのタブレット向けレイアウト](https://speakerdeck.com/nein37/androidapurifalsetaburetutoxiang-kereiauto)|Android|
 |jeffsuke|たのしいAutolayout（仮）|iOS|
-|ninjinkun|Square、Fragmentやめるってよ|Android|
+|ninjinkun|[Square、Fragmentやめるってよ](http://ninjinkun.hatenablog.com/entry/2014/10/16/234611)|Android|
 |kitasuke|Today & Share ExtensionのTips|iOS|
 ||||
 
