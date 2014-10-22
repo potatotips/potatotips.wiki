@@ -23,7 +23,7 @@
 |hayashi311|シンボルフォント|iOS|
 |hotchemi|[Maven + You](https://speakerdeck.com/hotchemi/maven-plus-you)|Android|
 |kishikawakatsumi|リリース作業の自動化について [資料1] (http://d.hatena.ne.jp/KishikawaKatsumi/20141022/1413963656)、[資料2](https://speakerdeck.com/kishikawakatsumi/automated-releasing-ios-app-with-travis-ci)|iOS|
-|operando||Android|
+|operando|[Effective SQLite for Android](http://www.slideshare.net/shinobuokano7/effective-sqliteforandroid)|Android|
 |niwatako|もしiOS8のカスタムキーボードがガジェットのSDKを搭載したら|iOS|
 |hkurokawa||Android|
 |yuseinishiyama|Build Your Own Color Pallet|iOS|
