@@ -30,7 +30,7 @@
 |nein37|[Androidアプリのタブレット向けレイアウト](https://speakerdeck.com/nein37/androidapurifalsetaburetutoxiang-kereiauto)|Android|
 |jeffsuke|たのしいAutolayout（仮）|iOS|
 |ninjinkun|[Square、Fragmentやめるってよ](http://ninjinkun.hatenablog.com/entry/2014/10/16/234611)|Android|
-|kitasuke|Today & Share ExtensionのTips|iOS|
+|kitasuke|[Today & Share ExtensionのTips](http://www.slideshare.net/kitasuke/today-s)|iOS|
 ||||
 
 
