@@ -24,7 +24,7 @@
 |wasabeef_jp|Realm for Android|Android|
 |kishikawakatsumi||iOS|
 |operando||Android|
-|niwatako||iOS|
+|niwatako|もしiOS8のカスタムキーボードがガジェットのSDKを搭載したら|iOS|
 |hkurokawa||Android|
 |yuseinishiyama||iOS|
 |nein37||Android|
