@@ -30,7 +30,7 @@
 |nein37||Android|
 |jeffsuke|たのしいAutolayout（仮）|iOS|
 |ninjinkun||Android|
-|kitasuke|Share Extension|iOS|
+|kitasuke|Today & Share ExtensionのTips|iOS|
 ||||
 
 
