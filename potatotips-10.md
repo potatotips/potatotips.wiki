@@ -20,7 +20,7 @@
 |wasabeef_jp|Realm for Android|Android|
 |dealforest|[Adhock 配布時の効率的なデバッグについて](https://speakerdeck.com/dealforest/adhock-pei-bu-shi-falsexiao-lu-de-natehatukunituitekao-etemita)|iOS|
 |ichigotake|[機能実装のビルド時間を減らしたい](http://www.slideshare.net/ichigotake/android-studioreducebuildtimes)|Android|
-|hayashi311|シンボルフォント|iOS|
+|hayashi311|[アセット管理とシンボルフォント](https://speakerdeck.com/hayashi311/asetutomanezimentotosinboruhuontofalsehua)|iOS|
 |hotchemi|[Maven + You](https://speakerdeck.com/hotchemi/maven-plus-you)|Android|
 |kishikawakatsumi|リリース作業の自動化について [資料1] (http://d.hatena.ne.jp/KishikawaKatsumi/20141022/1413963656)、[資料2](https://speakerdeck.com/kishikawakatsumi/automated-releasing-ios-app-with-travis-ci)|iOS|
 |operando|[(続)Effective SQLite for Android](http://www.slideshare.net/shinobuokano7/effective-sqliteforandroid)|Android|
