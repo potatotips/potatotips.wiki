@@ -25,7 +25,7 @@
 |operando|[(続)Effective SQLite for Android](http://www.slideshare.net/shinobuokano7/effective-sqlite-for-android)|Android|
 |niwatako|もしiOS8のカスタムキーボードがガジェットのSDKを搭載したら|iOS|
 |hydrakecat|[Google Play のレビューを自動通知する](https://speakerdeck.com/hkurokawa/google-play-falserebiyuwozi-dong-tong-zhi-suru)|Android|
-|yuseinishiyama|Build Your Own Color Pallet|iOS|
+|yuseinishiyama|[Build Your Own Color Pallet](https://speakerdeck.com/yuseinishiyama/build-your-own-color-pallet)|iOS|
 |nein37|[Androidアプリのタブレット向けレイアウト](https://speakerdeck.com/nein37/androidapurifalsetaburetutoxiang-kereiauto)|Android|
 |jeffsuke|たのしいAutolayout（仮）|iOS|
 |ninjinkun|[Square、Fragmentやめるってよ](https://speakerdeck.com/ninjinkun/square-fragmentyamerututeyo)|Android|
