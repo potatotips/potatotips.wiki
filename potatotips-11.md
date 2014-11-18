@@ -17,8 +17,8 @@
 
 |発表者|内容|属性|
 |------|------|------|
+|[@ichigotake](https://twitter.com/ichigotake)|Fragmentとのつきあい方を考える|Android|
 ||||
-
 ## 欠席のご連絡
 
 connpass上でご連絡をお願いします。
