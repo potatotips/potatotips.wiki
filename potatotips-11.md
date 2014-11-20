@@ -19,7 +19,9 @@
 |------|------|------|
 |[@ichigotake](https://twitter.com/ichigotake)|Fragmentとのつきあい方を考える|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|WatchKitについてできれば！（公開範囲内で）|iOS|
+|[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
 ||||
+
 ## 欠席のご連絡
 
 connpass上でご連絡をお願いします。
