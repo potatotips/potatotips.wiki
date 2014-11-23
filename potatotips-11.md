@@ -18,14 +18,14 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@kitasuke](https://twitter.com/kitasuke)||iOS|
-|[@yimajo](https://twitter.com/yimajo)||iOS|
-|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
-|[@haranicle](https://twitter.com/haranicle)||iOS|
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|WatchKitについてできれば！（公開範囲内で）|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
+|[@yimajo](https://twitter.com/yimajo)||iOS|
 |[@hydrakecat](https://twitter.com/hydrakecat)||Android|
+|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|Fragmentとのつきあい方を考える|Android|
+|[@haranicle](https://twitter.com/haranicle)||iOS|
 |[@cockscomb](https://twitter.com/cockscomb)||Android|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|WatchKitについてできれば！（公開範囲内で）|iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||Android|
 ||||
 
