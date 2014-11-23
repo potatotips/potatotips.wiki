@@ -23,7 +23,7 @@
 |[@hydrakecat](https://twitter.com/hydrakecat)||Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|Fragmentとのつきあい方を考える|Android|
-|[@haranicle](https://twitter.com/haranicle)||iOS|
+|[@haranicle](https://twitter.com/haranicle)|iPhoneだけでデバッグしたい|iOS|
 |[@cockscomb](https://twitter.com/cockscomb)||Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|WatchKitについてできれば！（公開範囲内で）|iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)||Android|
