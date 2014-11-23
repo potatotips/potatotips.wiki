@@ -19,7 +19,7 @@
 |------|------|------|
 |[@kitasuke](https://twitter.com/kitasuke)||iOS|
 |[@yimajo](https://twitter.com/yimajo)||iOS|
-|[@kishikawakatsumi](https://twitter.com/kishikawakatsumi)||iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
 |[@haranicle](https://twitter.com/haranicle)||iOS|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|WatchKitについてできれば！（公開範囲内で）|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
