@@ -17,7 +17,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[@kitasuke](https://twitter.com/kitasuke)||iOS|
+|[](https://twitter.com/)||iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)||iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
