@@ -22,7 +22,7 @@
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)||iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
 |[@yimajo](https://twitter.com/yimajo)|小学生でも分かった気になるiOS8のSize Class|iOS|
-|[@hydrakecat](https://twitter.com/hydrakecat)||Android|
+|[@hydrakecat](https://twitter.com/hydrakecat)|go.mobileでAndroid開発|Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)|iOSアプリをチャットからリリースする|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|Fragmentとのつきあい方を考える|Android|
 |[@haranicle](https://twitter.com/haranicle)|iPhoneだけでデバッグしたい|iOS|
