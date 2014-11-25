@@ -17,7 +17,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[](https://twitter.com/)||iOS|
+|[](https://twitter.com/)|Animation Prototyping|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|RxAndroidの現状確認|Android|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)||iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
