@@ -21,7 +21,7 @@
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
 |[@yimajo](https://twitter.com/yimajo)|5分で分かった気になるSize Class|iOS|
 |[@hydrakecat](https://twitter.com/hydrakecat)||Android|
-|[@k_katsumi](https://twitter.com/k_katsumi)||iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|iOSアプリをチャットからリリースする|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|Fragmentとのつきあい方を考える|Android|
 |[@haranicle](https://twitter.com/haranicle)|iPhoneだけでデバッグしたい|iOS|
 |[@cockscomb](https://twitter.com/cockscomb)||Android|
