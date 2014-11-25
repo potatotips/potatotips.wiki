@@ -18,7 +18,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[](https://twitter.com/)||iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|RxAndroidの現状確認|Android|
 |[@yuseinishiyama](https://twitter.com/yuseinishiyama)||iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
 |[@yimajo](https://twitter.com/yimajo)|小学生でも分かった気になるiOS8のSize Class|iOS|
