@@ -24,7 +24,7 @@
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること](https://speakerdeck.com/keithyokoma/application-version-management)|Android|
 |[@yimajo](https://twitter.com/yimajo)|[小学生でも分かった気になるiOS8のSize Class](http://www.slideshare.net/YoshinoriImajo/ios8size-class)|iOS|
 |[@hydrakecat](https://twitter.com/hydrakecat)|[go.mobileでAndroid開発](http://www.slideshare.net/hiroshikurokawa79/gomobile-android)|Android|
-|[@k_katsumi](https://twitter.com/k_katsumi)|[iOSアプリをチャットからリリースする](https://speakerdeck.com/kishikawakatsumi/automated-releasing-ios-app-with-travis-ci)|iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)|[iOSアプリをチャットからリリースする]|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|[Fragmentとのつきあい方を考える](http://www.slideshare.net/ichigotake/thinkaboutandroidfragments)|Android|
 |[@haranicle](https://twitter.com/haranicle)|[iPhoneだけでデバッグしたい](https://speakerdeck.com/haranicle/iphonedakededebatugusitai)|iOS|
 |[@cockscomb](https://twitter.com/cockscomb)|Android 5.0 Lollipop Hidden Gems|Android|
