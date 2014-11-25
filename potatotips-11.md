@@ -17,7 +17,9 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[@kitasuke](https://twitter.com/kitasuke)|WatchKitで出来ないことまとめ（公開範囲内で）|iOS|
+|[@kitasuke](https://twitter.com/kitasuke)||iOS|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
+|[@yuseinishiyama](https://twitter.com/yuseinishiyama)||iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
 |[@yimajo](https://twitter.com/yimajo)|小学生でも分かった気になるiOS8のSize Class|iOS|
 |[@hydrakecat](https://twitter.com/hydrakecat)||Android|
