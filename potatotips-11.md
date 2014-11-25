@@ -26,7 +26,7 @@
 |[@haranicle](https://twitter.com/haranicle)|iPhoneだけでデバッグしたい|iOS|
 |[@cockscomb](https://twitter.com/cockscomb)||Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|WatchKit:はじめてのWKInterfaceController（公開範囲内で）|iOS|
-|[@ninjinkun](https://twitter.com/ninjinkun)||Android|
+|[@ninjinkun](https://twitter.com/ninjinkun)|Custom Attributes|Android|
 ||||
 
 ## 欠席のご連絡
