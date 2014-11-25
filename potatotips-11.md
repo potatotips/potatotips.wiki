@@ -19,7 +19,7 @@
 |------|------|------|
 |[@kitasuke](https://twitter.com/kitasuke)|WatchKitで出来ないことまとめ（公開範囲内で）|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
-|[@yimajo](https://twitter.com/yimajo)|5分で分かった気になるSize Class|iOS|
+|[@yimajo](https://twitter.com/yimajo)|小学生でも分かった気になるiOS8のSize Class|iOS|
 |[@hydrakecat](https://twitter.com/hydrakecat)||Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)|iOSアプリをチャットからリリースする|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|Fragmentとのつきあい方を考える|Android|
