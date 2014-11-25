@@ -26,7 +26,7 @@
 |[@hydrakecat](https://twitter.com/hydrakecat)|[go.mobileでAndroid開発](http://www.slideshare.net/hiroshikurokawa79/gomobile-android)|Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)|iOSアプリをチャットからリリースする|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|[Fragmentとのつきあい方を考える](http://www.slideshare.net/ichigotake/thinkaboutandroidfragments)|Android|
-|[@haranicle](https://twitter.com/haranicle)|iPhoneだけでデバッグしたい|iOS|
+|[@haranicle](https://twitter.com/haranicle)|[iPhoneだけでデバッグしたい](https://speakerdeck.com/haranicle/iphonedakededebatugusitai)|iOS|
 |[@cockscomb](https://twitter.com/cockscomb)|Android 5.0 Lollipop Hidden Gems|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|WatchKit:はじめてのWKInterfaceController（公開範囲内で）|iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|Custom Attributes|Android|
