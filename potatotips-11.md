@@ -17,9 +17,9 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[](https://twitter.com/)|Animation Prototyping|iOS|
+|[@yskm_](https://twitter.com/yskm_)|Animation Prototyping|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|RxAndroidの現状確認|Android|
-|[@yuseinishiyama](https://twitter.com/yuseinishiyama)||iOS|
+|[@yuseinishiyama](https://twitter.com/yuseinishiyama)|え!? Swift使ってるのにそんな書きかたしてるのですか!?|iOS|
 |[@KeithYokoma](https://twitter.com/KeithYokoma)|[バージョンアップのときにすること]|Android|
 |[@yimajo](https://twitter.com/yimajo)|小学生でも分かった気になるiOS8のSize Class|iOS|
 |[@hydrakecat](https://twitter.com/hydrakecat)|go.mobileでAndroid開発|Android|
