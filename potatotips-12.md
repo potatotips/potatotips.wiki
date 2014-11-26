@@ -17,8 +17,8 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|[@sample](https://twitter.com/sample)| xxx |iOS|
-|[@sample](https://twitter.com/sample)| xxx |Android|
+|[@shobyshoby](https://twitter.com/shobyshoby)| 未定 |iOS|
+|[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
 ||||
 
 ## 欠席のご連絡
