@@ -27,7 +27,7 @@
 |[@k_katsumi](https://twitter.com/k_katsumi)|iOSアプリをチャットからリリースする|iOS|
 |[@ichigotake](https://twitter.com/ichigotake)|[Fragmentとのつきあい方を考える](http://www.slideshare.net/ichigotake/thinkaboutandroidfragments)|Android|
 |[@haranicle](https://twitter.com/haranicle)|[iPhoneだけでデバッグしたい](https://speakerdeck.com/haranicle/iphonedakededebatugusitai)|iOS|
-|[@cockscomb](https://twitter.com/cockscomb)|Android 5.0 Lollipop Hidden Gems|Android|
+|[@cockscomb](https://twitter.com/cockscomb)|[Android 5.0 Lollipop トリビア大全](https://speakerdeck.com/cockscomb/android-5-dot-0-lollipop-toribiada-quan)|Android|
 |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[WatchKit:はじめてのWKInterfaceController（公開範囲内で）](http://www.slideshare.net/toyship/wkinterfacecontroller)|iOS|
 |[@ninjinkun](https://twitter.com/ninjinkun)|Custom Attributes|Android|
 ||||
