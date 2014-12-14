@@ -19,7 +19,7 @@
 |------|------|------|
 |[@shobyshoby](https://twitter.com/shobyshoby)| 未定 |iOS|
 |[@k_katsumi](https://twitter.com/k_katsumi)| 未定 |iOS|
-|[@nakajijapan](https://twitter.com/k_katsumi)| 未定 |iOS|
+|[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[@consomme72](https://twitter.com/consomme72)| 未定 |Android|
 |[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
 ||||
