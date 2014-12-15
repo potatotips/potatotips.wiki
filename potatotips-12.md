@@ -22,7 +22,7 @@
 |[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[@consomme72](https://twitter.com/consomme72)| 未定 |Android|
 |[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
-|[kitasuke](http://connpass.com/user/kitasuke/)| 未定 |iOS|
+|[kitasuke](http://connpass.com/user/kitasuke/)| AppExtensionsのテストコードを書く |iOS|
 |[ooba](http://connpass.com/user/ooba/)| 未定 |iOS|
 |[yimajo](http://connpass.com/user/yimajo/)| 未定 |iOS|
 |[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
