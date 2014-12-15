@@ -24,7 +24,7 @@
 |[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| 安定性と柔軟性を備えたライブラリを作る |Android|
 |[inamiy](http://connpass.com/user/inamiy/)| 未定 |iOS|
-|[saturday06](http://connpass.com/user/saturday06/)| 未定 |Android|
+|[saturday06](http://connpass.com/user/saturday06/)| MultiDexApplicationの実装詳細について |Android|
 |[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
 |[dagezi](http://connpass.com/user/dagezi/)| 未定 |Android|
 |[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
