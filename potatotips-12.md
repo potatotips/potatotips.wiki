@@ -28,7 +28,7 @@
 |[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
 |[inamiy](http://connpass.com/user/inamiy/)| 未定 |iOS|
 |[cutmail](http://connpass.com/user/cutmail/)| 未定 |iOS|
-|[ginrou799](http://connpass.com/user/ginrou799/)| 未定 |iOS|
+|[ginrou799](http://connpass.com/user/ginrou799/)| OS XでJenkinsを運用する |iOS|
 |[saturday06](http://connpass.com/user/saturday06/)| 未定 |Android|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| 未定 |Android|
 |[kurosuke](http://connpass.com/user/kurosuke/)| 未定 |Android|
