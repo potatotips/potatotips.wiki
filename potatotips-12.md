@@ -18,24 +18,25 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@shobyshoby](https://twitter.com/shobyshoby)| 未定 |iOS|
-|[@k_katsumi](https://twitter.com/k_katsumi)| 未定 |iOS|
-|[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[@consomme72](https://twitter.com/consomme72)| 未定 |Android|
+|[@k_katsumi](https://twitter.com/k_katsumi)| 未定 |iOS|
 |[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
-|[kitasuke](http://connpass.com/user/kitasuke/)| AppExtensionsのテストコードを書く |iOS|
-|[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
-|[yimajo](https://twitter.com/yimajo)| Swiftのメソッドに関する引数の仕様について |iOS|
-|[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
-|[inamiy](http://connpass.com/user/inamiy/)| 未定 |iOS|
-|[cutmail](http://connpass.com/user/cutmail/)| 未定 |iOS|
-|[ginrou799](http://connpass.com/user/ginrou799/)| OS XでJenkinsを運用する |iOS|
-|[saturday06](http://connpass.com/user/saturday06/)| 未定 |Android|
+|[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| 未定 |Android|
-|[kurosuke](http://connpass.com/user/kurosuke/)| 未定 |Android|
-|[hydrakecat](http://connpass.com/user/hydrakecat/)| 未定 |Android|
+|[inamiy](http://connpass.com/user/inamiy/)| 未定 |iOS|
+|[saturday06](http://connpass.com/user/saturday06/)| 未定 |Android|
+|[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
 |[dagezi](http://connpass.com/user/dagezi/)| 未定 |Android|
-|[mhidaka](http://connpass.com/user/mhidaka/)| 未定 |Android|
+|[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
 |[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
+|[ginrou799](http://connpass.com/user/ginrou799/)| OS XでJenkinsを運用する |iOS|
+|[kurosuke](http://connpass.com/user/kurosuke/)| 未定 |Android|
+|[kitasuke](http://connpass.com/user/kitasuke/)| AppExtensionsのテストコードを書く |iOS|
+|[mhidaka](http://connpass.com/user/mhidaka/)| 未定 |Android|
+|[cutmail](http://connpass.com/user/cutmail/)| 未定 |iOS|
+|[hydrakecat](http://connpass.com/user/hydrakecat/)| 未定 |Android|
+|[yimajo](https://twitter.com/yimajo)| Swiftのメソッドに関する引数の仕様について |iOS|
+
 
 
 ## 欠席のご連絡
