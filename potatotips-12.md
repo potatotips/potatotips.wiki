@@ -23,7 +23,7 @@
 |[@consomme72](https://twitter.com/consomme72)| 未定 |Android|
 |[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
 |[kitasuke](http://connpass.com/user/kitasuke/)| AppExtensionsのテストコードを書く |iOS|
-|[ooba](http://connpass.com/user/ooba/)| 未定 |iOS|
+|[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
 |[yimajo](http://connpass.com/user/yimajo/)| 未定 |iOS|
 |[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
 |[inamiy](http://connpass.com/user/inamiy/)| 未定 |iOS|
