@@ -22,7 +22,21 @@
 |[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[@consomme72](https://twitter.com/consomme72)| 未定 |Android|
 |[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
-||||
+|[kitasuke](http://connpass.com/user/kitasuke/)| 未定 |iOS|
+|[ooba](http://connpass.com/user/ooba/)| 未定 |iOS|
+|[yimajo](http://connpass.com/user/yimajo/)| 未定 |iOS|
+|[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
+|[inamiy](http://connpass.com/user/inamiy/)| 未定 |iOS|
+|[cutmail](http://connpass.com/user/cutmail/)| 未定 |iOS|
+|[ginrou799](http://connpass.com/user/ginrou799/)| 未定 |iOS|
+|[saturday06](http://connpass.com/user/saturday06/)| 未定 |Android|
+|[KeithYokoma](http://connpass.com/user/KeithYokoma/)| 未定 |Android|
+|[kurosuke](http://connpass.com/user/kurosuke/)| 未定 |Android|
+|[hydrakecat](http://connpass.com/user/hydrakecat/)| 未定 |Android|
+|[dagezi](http://connpass.com/user/dagezi/)| 未定 |Android|
+|[mhidaka](http://connpass.com/user/mhidaka/)| 未定 |Android|
+|[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
+
 
 ## 欠席のご連絡
 
