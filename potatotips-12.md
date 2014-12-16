@@ -33,7 +33,8 @@
 |[kurosuke](http://connpass.com/user/kurosuke/)| 未定 |Android|
 |[kitasuke](http://connpass.com/user/kitasuke/)| AppExtensionsのテストコードを書く |iOS|
 |[mhidaka](http://connpass.com/user/mhidaka/)| 未定 |Android|
-|[cutmail](http://connpass.com/user/cutmail/)| 未定 |iOS|
+|[cutmail](http://connpass.com/user/cutmail/)| いかにして不具合発見時の
+フィードバックを素早く行うか |iOS|
 |[hydrakecat](http://connpass.com/user/hydrakecat/)| AnnotationProcessor を使ってコンパイル時にクラスを生成する |Android|
 |[yimajo](https://twitter.com/yimajo)| Swiftのメソッドに関する引数の仕様について |iOS|
 
