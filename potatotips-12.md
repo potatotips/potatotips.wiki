@@ -18,9 +18,9 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@shobyshoby](https://twitter.com/shobyshoby)| 未定 |iOS|
-|[@consomme72](https://twitter.com/consomme72)| 未定 |Android|
+|[@consomme72](https://twitter.com/consomme72)| App Indexing のススメ（補足版） |Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)| 未定 |iOS|
-|[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
+|[@__chocomelon](https://twitter.com/__chocomelon)| pixivアプリの画像の扱い（仮） |Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| 安定性と柔軟性を備えたライブラリを作る |Android|
 |[inamiy](http://connpass.com/user/inamiy/)| [ReactKit](https://github.com/ReactKit)の紹介 |iOS|
