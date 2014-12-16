@@ -23,7 +23,7 @@
 |[@__chocomelon](https://twitter.com/__chocomelon)| 未定 |Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)| 未定 |iOS|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| 安定性と柔軟性を備えたライブラリを作る |Android|
-|[inamiy](http://connpass.com/user/inamiy/)| 未定 |iOS|
+|[inamiy](http://connpass.com/user/inamiy/)| [ReactKit](https://github.com/ReactKit)の紹介 |iOS|
 |[saturday06](http://connpass.com/user/saturday06/)| MultiDexApplicationの実装詳細について |Android|
 |[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
 |[dagezi](http://connpass.com/user/dagezi/)| 未定 |Android|
