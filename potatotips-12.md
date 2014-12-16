@@ -34,7 +34,7 @@
 |[kitasuke](http://connpass.com/user/kitasuke/)| AppExtensionsのテストコードを書く |iOS|
 |[mhidaka](http://connpass.com/user/mhidaka/)| 未定 |Android|
 |[cutmail](http://connpass.com/user/cutmail/)| 未定 |iOS|
-|[hydrakecat](http://connpass.com/user/hydrakecat/)| 未定 |Android|
+|[hydrakecat](http://connpass.com/user/hydrakecat/)| AnnotationProcessor を使ってコンパイル時にクラスを生成する |Android|
 |[yimajo](https://twitter.com/yimajo)| Swiftのメソッドに関する引数の仕様について |iOS|
 
 
