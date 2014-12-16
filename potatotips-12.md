@@ -26,7 +26,7 @@
 |[inamiy](http://connpass.com/user/inamiy/)| [ReactKit](https://github.com/ReactKit)の紹介 |iOS|
 |[saturday06](http://connpass.com/user/saturday06/)| MultiDexApplicationの実装詳細について |Android|
 |[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
-|[dagezi](http://connpass.com/user/dagezi/)| 未定 |Android|
+|[@dagezi](http://twitter.com/dagezi/)| Jack & Jill |Android|
 |[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
 |[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
 |[ginrou799](http://connpass.com/user/ginrou799/)| OS XでJenkinsを運用する |iOS|
