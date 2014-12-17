@@ -34,7 +34,7 @@
 |[mhidaka](http://connpass.com/user/mhidaka/)| Androidの本「Android実践プログラミング」と「甘味アンドロイドパーク」をつくったよ |Android|
 |[@cutmail](http://twitter.com/cutmail/)| いかにして不具合発見時のフィードバックを素早く行うか |iOS|
 |[hydrakecat](http://connpass.com/user/hydrakecat/)| [AnnotationProcessing を使ってコンパイル時にソースを生成する](https://speakerdeck.com/hkurokawa/annotation-processing-woshi-tutesosuwosheng-cheng-suru) |Android|
-|[@yimajo](https://twitter.com/yimajo)| まだSwiftのメソッドで消耗してるの？ |iOS|
+|[@yimajo](https://twitter.com/yimajo)| [まだSwiftのメソッドで消耗してるの？](http://www.slideshare.net/YoshinoriImajo/swift-42797767) |iOS|
 
 
 
