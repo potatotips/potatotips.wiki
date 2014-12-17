@@ -26,7 +26,7 @@
 |[saturday06](http://connpass.com/user/saturday06/)| MultiDexApplicationの実装詳細について |Android|
 |[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
 |[@dagezi](http://twitter.com/dagezi/)| Jack & Jill |Android|
-|[@nakajijapan](https://twitter.com/nakajijapan)| Unmanaged Objects |iOS|
+|[@nakajijapan](https://twitter.com/nakajijapan)| Swift - Core Foundation |iOS|
 |[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
 |[ginrou799](http://connpass.com/user/ginrou799/)| OS XでJenkinsを運用する |iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4/)| AndroidStudio,Gradle バージョン互換性 |Android|
