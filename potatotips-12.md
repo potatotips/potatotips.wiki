@@ -35,7 +35,7 @@
 |[mhidaka](http://connpass.com/user/mhidaka/)| Androidの本「Android実践プログラミング」と「甘味アンドロイドパーク」をつくったよ |Android|
 |[cutmail](http://connpass.com/user/cutmail/)| いかにして不具合発見時のフィードバックを素早く行うか |iOS|
 |[hydrakecat](http://connpass.com/user/hydrakecat/)| AnnotationProcessor を使ってコンパイル時にクラスを生成する |Android|
-|[yimajo](https://twitter.com/yimajo)| Swiftのメソッドに関する引数の仕様について |iOS|
+|[@yimajo](https://twitter.com/yimajo)| まだSwiftのメソッドで消耗してるの？ |iOS|
 
 
 
