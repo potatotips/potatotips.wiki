@@ -30,7 +30,7 @@
 |[nakajijapan](http://connpass.com/user/nakajijapan/)| 未定 |iOS|
 |[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
 |[ginrou799](http://connpass.com/user/ginrou799/)| OS XでJenkinsを運用する |iOS|
-|[kurosuke](http://connpass.com/user/kurosuke/)| 未定 |Android|
+|[@tarotaro4](https://twitter.com/tarotaro4/)| AndroidStudio,Gradle バージョン互換性 |Android|
 |[kitasuke](http://connpass.com/user/kitasuke/)| AppExtensionsのテストコードを書く |iOS|
 |[mhidaka](http://connpass.com/user/mhidaka/)| 未定 |Android|
 |[cutmail](http://connpass.com/user/cutmail/)| いかにして不具合発見時のフィードバックを素早く行うか |iOS|
