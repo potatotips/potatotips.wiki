@@ -29,7 +29,7 @@
 |[@nakajijapan](https://twitter.com/nakajijapan)| Swift - Core Foundation |iOS|
 |[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
 |[ginrou799](http://connpass.com/user/ginrou799/)| [OS XでJenkinsを運用する](http://www.slideshare.net/ginrou799/jenkins-onmac) |iOS|
-|[@tarotaro4](https://twitter.com/tarotaro4/)| AndroidStudio,Gradle バージョン互換性 |Android|
+|[@tarotaro4](https://twitter.com/tarotaro4/)| [AndroidStudio,Gradle バージョン互換性](http://www.slideshare.net/tkawashita/201401217-potatotips-no12) |Android|
 |[kitasuke](http://connpass.com/user/kitasuke/)| [AppExtensionsのテストコードを書く](http://www.slideshare.net/kitasuke/app-extension) |iOS|
 |[mhidaka](http://connpass.com/user/mhidaka/)| Androidの本「Android実践プログラミング」と「甘味アンドロイドパーク」をつくったよ |Android|
 |[@cutmail](http://twitter.com/cutmail/)| [いかにして不具合発見時のフィードバックを素早く行うか](https://speakerdeck.com/cutmail/ikanisitebu-ju-he-fa-jian-shi-false-huidobatukuwosu-zao-kuxing-uka-number-potatotips-12) |iOS|
