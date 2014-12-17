@@ -21,7 +21,7 @@
 |[@consomme72](https://twitter.com/consomme72)| App Indexing のススメ（補足版） |Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)| スクリーンショットでビューをテストする |iOS|
 |[@__chocomelon](https://twitter.com/__chocomelon)| pixivアプリの画像の扱い（仮） |Android|
-|[KeithYokoma](http://connpass.com/user/KeithYokoma/)| 安定性と柔軟性を備えたライブラリを作る |Android|
+|[KeithYokoma](http://connpass.com/user/KeithYokoma/)| [安定性と柔軟性を備えたライブラリを作る](https://speakerdeck.com/keithyokoma/building-stable-and-flexible-libraries) |Android|
 |[inamiy](http://connpass.com/user/inamiy/)| [ReactKit](https://github.com/ReactKit)の紹介 |iOS|
 |[saturday06](http://connpass.com/user/saturday06/)| MultiDexApplicationの実装詳細について |Android|
 |[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
