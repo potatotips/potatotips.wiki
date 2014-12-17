@@ -23,7 +23,7 @@
 |[@__chocomelon](https://twitter.com/__chocomelon)| pixivアプリの画像の扱い（仮） |Android|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| [安定性と柔軟性を備えたライブラリを作る](https://speakerdeck.com/keithyokoma/building-stable-and-flexible-libraries) |Android|
 |[inamiy](http://connpass.com/user/inamiy/)| [Introducing ReactKit](https://speakerdeck.com/inamiy/introducing-reactkit) [（コード）](https://github.com/ReactKit) |iOS|
-|[saturday06](http://connpass.com/user/saturday06/)| MultiDexApplicationの実装詳細について |Android|
+|[saturday06](http://connpass.com/user/saturday06/)| [MultiDexApplicationの実装詳細について](http://www.slideshare.net/saturday06/potatotips20141217slideshare) |Android|
 |[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
 |[@dagezi](http://twitter.com/dagezi/)| Jack & Jill |Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)| Swift - Core Foundation |iOS|
