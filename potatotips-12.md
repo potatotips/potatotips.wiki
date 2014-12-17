@@ -24,7 +24,7 @@
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| [安定性と柔軟性を備えたライブラリを作る](https://speakerdeck.com/keithyokoma/building-stable-and-flexible-libraries) |Android|
 |[inamiy](http://connpass.com/user/inamiy/)| [Introducing ReactKit](https://speakerdeck.com/inamiy/introducing-reactkit) [（コード）](https://github.com/ReactKit) |iOS|
 |[saturday06](http://connpass.com/user/saturday06/)| [MultiDexApplicationの実装詳細について](http://www.slideshare.net/saturday06/potatotips20141217slideshare) |Android|
-|[ooba](http://connpass.com/user/ooba/)| グローバル対応の罠と技(仮) |iOS|
+|[ooba](http://connpass.com/user/ooba/)| [iOS版グローバル対応の罠と技] (https://speakerdeck.com/bricklife/iosban-gurobarudui-ying-falsemin-toji) |iOS|
 |[@dagezi](http://twitter.com/dagezi/)| Jack & Jill |Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)| Swift - Core Foundation |iOS|
 |[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
