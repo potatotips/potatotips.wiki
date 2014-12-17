@@ -19,7 +19,7 @@
 |------|------|------|
 |[@shobyshoby](https://twitter.com/shobyshoby)| [iOS・Android 徹底比較！ Subscription課金のハマりポイント](https://speakerdeck.com/shoby/iosandroid-che-di-bi-jiao-subscriptionke-jin-falsehamaripointo) |iOS|
 |[@consomme72](https://twitter.com/consomme72)| [App Indexing のススメ（補足版）](http://www.slideshare.net/consomme72/app-indexing) |Android|
-|[@k_katsumi](https://twitter.com/k_katsumi)| スクリーンショットでビューをテストする |iOS|
+|[@k_katsumi](https://twitter.com/k_katsumi)| [スクリーンショットでビューをテストする](https://speakerdeck.com/kishikawakatsumi/snapshot-testing) [コード](https://github.com/kishikawakatsumi/UCZProgressView) |iOS|
 |[@__chocomelon](https://twitter.com/__chocomelon)| pixivアプリの画像の扱い（仮） |Android|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| [安定性と柔軟性を備えたライブラリを作る](https://speakerdeck.com/keithyokoma/building-stable-and-flexible-libraries) |Android|
 |[inamiy](http://connpass.com/user/inamiy/)| [ReactKit](https://github.com/ReactKit)の紹介 |iOS|
