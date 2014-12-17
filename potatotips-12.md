@@ -18,7 +18,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |[@shobyshoby](https://twitter.com/shobyshoby)| iOS・Android 徹底比較！ Subscription課金のハマりポイント |iOS|
-|[@consomme72](https://twitter.com/consomme72)| App Indexing のススメ（補足版） |Android|
+|[@consomme72](https://twitter.com/consomme72)| [App Indexing のススメ（補足版）](http://www.slideshare.net/consomme72/app-indexing) |Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)| スクリーンショットでビューをテストする |iOS|
 |[@__chocomelon](https://twitter.com/__chocomelon)| pixivアプリの画像の扱い（仮） |Android|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| [安定性と柔軟性を備えたライブラリを作る](https://speakerdeck.com/keithyokoma/building-stable-and-flexible-libraries) |Android|
