@@ -20,7 +20,7 @@
 |[@shobyshoby](https://twitter.com/shobyshoby)| [iOS・Android 徹底比較！ Subscription課金のハマりポイント](https://speakerdeck.com/shoby/iosandroid-che-di-bi-jiao-subscriptionke-jin-falsehamaripointo) |iOS|
 |[@consomme72](https://twitter.com/consomme72)| [App Indexing のススメ（補足版）](http://www.slideshare.net/consomme72/app-indexing) |Android|
 |[@k_katsumi](https://twitter.com/k_katsumi)| [スクリーンショットでビューをテストする](https://speakerdeck.com/kishikawakatsumi/snapshot-testing) [（コード）](https://github.com/kishikawakatsumi/UCZProgressView) |iOS|
-|[@__chocomelon](https://twitter.com/__chocomelon)| pixivアプリの画像の扱い（仮） |Android|
+|[@__chocomelon](https://twitter.com/__chocomelon)| [pixivのAndroidアプリの画像取り扱い事情](http://inside.pixiv.net/entry/2014/12/18/175927) |Android|
 |[KeithYokoma](http://connpass.com/user/KeithYokoma/)| [安定性と柔軟性を備えたライブラリを作る](https://speakerdeck.com/keithyokoma/building-stable-and-flexible-libraries) |Android|
 |[inamiy](http://connpass.com/user/inamiy/)| [Introducing ReactKit](https://speakerdeck.com/inamiy/introducing-reactkit) [（コード）](https://github.com/ReactKit) |iOS|
 |[saturday06](http://connpass.com/user/saturday06/)| [MultiDexApplicationの実装詳細について](http://www.slideshare.net/saturday06/potatotips20141217slideshare) |Android|
