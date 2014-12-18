@@ -1,5 +1,7 @@
 Welcome to the potatotips wiki!
 
+* [第13回 2015年1月15日](wiki/potatotips-13)
+* [第12回 2015年12月17日](wiki/potatotips-12)
 * [第11回 2014年11月25日](wiki/potatotips-11)
 * [第10回 2014年10月22日](wiki/potatotips-10)
 * [第09回 2014年09月24日](wiki/potatotips-9)
