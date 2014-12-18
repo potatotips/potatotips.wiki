@@ -25,7 +25,7 @@
 |[inamiy](http://connpass.com/user/inamiy/)| [Introducing ReactKit](https://speakerdeck.com/inamiy/introducing-reactkit) [（コード）](https://github.com/ReactKit) |iOS|
 |[saturday06](http://connpass.com/user/saturday06/)| [MultiDexApplicationの実装詳細について](http://www.slideshare.net/saturday06/potatotips20141217slideshare) |Android|
 |[ooba](http://connpass.com/user/ooba/)| [iOS版グローバル対応の罠と技] (https://speakerdeck.com/bricklife/iosban-gurobarudui-ying-falsemin-toji) |iOS|
-|[@dagezi](http://twitter.com/dagezi/)| Jack & Jill |Android|
+|[@dagezi](http://twitter.com/dagezi/)| [Jack & Jill](http://dagezi.github.io/potatotips12/) |Android|
 |[@nakajijapan](https://twitter.com/nakajijapan)| [Swift - Core Foundation](https://speakerdeck.com/nakajijapan/swift-core-foudation) |iOS|
 |[wasabeef_jp](http://connpass.com/user/wasabeef_jp/)| 未定 |Android|
 |[ginrou799](http://connpass.com/user/ginrou799/)| [OS XでJenkinsを運用する](http://www.slideshare.net/ginrou799/jenkins-onmac) |iOS|
