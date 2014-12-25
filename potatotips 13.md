@@ -17,9 +17,20 @@
 
 |発表者|内容|属性|
 |------|------|------|
-||||
-
-
+|hydrakecat||Android|
+|sozorogami||iOS|
+|sumio_tym||Android|
+|horimislime||iOS|
+|sakebook||Android|
+|yimajo||iOS|
+|androhi||Android|
+|hedjirog||iOS|
+|Gazyu||Android|
+|hayashi311||iOS|
+|wasabeef_jp||Android|
+|dealforest||iOS|
+|tishibas||Android|
+|tomzoh||iOS|
 
 ## 欠席のご連絡
 
