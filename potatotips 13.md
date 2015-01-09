@@ -23,12 +23,12 @@
 |horimislime||iOS|
 |sakebook||Android|
 |yimajo||iOS|
-|androhi||Android|
+|ninjinkun||Android|
 |hedjirog||iOS|
 |Gazyu||Android|
 |hayashi311||iOS|
 |wasabeef_jp||Android|
-|dealforest||iOS|
+|Jeffsuke||iOS|
 |tishibas||Android|
 |tomzoh||iOS|
 
