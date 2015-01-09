@@ -17,7 +17,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
-|hydrakecat|アプリにデバッグモードを用意する|Android|
+|hydrakecat|デバッグモードのすすめ|Android|
 |sozorogami||iOS|
 |sumio_tym||Android|
 |horimislime||iOS|
