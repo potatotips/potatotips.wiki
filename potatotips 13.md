@@ -27,7 +27,7 @@
 |hedjirog||iOS|
 |Gazyu||Android|
 |hayashi311||iOS|
-|wasabeef_jp||Android|
+|wasabeef_jp|App Indexing|Android|
 |Jeffsuke||iOS|
 |tishibas||Android|
 |tomzoh|Auto Layout入門 - Xcode6 & iOS8|iOS|
