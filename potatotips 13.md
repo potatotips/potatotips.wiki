@@ -30,7 +30,7 @@
 |wasabeef_jp|App Indexing|Android|
 |Jeffsuke||iOS|
 |tishibas||Android|
-|tomzoh|Auto Layout入門 - Xcode6 & iOS8|iOS|
+|tomzoh|3 Auto Layout Tips|iOS|
 
 ## 欠席のご連絡
 
