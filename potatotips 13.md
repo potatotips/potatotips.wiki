@@ -25,7 +25,7 @@
 |yimajo||iOS|
 |ninjinkun|Elevation対応企業|Android|
 |hedjirog|ReactiveCocoaで日本語入力|iOS|
-|Gazyu||Android|
+|Gazyu|同期について本気出して考えてみた|Android|
 |hayashi311||iOS|
 |wasabeef_jp|App Indexing|Android|
 |Jeffsuke|大企業でスクラムした話|iOS|
