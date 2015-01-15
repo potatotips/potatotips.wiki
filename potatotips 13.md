@@ -19,7 +19,7 @@
 |------|------|------|
 |hydrakecat|[アプリに開発者モードを用意する](https://speakerdeck.com/hkurokawa/apurinikai-fa-zhe-modowoyong-yi-suru)|Android|
 |hayashi311|[アイコンフォントライブラリの自動生成](https://speakerdeck.com/hayashi311/aikonhuontofalsezi-dong-sheng-cheng)|iOS|
-|sumio_tym|Android Studio時代のuiautomatorを使った自動テスト|Android|
+|sumio_tym|[Android Studio時代のuiautomatorを使った自動テスト](https://speakerdeck.com/sumio/android-studioshi-dai-falseuiautomatorwoshi-tutazi-dong-tesuto)|Android|
 |horimislime|[UIテストをカジュアルに自動化](https://speakerdeck.com/horimislime/ui-automation-using-remote)|iOS|
 |sakebook|[Gradleプラグインを作成してみた](http://www.slideshare.net/sakebook/gradle-43542830)|Android|
 |yimajo|iOSアプリの設計でBaseViewControllerは作りたくない|iOS|
