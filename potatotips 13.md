@@ -28,7 +28,7 @@
 |Gazyu||Android|
 |hayashi311||iOS|
 |wasabeef_jp|App Indexing|Android|
-|Jeffsuke||iOS|
+|Jeffsuke|大企業でスクラムした話|iOS|
 |tishibas||Android|
 |tomzoh|3 Auto Layout Tips|iOS|
 
