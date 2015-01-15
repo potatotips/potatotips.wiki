@@ -18,7 +18,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |hydrakecat|[アプリに開発者モードを用意する](https://speakerdeck.com/hkurokawa/apurinikai-fa-zhe-modowoyong-yi-suru)|Android|
-|sozorogami||iOS|
+|sozorogami|HopperでApple社員ゴッコしてみた|iOS|
 |sumio_tym|Android Studio時代のuiautomatorを使った自動テスト|Android|
 |horimislime|カジュアルなUIテスト|iOS|
 |sakebook|Gradleプラグインを作成してみた|Android|
