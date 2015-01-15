@@ -29,7 +29,7 @@
 |sozorogami|HopperでApple社員ゴッコしてみた|iOS|
 |wasabeef_jp|App Indexing|Android|
 |Jeffsuke|大企業でスクラムした話|iOS|
-|tishibas||Android|
+|tishibas|Android Icon Deployment|Android|
 |tomzoh|3 Auto Layout Tips|iOS|
 
 ## 欠席のご連絡
