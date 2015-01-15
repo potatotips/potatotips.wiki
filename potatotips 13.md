@@ -20,7 +20,7 @@
 |hydrakecat|デバッグモードのすすめ|Android|
 |sozorogami||iOS|
 |sumio_tym||Android|
-|horimislime||iOS|
+|horimislime|カジュアルなUIテスト|iOS|
 |sakebook||Android|
 |yimajo||iOS|
 |ninjinkun|Elevation対応企業|Android|
