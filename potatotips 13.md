@@ -23,7 +23,7 @@
 |horimislime|カジュアルなUIテスト|iOS|
 |sakebook|Gradleプラグインを作成してみた|Android|
 |yimajo|iOSアプリの設計でBaseViewControllerは作りたくない|iOS|
-|ninjinkun|Elevation対応企業|Android|
+|ninjinkun|[Elevationで影が思ったように出ないとき](https://speakerdeck.com/ninjinkun/elevationdeying-gasi-tutayounichu-naitoki)|Android|
 |hedjirog|ReactiveCocoaで日本語入力|iOS|
 |Gazyu|同期について本気出して考えてみた|Android|
 |sozorogami|HopperでApple社員ゴッコしてみた|iOS|
