@@ -26,7 +26,7 @@
 |ninjinkun|[Elevationで影が思ったように出ないとき](https://speakerdeck.com/ninjinkun/elevationdeying-gasi-tutayounichu-naitoki)|Android|
 |hedjirog|[ReactiveCocoaで日本語入力](https://speakerdeck.com/hedjirog/reactivecocoaderi-ben-yu-ru-li)|iOS|
 |Gazyu|[同期について本気出して考えてみた](https://speakerdeck.com/gazyu/tong-qi-nituiteben-qi-chu-sitekao-etemita)|Android|
-|sozorogami|HopperでApple社員ゴッコしてみた|iOS|
+|sozorogami|[HopperでApple社員ゴッコしてみた](https://speakerdeck.com/sozorogami/hopperdeappleshe-yuan-gotukositemita)|iOS|
 |wasabeef_jp|App Indexing|Android|
 |Jeffsuke|大企業でスクラムした話|iOS|
 |tishibas|[Android Icon Deployment](http://www.slideshare.net/takashiishibashi7/android-icon-deployment)|Android|
