@@ -23,7 +23,7 @@
 |horimislime||iOS|
 |sakebook||Android|
 |yimajo||iOS|
-|ninjinkun||Android|
+|ninjinkun|Elevation対応企業|Android|
 |hedjirog||iOS|
 |Gazyu||Android|
 |hayashi311||iOS|
