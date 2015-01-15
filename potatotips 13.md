@@ -19,7 +19,7 @@
 |------|------|------|
 |hydrakecat|デバッグモードのすすめ|Android|
 |sozorogami||iOS|
-|sumio_tym||Android|
+|sumio_tym|Android Studio時代のuiautomatorを使った自動テスト|Android|
 |horimislime|カジュアルなUIテスト|iOS|
 |sakebook|Gradleプラグインを作成してみた|Android|
 |yimajo||iOS|
