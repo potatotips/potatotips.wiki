@@ -21,7 +21,7 @@
 |hayashi311|[アイコンフォントライブラリの自動生成](https://speakerdeck.com/hayashi311/aikonhuontofalsezi-dong-sheng-cheng)|iOS|
 |sumio_tym|Android Studio時代のuiautomatorを使った自動テスト|Android|
 |horimislime|カジュアルなUIテスト|iOS|
-|sakebook|Gradleプラグインを作成してみた|Android|
+|sakebook|[Gradleプラグインを作成してみた](http://www.slideshare.net/sakebook/gradle-43542830)|Android|
 |yimajo|iOSアプリの設計でBaseViewControllerは作りたくない|iOS|
 |ninjinkun|[Elevationで影が思ったように出ないとき](https://speakerdeck.com/ninjinkun/elevationdeying-gasi-tutayounichu-naitoki)|Android|
 |hedjirog|[ReactiveCocoaで日本語入力](https://speakerdeck.com/hedjirog/reactivecocoaderi-ben-yu-ru-li)|iOS|
