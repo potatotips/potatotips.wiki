@@ -22,7 +22,7 @@
 |sumio_tym|Android Studio時代のuiautomatorを使った自動テスト|Android|
 |horimislime|カジュアルなUIテスト|iOS|
 |sakebook|Gradleプラグインを作成してみた|Android|
-|yimajo||iOS|
+|yimajo|iOSアプリの設計でBaseViewControllerは作りたくない|iOS|
 |ninjinkun|Elevation対応企業|Android|
 |hedjirog|ReactiveCocoaで日本語入力|iOS|
 |Gazyu|同期について本気出して考えてみた|Android|
