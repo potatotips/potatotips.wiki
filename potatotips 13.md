@@ -18,7 +18,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |hydrakecat|[アプリに開発者モードを用意する](https://speakerdeck.com/hkurokawa/apurinikai-fa-zhe-modowoyong-yi-suru)|Android|
-|sozorogami|HopperでApple社員ゴッコしてみた|iOS|
+|hayashi311|アイコンフォントライブラリの自動生成|iOS|
 |sumio_tym|Android Studio時代のuiautomatorを使った自動テスト|Android|
 |horimislime|カジュアルなUIテスト|iOS|
 |sakebook|Gradleプラグインを作成してみた|Android|
@@ -26,7 +26,7 @@
 |ninjinkun|Elevation対応企業|Android|
 |hedjirog|ReactiveCocoaで日本語入力|iOS|
 |Gazyu|同期について本気出して考えてみた|Android|
-|hayashi311|アイコンフォントライブラリの自動生成|iOS|
+|sozorogami|HopperでApple社員ゴッコしてみた|iOS|
 |wasabeef_jp|App Indexing|Android|
 |Jeffsuke|大企業でスクラムした話|iOS|
 |tishibas||Android|
