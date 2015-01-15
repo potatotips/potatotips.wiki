@@ -24,7 +24,7 @@
 |sakebook|Gradleプラグインを作成してみた|Android|
 |yimajo|iOSアプリの設計でBaseViewControllerは作りたくない|iOS|
 |ninjinkun|[Elevationで影が思ったように出ないとき](https://speakerdeck.com/ninjinkun/elevationdeying-gasi-tutayounichu-naitoki)|Android|
-|hedjirog|ReactiveCocoaで日本語入力|iOS|
+|hedjirog|[ReactiveCocoaで日本語入力](https://speakerdeck.com/hedjirog/reactivecocoaderi-ben-yu-ru-li)|iOS|
 |Gazyu|[同期について本気出して考えてみた](https://docs.google.com/presentation/d/1fLcV_HWMDoh_vzROHLhJVcurTZHTTp2EP8ETr7f9ciM/edit?usp=sharing)|Android|
 |sozorogami|HopperでApple社員ゴッコしてみた|iOS|
 |wasabeef_jp|App Indexing|Android|
