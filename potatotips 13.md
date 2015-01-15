@@ -24,7 +24,7 @@
 |sakebook|Gradleプラグインを作成してみた|Android|
 |yimajo||iOS|
 |ninjinkun|Elevation対応企業|Android|
-|hedjirog||iOS|ReactiveCocoaで日本語入力|
+|hedjirog|ReactiveCocoaで日本語入力|iOS|
 |Gazyu||Android|
 |hayashi311||iOS|
 |wasabeef_jp|App Indexing|Android|
