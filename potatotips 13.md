@@ -26,7 +26,7 @@
 |ninjinkun|Elevation対応企業|Android|
 |hedjirog|ReactiveCocoaで日本語入力|iOS|
 |Gazyu|同期について本気出して考えてみた|Android|
-|hayashi311||iOS|
+|hayashi311|アイコンフォントライブラリの自動生成|iOS|
 |wasabeef_jp|App Indexing|Android|
 |Jeffsuke|大企業でスクラムした話|iOS|
 |tishibas||Android|
