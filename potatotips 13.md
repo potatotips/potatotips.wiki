@@ -21,7 +21,7 @@
 |sozorogami||iOS|
 |sumio_tym||Android|
 |horimislime|カジュアルなUIテスト|iOS|
-|sakebook||Android|
+|sakebook|Gradleプラグインを作成してみた|Android|
 |yimajo||iOS|
 |ninjinkun|Elevation対応企業|Android|
 |hedjirog||iOS|
