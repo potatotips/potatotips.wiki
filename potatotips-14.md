@@ -3,7 +3,7 @@
 
 ## イベントページ
 
- [connpass](http://connpass.com/event/10697/)
+ [connpass](http://connpass.com/event/11137/)
 
 ## 主催、開催日時、会場など
 
