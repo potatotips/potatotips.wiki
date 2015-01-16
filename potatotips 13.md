@@ -22,7 +22,7 @@
 |sumio_tym|[Android Studio時代のuiautomatorを使った自動テスト](https://speakerdeck.com/sumio/android-studioshi-dai-falseuiautomatorwoshi-tutazi-dong-tesuto)|Android|
 |horimislime|[UIテストをカジュアルに自動化](https://speakerdeck.com/horimislime/ui-automation-using-remote)|iOS|
 |sakebook|[Gradleプラグインを作成してみた](http://www.slideshare.net/sakebook/gradle-43542830)|Android|
-|yimajo|iOSアプリの設計でBaseViewControllerは作りたくない|iOS|
+|yimajo|[iOSアプリの設計でBaseViewControllerは作りたくない](http://www.slideshare.net/YoshinoriImajo/baseviewcontroller)|iOS|
 |ninjinkun|[Elevationで影が思ったように出ないとき](https://speakerdeck.com/ninjinkun/elevationdeying-gasi-tutayounichu-naitoki)|Android|
 |hedjirog|[ReactiveCocoaで日本語入力](https://speakerdeck.com/hedjirog/reactivecocoaderi-ben-yu-ru-li)|iOS|
 |Gazyu|[同期について本気出して考えてみた](https://speakerdeck.com/gazyu/tong-qi-nituiteben-qi-chu-sitekao-etemita)|Android|
