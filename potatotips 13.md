@@ -27,7 +27,7 @@
 |hedjirog|[ReactiveCocoaで日本語入力](https://speakerdeck.com/hedjirog/reactivecocoaderi-ben-yu-ru-li)|iOS|
 |Gazyu|[同期について本気出して考えてみた](https://speakerdeck.com/gazyu/tong-qi-nituiteben-qi-chu-sitekao-etemita)|Android|
 |sozorogami|[HopperでApple社員ゴッコしてみた](https://speakerdeck.com/sozorogami/hopperdeappleshe-yuan-gotukositemita)|iOS|
-|wasabeef_jp|App Indexing|Android|
+|wasabeef_jp|[App Indexing](https://speakerdeck.com/wasabeef/app-indexing)|Android|
 |Jeffsuke|大企業でスクラムした話|iOS|
 |tishibas|[Android Icon Deployment](http://www.slideshare.net/takashiishibashi7/android-icon-deployment)|Android|
 |tomzoh|3 Auto Layout Tips|iOS|
