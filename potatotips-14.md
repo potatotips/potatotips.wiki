@@ -18,6 +18,9 @@
 |発表者|内容|属性|
 |------|------|------|
 |misyobun||Android|
+|hikarock||Android|
+|nakajijapan||Android|
+
 
 ## 欠席のご連絡
 
