@@ -17,6 +17,7 @@
 
 |発表者|内容|属性|
 |------|------|------|
+|kurotaky||iOS|
 |misyobun||Android|
 |hikarock||iOS|
 |nakajijapan||iOS|
