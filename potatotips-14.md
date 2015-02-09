@@ -21,8 +21,20 @@
 |misyobun||Android|
 |hikarock||iOS|
 |nakajijapan||iOS|
+|nghialv||iOS|
+|taketo1024||iOS|
+|tyler_tape||iOS|
+|Shintaro Kaneko||iOS|
+|ninjinkun||iOS|
 |_mpon|Swift Functional Reactive Programming in Bond|iOS|
-
+|asakahara||iOS|
+|nissiy||Android|
+|KeithYokoma||Android|
+|hosokawa||Android|
+|Shigeki Yamato||Android|
+|cutmail||Android|
+|operandoOS||Android|
+|rejasupotaro|画像読み込みライブラリのパフォーマンスに関する考察|Android|
 
 ## 欠席のご連絡
 
