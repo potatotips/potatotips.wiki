@@ -26,7 +26,7 @@
 |tyler_tape||iOS|
 |Shintaro Kaneko||iOS|
 |ninjinkun||iOS|
-|_mpon|Swift Functional Reactive Programming in Bond|iOS|
+|_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |asakahara||iOS|
 |nissiy||Android|
 |KeithYokoma||Android|
