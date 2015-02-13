@@ -18,7 +18,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |kurotaky||iOS|
-|misyobun||Android|
+|misyobun|アプリのアップデートを促す仕組みについて|Android|
 |hikarock||iOS|
 |nakajijapan||iOS|
 |nghialv||iOS|
