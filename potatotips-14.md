@@ -34,7 +34,7 @@
 |Shigeki Yamato||Android|
 |cutmail||Android|
 |operandoOS||Android|
-|rejasupotaro|画像読み込みライブラリのパフォーマンスに関する考察|Android|
+|rejasupotaro|PicassoとGlideのどちらを使うべきか|Android|
 
 ## 欠席のご連絡
 
