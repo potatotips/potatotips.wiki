@@ -20,7 +20,7 @@
 |kurotaky||iOS|
 |misyobun|アプリのアップデートを促す|Android|
 |hikarock||iOS|
-|nakajijapan||iOS|
+|nakajijapan|エンドレスにスワイプしたい|iOS|
 |nghialv||iOS|
 |taketo1024||iOS|
 |tyler_tape||iOS|
