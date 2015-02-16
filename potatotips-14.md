@@ -29,7 +29,7 @@
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |asakahara||iOS|
 |nissiy||Android|
-|KeithYokoma||Android|
+|KeithYokoma|?|Android|
 |hosokawa||Android|
 |Shigeki Yamato||Android|
 |cutmail||Android|
