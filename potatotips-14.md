@@ -30,7 +30,7 @@
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |asakahara||iOS|
 |dekatotoro||iOS|
-|nissiy||Android|
+|nissiy|はじめてのKenBurnsEffect|Android|
 |KeithYokoma|?|Android|
 |hosokawa||Android|
 |Shigeki Yamato|Appiraterを導入するには|Android|
