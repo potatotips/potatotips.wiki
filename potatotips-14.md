@@ -22,7 +22,7 @@
 |kurotaky||iOS|
 |misyobun|アプリのアップデートを促す|Android|
 |hikarock||iOS|
-|nakajijapan|エンドレスにスワイプしたい|iOS|
+|nakajijapan|NKJPagerViewControllerの紹介|iOS|
 |nghialv||iOS|
 |taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
 |tyler_tape||iOS|
