@@ -24,7 +24,7 @@
 |hikarock||iOS|
 |nakajijapan|エンドレスにスワイプしたい|iOS|
 |nghialv||iOS|
-|taketo1024||iOS|
+|taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
 |tyler_tape||iOS|
 |Shintaro Kaneko||iOS|
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
