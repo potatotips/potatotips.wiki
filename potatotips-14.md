@@ -33,7 +33,7 @@
 |nissiy||Android|
 |KeithYokoma|?|Android|
 |hosokawa||Android|
-|Shigeki Yamato||Android|
+|Shigeki Yamato|Appiraterを導入するには|Android|
 |cutmail|Adapter and Custom Layout|Android|
 |operandoOS||Android|
 |rejasupotaro|PicassoとGlideのどちらを使うべきか|Android|
