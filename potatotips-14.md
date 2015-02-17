@@ -28,7 +28,7 @@
 |tyler_tape||iOS|
 |Shintaro Kaneko||iOS|
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
-|asakahara||iOS|
+|asakahara|Container View Controllerを正しく使おう|iOS|
 |dekatotoro||iOS|
 |nissiy|はじめてのKenBurnsEffect|Android|
 |KeithYokoma|?|Android|
