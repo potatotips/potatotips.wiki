@@ -26,7 +26,7 @@
 |nghialv||iOS|
 |taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
 |tyler_tape||iOS|
-|Shintaro Kaneko||iOS|
+|Shintaro Kaneko|小手先テクのページング|iOS|
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |asakahara|Container View Controllerを正しく使おう|iOS|
 |dekatotoro||iOS|
