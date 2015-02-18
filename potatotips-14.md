@@ -28,7 +28,7 @@
 |rejasupotaro|[PicassoとGlideのどちらを使うべきか](http://qiita.com/rejasupotaro/items/ead90beaeaa2a6eace35)|Android|
 |tyler_tape|Swiftでfluentなインターフェースを実装する|iOS|
 |hosokawa|[Android Studioの便利機能等](http://hosokawa0825.github.io/slides/AndroidStudioTips/#/)|Android|
-|Shintaro Kaneko|Peepable pagingの小手先テク|iOS|
+|Shintaro Kaneko|[Peepable pagingの小手先テク](https://speakerdeck.com/kaneshin/peepable-paging-potatotips-number-14)|iOS|
 |operandoOS|コマンドなしではぼくはAndroid開発できない話|Android|
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |Shigeki Yamato|[AndroidのAppirater何使ってますか？](http://www.slideshare.net/heki1224/potetotips)|Android|
