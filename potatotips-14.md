@@ -20,7 +20,7 @@
 |発表者|内容|属性|
 |------|------|------|
 |kurotaky||iOS|
-|misyobun|アプリのアップデートを促す|Android|
+|misyobun|[アプリのアップデートを促す](http://goo.gl/0VIl6U)|Android|
 |hikarock||iOS|
 |nakajijapan|NKJPagerViewControllerの紹介|iOS|
 |cutmail|Adapter and Custom Layout|Android|
