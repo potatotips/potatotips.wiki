@@ -23,20 +23,21 @@
 |misyobun|アプリのアップデートを促す|Android|
 |hikarock||iOS|
 |nakajijapan|NKJPagerViewControllerの紹介|iOS|
-|nghialv||iOS|
-|taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
-|tyler_tape||iOS|
-|Shintaro Kaneko|小手先テクのページング|iOS|
-|_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
-|asakahara|Container View Controllerを正しく使おう|iOS|
-|dekatotoro||iOS|
-|nissiy|はじめてのKenBurnsEffect|Android|
-|KeithYokoma|?|Android|
-|hosokawa||Android|
-|Shigeki Yamato|Appiraterを導入するには|Android|
 |cutmail|Adapter and Custom Layout|Android|
-|operandoOS||Android|
+|asakahara|Container View Controllerを正しく使おう|iOS|
 |rejasupotaro|PicassoとGlideのどちらを使うべきか|Android|
+|tyler_tape||iOS|
+|hosokawa||Android|
+|Shintaro Kaneko|小手先テクのページング|iOS|
+|operandoOS||Android|
+|_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
+|Shigeki Yamato|Appiraterを導入するには|Android|
+|taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
+|KeithYokoma|?|Android|
+|nghialv||iOS|
+|nissiy|はじめてのKenBurnsEffect|Android|
+|dekatotoro||iOS|
+
 
 ## 欠席のご連絡
 
