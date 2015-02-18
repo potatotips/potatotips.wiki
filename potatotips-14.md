@@ -31,7 +31,7 @@
 |Shintaro Kaneko|Peepable pagingの小手先テク|iOS|
 |operandoOS|コマンドなしではぼくはAndroid開発できない話|Android|
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
-|Shigeki Yamato|Appiraterを導入するには|Android|
+|Shigeki Yamato|[AndroidのAppirater何使ってますか？](http://www.slideshare.net/heki1224/potetotips)|Android|
 |taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
 |KeithYokoma|[?](https://speakerdeck.com/keithyokoma/288863)|Android|
 |nghialv||iOS|
