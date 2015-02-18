@@ -36,7 +36,7 @@
 |KeithYokoma|[?](https://speakerdeck.com/keithyokoma/288863)|Android|
 |TachibanaKaoru||iOS|
 |nissiy|はじめてのKenBurnsEffect|Android|
-
+|akisuteさん|||
 
 
 ## 欠席のご連絡
