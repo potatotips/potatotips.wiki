@@ -34,7 +34,7 @@
 |Shigeki Yamato|[AndroidのAppirater何使ってますか？](http://www.slideshare.net/heki1224/potetotips)|Android|
 |taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
 |KeithYokoma|[?](https://speakerdeck.com/keithyokoma/288863)|Android|
-|TachibanaKaoru||iOS|
+|TachibanaKaoru|Embedded Framework and so on|iOS|
 |nissiy|はじめてのKenBurnsEffect|Android|
 |akisuteさん|||
 
