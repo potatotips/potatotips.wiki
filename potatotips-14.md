@@ -26,7 +26,7 @@
 |cutmail|Adapter and Custom Layout|Android|
 |asakahara|Container View Controllerを正しく使おう|iOS|
 |rejasupotaro|[PicassoとGlideのどちらを使うべきか](http://qiita.com/rejasupotaro/items/ead90beaeaa2a6eace35)|Android|
-|tyler_tape||iOS|
+|tyler_tape|Swiftでfluentなインターフェースを実装する|iOS|
 |hosokawa|[Android Studioの便利機能等](http://hosokawa0825.github.io/slides/AndroidStudioTips/#/)|Android|
 |Shintaro Kaneko|Peepable pagingの小手先テク|iOS|
 |operandoOS|コマンドなしではぼくはAndroid開発できない話|Android|
