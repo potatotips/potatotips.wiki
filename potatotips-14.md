@@ -29,7 +29,7 @@
 |tyler_tape||iOS|
 |hosokawa||Android|
 |Shintaro Kaneko|小手先テクのページング|iOS|
-|operandoOS||Android|
+|operandoOS|コマンドなしではぼくはAndroid開発できない話|Android|
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |Shigeki Yamato|Appiraterを導入するには|Android|
 |taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
