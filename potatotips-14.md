@@ -23,7 +23,7 @@
 |misyobun|[アプリのアップデートを促す](http://goo.gl/0VIl6U)|Android|
 |hikarock|[ポチポチ業を推進したい](http://www.storyboards.jp/viewer/d59wpc)|iOS|
 |nakajijapan|NKJPagerViewControllerの紹介|iOS|
-|cutmail|Adapter and Custom Layout|Android|
+|cutmail|[Adapter and Custom Layout](https://speakerdeck.com/cutmail/adapter-and-custom-layout)|Android|
 |asakahara|Container View Controllerを正しく使おう|iOS|
 |rejasupotaro|[PicassoとGlideのどちらを使うべきか](http://qiita.com/rejasupotaro/items/ead90beaeaa2a6eace35)|Android|
 |tyler_tape|Swiftでfluentなインターフェースを実装する|iOS|
