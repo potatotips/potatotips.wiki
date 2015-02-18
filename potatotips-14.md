@@ -35,7 +35,7 @@
 |taketo1024|[xxxLiteralConvertible](https://www.slideshare.net/taketo1024/2015-0218-xxxliteralconvertible)|iOS|
 |KeithYokoma|[?](https://speakerdeck.com/keithyokoma/288863)|Android|
 |TachibanaKaoru|[Embedded Framework and so on](http://www.slideshare.net/toyship/embedded-framework-and-so-on)|iOS|
-|nissiy|はじめてのKenBurnsEffect|Android|
+|nissiy|[はじめてのKenBurnsEffect](https://speakerdeck.com/nissiy/hazimetefalsekenburnseffect)|Android|
 |akisuteさん|||
 
 
