@@ -32,7 +32,7 @@
 |operandoOS|コマンドなしではぼくはAndroid開発できない話|Android|
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |Shigeki Yamato|[AndroidのAppirater何使ってますか？](http://www.slideshare.net/heki1224/potetotips)|Android|
-|taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
+|taketo1024|[xxxLiteralConvertible](https://www.slideshare.net/taketo1024/2015-0218-xxxliteralconvertible)|iOS|
 |KeithYokoma|[?](https://speakerdeck.com/keithyokoma/288863)|Android|
 |TachibanaKaoru|[Embedded Framework and so on](http://www.slideshare.net/toyship/embedded-framework-and-so-on)|iOS|
 |nissiy|はじめてのKenBurnsEffect|Android|
