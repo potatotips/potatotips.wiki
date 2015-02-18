@@ -21,7 +21,7 @@
 |------|------|------|
 |kurotaky||iOS|
 |misyobun|[アプリのアップデートを促す](http://goo.gl/0VIl6U)|Android|
-|hikarock||iOS|
+|hikarock|[ポチポチ業を推進したい](http://www.storyboards.jp/viewer/d59wpc)|iOS|
 |nakajijapan|NKJPagerViewControllerの紹介|iOS|
 |cutmail|Adapter and Custom Layout|Android|
 |asakahara|Container View Controllerを正しく使おう|iOS|
