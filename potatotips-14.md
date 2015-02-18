@@ -25,7 +25,7 @@
 |nakajijapan|NKJPagerViewControllerの紹介|iOS|
 |cutmail|Adapter and Custom Layout|Android|
 |asakahara|Container View Controllerを正しく使おう|iOS|
-|rejasupotaro|PicassoとGlideのどちらを使うべきか|Android|
+|rejasupotaro|[PicassoとGlideのどちらを使うべきか](http://qiita.com/rejasupotaro/items/ead90beaeaa2a6eace35)|Android|
 |tyler_tape||iOS|
 |hosokawa|[Android Studioの便利機能等](http://hosokawa0825.github.io/slides/AndroidStudioTips/#/)|Android|
 |Shintaro Kaneko|Peepable pagingの小手先テク|iOS|
