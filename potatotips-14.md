@@ -33,7 +33,7 @@
 |_mpon|[Swift Functional Reactive Programming in Bond](https://speakerdeck.com/mpon/swift-functional-reactive-programming-in-bond)|iOS|
 |Shigeki Yamato|Appiraterを導入するには|Android|
 |taketo1024|LiteralConvertible は暗黙キャストではない|iOS|
-|KeithYokoma|?|Android|
+|KeithYokoma|[?](https://speakerdeck.com/keithyokoma/288863)|Android|
 |nghialv||iOS|
 |nissiy|はじめてのKenBurnsEffect|Android|
 |dekatotoro||iOS|
