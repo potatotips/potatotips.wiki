@@ -19,7 +19,8 @@ http://connpass.com/event/12140
 
 |発表者|内容|属性|
 |------|------|------|
-|xxx|-|iOS|
+|kishikawakatsumi|-|iOS|
+|hedjirog|-|iOS|
 |xxx|-|Android|
 
 ## 欠席のご連絡
