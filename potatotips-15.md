@@ -20,8 +20,22 @@ http://connpass.com/event/12140
 |発表者|内容|属性|
 |------|------|------|
 |kishikawakatsumi|-|iOS|
+|yimajo|-|iOS|
+|akio0911|-|iOS|
+|ainame|-|iOS|
+|shoby|-|iOS|
+|dealforest|-|iOS|
+|ishkawa|-|iOS|
+|cockscomb|-|iOS|
+|fumiyasac|-|iOS|
+|horie1024|-|Android|
+|heki1224|-|Android|
+|konifar|-|Android|
+|kshuin|-|Android|
+|wasabeef|-|Android|
+|kurosuke|-|Android|
+|hosokawa0825|-|Android|
 |hedjirog|-|iOS|
-|xxx|-|Android|
 
 ## 欠席のご連絡
 
