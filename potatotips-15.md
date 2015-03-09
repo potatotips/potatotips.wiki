@@ -32,9 +32,9 @@ http://connpass.com/event/12140
 |heki1224|-|Android|
 |konifar|-|Android|
 |kshuin|-|Android|
-|wasabeef|-|Android|
 |kurosuke|-|Android|
 |hosokawa0825|-|Android|
+|sakebook|-|Android|
 |hedjirog|-|iOS|
 
 ## 欠席のご連絡
