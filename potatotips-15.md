@@ -35,7 +35,7 @@ http://connpass.com/event/12140
 |horie1024|-|Android|
 |akio0911|-|iOS|
 |sakebook|-|Android|
-|yimajo|-|iOS|
+|yimajo|Realmビギナーが知っとくべき内容で打線組んだwww|iOS|
 
 ## 欠席のご連絡
 
