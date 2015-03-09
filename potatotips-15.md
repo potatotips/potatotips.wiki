@@ -15,27 +15,27 @@ http://connpass.com/event/12140
 
 ## 発表者一覧（敬称略）
 
-- 発表順はまだ未決定です
+- 発表順が確定しました
 
 |発表者|内容|属性|
 |------|------|------|
+|cockscomb|-|iOS|
+|konifar|-|Android|
 |kishikawakatsumi|-|iOS|
-|yimajo|-|iOS|
-|akio0911|-|iOS|
+|hosokawa0825|-|Android|
+|dealforest|-|iOS|
+|kurosuke|-|Android|
+|fumiyasac|-|iOS|
+|heki1224|-|Android|
 |ainame|-|iOS|
 |shoby|-|iOS|
-|dealforest|-|iOS|
-|ishkawa|-|iOS|
-|cockscomb|-|iOS|
-|fumiyasac|-|iOS|
-|horie1024|-|Android|
-|heki1224|-|Android|
-|konifar|-|Android|
-|kshuin|-|Android|
-|kurosuke|-|Android|
-|hosokawa0825|-|Android|
-|sakebook|-|Android|
 |hedjirog|-|iOS|
+|kshuin|-|Android|
+|ishkawa|-|iOS|
+|horie1024|-|Android|
+|akio0911|-|iOS|
+|sakebook|-|Android|
+|yimajo|-|iOS|
 
 ## 欠席のご連絡
 
