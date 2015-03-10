@@ -30,7 +30,7 @@ http://connpass.com/event/12140
 |ainame|-|iOS|
 |shoby|アプリにおける「おもてなし」Tips|iOS|
 |hedjirog|-|iOS|
-|kshuin|-|Android|
+|kshuin|CircleCIで消耗してみた話|Android|
 |ishkawa|Introducing APIKit|iOS|
 |horie1024|-|Android|
 |akio0911|-|iOS|
