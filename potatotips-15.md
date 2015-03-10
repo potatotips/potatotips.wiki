@@ -31,7 +31,7 @@ http://connpass.com/event/12140
 |shoby|-|iOS|
 |hedjirog|-|iOS|
 |kshuin|-|Android|
-|ishkawa|-|iOS|
+|ishkawa|Introducing APIKit|iOS|
 |horie1024|-|Android|
 |akio0911|-|iOS|
 |sakebook|-|Android|
