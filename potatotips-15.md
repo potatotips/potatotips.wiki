@@ -23,7 +23,7 @@ http://connpass.com/event/12140
 |konifar|-|Android|
 |kishikawakatsumi|-|iOS|
 |hosokawa0825|-|Android|
-|dealforest|-|iOS|
+|dealforest|Introducing Tuna|iOS|
 |kurosuke|-|Android|
 |fumiyasac|-|iOS|
 |heki1224|-|Android|
