@@ -28,7 +28,7 @@ http://connpass.com/event/12140
 |fumiyasac|-|iOS|
 |heki1224|-|Android|
 |ainame|-|iOS|
-|shoby|-|iOS|
+|shoby|アプリにおける「おもてなし」Tips|iOS|
 |hedjirog|-|iOS|
 |kshuin|-|Android|
 |ishkawa|Introducing APIKit|iOS|
