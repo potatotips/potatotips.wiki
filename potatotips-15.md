@@ -25,7 +25,7 @@ http://connpass.com/event/12140
 |hosokawa0825|-|Android|
 |dealforest|Introducing Tuna|iOS|
 |kurosuke|-|Android|
-|fumiyasac|-|iOS|
+|fumiyasac|ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）|iOS|
 |heki1224|アプリ滞在時間を知るTIPS|Android|
 |ainame| バックグラウンドで無限にアップロード |iOS|
 |shoby|アプリにおける「おもてなし」Tips|iOS|
