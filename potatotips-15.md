@@ -32,7 +32,7 @@ http://connpass.com/event/12140
 |hedjirog|-|iOS|
 |kshuin|CircleCIで消耗してみた話|Android|
 |ishkawa|Introducing APIKit|iOS|
-|horie1024|-|Android|
+|horie1024|GooglePlayへのアップロード自動化を試してみた|Android|
 |akio0911|-|iOS|
 |sakebook|-|Android|
 |yimajo|Realmビギナーが知っとくべき内容で打線組んだwww|iOS|
