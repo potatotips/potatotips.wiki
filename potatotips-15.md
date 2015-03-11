@@ -27,7 +27,7 @@ http://connpass.com/event/12140
 |kurosuke|-|Android|
 |fumiyasac|-|iOS|
 |heki1224|-|Android|
-|ainame|-|iOS|
+|ainame| バックグラウンドで無限にアップロード |iOS|
 |shoby|アプリにおける「おもてなし」Tips|iOS|
 |hedjirog|-|iOS|
 |kshuin|CircleCIで消耗してみた話|Android|
