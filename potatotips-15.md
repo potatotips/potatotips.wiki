@@ -26,7 +26,7 @@ http://connpass.com/event/12140
 |dealforest|Introducing Tuna|iOS|
 |kurosuke|-|Android|
 |fumiyasac|-|iOS|
-|heki1224|-|Android|
+|heki1224|アプリ滞在時間を知るTIPS|Android|
 |ainame| バックグラウンドで無限にアップロード |iOS|
 |shoby|アプリにおける「おもてなし」Tips|iOS|
 |hedjirog|-|iOS|
