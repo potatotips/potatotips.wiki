@@ -19,7 +19,7 @@ http://connpass.com/event/12140
 
 |発表者|内容|属性|
 |------|------|------|
-|cockscomb|-|iOS|
+|cockscomb|Microframeworks|iOS|
 |konifar|-|Android|
 |kishikawakatsumi|-|iOS|
 |hosokawa0825|-|Android|
