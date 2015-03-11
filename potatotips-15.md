@@ -20,7 +20,7 @@ http://connpass.com/event/12140
 |発表者|内容|属性|
 |------|------|------|
 |cockscomb|Microframeworks|iOS|
-|konifar|-|Android|
+|konifar|AndroidのView再利用方法まとめ|Android|
 |kishikawakatsumi|-|iOS|
 |hosokawa0825|-|Android|
 |dealforest|Introducing Tuna|iOS|
