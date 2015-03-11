@@ -34,7 +34,7 @@ http://connpass.com/event/12140
 |ishkawa|Introducing APIKit|iOS|
 |horie1024|GooglePlayへのアップロード自動化を試してみた|Android|
 |akio0911|WatchKitを使ってみて分かったこと|iOS|
-|sakebook|-|Android|
+|sakebook|Material DesignなDrawerを実装したい|Android|
 |yimajo|Realmビギナーが知っとくべき内容で打線組んだwww|iOS|
 
 ## 欠席のご連絡
