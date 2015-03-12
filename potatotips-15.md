@@ -31,7 +31,7 @@ http://connpass.com/event/12140
 |shoby|アプリにおける「おもてなし」Tips|iOS|
 |hedjirog|Effective UIScrollView|iOS|
 |kshuin|[CircleCIで消耗してみた話](https://speakerdeck.com/kshuin/circlecidexiao-hao-sitemitahua)|Android|
-|ishkawa|Introducing APIKit|iOS|
+|ishkawa|[Introducing APIKit](https://speakerdeck.com/ishkawa/introducing-apikit)|iOS|
 |horie1024|GooglePlayへのアップロード自動化を試してみた|Android|
 |akio0911|WatchKitを使ってみて分かったこと|iOS|
 |sakebook|Material DesignなDrawerを実装したい|Android|
