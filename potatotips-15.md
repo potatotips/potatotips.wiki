@@ -29,7 +29,7 @@ http://connpass.com/event/12140
 |heki1224|アプリ滞在時間を知るTIPS|Android|
 |ainame| バックグラウンドで無限にアップロード |iOS|
 |shoby|アプリにおける「おもてなし」Tips|iOS|
-|hedjirog|Effective UIScrollView|iOS|
+|hedjirog|[Effective UIScrollView](https://speakerdeck.com/hedjirog/effective-uiscrollview)|iOS|
 |kshuin|[CircleCIで消耗してみた話](https://speakerdeck.com/kshuin/circlecidexiao-hao-sitemitahua)|Android|
 |ishkawa|[Introducing APIKit](https://speakerdeck.com/ishkawa/introducing-apikit)|iOS|
 |horie1024|[GooglePlayへのアップロード自動化を試してみた](https://speakerdeck.com/horie1024/googleplayhefalseatupurodozi-dong-hua-woshi-sitemita)|Android|
