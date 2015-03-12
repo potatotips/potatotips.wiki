@@ -23,7 +23,7 @@ http://connpass.com/event/12140
 |konifar|[AndroidのView再利用方法まとめ](https://speakerdeck.com/konifar/viewfalsegong-tong-hua-fang-fa-matome-short-ver)|Android|
 |kishikawakatsumi|WebとiOSアプリでパスワードを共有する（Shared Web Credentialについて）|iOS|
 |hosokawa0825|GradleTips|Android|
-|dealforest|Introducing Tuna|iOS|
+|dealforest|[Introducing Tuna](https://speakerdeck.com/dealforest/introducing-tuna)|iOS|
 |kurosuke|-|Android|
 |fumiyasac|ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）|iOS|
 |heki1224|アプリ滞在時間を知るTIPS|Android|
