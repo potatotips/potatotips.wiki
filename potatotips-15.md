@@ -21,7 +21,7 @@ http://connpass.com/event/12140
 |------|------|------|
 |cockscomb|Microframeworks|iOS|
 |konifar|AndroidのView再利用方法まとめ|Android|
-|kishikawakatsumi|-|iOS|
+|kishikawakatsumi|WebとiOSアプリでパスワードを共有する（Shared Web Credentialについて）|iOS|
 |hosokawa0825|-|Android|
 |dealforest|Introducing Tuna|iOS|
 |kurosuke|-|Android|
