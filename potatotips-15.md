@@ -30,7 +30,7 @@ http://connpass.com/event/12140
 |ainame| バックグラウンドで無限にアップロード |iOS|
 |shoby|アプリにおける「おもてなし」Tips|iOS|
 |hedjirog|Effective UIScrollView|iOS|
-|kshuin|CircleCIで消耗してみた話|Android|
+|kshuin|[CircleCIで消耗してみた話](https://speakerdeck.com/kshuin/circlecidexiao-hao-sitemitahua)|Android|
 |ishkawa|Introducing APIKit|iOS|
 |horie1024|GooglePlayへのアップロード自動化を試してみた|Android|
 |akio0911|WatchKitを使ってみて分かったこと|iOS|
