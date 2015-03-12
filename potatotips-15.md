@@ -32,7 +32,7 @@ http://connpass.com/event/12140
 |hedjirog|Effective UIScrollView|iOS|
 |kshuin|[CircleCIで消耗してみた話](https://speakerdeck.com/kshuin/circlecidexiao-hao-sitemitahua)|Android|
 |ishkawa|[Introducing APIKit](https://speakerdeck.com/ishkawa/introducing-apikit)|iOS|
-|horie1024|GooglePlayへのアップロード自動化を試してみた|Android|
+|horie1024|[GooglePlayへのアップロード自動化を試してみた](https://speakerdeck.com/horie1024/googleplayhefalseatupurodozi-dong-hua-woshi-sitemita)|Android|
 |akio0911|WatchKitを使ってみて分かったこと|iOS|
 |sakebook|Material DesignなDrawerを実装したい|Android|
 |yimajo|Realmビギナーが知っとくべき内容で打線組んだwww|iOS|
