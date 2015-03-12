@@ -25,7 +25,7 @@ http://connpass.com/event/12140
 |hosokawa0825|GradleTips|Android|
 |dealforest|[Introducing Tuna](https://speakerdeck.com/dealforest/introducing-tuna)|iOS|
 |kurosuke|-|Android|
-|fumiyasac|ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）|iOS|
+|fumiyasac|[ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）](http://www.slideshare.net/fumiyasakai37/15potatotips)|iOS|
 |heki1224|アプリ滞在時間を知るTIPS|Android|
 |ainame| バックグラウンドで無限にアップロード |iOS|
 |shoby|[アプリにおける「おもてなし」Tips](https://speakerdeck.com/shoby/apuriniokeru-omotenasi-tips)|iOS|
