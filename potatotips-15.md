@@ -24,7 +24,6 @@ http://connpass.com/event/12140
 |kishikawakatsumi|[WebとiOSアプリでパスワードを共有する（Shared Web Credentialについて）](http://kishikawakatsumi.hatenablog.com/entry/2015/03/12/171116)|iOS|
 |hosokawa0825|[GradleTips](http://hosokawa0825.github.io/slides/GradleTips/)|Android|
 |dealforest|[Introducing Tuna](https://speakerdeck.com/dealforest/introducing-tuna)|iOS|
-|kurosuke|-|Android|
 |fumiyasac|[ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）](http://www.slideshare.net/fumiyasakai37/15potatotips)|iOS|
 |heki1224|アプリ滞在時間を知るTIPS|Android|
 |ainame| バックグラウンドで無限にアップロード |iOS|
