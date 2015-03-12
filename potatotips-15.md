@@ -21,7 +21,7 @@ http://connpass.com/event/12140
 |------|------|------|
 |cockscomb|[Microframeworks](https://speakerdeck.com/cockscomb/microframeworks)|iOS|
 |konifar|[AndroidのView再利用方法まとめ](https://speakerdeck.com/konifar/viewfalsegong-tong-hua-fang-fa-matome-short-ver)|Android|
-|kishikawakatsumi|WebとiOSアプリでパスワードを共有する（Shared Web Credentialについて）|iOS|
+|kishikawakatsumi|[WebとiOSアプリでパスワードを共有する（Shared Web Credentialについて）](http://kishikawakatsumi.hatenablog.com/entry/2015/03/12/171116)|iOS|
 |hosokawa0825|GradleTips|Android|
 |dealforest|[Introducing Tuna](https://speakerdeck.com/dealforest/introducing-tuna)|iOS|
 |kurosuke|-|Android|
