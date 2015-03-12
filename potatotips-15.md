@@ -28,7 +28,7 @@ http://connpass.com/event/12140
 |fumiyasac|ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）|iOS|
 |heki1224|アプリ滞在時間を知るTIPS|Android|
 |ainame| バックグラウンドで無限にアップロード |iOS|
-|shoby|アプリにおける「おもてなし」Tips|iOS|
+|shoby|[アプリにおける「おもてなし」Tips](https://speakerdeck.com/shoby/apuriniokeru-omotenasi-tips)|iOS|
 |hedjirog|[Effective UIScrollView](https://speakerdeck.com/hedjirog/effective-uiscrollview)|iOS|
 |kshuin|[CircleCIで消耗してみた話](https://speakerdeck.com/kshuin/circlecidexiao-hao-sitemitahua)|Android|
 |ishkawa|[Introducing APIKit](https://speakerdeck.com/ishkawa/introducing-apikit)|iOS|
