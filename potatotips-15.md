@@ -35,7 +35,7 @@ http://connpass.com/event/12140
 |horie1024|[GooglePlayへのアップロード自動化を試してみた](https://speakerdeck.com/horie1024/googleplayhefalseatupurodozi-dong-hua-woshi-sitemita)|Android|
 |akio0911|WatchKitを使ってみて分かったこと|iOS|
 |sakebook|[Material DesignなDrawerを実装したい](http://www.slideshare.net/sakebook/material-designdrawer)|Android|
-|yimajo|Realmビギナーが知っとくべき内容で打線組んだwww|iOS|
+|yimajo|[Realmビギナーが知っとくべき内容で打線組んだwww](https://speakerdeck.com/yimajo/realmbiginagazhi-tutokubekinei-rong-deda-xian-zu-ndawww)|iOS|
 
 ## 欠席のご連絡
 
