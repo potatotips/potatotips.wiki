@@ -22,7 +22,7 @@ http://connpass.com/event/12140
 |cockscomb|Microframeworks|iOS|
 |konifar|AndroidのView再利用方法まとめ|Android|
 |kishikawakatsumi|WebとiOSアプリでパスワードを共有する（Shared Web Credentialについて）|iOS|
-|hosokawa0825|-|Android|
+|hosokawa0825|GradleTips|Android|
 |dealforest|Introducing Tuna|iOS|
 |kurosuke|-|Android|
 |fumiyasac|ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）|iOS|
