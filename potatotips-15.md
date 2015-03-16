@@ -25,8 +25,8 @@ http://connpass.com/event/12140
 |hosokawa0825|[GradleTips](http://hosokawa0825.github.io/slides/GradleTips/)|Android|
 |dealforest|[Introducing Tuna](https://speakerdeck.com/dealforest/introducing-tuna)|iOS|
 |fumiyasac|[ボタンとラベルだけでカレンダーを作ってみた（祝祭日含む）](http://www.slideshare.net/fumiyasakai37/15potatotips)|iOS|
-|heki1224|アプリ滞在時間を知るTIPS|Android|
-|ainame| バックグラウンドで無限にアップロード |iOS|
+|heki1224|[アプリ滞在時間を知るTIPS](http://www.slideshare.net/heki1224/android-45736528)|Android|
+|ainame|[バックグラウンドで無限にアップロード](https://speakerdeck.com/ainame/iosdewu-xian-batukuguraundoatupurodo-nitiao-zhan-sitemitahua)|iOS|
 |shoby|[アプリにおける「おもてなし」Tips](https://speakerdeck.com/shoby/apuriniokeru-omotenasi-tips)|iOS|
 |hedjirog|[Effective UIScrollView](https://speakerdeck.com/hedjirog/effective-uiscrollview)|iOS|
 |kshuin|[CircleCIで消耗してみた話](https://speakerdeck.com/kshuin/circlecidexiao-hao-sitemitahua)|Android|
