@@ -15,7 +15,7 @@ http://connpass.com/event/12791/
 
 ## 発表者一覧（敬称略）
 
-[horimislime](https://twitter.com/horimislime), [wasabeef](https://twitter.com/wasabeef_jp),[dekatotoro](https://twitter.com/dekatotoro)
+[horimislime](https://twitter.com/horimislime), [wasabeef](https://twitter.com/wasabeef_jp),[dekatotoro](https://twitter.com/dekatotoro), [ogaclejapan](https://github.com/ogaclejapan)
 
 
 ## 欠席のご連絡
