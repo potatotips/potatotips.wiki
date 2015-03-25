@@ -1,5 +1,5 @@
 ----------
-# potatotips (iOS/Android開発Tips共有会) 第15回
+# potatotips (iOS/Android開発Tips共有会) 第16回
 
 ## イベントページ
 
