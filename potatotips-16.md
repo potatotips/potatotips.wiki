@@ -24,7 +24,7 @@ http://connpass.com/event/12791/
 |tomoima525||Android|
 |shoby||iOS|
 |shinnosuke_kugimiya||Android|
-|grgr56||iOS|
+|grgr56|Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた|iOS|
 |konifar||Android|
 |yashigani||iOS|
 |ogaclejapan||Android|
