@@ -32,7 +32,7 @@ http://connpass.com/event/12791/
 |hosokawa||Android|
 |TachibanaKaoru||iOS|
 |Shigeki Yamato||Android|
-|taketo1024|ANTLR4 で ObjC→Swift 自動変換|iOS|
+|taketo1024|ObjC→Swift自動変換の野望|iOS|
 |dagezi||Android|
 |dekatotoro||iOS|
 
