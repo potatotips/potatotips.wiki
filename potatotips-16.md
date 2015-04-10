@@ -18,7 +18,7 @@ http://connpass.com/event/12791/
 |発表者|内容|OS|
 |------|------|------|
 |wasabeef||Android|
-|kitasuke||iOS|
+|kitasuke|WatchKitで気をつけること|iOS|
 |__chocomelon||Android|
 |horimislime||iOS|
 |tomoima525||Android|
