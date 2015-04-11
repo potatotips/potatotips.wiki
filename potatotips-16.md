@@ -27,7 +27,7 @@ http://connpass.com/event/12791/
 |grgr56|Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた|iOS|
 |konifar||Android|
 |yashigani||iOS|
-|ogaclejapan||Android|
+|ogaclejapan|Dagger 2.0 has been released!|Android|
 |Hiroki Kato (cockscomb)||iOS|
 |hosokawa||Android|
 |TachibanaKaoru|Xcode BOTについての予定です|iOS|
