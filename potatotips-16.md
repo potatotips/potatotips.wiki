@@ -20,7 +20,7 @@ http://connpass.com/event/12791/
 |wasabeef||Android|
 |kitasuke|今からでも間に合うApple Watch用アプリ申請で気をつけること|iOS|
 |__chocomelon||Android|
-|horimislime||iOS|
+|nghialv||iOS|
 |tomoima525||Android|
 |shoby||iOS|
 |shinnosuke_kugimiya||Android|
