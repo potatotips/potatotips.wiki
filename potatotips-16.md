@@ -19,7 +19,7 @@ http://connpass.com/event/12791/
 |------|------|------|
 |wasabeef|glide信者から見るfacebook/frescoってどうなの？|Android|
 |kitasuke|今からでも間に合うApple Watch用アプリ申請で気をつけること|iOS|
-|__chocomelon||Android|
+|__chocomelon|リリース前の動作チェックってしてます？少しだけでも楽にしたい今日このごろ|Android|
 |nghialv||iOS|
 |tomoima525||Android|
 |shoby||iOS|
