@@ -22,7 +22,7 @@ http://connpass.com/event/12791/
 |__chocomelon|リリース前の動作チェックってしてます？少しだけでも楽にしたい今日このごろ|Android|
 |nghialv||iOS|
 |tomoima525||Android|
-|shoby|アプリにおける人力ぽちぽちテストの効率化|iOS|
+|shoby|アプリ開発における人力ぽちぽちテストの効率化|iOS|
 |shinnosuke_kugimiya||Android|
 |grgr56|Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた|iOS|
 |konifar||Android|
