@@ -30,7 +30,6 @@ http://connpass.com/event/12791/
 |ogaclejapan|Dagger 2.0 has been released!|Android|
 |Hiroki Kato (cockscomb)||iOS|
 |hosokawa||Android|
-|TachibanaKaoru|Xcode BOTについての予定です|iOS|
 |Shigeki Yamato||Android|
 |taketo1024|ObjC→Swift自動変換の野望|iOS|
 |dagezi||Android|
