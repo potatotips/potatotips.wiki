@@ -27,7 +27,7 @@ http://connpass.com/event/12791/
 |grgr56|Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた|iOS|
 |konifar|[初めてのAndroidStudioプラグイン](https://speakerdeck.com/konifar/chu-metefalseandroidstudiopuraguin)|Android|
 |yashigani|WKWebViewをシュッと使う|iOS|
-|ogaclejapan|Dagger 2.0 has been released!|Android|
+|ogaclejapan|[Dagger 2.0 has been released!](https://speakerdeck.com/ogaclejapan/dagger2-has-been-released)|Android|
 |Hiroki Kato (cockscomb)|最新iOSアプリ開発超必殺技|iOS|
 |hosokawa|[Custom View Tips](http://hosokawa0825.github.io/slides/CustomViewTips/#/)|Android|
 |Shigeki Yamato||Android|
