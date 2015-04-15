@@ -31,7 +31,7 @@ http://connpass.com/event/12791/
 |Hiroki Kato (cockscomb)|最新iOSアプリ開発超必殺技|iOS|
 |hosokawa|[Custom View Tips](http://hosokawa0825.github.io/slides/CustomViewTips/#/)|Android|
 |Shigeki Yamato||Android|
-|[taketo1024](http://www.slideshare.net/taketo1024/objc2swift-challenge)|ObjC→Swift自動変換の野望|iOS|
+|taketo1024|[ObjC→Swift自動変換の野望](http://www.slideshare.net/taketo1024/objc2swift-challenge)|iOS|
 |dagezi|Trying Kotlin and Rx|Android|
 |dekatotoro||iOS|
 
