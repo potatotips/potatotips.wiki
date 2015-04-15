@@ -21,7 +21,7 @@ http://connpass.com/event/12791/
 |kitasuke|今からでも間に合うApple Watch用アプリ申請で気をつけること|iOS|
 |__chocomelon|[リリース前の動作チェックってしてます？少しだけでも楽にしたい今日このごろ](https://speakerdeck.com/chocomelonchan/potatotips16)|Android|
 |nghialv|[Lazy Evaluation in Swift](https://speakerdeck.com/nghialv/lazy-evaluation-in-swift)|iOS|
-|tomoima525|ユーザーを待たせないためにできること|Android|
+|tomoima525|[ユーザーを待たせないためにできること](http://www.slideshare.net/tomoakiimai2/ss-47021317)|Android|
 |shoby|アプリにおける人力ぽちぽちテストの効率化|iOS|
 |shinnosuke_kugimiya||Android|
 |grgr56|Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた|iOS|
