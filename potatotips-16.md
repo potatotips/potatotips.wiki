@@ -23,7 +23,7 @@ http://connpass.com/event/12791/
 |nghialv|[Lazy Evaluation in Swift](https://speakerdeck.com/nghialv/lazy-evaluation-in-swift)|iOS|
 |tomoima525|[ユーザーを待たせないためにできること](http://www.slideshare.net/tomoakiimai2/ss-47021317)|Android|
 |shoby|[アプリにおける人力ぽちぽちテストの効率化](https://speakerdeck.com/shoby/apuriniokeruren-li-potipotitesutofalsexiao-lu-hua)|iOS|
-|shinnosuke_kugimiya||Android|
+|shinnosuke_kugimiya|[Model View Presenter for Android](http://www.slideshare.net/shinnosukekugimiya/model-view-presetner)|Android|
 |grgr56|Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた|iOS|
 |konifar|[初めてのAndroidStudioプラグイン](https://speakerdeck.com/konifar/chu-metefalseandroidstudiopuraguin)|Android|
 |yashigani|WKWebViewをシュッと使う|iOS|
