@@ -18,7 +18,7 @@ http://connpass.com/event/12791/
 |発表者|内容|OS|
 |------|------|------|
 |wasabeef|[Glide信者から見たfacebook/fresco](https://speakerdeck.com/wasabeef/introduction-of-the-facebooks-fresco)|Android|
-|kitasuke|今からでも間に合うApple Watch用アプリ申請で気をつけること|iOS|
+|kitasuke|[今からでも間に合うApple Watch用アプリ申請で気をつけること](http://www.slideshare.net/kitasuke/10-things-you-should-know-about-watchkit-before-you-submit)|iOS|
 |__chocomelon|[リリース前の動作チェックってしてます？少しだけでも楽にしたい今日このごろ](https://speakerdeck.com/chocomelonchan/potatotips16)|Android|
 |nghialv|[Lazy Evaluation in Swift](https://speakerdeck.com/nghialv/lazy-evaluation-in-swift)|iOS|
 |tomoima525|[ユーザーを待たせないためにできること](http://www.slideshare.net/tomoakiimai2/ss-47021317)|Android|
