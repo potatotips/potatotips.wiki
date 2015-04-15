@@ -20,7 +20,7 @@ http://connpass.com/event/12791/
 |wasabeef|[Glide信者から見たfacebook/fresco](https://speakerdeck.com/wasabeef/introduction-of-the-facebooks-fresco)|Android|
 |kitasuke|今からでも間に合うApple Watch用アプリ申請で気をつけること|iOS|
 |__chocomelon|リリース前の動作チェックってしてます？少しだけでも楽にしたい今日このごろ|Android|
-|nghialv||iOS|
+|nghialv|[Lazy Evaluation in Swift](https://speakerdeck.com/nghialv/lazy-evaluation-in-swift)|iOS|
 |tomoima525||Android|
 |shoby|アプリにおける人力ぽちぽちテストの効率化|iOS|
 |shinnosuke_kugimiya||Android|
