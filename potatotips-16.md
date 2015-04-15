@@ -28,7 +28,7 @@ http://connpass.com/event/12791/
 |konifar||Android|
 |yashigani||iOS|
 |ogaclejapan|Dagger 2.0 has been released!|Android|
-|Hiroki Kato (cockscomb)||iOS|
+|Hiroki Kato (cockscomb)|最新iOSアプリ開発超必殺技|iOS|
 |hosokawa||Android|
 |Shigeki Yamato||Android|
 |taketo1024|ObjC→Swift自動変換の野望|iOS|
