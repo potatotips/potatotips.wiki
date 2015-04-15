@@ -33,7 +33,7 @@ http://connpass.com/event/12791/
 |Shigeki Yamato||Android|
 |taketo1024|[ObjC→Swift自動変換の野望](http://www.slideshare.net/taketo1024/objc2swift-challenge)|iOS|
 |dagezi|Trying Kotlin and Rx|Android|
-|dekatotoro||iOS|
+|dekatotoro|Google Tag Managerを触ってみた|iOS|
 
 
 ## 欠席のご連絡
