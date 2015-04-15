@@ -29,7 +29,7 @@ http://connpass.com/event/12791/
 |yashigani|WKWebViewをシュッと使う|iOS|
 |ogaclejapan|Dagger 2.0 has been released!|Android|
 |Hiroki Kato (cockscomb)|最新iOSアプリ開発超必殺技|iOS|
-|hosokawa||Android|
+|hosokawa|[Custom View Tips](http://hosokawa0825.github.io/slides/CustomViewTips/#/)|Android|
 |Shigeki Yamato||Android|
 |taketo1024|ObjC→Swift自動変換の野望|iOS|
 |dagezi||Android|
