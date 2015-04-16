@@ -24,7 +24,7 @@ http://connpass.com/event/12791/
 |tomoima525|[ユーザーを待たせないためにできること](http://www.slideshare.net/tomoakiimai2/ss-47021317)|Android|
 |shoby|[アプリにおける人力ぽちぽちテストの効率化](https://speakerdeck.com/shoby/apuriniokeruren-li-potipotitesutofalsexiao-lu-hua)|iOS|
 |shinnosuke_kugimiya|[Model View Presenter for Android](http://www.slideshare.net/shinnosukekugimiya/model-view-presetner)|Android|
-|grgr56|Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた|iOS|
+|grgr56|[Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた](https://www.youtube.com/watch?v=WDP_Ew-qnoI&feature=youtu.be)|iOS|
 |konifar|[初めてのAndroidStudioプラグイン](https://speakerdeck.com/konifar/chu-metefalseandroidstudiopuraguin)|Android|
 |yashigani|WKWebViewをシュッと使う|iOS|
 |ogaclejapan|[Dagger 2.0 has been released!](https://speakerdeck.com/ogaclejapan/dagger2-has-been-released)|Android|
