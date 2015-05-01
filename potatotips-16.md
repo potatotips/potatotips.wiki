@@ -32,7 +32,7 @@ http://connpass.com/event/12791/
 |hosokawa|[Custom View Tips](http://hosokawa0825.github.io/slides/CustomViewTips/#/)|Android|
 |Shigeki Yamato||Android|
 |taketo1024|[ObjC→Swift自動変換の野望](http://www.slideshare.net/taketo1024/objc2swift-challenge)|iOS|
-|dagezi|Trying Kotlin and Rx|Android|
+|dagezi| [Trying Kotlin and Rx](http://dagezi.github.io/potatotips16/) ([src](https://github.com/dagezi/potatotips16))|Android|
 |dekatotoro|Google Tag Managerを触ってみた|iOS|
 
 
