@@ -26,7 +26,7 @@ http://connpass.com/event/12791/
 |shinnosuke_kugimiya|[Model View Presenter for Android](http://www.slideshare.net/shinnosukekugimiya/model-view-presetner)|Android|
 |grgr56|[Facebook PaperのTop画面かっこいいなあと思っていたらいつの間にか男坂を登っていた](https://www.youtube.com/watch?v=WDP_Ew-qnoI&feature=youtu.be)|iOS|
 |konifar|[初めてのAndroidStudioプラグイン](https://speakerdeck.com/konifar/chu-metefalseandroidstudiopuraguin)|Android|
-|yashigani|WKWebViewをシュッと使う|iOS|
+|yashigani|[WKWebViewをシュッと使う](https://speakerdeck.com/yashigani/introduction-to-webkitplus)|iOS|
 |ogaclejapan|[Dagger 2.0 has been released!](https://speakerdeck.com/ogaclejapan/dagger2-has-been-released)|Android|
 |Hiroki Kato (cockscomb)|最新iOSアプリ開発超必殺技|iOS|
 |hosokawa|[Custom View Tips](http://hosokawa0825.github.io/slides/CustomViewTips/#/)|Android|
