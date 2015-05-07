@@ -25,7 +25,7 @@ http://connpass.com/event/14143/
 |Shigeki Yamato|-|Android|
 |ooba|-|iOS|
 |KeithYokoma|-|Android|
-|_mono|意外と苦労する、一部の画面のみ回転を許容する方法|iOS|
+|_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
 |satoshun |-|Android|
 |長谷川智希 |-|iOS|
 |huin|-|Android|
