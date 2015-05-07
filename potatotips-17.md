@@ -17,8 +17,21 @@ http://connpass.com/event/14143/
 
 |発表者|内容|OS|
 |------|------|------|
-|xxx|-|Android|
-|xxx|-|iOS|
+|sonson|-|iOS|
+|nankiti|-|Android|
+|shu223|-|iOS|
+|hydrakecat|-|Android|
+|kishikawa katsumi|-|iOS|
+|Shigeki Yamato|-|Android|
+|ooba|-|iOS|
+|KeithYokoma|-|Android|
+|_mono|-|iOS|
+|satoshun |-|Android|
+|長谷川智希 |-|iOS|
+|huin|-|Android|
+|naoty|-|iOS|
+|shinnosuke_kugimiya|-|Android|
+
 
 ## 欠席のご連絡
 
