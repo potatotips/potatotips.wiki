@@ -34,7 +34,7 @@ http://connpass.com/event/14143/
 |huin|-|Android|
 |Masayuki Izumi|-|Android|
 |naoty|-|iOS|
-|しまじろう|-|iOS|
+|しまじろう|CircleCI & fastlane|iOS|
 |shinnosuke_kugimiya|-|Android|
 
 
