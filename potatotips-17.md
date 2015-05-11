@@ -17,7 +17,7 @@ http://connpass.com/event/14143/
 
 |発表者|内容|OS|
 |------|------|------|
-|sonson|-|iOS|
+|sonson|Swiftーエラーと戻り値はResult<A>で返す？|iOS|
 |nankiti|-|Android|
 |shu223|-|iOS|
 |susieyy|-|iOS|
