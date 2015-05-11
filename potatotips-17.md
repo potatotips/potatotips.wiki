@@ -26,7 +26,7 @@ http://connpass.com/event/14143/
 |Shigeki Yamato|-|Android|
 |ooba|-|iOS|
 |morizotter|-|iOS|
-|KeithYokoma|-|Android|
+|KeithYokoma|Null, the Abyss|Android|
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
 |satoshun |-|Android|
 |cattaka_net|-|Android|
