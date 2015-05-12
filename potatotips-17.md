@@ -20,7 +20,7 @@ http://connpass.com/event/14143/
 |sonson|Swiftーエラーと戻り値はResult<A>で返すのがいいのか，悪いのか|iOS|
 |nankiti|-|Android|
 |shu223|-|iOS|
-|susieyy|-|iOS|
+|susieyy|Libraries for the Swift|iOS|
 |hydrakecat|-|Android|
 |kishikawa katsumi|-|iOS|
 |Shigeki Yamato|-|Android|
