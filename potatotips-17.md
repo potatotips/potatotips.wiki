@@ -31,7 +31,7 @@ http://connpass.com/event/14143/
 |satoshun |-|Android|
 |cattaka_net|-|Android|
 |長谷川智希 |-|iOS|
-|huin|-|Android|
+|<s>huin</s>（欠席）||Android|
 |Masayuki Izumi|-|Android|
 |naoty|-|iOS|
 |しまじろう|CircleCI & fastlane|iOS|
