@@ -19,7 +19,7 @@ http://connpass.com/event/14143/
 |------|------|------|
 |sonson|Swiftーエラーと戻り値はResult<A>で返すのがいいのか，悪いのか|iOS|
 |nankiti|-|Android|
-|shu223|-|iOS|
+|shu223|殺しても死なないアプリ 〜Core Bluetooth の「状態の保存と復元」機能〜|iOS|
 |susieyy|Libraries for the Swift|iOS|
 |hydrakecat|Intro to Moshi|Android|
 |kishikawa katsumi|-|iOS|
