@@ -28,7 +28,7 @@ http://connpass.com/event/14143/
 |morizotter|プレゼンテーションがもっと楽しくなる。画面のタッチを可視化するTouchVisualizer|iOS|
 |KeithYokoma|Null, the Abyss|Android|
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
-|satoshun |-|Android|
+|satoshun|Dagger2でDI|Android|
 |cattaka_net|-|Android|
 |tomzoh （長谷川智希）|AppStore申請を一式まるっと自動化する|iOS|
 |<s>huin</s>（欠席）||Android|
