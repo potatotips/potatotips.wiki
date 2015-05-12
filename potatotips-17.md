@@ -25,7 +25,7 @@ http://connpass.com/event/14143/
 |kishikawa katsumi|-|iOS|
 |Shigeki Yamato|-|Android|
 |ooba|いつかくるそのときのために、Apple Pay対応のやり方(仮)|iOS|
-|morizotter|プレゼンテーションを華やかに。画面のタッチを可視化するTouchVisualizer|iOS|
+|morizotter|プレゼンテーションがもっと楽しくなる。画面のタッチを可視化するTouchVisualizer|iOS|
 |KeithYokoma|Null, the Abyss|Android|
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
 |satoshun |-|Android|
