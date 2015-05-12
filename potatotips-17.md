@@ -24,7 +24,7 @@ http://connpass.com/event/14143/
 |hydrakecat|-|Android|
 |kishikawa katsumi|-|iOS|
 |Shigeki Yamato|-|Android|
-|ooba|-|iOS|
+|ooba|いつかくるそのときのために、Apple Pay対応のやり方(仮)|iOS|
 |morizotter|-|iOS|
 |KeithYokoma|Null, the Abyss|Android|
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
