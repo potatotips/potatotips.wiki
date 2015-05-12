@@ -21,7 +21,7 @@ http://connpass.com/event/14143/
 |nankiti|-|Android|
 |shu223|-|iOS|
 |susieyy|Libraries for the Swift|iOS|
-|hydrakecat|-|Android|
+|hydrakecat|Intro to Moshi|Android|
 |kishikawa katsumi|-|iOS|
 |Shigeki Yamato|-|Android|
 |ooba|いつかくるそのときのために、Apple Pay対応のやり方(仮)|iOS|
