@@ -30,7 +30,7 @@ http://connpass.com/event/14143/
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
 |satoshun |-|Android|
 |cattaka_net|-|Android|
-|長谷川智希 |-|iOS|
+|tomzoh （長谷川智希）|AppStore申請を一式まるっと自動化する|iOS|
 |<s>huin</s>（欠席）||Android|
 |Masayuki Izumi|-|Android|
 |naoty|-|iOS|
