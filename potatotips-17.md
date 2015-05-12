@@ -33,7 +33,7 @@ http://connpass.com/event/14143/
 |tomzoh （長谷川智希）|AppStore申請を一式まるっと自動化する|iOS|
 |<s>huin</s>（欠席）||Android|
 |izumin5210|border-left: 1dp solid #666666;|Android|
-|naoty|-|iOS|
+|naoty|Timepiece|iOS|
 |しまじろう|CircleCI & fastlane|iOS|
 |shinnosuke_kugimiya|-|Android|
 
