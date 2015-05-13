@@ -21,7 +21,7 @@ http://connpass.com/event/14143/
 |nankiti|-|Android|
 |shu223|殺しても死なないアプリ 〜Core Bluetooth の「状態の保存と復元」機能〜|iOS|
 |susieyy|Libraries for the Swift|iOS|
-|hydrakecat|Intro to Moshi|Android|
+|hydrakecat|[Intro to Moshi](https://speakerdeck.com/hkurokawa/intro-to-moshi)|Android|
 |kishikawa katsumi|Share Data Across Extension and App with Realm|iOS|
 |Shigeki Yamato|Google Mapsを使ったアプリを作ってみた|Android|
 |ooba|いつかくるそのときのために 〜 Apple Pay対応のやりかた|iOS|
