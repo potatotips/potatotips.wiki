@@ -24,7 +24,7 @@ http://connpass.com/event/14143/
 |hydrakecat|Intro to Moshi|Android|
 |kishikawa katsumi|-|iOS|
 |Shigeki Yamato|Google Mapsを使ったアプリを作ってみた|Android|
-|ooba|いつかくるそのときのためにApple Pay対応のやりかた|iOS|
+|ooba|いつかくるそのときのために 〜 Apple Pay対応のやりかた|iOS|
 |morizotter|プレゼンテーションがもっと楽しく - 画面タッチを可視化するTouchVisualizer -|iOS|
 |KeithYokoma|Null, the Abyss|Android|
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
