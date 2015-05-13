@@ -34,7 +34,7 @@ http://connpass.com/event/14143/
 |<s>huin</s>（欠席）||Android|
 |izumin5210|border-left: 1dp solid #666666;|Android|
 |naoty|Timepiece|iOS|
-|しまじろう|CircleCI & fastlane|iOS|
+|しまじろう|fastlaneとCircleCIではじめるアプリ配布の定期実行|iOS|
 |shinnosuke_kugimiya|Kotlin使ってQiitaクライアント作った時の話|Android|
 
 
