@@ -24,7 +24,7 @@ http://connpass.com/event/14143/
 |hydrakecat|[Intro to Moshi](https://speakerdeck.com/hkurokawa/intro-to-moshi)|Android|
 |kishikawa katsumi|Share Data Across Extension and App with Realm|iOS|
 |Shigeki Yamato|Google Mapsを使ったアプリを作ってみた|Android|
-|ooba|いつかくるそのときのために 〜 Apple Pay対応のやりかた|iOS|
+|ooba|[いつかくるそのときのために 〜 Apple Pay対応のやりかた](https://speakerdeck.com/bricklife/apple-paydui-ying-falseyarikata)|iOS|
 |morizotter|[プレゼンテーションがもっと楽しく - 画面タッチを可視化するTouchVisualizer -](https://speakerdeck.com/morizotter/touchvisualizer-demo-movie-number-potatotips)|iOS|
 |KeithYokoma|[Null, the Abyss](https://speakerdeck.com/keithyokoma/null-the-abyss)|Android|
 |_mono|[意外と苦労する、一部の画面のみランドスケープ表示を許容する方法](http://www.slideshare.net/mono0926/ss-48089089)|iOS|
