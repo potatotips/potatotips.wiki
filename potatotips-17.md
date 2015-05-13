@@ -26,7 +26,7 @@ http://connpass.com/event/14143/
 |Shigeki Yamato|Google Mapsを使ったアプリを作ってみた|Android|
 |ooba|いつかくるそのときのために 〜 Apple Pay対応のやりかた|iOS|
 |morizotter|プレゼンテーションがもっと楽しく - 画面タッチを可視化するTouchVisualizer -|iOS|
-|KeithYokoma|Null, the Abyss|Android|
+|KeithYokoma|[Null, the Abyss](https://speakerdeck.com/keithyokoma/null-the-abyss)|Android|
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
 |satoshun|Dagger2でDI|Android|
 |cattaka_net|SQLiteDatabaseを無理矢理覗く〜開発中だからできる荒技〜|Android|
