@@ -33,7 +33,7 @@ http://connpass.com/event/14143/
 |tomzoh （長谷川智希）|AppStore申請を一式まるっと自動化する|iOS|
 |<s>huin</s>（欠席）||Android|
 |izumin5210|border-left: 1dp solid #666666;|Android|
-|naoty|Timepiece|iOS|
+|naoty|[Timepiece](https://speakerdeck.com/naoty/timepiece)|iOS|
 |しまじろう|[fastlaneとCircleCIではじめるアプリ配布の定期実行](https://speakerdeck.com/hedjirog/continuous-deployment-with-fastlane-and-circleci)|iOS|
 |shinnosuke_kugimiya|[Kotlin使ってQiitaクライアント作った時の話](http://www.slideshare.net/shinnosukekugimiya/kotlin-qiitlin)|Android|
 
