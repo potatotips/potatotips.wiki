@@ -35,7 +35,7 @@ http://connpass.com/event/14143/
 |izumin5210|border-left: 1dp solid #666666;|Android|
 |naoty|Timepiece|iOS|
 |しまじろう|CircleCI & fastlane|iOS|
-|shinnosuke_kugimiya|-|Android|
+|shinnosuke_kugimiya|Kotlin使ってQiitaクライアント作った時の話|Android|
 
 
 ## 欠席のご連絡
