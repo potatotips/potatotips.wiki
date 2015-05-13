@@ -27,7 +27,7 @@ http://connpass.com/event/14143/
 |ooba|いつかくるそのときのために 〜 Apple Pay対応のやりかた|iOS|
 |morizotter|プレゼンテーションがもっと楽しく - 画面タッチを可視化するTouchVisualizer -|iOS|
 |KeithYokoma|[Null, the Abyss](https://speakerdeck.com/keithyokoma/null-the-abyss)|Android|
-|_mono|(意外と苦労する、一部の画面のみランドスケープ表示を許容する方法)[http://www.slideshare.net/mono0926/ss-48089089]|iOS|
+|_mono|[意外と苦労する、一部の画面のみランドスケープ表示を許容する方法](http://www.slideshare.net/mono0926/ss-48089089)|iOS|
 |satoshun|Dagger2でDI|Android|
 |cattaka_net|SQLiteDatabaseを無理矢理覗く〜開発中だからできる荒技〜|Android|
 |tomzoh （長谷川智希）|AppStore申請を一式まるっと自動化する|iOS|
