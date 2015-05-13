@@ -23,7 +23,7 @@ http://connpass.com/event/14143/
 |susieyy|Libraries for the Swift|iOS|
 |hydrakecat|Intro to Moshi|Android|
 |kishikawa katsumi|-|iOS|
-|Shigeki Yamato|-|Android|
+|Shigeki Yamato|Google Mapsを使ったアプリを作ってみた|Android|
 |ooba|いつかくるそのときのために、Apple Pay対応のやり方(仮)|iOS|
 |morizotter|プレゼンテーションがもっと楽しくなる。画面のタッチを可視化するTouchVisualizer|iOS|
 |KeithYokoma|Null, the Abyss|Android|
