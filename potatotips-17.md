@@ -29,7 +29,7 @@ http://connpass.com/event/14143/
 |KeithYokoma|Null, the Abyss|Android|
 |_mono|意外と苦労する、一部の画面のみランドスケープ表示を許容する方法|iOS|
 |satoshun|Dagger2でDI|Android|
-|cattaka_net|-|Android|
+|cattaka_net|SQLiteDatabaseを無理矢理覗く〜開発中だからできる荒技〜|Android|
 |tomzoh （長谷川智希）|AppStore申請を一式まるっと自動化する|iOS|
 |<s>huin</s>（欠席）||Android|
 |izumin5210|border-left: 1dp solid #666666;|Android|
