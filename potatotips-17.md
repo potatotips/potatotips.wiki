@@ -22,7 +22,7 @@ http://connpass.com/event/14143/
 |shu223|殺しても死なないアプリ 〜Core Bluetooth の「状態の保存と復元」機能〜|iOS|
 |susieyy|Libraries for the Swift|iOS|
 |hydrakecat|Intro to Moshi|Android|
-|kishikawa katsumi|-|iOS|
+|kishikawa katsumi|Share Data Across Extension and App with Realm|iOS|
 |Shigeki Yamato|Google Mapsを使ったアプリを作ってみた|Android|
 |ooba|いつかくるそのときのために 〜 Apple Pay対応のやりかた|iOS|
 |morizotter|プレゼンテーションがもっと楽しく - 画面タッチを可視化するTouchVisualizer -|iOS|
