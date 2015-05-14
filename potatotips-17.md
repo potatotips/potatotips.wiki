@@ -20,7 +20,7 @@ http://connpass.com/event/14143/
 |sonson|Swiftーエラーと戻り値はResult<A>で返すのがいいのか，悪いのか|iOS|
 |nankiti|-|Android|
 |shu223|[殺しても死なないアプリ 〜Core Bluetooth の「状態の保存と復元」機能〜](http://d.hatena.ne.jp/shu223/20150514/1431556680)|iOS|
-|susieyy|[Libraries for the Swift](Libraries for the Swift)|iOS|
+|susieyy|[Libraries for the Swift](https://speakerdeck.com/susieyy/libraries-for-the-swift)|iOS|
 |hydrakecat|[Intro to Moshi](https://speakerdeck.com/hkurokawa/intro-to-moshi)|Android|
 |kishikawa katsumi|Share Data Across Extension and App with Realm|iOS|
 |Shigeki Yamato|Google Mapsを使ったアプリを作ってみた|Android|
