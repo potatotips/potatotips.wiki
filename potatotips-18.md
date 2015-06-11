@@ -28,7 +28,7 @@ http://connpass.com/event/15015
 |Hiroki Kato (cockscomb)|-|iOS|
 |takahirom|-|Android|
 |taketo1024|-|iOS|
-|KeithYokoma|-|Android|
+|KeithYokoma|Android Media Hacks|Android|
 |sahomaeta|-|iOS|
 |Koichi_Kukino|-|Android|
 
