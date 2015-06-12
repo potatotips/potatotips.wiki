@@ -19,12 +19,16 @@ http://connpass.com/event/15015
 |------|------|------|
 |yokozeki_hideki|-|iOS|
 |Shigeki Yamato|-|Android|
+|kouchi67|-|iOS|
 |kumabook|-|iOS|
 |korodroid|-|Android|
+|sakamoto yasuhiro|-|iOS|
 |niwatako |-|iOS|
 |hydrakecat|-|Android|
+|tomoki iwai|-|Android|
 |_mpon|-|iOS|
 |Keisuke Kobayashi |-|Android|
+|daisuke0131|-|iOS|
 |Hiroki Kato (cockscomb)|-|iOS|
 |takahirom|-|Android|
 |taketo1024|-|iOS|
