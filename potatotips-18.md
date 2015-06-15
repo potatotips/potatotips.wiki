@@ -25,7 +25,7 @@ http://connpass.com/event/15015
 |sakamoto yasuhiro|Intercomによるチャット実装|iOS|
 |niwatako |-|iOS|
 |hydrakecat|-|Android|
-|tomoki iwai|-|Android|
+|tomoki iwai|Android カードUI Tips|Android|
 |_mpon|-|iOS|
 |Keisuke Kobayashi |-|Android|
 |daisuke0131|-|iOS|
