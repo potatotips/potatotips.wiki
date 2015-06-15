@@ -33,7 +33,7 @@ http://connpass.com/event/15015
 |takahirom|-|Android|
 |taketo1024|-|iOS|
 |KeithYokoma|Android Media Hacks|Android|
-|sahomaeta|-|iOS|
+|shu223|-|iOS|
 |Koichi_Kukino|-|Android|
 
 
