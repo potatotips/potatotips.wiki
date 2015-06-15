@@ -21,7 +21,7 @@ http://connpass.com/event/15015
 |Shigeki Yamato|-|Android|
 |kouchi67|-|iOS|
 |kumabook|-|iOS|
-|korodroid|-|Android|
+|korodroid|Android M Developer Preview & Wear最新トピック|Android|
 |sakamoto yasuhiro|Intercomによるチャット実装|iOS|
 |niwatako |-|iOS|
 |hydrakecat|-|Android|
