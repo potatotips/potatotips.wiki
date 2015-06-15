@@ -26,7 +26,7 @@ http://connpass.com/event/15015
 |niwatako |-|iOS|
 |hydrakecat|-|Android|
 |tomoki iwai|Android カードUI Tips|Android|
-|_mpon|-|iOS|
+|_mpon|UI Testingの非同期な仕組み|iOS|
 |Keisuke Kobayashi |CircleCIと半年間格闘してみた|Android|
 |daisuke0131|UIViewにまつわるあれこれ|iOS|
 |Hiroki Kato (cockscomb)|-|iOS|
