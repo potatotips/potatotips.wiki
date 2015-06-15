@@ -28,7 +28,7 @@ http://connpass.com/event/15015
 |tomoki iwai|Android カードUI Tips|Android|
 |_mpon|-|iOS|
 |Keisuke Kobayashi |-|Android|
-|daisuke0131|-|iOS|
+|daisuke0131|UIViewにまつわるあれこれ|iOS|
 |Hiroki Kato (cockscomb)|-|iOS|
 |takahirom|Android Support Annotations|Android|
 |taketo1024|-|iOS|
