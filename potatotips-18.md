@@ -22,7 +22,7 @@ http://connpass.com/event/15015
 |kouchi67|-|iOS|
 |kumabook|-|iOS|
 |korodroid|-|Android|
-|sakamoto yasuhiro|-|iOS|
+|sakamoto yasuhiro|Intercomによるチャット実装|iOS|
 |niwatako |-|iOS|
 |hydrakecat|-|Android|
 |tomoki iwai|-|Android|
