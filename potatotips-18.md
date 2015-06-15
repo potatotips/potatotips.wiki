@@ -30,7 +30,7 @@ http://connpass.com/event/15015
 |Keisuke Kobayashi |-|Android|
 |daisuke0131|-|iOS|
 |Hiroki Kato (cockscomb)|-|iOS|
-|takahirom|-|Android|
+|takahirom|Android Support Annotations|Android|
 |taketo1024|-|iOS|
 |KeithYokoma|Android Media Hacks|Android|
 |shu223|-|iOS|
