@@ -27,7 +27,7 @@ http://connpass.com/event/15015
 |hydrakecat|-|Android|
 |tomoki iwai|Android カードUI Tips|Android|
 |_mpon|-|iOS|
-|Keisuke Kobayashi |-|Android|
+|Keisuke Kobayashi |CircleCIと半年間格闘してみた|Android|
 |daisuke0131|UIViewにまつわるあれこれ|iOS|
 |Hiroki Kato (cockscomb)|-|iOS|
 |takahirom|Android Support Annotations|Android|
