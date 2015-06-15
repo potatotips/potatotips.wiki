@@ -17,7 +17,7 @@ http://connpass.com/event/15015
 
 |発表者|内容|OS|
 |------|------|------|
-|yokozeki_hideki|-|iOS|
+|yokozeki_hideki|カレンダーイベントの扱いtips|iOS|
 |Shigeki Yamato|-|Android|
 |kouchi67|-|iOS|
 |kumabook|-|iOS|
