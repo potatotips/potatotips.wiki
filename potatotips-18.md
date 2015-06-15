@@ -34,7 +34,7 @@ http://connpass.com/event/15015
 |taketo1024|-|iOS|
 |KeithYokoma|Android Media Hacks|Android|
 |shu223|-|iOS|
-|Koichi_Kukino|-|Android|
+|Koichi_Kukino|PerformanceTestにまつわるTips|Android|
 
 
 ## 欠席のご連絡
