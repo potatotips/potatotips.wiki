@@ -17,6 +17,10 @@ http://connpass.com/event/16295
 
 |発表者|内容|OS|
 |------|------|------|
+|gfx|-|Android|
+|yagi|-|Android|
+|nishiyama|-|iOS|
+|tokorom|-|iOS|
 |-|-|iOS|
 |-|-|Android|
 
