@@ -19,7 +19,7 @@ http://connpass.com/event/15015
 |------|------|------|
 |yokozeki_hideki|カレンダーイベントの扱いtips|iOS|
 |Shigeki Yamato| Alternative WebView |Android|
-|kouchi67|-|iOS|
+|kouchi67|現在のAppCode事情あれこれ|iOS|
 |kumabook|ReactiveCocoaをswiftでめちゃライトに導入してみたおはなし|iOS|
 |korodroid|Android M Developer Preview & Wear最新トピック|Android|
 |sakamoto yasuhiro|Intercomによるチャット実装|iOS|
