@@ -30,7 +30,7 @@ http://connpass.com/event/15015
 |Keisuke Kobayashi |CircleCIと半年間格闘してみた|Android|
 |daisuke0131|[UIViewにまつわるあれこれ](http://www.slideshare.net/daisukeyamashita180/18potatotips-yamashita)|iOS|
 |Hiroki Kato (cockscomb)|Layout System Improvements in iOS 9|iOS|
-|takahirom|Android Support Annotations|Android|
+|takahirom|[Android Support Annotations](https://speakerdeck.com/takahirom/android-support-annotations)|Android|
 |taketo1024|ObjC→Swift 続・自動変換の野望|iOS|
 |KeithYokoma|[Android Media Hacks](https://speakerdeck.com/keithyokoma/android-media-hacks)|Android|
 |shu223|[watchOS 2 新機能の細かい話](http://d.hatena.ne.jp/shu223/20150616/1434454680)|iOS|
