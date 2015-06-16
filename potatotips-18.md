@@ -28,7 +28,7 @@ http://connpass.com/event/15015
 |tomoki iwai|Android カードUI Tips|Android|
 |_mpon|UI Testingの非同期な仕組み|iOS|
 |Keisuke Kobayashi |CircleCIと半年間格闘してみた|Android|
-|daisuke0131|UIViewにまつわるあれこれ|iOS|
+|daisuke0131|[UIViewにまつわるあれこれ](http://www.slideshare.net/daisukeyamashita180/18potatotips-yamashita)|iOS|
 |Hiroki Kato (cockscomb)|Layout System Improvements in iOS 9|iOS|
 |takahirom|Android Support Annotations|Android|
 |taketo1024|ObjC→Swift 続・自動変換の野望|iOS|
