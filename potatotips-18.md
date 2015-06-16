@@ -34,7 +34,7 @@ http://connpass.com/event/15015
 |taketo1024|続 ObjC→Swift 自動変換の野望|iOS|
 |KeithYokoma|[Android Media Hacks](https://speakerdeck.com/keithyokoma/android-media-hacks)|Android|
 |shu223|-|iOS|
-|Koichi_Kukino|UIのPerformanceTest Tips|Android|
+|Koichi_Kukino|[UIのPerformanceTest Tips](https://speakerdeck.com/cookych/uifalseperformancetest-tips)|Android|
 
 
 ## 欠席のご連絡
