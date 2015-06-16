@@ -24,7 +24,7 @@ http://connpass.com/event/15015
 |korodroid|Android M Developer Preview & Wear最新トピック|Android|
 |sakamoto yasuhiro|Intercomによるチャット実装|iOS|
 |niwatako |-|iOS|
-|hydrakecat|-|Android|
+|hydrakecat|Killing Me Softly|Android|
 |tomoki iwai|Android カードUI Tips|Android|
 |_mpon|UI Testingの非同期な仕組み|iOS|
 |Keisuke Kobayashi |CircleCIと半年間格闘してみた|Android|
