@@ -33,7 +33,7 @@ http://connpass.com/event/15015
 |takahirom|Android Support Annotations|Android|
 |taketo1024|続 ObjC→Swift 自動変換の野望|iOS|
 |KeithYokoma|[Android Media Hacks](https://speakerdeck.com/keithyokoma/android-media-hacks)|Android|
-|shu223|-|iOS|
+|shu223|watchOS 2 新機能の細かい話|iOS|
 |Koichi_Kukino|[UIのPerformanceTest Tips](https://speakerdeck.com/cookych/uifalseperformancetest-tips)|Android|
 
 
