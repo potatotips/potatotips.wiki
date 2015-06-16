@@ -29,7 +29,7 @@ http://connpass.com/event/15015
 |_mpon|UI Testingの非同期な仕組み|iOS|
 |Keisuke Kobayashi |CircleCIと半年間格闘してみた|Android|
 |daisuke0131|UIViewにまつわるあれこれ|iOS|
-|Hiroki Kato (cockscomb)|-|iOS|
+|Hiroki Kato (cockscomb)|Layout System Improvements in iOS 9|iOS|
 |takahirom|Android Support Annotations|Android|
 |taketo1024|-|iOS|
 |KeithYokoma|Android Media Hacks|Android|
