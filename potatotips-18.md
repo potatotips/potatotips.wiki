@@ -32,7 +32,7 @@ http://connpass.com/event/15015
 |Hiroki Kato (cockscomb)|Layout System Improvements in iOS 9|iOS|
 |takahirom|Android Support Annotations|Android|
 |taketo1024|続 ObjC→Swift 自動変換の野望|iOS|
-|KeithYokoma|Android Media Hacks|Android|
+|KeithYokoma|[Android Media Hacks](https://speakerdeck.com/keithyokoma/android-media-hacks)|Android|
 |shu223|-|iOS|
 |Koichi_Kukino|UIのPerformanceTest Tips|Android|
 
