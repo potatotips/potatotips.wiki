@@ -23,7 +23,7 @@ http://connpass.com/event/15015
 |kumabook|ReactiveCocoaをswiftでめちゃライトに導入してみたおはなし|iOS|
 |korodroid|Android M Developer Preview & Wear最新トピック|Android|
 |sakamoto yasuhiro|Intercomによるチャット実装|iOS|
-|niwatako |-|iOS|
+|niwatako |10万回で死んだNSURLConnection|iOS|
 |hydrakecat|[Killing Me Softly](https://speakerdeck.com/hkurokawa/killing-me-softly)|Android|
 |tomoki iwai|Android カードUI Tips|Android|
 |_mpon|UI Testingの非同期な仕組み|iOS|
