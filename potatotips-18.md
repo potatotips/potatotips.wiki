@@ -18,7 +18,7 @@ http://connpass.com/event/15015
 |発表者|内容|OS|
 |------|------|------|
 |yokozeki_hideki|カレンダーイベントの扱いtips|iOS|
-|Shigeki Yamato|-|Android|
+|Shigeki Yamato| Alternative WebView |Android|
 |kouchi67|-|iOS|
 |kumabook|ReactiveCocoaをswiftでめちゃライトに導入してみたおはなし|iOS|
 |korodroid|Android M Developer Preview & Wear最新トピック|Android|
