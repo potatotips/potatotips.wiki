@@ -27,7 +27,7 @@ http://connpass.com/event/15015
 |hydrakecat|[Killing Me Softly](https://speakerdeck.com/hkurokawa/killing-me-softly)|Android|
 |tomoki iwai|Android カードUI Tips|Android|
 |_mpon|UI Testingの非同期な仕組み|iOS|
-|Keisuke Kobayashi |CircleCIと半年間格闘してみた|Android|
+|Keisuke Kobayashi |[CircleCIと半年間格闘してみた](https://speakerdeck.com/kobakei/circlecitoban-nian-jian-ge-dou-sitemita)|Android|
 |daisuke0131|[UIViewにまつわるあれこれ](http://www.slideshare.net/daisukeyamashita180/18potatotips-yamashita)|iOS|
 |Hiroki Kato (cockscomb)|Layout System Improvements in iOS 9|iOS|
 |takahirom|[Android Support Annotations](https://speakerdeck.com/takahirom/android-support-annotations)|Android|
