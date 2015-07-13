@@ -33,7 +33,7 @@ http://connpass.com/event/16295
 |Hiroki Kato (cockscomb)|-|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
 |_mpon|-|iOS|
-|__tai2__|-|Android|
+|[@__tai2__](https://twitter.com/__tai2__)|Flow, Mortar and **Dagger 2** のTIPS|Android|
 |nakajijapan|-|iOS|
 
 
