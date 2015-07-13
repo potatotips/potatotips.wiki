@@ -19,7 +19,7 @@ http://connpass.com/event/16295
 |------|------|------|
 |gfx|-|Android|
 |nishiyama|-|iOS|
-|futabooo|-|Android|
+|futabooo|Push通知を届けるために|Android|
 |kitasuke|WWDCのチケット外れてもSFに行った方が良い理由|iOS|
 |cattaka_net|-|Android|
 |shu223|-|iOS|
