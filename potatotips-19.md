@@ -18,11 +18,24 @@ http://connpass.com/event/16295
 |発表者|内容|OS|
 |------|------|------|
 |gfx|-|Android|
-|yagi|-|Android|
 |nishiyama|-|iOS|
+|futabooo|-|Android|
+|kitasuke|-|iOS|
+|cattaka_net|-|Android|
+|shu223|-|iOS|
+|funnelbit|-|Android|
+|Muukii|-|iOS|
+|yagi|-|Android|
 |tokorom|-|iOS|
-|-|-|iOS|
-|-|-|Android|
+|Shigeki Yamato|-|Android|
+|kishikawa katsumi|-|iOS|
+|mochico|-|Android|
+|Hiroki Kato (cockscomb)|-|iOS|
+|@wasabeef_jp|-|Android|
+|_mpon|-|iOS|
+|__tai2__|-|Android|
+|nakajijapan|-|iOS|
+
 
 ## 欠席のご連絡
 
