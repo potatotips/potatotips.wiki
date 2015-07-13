@@ -24,7 +24,7 @@ http://connpass.com/event/16295
 |cattaka_net|-|Android|
 |shu223|-|iOS|
 |funnelbit|-|Android|
-|Muukii|-|iOS|
+|Muukii|新しいCoreDataライブラリ|iOS|
 |yagi|-|Android|
 |tokorom|-|iOS|
 |Shigeki Yamato|-|Android|
