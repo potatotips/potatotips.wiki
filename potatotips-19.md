@@ -31,7 +31,7 @@ http://connpass.com/event/16295
 |kishikawa katsumi|-|iOS|
 |mochico|-|Android|
 |Hiroki Kato (cockscomb)|-|iOS|
-|@wasabeef_jp|airbnb/DeepLinkDispatch|Android|
+|[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
 |_mpon|-|iOS|
 |__tai2__|-|Android|
 |nakajijapan|-|iOS|
