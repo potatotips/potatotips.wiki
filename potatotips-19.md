@@ -30,7 +30,7 @@ http://connpass.com/event/16295
 |Shigeki Yamato|-|Android|
 |kishikawa katsumi|-|iOS|
 |[mochico](https://twitter.com/_mochicon_)|進化するGoogle Cloud Messaging|Android|
-|Hiroki Kato (cockscomb)|-|iOS|
+|Hiroki Kato (cockscomb)|UTI|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
 |_mpon|-|iOS|
 |[@__tai2__](https://twitter.com/__tai2__)|Flow, Mortar and **Dagger 2** のTIPS|Android|
