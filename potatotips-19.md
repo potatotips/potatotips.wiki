@@ -23,7 +23,7 @@ http://connpass.com/event/16295
 |[kitasuke](https://twitter.com/kitasuke)|[WWDCのチケット外れてもSFに行った方が良い理由](http://www.slideshare.net/kitasuke/wwdc2015-50504194)|iOS|
 |cattaka_net|メソッドを外部から無理やり叩く〜開発中だからできる荒技〜|Android|
 |shu223|[Core Graphics on watchOS 2](http://d.hatena.ne.jp/shu223/20150714/1436875676)|iOS|
-|funnelbit|Android M からの Web Messaging|Android|
+|funnelbit|[Android M からの Web Messaging](https://speakerdeck.com/funnelbit/webmessaging)|Android|
 |[Muukii](https://twitter.com/muukii0803)|[新しいCoreDataライブラリ](https://speakerdeck.com/muukii0803/new-library-for-coredata)|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[はじめようData Binding](https://speakerdeck.com/sys1yagi/hazimeyoudata-binding-1)|Android|
 |tokorom|[画面遷移と私](https://speakerdeck.com/tokorom/hua-mian-qian-yi-tosi-ios)|iOS|
