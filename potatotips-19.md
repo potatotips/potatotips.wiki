@@ -27,7 +27,7 @@ http://connpass.com/event/16295
 |[Muukii](https://twitter.com/muukii0803)|[新しいCoreDataライブラリ](https://speakerdeck.com/muukii0803/new-library-for-coredata)|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|はじめようData Binding|Android|
 |tokorom|-|iOS|
-|Shigeki Yamato|-|Android|
+|<s>Shigeki Yamato</s>|(欠席)|Android|
 |kishikawa katsumi|-|iOS|
 |[mochico](https://twitter.com/_mochicon_)|進化するGoogle Cloud Messaging|Android|
 |Hiroki Kato (cockscomb)|UTI|iOS|
@@ -35,7 +35,7 @@ http://connpass.com/event/16295
 |[@_mpon](https://twitter.com/_mpon)|iPad MultiTasking|iOS|
 |[@__tai2__](https://twitter.com/__tai2__)|Flow, Mortar and **Dagger 2** のTIPS|Android|
 |nakajijapan|Introducing Teiten|iOS|
-
+|izumin5210|-|Android|
 
 ## 欠席のご連絡
 
