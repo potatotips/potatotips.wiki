@@ -25,7 +25,7 @@ http://connpass.com/event/16295
 |shu223|-|iOS|
 |funnelbit|-|Android|
 |Muukii|新しいCoreDataライブラリ|iOS|
-|yagi|-|Android|
+|yagi|はじめようData Binding|Android|
 |tokorom|-|iOS|
 |Shigeki Yamato|-|Android|
 |kishikawa katsumi|-|iOS|
