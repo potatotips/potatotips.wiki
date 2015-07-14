@@ -25,7 +25,7 @@ http://connpass.com/event/16295
 |shu223|Core Graphics on watchOS 2|iOS|
 |funnelbit|Android M からの Web Messaging|Android|
 |[Muukii](https://twitter.com/muukii0803)|[新しいCoreDataライブラリ](https://speakerdeck.com/muukii0803/new-library-for-coredata)|iOS|
-|[@sys1yagi](https://twitter.com/sys1yagi)|はじめようData Binding|Android|
+|[@sys1yagi](https://twitter.com/sys1yagi)|[はじめようData Binding](https://speakerdeck.com/sys1yagi/hazimeyoudata-binding-1)|Android|
 |tokorom|画面遷移と私|iOS|
 |<s>Shigeki Yamato</s>|(欠席)|Android|
 |kishikawa katsumi|-|iOS|
