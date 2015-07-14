@@ -26,7 +26,7 @@ http://connpass.com/event/16295
 |funnelbit|Android M からの Web Messaging|Android|
 |[Muukii](https://twitter.com/muukii0803)|[新しいCoreDataライブラリ](https://speakerdeck.com/muukii0803/new-library-for-coredata)|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|[はじめようData Binding](https://speakerdeck.com/sys1yagi/hazimeyoudata-binding-1)|Android|
-|tokorom|画面遷移と私|iOS|
+|tokorom|(画面遷移と私)[https://speakerdeck.com/tokorom/hua-mian-qian-yi-tosi-ios]|iOS|
 |<s>Shigeki Yamato</s>|(欠席)|Android|
 |kishikawa katsumi|[Breaking changes for Foundation API](https://speakerdeck.com/kishikawakatsumi/breaking-changes-for-foundation-api)|iOS|
 |[mochico](https://twitter.com/_mochicon_)|GCM Topic Messaging|Android|
