@@ -23,7 +23,7 @@ http://connpass.com/event/16295
 |kitasuke|WWDCのチケット外れてもSFに行った方が良い理由|iOS|
 |cattaka_net|メソッドを外部から無理やり叩く〜開発中だからできる荒技〜|Android|
 |shu223|-|iOS|
-|funnelbit|-|Android|
+|funnelbit|Android M からの Web Messaging|Android|
 |[Muukii](https://twitter.com/muukii0803)|[新しいCoreDataライブラリ](https://speakerdeck.com/muukii0803/new-library-for-coredata)|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|はじめようData Binding|Android|
 |tokorom|-|iOS|
