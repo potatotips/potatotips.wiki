@@ -20,7 +20,7 @@ http://connpass.com/event/16295
 |gfx|RxT4A|Android|
 |[yuseinishiyama](https://twitter.com/yuseinishiyama)|[Making Your App Static](https://speakerdeck.com/yuseinishiyama/making-your-app-static)|iOS|
 |[@futabooo](https://twitter.com/futabooo)|[Push通知を届けるために](https://speakerdeck.com/futaboooo/pushtong-zhi-wojie-kerutameni)|Android|
-|kitasuke|WWDCのチケット外れてもSFに行った方が良い理由|iOS|
+|kitasuke|[WWDCのチケット外れてもSFに行った方が良い理由](http://www.slideshare.net/kitasuke/wwdc2015-50504194)|iOS|
 |cattaka_net|メソッドを外部から無理やり叩く〜開発中だからできる荒技〜|Android|
 |shu223|Core Graphics on watchOS 2|iOS|
 |funnelbit|Android M からの Web Messaging|Android|
