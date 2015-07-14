@@ -29,7 +29,7 @@ http://connpass.com/event/16295
 |tokorom|-|iOS|
 |Shigeki Yamato|-|Android|
 |kishikawa katsumi|-|iOS|
-|mochico|-|Android|
+|mochico|進化するGoogle Cloud Messaging|Android|
 |Hiroki Kato (cockscomb)|-|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
 |_mpon|-|iOS|
