@@ -29,7 +29,7 @@ http://connpass.com/event/16295
 |tokorom|[画面遷移と私](https://speakerdeck.com/tokorom/hua-mian-qian-yi-tosi-ios)|iOS|
 |<s>Shigeki Yamato</s>|(欠席)|Android|
 |kishikawa katsumi|[Breaking changes for Foundation API](https://speakerdeck.com/kishikawakatsumi/breaking-changes-for-foundation-api)|iOS|
-|[mochico](https://twitter.com/_mochicon_)|GCM Topic Messaging|Android|
+|[mochico](https://twitter.com/_mochicon_)|[GCM Topic Messaging](https://speakerdeck.com/mochico/gcm-topic-messaging)|Android|
 |Hiroki Kato (cockscomb)|[UTI](https://speakerdeck.com/cockscomb/uti)|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
 |[@_mpon](https://twitter.com/_mpon)|iPad MultiTasking|iOS|
