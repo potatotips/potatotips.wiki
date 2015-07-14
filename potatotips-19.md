@@ -21,7 +21,7 @@ http://connpass.com/event/16295
 |[yuseinishiyama](https://twitter.com/yuseinishiyama)|Making Your App Static|iOS|
 |futabooo|Push通知を届けるために|Android|
 |kitasuke|WWDCのチケット外れてもSFに行った方が良い理由|iOS|
-|cattaka_net|-|Android|
+|cattaka_net|メソッドを外部から無理やり叩く〜開発中だからできる荒技〜|Android|
 |shu223|-|iOS|
 |funnelbit|-|Android|
 |[Muukii](https://twitter.com/muukii0803)|[新しいCoreDataライブラリ](https://speakerdeck.com/muukii0803/new-library-for-coredata)|iOS|
