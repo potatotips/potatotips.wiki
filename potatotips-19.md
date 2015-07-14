@@ -26,10 +26,10 @@ http://connpass.com/event/16295
 |funnelbit|Android M からの Web Messaging|Android|
 |[Muukii](https://twitter.com/muukii0803)|[新しいCoreDataライブラリ](https://speakerdeck.com/muukii0803/new-library-for-coredata)|iOS|
 |[@sys1yagi](https://twitter.com/sys1yagi)|はじめようData Binding|Android|
-|tokorom|[画面遷移と私](https://speakerdeck.com/tokorom/hua-mian-qian-yi-tosi-ios)|iOS|
+|tokorom|画面遷移と私|iOS|
 |<s>Shigeki Yamato</s>|(欠席)|Android|
 |kishikawa katsumi|-|iOS|
-|[mochico](https://twitter.com/_mochicon_)|進化するGoogle Cloud Messaging|Android|
+|[mochico](https://twitter.com/_mochicon_)|GCM Topic Messaging|Android|
 |Hiroki Kato (cockscomb)|UTI|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
 |[@_mpon](https://twitter.com/_mpon)|iPad MultiTasking|iOS|
