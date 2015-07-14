@@ -34,7 +34,7 @@ http://connpass.com/event/16295
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
 |_mpon|-|iOS|
 |[@__tai2__](https://twitter.com/__tai2__)|Flow, Mortar and **Dagger 2** のTIPS|Android|
-|nakajijapan|-|iOS|
+|nakajijapan|Introducing Teiten|iOS|
 
 
 ## 欠席のご連絡
