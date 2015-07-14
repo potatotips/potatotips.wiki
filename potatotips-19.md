@@ -35,7 +35,7 @@ http://connpass.com/event/16295
 |[@_mpon](https://twitter.com/_mpon)|iPad MultiTasking|iOS|
 |[@__tai2__](https://twitter.com/__tai2__)|Flow, Mortar and **Dagger 2** のTIPS|Android|
 |nakajijapan|Introducing Teiten|iOS|
-|izumin5210|-|Android|
+|izumin5210|Introduction to APT|Android|
 
 ## 欠席のご連絡
 
