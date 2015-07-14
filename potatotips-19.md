@@ -28,8 +28,7 @@ http://connpass.com/event/16295
 |[@sys1yagi](https://twitter.com/sys1yagi)|[はじめようData Binding](https://speakerdeck.com/sys1yagi/hazimeyoudata-binding-1)|Android|
 |tokorom|画面遷移と私|iOS|
 |<s>Shigeki Yamato</s>|(欠席)|Android|
-|kishikawa katsumi|[Breaking changes
-for Foundation API](https://speakerdeck.com/kishikawakatsumi/breaking-changes-for-foundation-api)|iOS|
+|kishikawa katsumi|[Breaking changes for Foundation API](https://speakerdeck.com/kishikawakatsumi/breaking-changes-for-foundation-api)|iOS|
 |[mochico](https://twitter.com/_mochicon_)|GCM Topic Messaging|Android|
 |Hiroki Kato (cockscomb)|UTI|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
