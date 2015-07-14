@@ -18,7 +18,7 @@ http://connpass.com/event/16295
 |発表者|内容|OS|
 |------|------|------|
 |gfx|-|Android|
-|nishiyama|-|iOS|
+|[yuseinishiyama](https://twitter.com/yuseinishiyama)|Making Your App Static|iOS|
 |futabooo|Push通知を届けるために|Android|
 |kitasuke|WWDCのチケット外れてもSFに行った方が良い理由|iOS|
 |cattaka_net|-|Android|
