@@ -31,7 +31,7 @@ http://connpass.com/event/16295
 |kishikawa katsumi|[Breaking changes for Foundation API](https://speakerdeck.com/kishikawakatsumi/breaking-changes-for-foundation-api)|iOS|
 |[mochico](https://twitter.com/_mochicon_)|[GCM Topic Messaging](https://speakerdeck.com/mochico/gcm-topic-messaging)|Android|
 |Hiroki Kato (cockscomb)|[UTI](https://speakerdeck.com/cockscomb/uti)|iOS|
-|[@wasabeef_jp](https://twitter.com/wasabeef_jp)|airbnb/DeepLinkDispatch|Android|
+|[@wasabeef_jp](https://twitter.com/wasabeef_jp)|[airbnb/DeepLinkDispatch](https://speakerdeck.com/wasabeef/introduction-to-deeplinkdispatch)|Android|
 |[@_mpon](https://twitter.com/_mpon)|iPad MultiTasking|iOS|
 |[@__tai2__](https://twitter.com/__tai2__)|[Flow, Mortar and **Dagger 2** のTIPS](http://www.slideshare.net/taijumuto/dagger2)|Android|
 |[nakajijapan](https://twitter.com/nakajijapan)|[Introducing Teiten](https://speakerdeck.com/nakajijapan/introducing-teiten)|iOS|
