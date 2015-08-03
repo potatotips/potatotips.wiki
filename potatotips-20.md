@@ -17,9 +17,24 @@ http://connpass.com/event/17624
 
 |発表者|内容|OS|
 |------|------|------|
-|-|-|iOS|
-|-|-|Android|
-|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[ContentsBlocker](https://speakerdeck.com/toyship)|iOS|
+|[@sakmtech](https://twitter.com/sakmtech)||iOS|
+|[@mo_to_44](https://twitter.com/mo_to_44)||iOS|
+|[@kgmyshin](https://twitter.com/kgmyshin)||Android|
+|[@yimajo](https://twitter.com/yimajo)||iOS|
+|[@tarotaro4](https://twitter.com/tarotaro4)||Android|
+|[@horimislime](https://twitter.com/horimislime)||iOS|
+|AkihiroShiota||Android|
+|[@jeffsuke](https://twitter.com/jeffsuke)||iOS|
+|[@izumin5210](https://twitter.com/izumin5210)||Android|
+|[@tomzoh](https://twitter.com/tomzoh)||iOS|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
+|[@kitasuke](https://twitter.com/kitasuke)||iOS|
+|[@wasabeef_jp](https://twitter.com/wasabeef_jp)||Android|
+|satoshi0212||iOS|
+|[@satoshun_xyz](https://twitter.com/satoshun_xyz)||Android|
+|[@huin](https://twitter.com/huin)||iOS|
+|[@ksk_kbys](https://twitter.com/ksk_kbys)||Android|
+|[@dealforest](https://twitter.com/dealforest)||iOS|
 
 ## 欠席のご連絡
 
