@@ -19,6 +19,7 @@ http://connpass.com/event/17624
 |------|------|------|
 |-|-|iOS|
 |-|-|Android|
+|[@TachibanaKaoru](https://twitter.com/TachibanaKaoru)|[ContentsBlocker](https://speakerdeck.com/toyship)|iOS|
 
 ## 欠席のご連絡
 
