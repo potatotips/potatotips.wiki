@@ -30,7 +30,7 @@ http://connpass.com/event/17624
 |[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
 |[@kitasuke](https://twitter.com/kitasuke)||iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)||Android|
-|satoshi0212||iOS|
+|satoshi0212|2時間の暗号化済み動画データはどうやって再生するのか|iOS|
 |[@satoshun_xyz](https://twitter.com/satoshun_xyz)||Android|
 |[@huin](https://twitter.com/huin)||iOS|
 |[@ksk_kbys](https://twitter.com/ksk_kbys)||Android|
