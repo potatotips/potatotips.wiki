@@ -20,7 +20,7 @@ http://connpass.com/event/17624
 |[@sakmtech](https://twitter.com/sakmtech)||iOS|
 |[@mo_to_44](https://twitter.com/mo_to_44)||iOS|
 |[@kgmyshin](https://twitter.com/kgmyshin)||Android|
-|[@yimajo](https://twitter.com/yimajo)||iOS|
+|[@yimajo](https://twitter.com/yimajo)|とにかく明るいCore Spotlight|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@horimislime](https://twitter.com/horimislime)||iOS|
 |AkihiroShiota||Android|
