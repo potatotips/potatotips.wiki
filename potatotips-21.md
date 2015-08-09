@@ -18,7 +18,7 @@ http://connpass.com/event/18732
 |発表者|内容|OS|
 |------|------|------|
 |xxx||iOS|
-|xxx||iOS|
+|xxx||Android|
 
 
 ## 欠席のご連絡
