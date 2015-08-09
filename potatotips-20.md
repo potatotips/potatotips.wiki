@@ -23,7 +23,7 @@ http://connpass.com/event/17624
 |[@yimajo](https://twitter.com/yimajo)|とにかく明るいCore Spotlight|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@horimislime](https://twitter.com/horimislime)||iOS|
-|AkihiroShiota||Android|
+|[@aki_sh_7](https://twitter.com/aki_sh_7)|rutime-permissionがグループ単位であることの罠(仮)|Android|
 |[@jeffsuke](https://twitter.com/jeffsuke)||iOS|
 |[@izumin5210](https://twitter.com/izumin5210)||Android|
 |[@tomzoh](https://twitter.com/tomzoh)||iOS|
