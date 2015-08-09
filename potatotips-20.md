@@ -18,7 +18,7 @@ http://connpass.com/event/17624
 |発表者|内容|OS|
 |------|------|------|
 |[@sakmtech](https://twitter.com/sakmtech)||iOS|
-|[@mo_to_44](https://twitter.com/mo_to_44)||iOS|
+|[@mo_to_44](https://twitter.com/mo_to_44)|watchOS1のアプリをwatchOS2移行する|iOS|
 |[@kgmyshin](https://twitter.com/kgmyshin)||Android|
 |[@yimajo](https://twitter.com/yimajo)|とにかく明るいCore Spotlight|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
