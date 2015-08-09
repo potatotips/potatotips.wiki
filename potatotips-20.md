@@ -32,7 +32,7 @@ http://connpass.com/event/17624
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)||Android|
 |satoshi0212|2時間の暗号化済み動画データはどうやって再生するのか|iOS|
 |[@satoshun_xyz](https://twitter.com/satoshun_xyz)|Android Support Annotationsについて|Android|
-|[@huin](https://twitter.com/huin)||iOS|
+|[@huin](https://twitter.com/huin)| SFSafariViewControllerとOAuth |iOS|
 |[@ksk_kbys](https://twitter.com/ksk_kbys)||Android|
 |[@dealforest](https://twitter.com/dealforest)||iOS|
 
