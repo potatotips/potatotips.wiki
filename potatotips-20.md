@@ -33,6 +33,7 @@ http://connpass.com/event/17624
 |[@huin](https://twitter.com/huin)| [SFSafariViewControllerとOAuth](https://speakerdeck.com/kshuin/oauth-with-sfsafariviewcontroller) |iOS|
 |[@satoshun_xyz](https://twitter.com/satoshun_xyz)|Android Support Annotationsについて|Android|
 |KhanhLoi||iOS|
+|pitown||iOS|
 |Luke Tunnicliffe||iOS|
 
 ## 欠席のご連絡
