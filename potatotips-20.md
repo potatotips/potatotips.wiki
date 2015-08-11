@@ -24,17 +24,17 @@ http://connpass.com/event/17624
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@horimislime](https://twitter.com/horimislime)|国際化tips|iOS|
 |[@aki_sh_7](https://twitter.com/aki_sh_7)|rutime-permissionがグループ単位であることの罠(仮)|Android|
-|[@jeffsuke](https://twitter.com/jeffsuke)||iOS|
-|[@izumin5210](https://twitter.com/izumin5210)||Android|
 |[@tomzoh](https://twitter.com/tomzoh)||iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
+|[@izumin5210](https://twitter.com/izumin5210)||Android|
 |[@kitasuke](https://twitter.com/kitasuke)|Swiftでコマンドラインツールを作る|iOS|
-|[@wasabeef_jp](https://twitter.com/wasabeef_jp)||Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)||Android|
 |satoshi0212|2時間の暗号化済み動画データはどうやって再生するのか|iOS|
-|[@satoshun_xyz](https://twitter.com/satoshun_xyz)|Android Support Annotationsについて|Android|
+|[@wasabeef_jp](https://twitter.com/wasabeef_jp)||Android|
 |[@huin](https://twitter.com/huin)| SFSafariViewControllerとOAuth |iOS|
+|[@satoshun_xyz](https://twitter.com/satoshun_xyz)|Android Support Annotationsについて|Android|
+|KhanhLoi||iOS|
 |[@ksk_kbys](https://twitter.com/ksk_kbys)||Android|
-|[@dealforest](https://twitter.com/dealforest)||iOS|
+|Luke Tunnicliffe||iOS|
 
 ## 欠席のご連絡
 
