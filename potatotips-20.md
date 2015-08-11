@@ -26,7 +26,7 @@ http://connpass.com/event/17624
 |[@aki_sh_7](https://twitter.com/aki_sh_7)|rutime-permissionがグループ単位であることの罠(仮)|Android|
 |[@tomzoh](https://twitter.com/tomzoh)|PUSH通知証明書作成ツールを作った|iOS|
 |[@izumin5210](https://twitter.com/izumin5210)|Why don't you use enum ?|Android|
-|[@kitasuke](https://twitter.com/kitasuke)|Swiftでコマンドラインツールを作る|iOS|
+|[@kitasuke](https://twitter.com/kitasuke)|[Swiftでコマンドラインツールを作る](http://www.slideshare.net/kitasuke/command-line-tool-in-swift)|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|温かみのないコードレビュー|Android|
 |satoshi0212|2時間の暗号化済み動画データはどうやって再生するのか|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|Naming Rule in res/layout|Android|
