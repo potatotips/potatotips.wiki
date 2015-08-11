@@ -33,7 +33,7 @@ http://connpass.com/event/17624
 |[@huin](https://twitter.com/huin)| SFSafariViewControllerとOAuth |iOS|
 |[@satoshun_xyz](https://twitter.com/satoshun_xyz)|Android Support Annotationsについて|Android|
 |KhanhLoi||iOS|
-|[@ksk_kbys](https://twitter.com/ksk_kbys)||Android|
+|Fringe81||Android|
 |Luke Tunnicliffe||iOS|
 
 ## 欠席のご連絡
