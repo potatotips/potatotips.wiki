@@ -29,7 +29,7 @@ http://connpass.com/event/17624
 |[@kitasuke](https://twitter.com/kitasuke)|[Swiftでコマンドラインツールを作る](http://www.slideshare.net/kitasuke/command-line-tool-in-swift)|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|温かみのないコードレビュー|Android|
 |satoshi0212|2時間の暗号化済み動画データはどうやって再生するのか|iOS|
-|[@wasabeef_jp](https://twitter.com/wasabeef_jp)|Naming Rule in res/layout|Android|
+|[@wasabeef_jp](https://twitter.com/wasabeef_jp)|[Naming Rule in res/layout](https://speakerdeck.com/wasabeef/layout)|Android|
 |[@huin](https://twitter.com/huin)| [SFSafariViewControllerとOAuth](https://speakerdeck.com/kshuin/oauth-with-sfsafariviewcontroller) |iOS|
 |[@satoshun_xyz](https://twitter.com/satoshun_xyz)|Android Support Annotationsについて|Android|
 |KhanhLoi||iOS|
