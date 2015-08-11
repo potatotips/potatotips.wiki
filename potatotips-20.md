@@ -19,7 +19,7 @@ http://connpass.com/event/17624
 |------|------|------|
 |[@sakmtech](https://twitter.com/sakmtech)|Core Spotlight Optimization|iOS|
 |[@mo_to_44](https://twitter.com/mo_to_44)|watchOS1のアプリをwatchOS2移行する|iOS|
-|[@kgmyshin](https://twitter.com/kgmyshin)||Android|
+|[@kgmyshin](https://twitter.com/kgmyshin)|[just one line](http://www.slideshare.net/shinnosukekugimiya/just-one-line)|Android|
 |[@yimajo](https://twitter.com/yimajo)|とにかく明るいCore Spotlight|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)||Android|
 |[@horimislime](https://twitter.com/horimislime)|国際化tips|iOS|
