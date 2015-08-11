@@ -18,7 +18,7 @@ http://connpass.com/event/17624
 |発表者|内容|OS|
 |------|------|------|
 |[@sakmtech](https://twitter.com/sakmtech)|Core Spotlight Optimization|iOS|
-|[@mo_to_44](https://twitter.com/mo_to_44)|watchOS1のアプリをwatchOS2移行する|iOS|
+|[@mo_to_44](https://twitter.com/mo_to_44)|[watchOS1 to watchOS2](http://www.slideshare.net/motokinarita7/watch-os1-towatchos2)|iOS|
 |[@kgmyshin](https://twitter.com/kgmyshin)|[just one line](http://www.slideshare.net/shinnosukekugimiya/just-one-line)|Android|
 |[@yimajo](https://twitter.com/yimajo)|とにかく明るいCore Spotlight|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|[How to test GPS on Emulator](http://www.slideshare.net/tkawashita/20150811-potatotips-20)|Android|
