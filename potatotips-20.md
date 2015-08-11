@@ -27,7 +27,7 @@ http://connpass.com/event/17624
 |[@tomzoh](https://twitter.com/tomzoh)||iOS|
 |[@izumin5210](https://twitter.com/izumin5210)||Android|
 |[@kitasuke](https://twitter.com/kitasuke)|Swiftでコマンドラインツールを作る|iOS|
-|[@rejasupotaro](https://twitter.com/rejasupotaro)|Heartless code review|Android|
+|[@rejasupotaro](https://twitter.com/rejasupotaro)|温かみのないコードレビュー|Android|
 |satoshi0212|2時間の暗号化済み動画データはどうやって再生するのか|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)||Android|
 |[@huin](https://twitter.com/huin)| SFSafariViewControllerとOAuth |iOS|
