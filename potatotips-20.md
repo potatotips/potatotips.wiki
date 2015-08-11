@@ -22,7 +22,7 @@ http://connpass.com/event/17624
 |[@kgmyshin](https://twitter.com/kgmyshin)|[just one line](http://www.slideshare.net/shinnosukekugimiya/just-one-line)|Android|
 |[@yimajo](https://twitter.com/yimajo)|とにかく明るいCore Spotlight|iOS|
 |[@tarotaro4](https://twitter.com/tarotaro4)|[How to test GPS on Emulator](http://www.slideshare.net/tkawashita/20150811-potatotips-20)|Android|
-|[@horimislime](https://twitter.com/horimislime)|国際化tips|iOS|
+|[@horimislime](https://twitter.com/horimislime)|[英語版リリース前に知っておきたいこと](https://speakerdeck.com/horimislime/ios-internationalization)|iOS|
 |[@aki_sh_7](https://twitter.com/aki_sh_7)|rutime-permissionがグループ単位であることの罠(仮)|Android|
 |[@tomzoh](https://twitter.com/tomzoh)|PUSH通知証明書作成ツールを作った|iOS|
 |[@izumin5210](https://twitter.com/izumin5210)|[Why don't you use enum ?](https://speakerdeck.com/izumin5210/why-dont-you-use-enum)|Android|
