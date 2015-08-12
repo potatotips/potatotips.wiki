@@ -28,7 +28,7 @@ http://connpass.com/event/17624
 |[@izumin5210](https://twitter.com/izumin5210)|[Why don't you use enum ?](https://speakerdeck.com/izumin5210/why-dont-you-use-enum)|Android|
 |[@kitasuke](https://twitter.com/kitasuke)|[Swiftでコマンドラインツールを作る](http://www.slideshare.net/kitasuke/command-line-tool-in-swift)|iOS|
 |[@rejasupotaro](https://twitter.com/rejasupotaro)|温かみのないコードレビュー|Android|
-|satoshi0212|2時間の暗号化済み動画データはどうやって再生するのか|iOS|
+|satoshi0212|[2時間の暗号化済み動画データはどうやって再生するのか](https://speakerdeck.com/satoshi0212/2shi-jian-falsedong-hua-detahadouyatutezai-sheng-surufalseka)|iOS|
 |[@wasabeef_jp](https://twitter.com/wasabeef_jp)|[Naming Rule in res/layout](https://speakerdeck.com/wasabeef/layout)|Android|
 |[@huin](https://twitter.com/huin)| [SFSafariViewControllerとOAuth](https://speakerdeck.com/kshuin/oauth-with-sfsafariviewcontroller) |iOS|
 |[@satoshun_xyz](https://twitter.com/satoshun_xyz)|Android Support Annotationsについて|Android|
