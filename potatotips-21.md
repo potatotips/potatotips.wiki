@@ -17,8 +17,22 @@ http://connpass.com/event/18732
 
 |発表者|内容|OS|
 |------|------|------|
-|xxx||iOS|
-|xxx||Android|
+|_mpon||iOS|
+|kgmyshin||Android|
+|ainoya||iOS|
+|amyu_san||Android|
+|TachibanaKaoru||iOS|
+|kurosuke||Android|
+|cocominap||iOS|
+|hotchemi||Android|
+|taketo1024||iOS|
+|konifar||Android|
+|grgr56||iOS
+|izumin5210||Android|
+|長谷川智希||iOS|
+|teshi04||Android|
+|daisuke0131||iOS|
+|KeithYokoma||Android|
 
 
 ## 欠席のご連絡
