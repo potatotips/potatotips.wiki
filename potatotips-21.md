@@ -27,7 +27,7 @@ http://connpass.com/event/18732
 |hotchemi||Android|
 |taketo1024||iOS|
 |konifar||Android|
-|grgr56||iOS
+|grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
 |izumin5210||Android|
 |長谷川智希||iOS|
 |teshi04||Android|
