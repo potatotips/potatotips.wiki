@@ -24,7 +24,7 @@ http://connpass.com/event/18732
 |TachibanaKaoru||iOS|
 |kurosuke||Android|
 |cocominap||iOS|
-|hotchemi||Android|
+|petitviolet||Android|
 |taketo1024||iOS|
 |konifar||Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
