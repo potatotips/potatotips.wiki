@@ -17,9 +17,8 @@ http://connpass.com/event/18732
 
 |発表者|内容|OS|
 |------|------|------|
-|_mpon||iOS|
+|_mpon|Swift compile time is so slow|iOS|
 |kgmyshin||Android|
-|ainoya||iOS|
 |amyu_san||Android|
 |TachibanaKaoru||iOS|
 |kurosuke||Android|
