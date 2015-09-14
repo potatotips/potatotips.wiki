@@ -19,6 +19,7 @@ http://connpass.com/event/18732
 |------|------|------|
 |_mpon|Swift compile time is so slow|iOS|
 |kgmyshin||Android|
+|shoby||iOS|
 |amyu_san||Android|
 |TachibanaKaoru|3D Touch on iPhone|iOS|
 |kurosuke||Android|
