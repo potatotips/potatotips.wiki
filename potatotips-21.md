@@ -30,7 +30,7 @@ http://connpass.com/event/18732
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
 |izumin5210||Android|
 |長谷川智希||iOS|
-|teshi04||Android|
+|teshi04|Create Layouts with the Wearable UI Library|Android|
 |daisuke0131||iOS|
 |KeithYokoma|Popup view on Flow & Mortar|Android|
 
