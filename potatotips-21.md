@@ -23,7 +23,7 @@ http://connpass.com/event/18732
 |amyu_san||Android|
 |TachibanaKaoru|3D Touch on iPhone|iOS|
 |kurosuke||Android|
-|cocominap||iOS|
+|cocominap|UIKit Sound|iOS|
 |petitviolet|ReactNative for Android|Android|
 |taketo1024||iOS|
 |konifar|Nearby API|Android|
