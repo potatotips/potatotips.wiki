@@ -26,7 +26,7 @@ http://connpass.com/event/18732
 |cocominap||iOS|
 |petitviolet|ReactNative for Android|Android|
 |taketo1024||iOS|
-|konifar||Android|
+|konifar|Nearby API|Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
 |izumin5210||Android|
 |長谷川智希||iOS|
