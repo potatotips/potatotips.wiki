@@ -24,7 +24,7 @@ http://connpass.com/event/18732
 |TachibanaKaoru|3D Touch on iPhone|iOS|
 |kurosuke||Android|
 |cocominap||iOS|
-|petitviolet||Android|
+|petitviolet|ReactNative for Android|Android|
 |taketo1024||iOS|
 |konifar||Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
