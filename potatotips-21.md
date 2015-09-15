@@ -32,7 +32,7 @@ http://connpass.com/event/18732
 |長谷川智希||iOS|
 |teshi04|Create Layouts with the Wearable UI Library|Android|
 |daisuke0131||iOS|
-|KeithYokoma|Popup view on Flow & Mortar|Android|
+|KeithYokoma|Popup view on Mortar|Android|
 
 
 ## 欠席のご連絡
