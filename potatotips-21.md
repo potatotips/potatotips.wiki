@@ -21,7 +21,7 @@ http://connpass.com/event/18732
 |kgmyshin| framework code reading |Android|
 |shoby|[Apple Watch Tips](https://speakerdeck.com/shoby/apple-watch-tips)|iOS|
 |amyu_san|[To learn Interpolator](http://www.slideshare.net/mimayuki7/to-learn-interpolator)|Android|
-|TachibanaKaoru|3D Touch on iPhone|iOS|
+|TachibanaKaoru|[3D Touch on iPhone](http://www.slideshare.net/toyship/3d-touch-for-ios)|iOS|
 |tarotaro4|Recently Google Play Developer Console|Android|
 |cocominap|UIKit Sound|iOS|
 |petitviolet|[ReactNative for Android](https://speakerdeck.com/petitviolet/reactnative-for-android)|Android|
