@@ -28,7 +28,7 @@ http://connpass.com/event/18732
 |taketo1024|フィボナッチ・カリー:curry:|iOS|
 |konifar|Nearby API|Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
-|izumin5210|Promisified BluetoothGatt|Android|
+|izumin5210|Promisified BLE Client|Android|
 |tomzoh|TestFlightみたいなのを自作する|iOS|
 |teshi04|Create Layouts with the Wearable UI Library|Android|
 |daisuke0131|バグのことは嫌いになってもXcodeのことは嫌いにならないでください。|iOS|
