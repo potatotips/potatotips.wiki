@@ -18,7 +18,7 @@ http://connpass.com/event/18732
 |発表者|内容|OS|
 |------|------|------|
 |_mpon|Swift compile time is so slow|iOS|
-|kgmyshin||Android|
+|kgmyshin| framework code reading |Android|
 |shoby||iOS|
 |amyu_san|To learn Interpolator|Android|
 |TachibanaKaoru|3D Touch on iPhone|iOS|
