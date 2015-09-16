@@ -20,7 +20,7 @@ http://connpass.com/event/18732
 |_mpon|Swift compile time is so slow|iOS|
 |kgmyshin||Android|
 |shoby||iOS|
-|amyu_san||Android|To learn Interpolator|Android|
+|amyu_san|To learn Interpolator|Android|
 |TachibanaKaoru|3D Touch on iPhone|iOS|
 |tarotaro4|Recently Google Play Developer Console|Android|
 |cocominap|UIKit Sound|iOS|
