@@ -31,7 +31,7 @@ http://connpass.com/event/18732
 |izumin5210|Promisified BLE Client|Android|
 |tomzoh|TestFlightみたいなのを自作する|iOS|
 |teshi04|Create Layouts with the Wearable UI Library|Android|
-|daisuke0131|バグのことは嫌いになってもXcodeのことは嫌いにならないでください。|iOS|
+|daisuke0131|[バグのことは嫌いになってもXcodeのことは嫌いにならないでください。](http://www.slideshare.net/daisukeyamashita180/21-potatotips-yamashita)|iOS|
 |KeithYokoma|[Popup view on Mortar](https://speakerdeck.com/keithyokoma/popup-view-on-mortar)|Android|
 
 
