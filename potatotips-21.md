@@ -32,7 +32,7 @@ http://connpass.com/event/18732
 |tomzoh|TestFlightみたいなのを自作する|iOS|
 |teshi04|Create Layouts with the Wearable UI Library|Android|
 |daisuke0131|バグのことは嫌いになってもXcodeのことは嫌いにならないでください。|iOS|
-|KeithYokoma|Popup view on Mortar|Android|
+|KeithYokoma|[Popup view on Mortar](https://speakerdeck.com/keithyokoma/popup-view-on-mortar)|Android|
 
 
 ## 欠席のご連絡
