@@ -25,7 +25,7 @@ http://connpass.com/event/18732
 |tarotaro4|Recently Google Play Developer Console|Android|
 |cocominap|UIKit Sound|iOS|
 |petitviolet|[ReactNative for Android](https://speakerdeck.com/petitviolet/reactnative-for-android)|Android|
-|naoyashiga|ショボいPull Requestを積み重ねて、自分の中でOSS活動の敷居を下げる|iOS|
+|naoyashiga|[ショボいPull Requestを積み重ねて、自分の中でOSS活動の敷居を下げる](https://speakerdeck.com/naoyashiga/siyoboipull-requestwo-ji-mizhong-nete-zi-fen-falsezhong-de-osshuo-dong-falsefu-ju-woxia-geru)|iOS|
 |konifar|Nearby API|Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
 |izumin5210|Promisified BLE Client|Android|
