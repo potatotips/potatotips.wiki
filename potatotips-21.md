@@ -25,7 +25,7 @@ http://connpass.com/event/18732
 |kurosuke||Android|
 |cocominap|UIKit Sound|iOS|
 |petitviolet|ReactNative for Android|Android|
-|taketo1024||iOS|
+|taketo1024|Fibonacci de Curry:curry:|iOS|
 |konifar|Nearby API|Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
 |izumin5210||Android|
