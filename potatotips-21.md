@@ -23,7 +23,7 @@ http://connpass.com/event/18732
 |amyu_san|[To learn Interpolator](http://www.slideshare.net/mimayuki7/to-learn-interpolator)|Android|
 |TachibanaKaoru|[3D Touch on iPhone](http://www.slideshare.net/toyship/3d-touch-for-ios)|iOS|
 |tarotaro4|Recently Google Play Developer Console|Android|
-|cocominap|UIKit Sound|iOS|
+|cocominap|[UIKit Sound](http://www.slideshare.net/cocominap/uikit-sound)|iOS|
 |petitviolet|[ReactNative for Android](https://speakerdeck.com/petitviolet/reactnative-for-android)|Android|
 |naoyashiga|[ショボいPull Requestを積み重ねて、自分の中でOSS活動の敷居を下げる](https://speakerdeck.com/naoyashiga/siyoboipull-requestwo-ji-mizhong-nete-zi-fen-falsezhong-de-osshuo-dong-falsefu-ju-woxia-geru)|iOS|
 |konifar|Nearby API|Android|
