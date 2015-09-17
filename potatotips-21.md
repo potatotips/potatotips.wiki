@@ -29,7 +29,7 @@ http://connpass.com/event/18732
 |konifar|Nearby API|Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
 |izumin5210|Promisified BLE Client|Android|
-|tomzoh|TestFlightみたいなのを自作する|iOS|
+|tomzoh|[TestFlightみたいなのを自作する](http://www.slideshare.net/hasegawatomoki/testflight-52816734)|iOS|
 |teshi04|[Create Layouts with the Wearable UI Library](https://speakerdeck.com/teshi04/create-layouts-with-the-wearable-ui-library)|Android|
 |daisuke0131|[バグのことは嫌いになってもXcodeのことは嫌いにならないでください。](http://www.slideshare.net/daisukeyamashita180/21-potatotips-yamashita)|iOS|
 |KeithYokoma|[Popup view on Mortar](https://speakerdeck.com/keithyokoma/popup-view-on-mortar)|Android|
