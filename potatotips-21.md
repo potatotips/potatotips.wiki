@@ -28,7 +28,7 @@ http://connpass.com/event/18732
 |naoyashiga|[ショボいPull Requestを積み重ねて、自分の中でOSS活動の敷居を下げる](https://speakerdeck.com/naoyashiga/siyoboipull-requestwo-ji-mizhong-nete-zi-fen-falsezhong-de-osshuo-dong-falsefu-ju-woxia-geru)|iOS|
 |konifar|Nearby API|Android|
 |grgr56|絵の描けないエンジニア/コードの書けないデザイナー|iOS
-|izumin5210|Promisified BLE Client|Android|
+|izumin5210|[Promisified BLE Client](https://speakerdeck.com/izumin5210/promisified-ble-client)|Android|
 |tomzoh|[TestFlightみたいなのを自作する](http://www.slideshare.net/hasegawatomoki/testflight-52816734)|iOS|
 |teshi04|[Create Layouts with the Wearable UI Library](https://speakerdeck.com/teshi04/create-layouts-with-the-wearable-ui-library)|Android|
 |daisuke0131|[バグのことは嫌いになってもXcodeのことは嫌いにならないでください。](http://www.slideshare.net/daisukeyamashita180/21-potatotips-yamashita)|iOS|
