@@ -17,7 +17,7 @@ http://connpass.com/event/20240
 
 |発表者|内容|OS|
 |------|------|------|
-|ooba||iOS|
+|ooba|Swift 2.0でのリアクティブプログラミングがらみの予定（未定）|iOS|
 |86||iOS|
 |tomoima525||Android|
 |kitasuke||iOS|
