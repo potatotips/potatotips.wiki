@@ -26,7 +26,7 @@ http://connpass.com/event/20240
 |KeithYokoma||Android|
 |mnat44||iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
-|gooichi||iOS|
+|gooichi||Objective-C Lightweight Generics|iOS|
 |petitviolet||Android|
 |satoshi0212||iOS|
 |rejasupotaro||Android|
