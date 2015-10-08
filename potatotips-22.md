@@ -20,7 +20,7 @@ http://connpass.com/event/20240
 |ooba|Swift 2.0でのリアクティブ プログラミング(未定)|iOS|
 |86||iOS|
 |tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
-|kitasuke||iOS|
+|kitasuke|ObjCのプロジェクトにSwiftを導入する|iOS|
 |izumin5210||Android|
 |TachibanaKaoru||iOS|
 |KeithYokoma||Android|
