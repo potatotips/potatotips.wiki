@@ -25,7 +25,7 @@ http://connpass.com/event/20240
 |TachibanaKaoru||iOS|
 |KeithYokoma||Android|
 |mnat44||iOS|
-|androhi||Android|
+|androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi||iOS|
 |petitviolet||Android|
 |satoshi0212||iOS|
