@@ -17,8 +17,24 @@ http://connpass.com/event/20240
 
 |発表者|内容|OS|
 |------|------|------|
-|xxx||iOS|
-|xxx||Android|
+|ooba||iOS|
+|86||iOS|
+|tomoima525||Android|
+|kitasuke||iOS|
+|izumin5210||Android|
+|TachibanaKaoru||iOS|
+|KeithYokoma||Android|
+|mnat44||iOS|
+|androhi||Android|
+|gooichi||iOS|
+|petitviolet||Android|
+|satoshi0212||iOS|
+|rejasupotaro||Android|
+|noradaiko||iOS|
+|ksk_kbys||Android|
+|tasanobu||iOS|
+|wasabeef_jp||Android|
+|takahito_morinaga_5||iOS|
 
 ## 欠席のご連絡
 
