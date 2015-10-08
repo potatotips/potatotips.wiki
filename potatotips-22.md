@@ -19,7 +19,7 @@ http://connpass.com/event/20240
 |------|------|------|
 |ooba|Swift 2.0でのリアクティブプログラミングがらみの予定（未定）|iOS|
 |86||iOS|
-|tomoima525||Android|
+|tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
 |kitasuke||iOS|
 |izumin5210||Android|
 |TachibanaKaoru||iOS|
