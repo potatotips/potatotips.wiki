@@ -30,7 +30,7 @@ http://connpass.com/event/20240
 |petitviolet||Android|
 |satoshi0212||iOS|
 |rejasupotaro||Android|
-|noradaiko||iOS|
+|noradaiko|Caffeで簡単本格ディープラーニングアプリ|iOS|
 |ksk_kbys||Android|
 |tasanobu||iOS|
 |wasabeef_jp||Android|
