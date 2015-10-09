@@ -29,7 +29,7 @@ http://connpass.com/event/20240
 |gooichi|Objective-C Lightweight Generics|iOS|
 |petitviolet||Android|
 |satoshi0212||iOS|
-|rejasupotaro||Android|
+|rejasupotaro|Investigation of Uploading/Downloading|Android|
 |noradaiko|Caffeで簡単本格ディープラーニングアプリ|iOS|
 |ksk_kbys||Android|
 |tasanobu||iOS|
