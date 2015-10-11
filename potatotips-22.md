@@ -18,7 +18,7 @@ http://connpass.com/event/20240
 |発表者|内容|OS|
 |------|------|------|
 |ooba|Swift 2.0でのリアクティブ プログラミング(未定)|iOS|
-|86||iOS|
+|86|IBDesignable x PaintCode|iOS|
 |tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
 |kitasuke|ObjCのプロジェクトにSwiftを導入する|iOS|
 |izumin5210||Android|
