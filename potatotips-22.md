@@ -22,7 +22,7 @@ http://connpass.com/event/20240
 |tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
 |kitasuke|ObjCのプロジェクトにSwiftを導入する|iOS|
 |izumin5210||Android|
-|TachibanaKaoru||iOS|
+|TachibanaKaoru|はじめての tv OS|iOS|
 |KeithYokoma||Android|
 |mnat44||iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
