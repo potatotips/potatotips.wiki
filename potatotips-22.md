@@ -23,7 +23,7 @@ http://connpass.com/event/20240
 |kitasuke|ObjCのプロジェクトにSwiftを導入する|iOS|
 |izumin5210||Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
-|KeithYokoma||Android|
+|KeithYokoma|Regular Expression in Android and Java|Android|
 |mnat44||iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi|Objective-C Lightweight Generics|iOS|
