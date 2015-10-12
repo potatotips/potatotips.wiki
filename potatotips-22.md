@@ -24,7 +24,7 @@ http://connpass.com/event/20240
 |izumin5210||Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
 |KeithYokoma|Regular Expression in Android and Java|Android|
-|mnat44||iOS|
+|mnat44|個人で開発したアプリがベスト新着Appに選ばれた話|iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi|Objective-C Lightweight Generics|iOS|
 |petitviolet||Android|
