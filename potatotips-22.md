@@ -32,7 +32,7 @@ http://connpass.com/event/20240
 |rejasupotaro|Investigation of Uploading/Downloading|Android|
 |noradaiko|Caffeで簡単本格ディープラーニングアプリ|iOS|
 |ksk_kbys||Android|
-|tasanobu||iOS|
+|tasanobu|Type Safe Resource Handling in Swift|iOS|
 |wasabeef_jp||Android|
 |takahito_morinaga_5|TinderUIとスクロール|iOS|
 
