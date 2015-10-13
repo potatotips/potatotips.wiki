@@ -20,7 +20,7 @@ http://connpass.com/event/20240
 |86|IBDesignable x PaintCode|iOS|
 |tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
 |kitasuke|Introducing Cardio|iOS|
-|izumin5210|Groovy/Spock for Android app testing|Android|
+|izumin5210|[Groovy/Spock for Android app testing](https://speakerdeck.com/izumin5210/spock-for-android-app-testing)|Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
 |KeithYokoma|[Regular Expression in Android and Java](https://speakerdeck.com/keithyokoma/regular-expression-in-android-and-java)|Android|
 |mnat44|個人で開発したアプリがベスト新着Appに選ばれた話|iOS|
