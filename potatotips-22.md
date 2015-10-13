@@ -27,7 +27,7 @@ http://connpass.com/event/20240
 |androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi|Objective-C Generics|iOS|
 |ooba|Swift 2.0でRxSwift、ReactKit、ReactiveCocoaを使ってみた|iOS|
-|petitviolet|手作りCrash Report|Android|
+|petitviolet|[Hand-made Crash Report](https://speakerdeck.com/petitviolet/hand-made-crash-report-of-android-library)|Android|
 |satoshi0212|iOSエンジニアのハッカソン参加のススメ|iOS|
 |rejasupotaro|Investigation of Uploading/Downloading|Android|
 |noradaiko|[Caffeで簡単本格ディープラーニングアプリ](http://www.slideshare.net/takuyamatsuyama/caffe-potatotips)|iOS|
