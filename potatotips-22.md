@@ -28,7 +28,7 @@ http://connpass.com/event/20240
 |androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi|Objective-C Lightweight Generics|iOS|
 |petitviolet||Android|
-|satoshi0212||iOS|
+|satoshi0212|iOSエンジニアのハッカソン参加のススメ|iOS|
 |rejasupotaro|Investigation of Uploading/Downloading|Android|
 |noradaiko|Caffeで簡単本格ディープラーニングアプリ|iOS|
 |ksk_kbys||Android|
