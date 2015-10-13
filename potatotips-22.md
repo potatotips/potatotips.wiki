@@ -20,7 +20,7 @@ http://connpass.com/event/20240
 |ooba|Swift 2.0でのリアクティブ プログラミング(未定)|iOS|
 |86|IBDesignable x PaintCode|iOS|
 |tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
-|kitasuke|ObjCのプロジェクトにSwiftを導入する|iOS|
+|kitasuke|Introducing Cardio|iOS|
 |izumin5210||Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
 |KeithYokoma|Regular Expression in Android and Java|Android|
