@@ -30,7 +30,7 @@ http://connpass.com/event/20240
 |petitviolet|手作りCrash Report|Android|
 |satoshi0212|iOSエンジニアのハッカソン参加のススメ|iOS|
 |rejasupotaro|Investigation of Uploading/Downloading|Android|
-|noradaiko|Caffeで簡単本格ディープラーニングアプリ|iOS|
+|noradaiko|[Caffeで簡単本格ディープラーニングアプリ](http://www.slideshare.net/takuyamatsuyama/caffe-potatotips)|iOS|
 |ksk_kbys||Android|
 |tasanobu|Type Safe Resource Handling in Swift|iOS|
 |wasabeef_jp||Android|
