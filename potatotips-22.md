@@ -26,7 +26,7 @@ http://connpass.com/event/20240
 |mnat44|個人で開発したアプリがベスト新着Appに選ばれた話|iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi|Objective-C Generics|iOS|
-|ooba|Swift 2.0でのリアクティブ プログラミング(未定)|iOS|
+|ooba|Swift 2.0でRxSwift、ReactKit、ReactiveCocoaを使ってみた|iOS|
 |petitviolet|手作りCrash Report|Android|
 |satoshi0212|iOSエンジニアのハッカソン参加のススメ|iOS|
 |rejasupotaro|Investigation of Uploading/Downloading|Android|
