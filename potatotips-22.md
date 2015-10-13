@@ -31,7 +31,7 @@ http://connpass.com/event/20240
 |satoshi0212|iOSエンジニアのハッカソン参加のススメ|iOS|
 |rejasupotaro|Investigation of Uploading/Downloading|Android|
 |noradaiko|[Caffeで簡単本格ディープラーニングアプリ](http://www.slideshare.net/takuyamatsuyama/caffe-potatotips)|iOS|
-|ksk_kbys|暗号化ライブラリConceal|Android|
+|ksk_kbys|[暗号化ライブラリConceal](https://speakerdeck.com/kobakei/an-hao-hua-raiburariconceal)|Android|
 |tasanobu|Type Safe Resource Handling in Swift|iOS|
 |wasabeef_jp||Android|
 |takahito_morinaga_5|TinderUIとスクロール|iOS|
