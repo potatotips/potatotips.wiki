@@ -21,7 +21,7 @@ http://connpass.com/event/20240
 |86|IBDesignable x PaintCode|iOS|
 |tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
 |kitasuke|Introducing Cardio|iOS|
-|izumin5210||Android|
+|izumin5210|Testing with Groovy/Spock on Android app|Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
 |KeithYokoma|Regular Expression in Android and Java|Android|
 |mnat44|個人で開発したアプリがベスト新着Appに選ばれた話|iOS|
