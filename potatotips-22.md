@@ -34,7 +34,7 @@ http://connpass.com/event/20240
 |ksk_kbys||Android|
 |tasanobu||iOS|
 |wasabeef_jp||Android|
-|takahito_morinaga_5||iOS|
+|takahito_morinaga_5|TinderUIとスクロール|iOS|
 
 ## 欠席のご連絡
 
