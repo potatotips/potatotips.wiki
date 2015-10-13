@@ -22,7 +22,7 @@ http://connpass.com/event/20240
 |kitasuke|Introducing Cardio|iOS|
 |izumin5210|Groovy/Spock for Android app testing|Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
-|KeithYokoma|Regular Expression in Android and Java|Android|
+|KeithYokoma|[Regular Expression in Android and Java](https://speakerdeck.com/keithyokoma/regular-expression-in-android-and-java)|Android|
 |mnat44|個人で開発したアプリがベスト新着Appに選ばれた話|iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi|Objective-C Generics|iOS|
