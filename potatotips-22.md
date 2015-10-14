@@ -18,7 +18,7 @@ http://connpass.com/event/20240
 |発表者|内容|OS|
 |------|------|------|
 |86|IBDesignable x PaintCode|iOS|
-|tomoima525|Mercari AndroidのCIの遍歴(仮)|Android|
+|tomoima525|[Tips for better CI on Android](http://www.slideshare.net/tomoakiimai2/tips-for-better-ci-on-android)|Android|
 |kitasuke|Introducing Cardio|iOS|
 |izumin5210|[Groovy/Spock for Android app testing](https://speakerdeck.com/izumin5210/spock-for-android-app-testing)|Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
