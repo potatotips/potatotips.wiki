@@ -25,7 +25,7 @@ http://connpass.com/event/20240
 |KeithYokoma|[Regular Expression in Android and Java](https://speakerdeck.com/keithyokoma/regular-expression-in-android-and-java)|Android|
 |mnat44|個人で開発したアプリがベスト新着Appに選ばれた話|iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
-|gooichi|Objective-C Generics|iOS|
+|gooichi|[Objective-C Generics](http://www.slideshare.net/GoichiHirakawa/objectivec-generics) ([LT版](http://www.slideshare.net/GoichiHirakawa/objectivec-generics-lt-version))|iOS|
 |ooba|Swift 2.0でRxSwift、ReactKit、ReactiveCocoaを使ってみた|iOS|
 |petitviolet|[Hand-made Crash Report](https://speakerdeck.com/petitviolet/hand-made-crash-report-of-android-library)|Android|
 |satoshi0212|iOSエンジニアのハッカソン参加のススメ|iOS|
