@@ -34,7 +34,7 @@ http://connpass.com/event/20240
 |ksk_kbys|[暗号化ライブラリConceal](https://speakerdeck.com/kobakei/an-hao-hua-raiburariconceal)|Android|
 |tasanobu|Type Safe Resource Handling in Swift|iOS|
 |wasabeef_jp||Android|
-|takahito_morinaga_5|TinderUIとスクロール|iOS|
+|takahito_morinaga_5|[TinderUIとスクロール](http://www.slideshare.net/takahitomorinaga5/tinderui)|iOS|
 
 ## 欠席のご連絡
 
