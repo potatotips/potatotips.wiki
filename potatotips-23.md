@@ -20,6 +20,20 @@ http://connpass.com/event/21750
 |-|-|iOS|
 |-|-|Android|
 |susieyy|-|iOS|
+|shaunkawano|-|Android|
+|長谷川智希|-|iOS|
+|operandoOS|-|Android|
+|yimajo|-|iOS|
+|hkusu|-|Android|
+|daisuke0131|-|iOS|
+|Yoshida Nozomi|-|Android|
+|YuichiroTakahashi |-|iOS|
+|Shigeki Yamato|-|Android|
+|TachibanaKaoru|-|iOS|
+|Kenju|-|Android|
+|Noritaka Kamiya|-|iOS|
+|KeithYokoma|-|Android|
+|Motoki Narita|-|iOS|
 
 ## 欠席のご連絡
 
