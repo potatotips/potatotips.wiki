@@ -19,7 +19,7 @@ http://connpass.com/event/21750
 |------|------|------|
 |-|-|iOS|
 |-|-|Android|
-|susieyy|-|iOS|
+|susieyy|状態管理とビューデータバインディング|iOS|
 |shaunkawano|-|Android|
 |長谷川智希|-|iOS|
 |operandoOS|-|Android|
