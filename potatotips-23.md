@@ -19,6 +19,7 @@ http://connpass.com/event/21750
 |------|------|------|
 |-|-|iOS|
 |-|-|Android|
+|susieyy|-|iOS|
 
 ## 欠席のご連絡
 
