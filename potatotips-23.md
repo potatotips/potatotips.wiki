@@ -31,7 +31,7 @@ http://connpass.com/event/21750
 |Shigeki Yamato|-|Android|
 |TachibanaKaoru|-|iOS|
 |Kenju|-|Android|
-|Noritaka Kamiya|-|iOS|
+|Noritaka Kamiya|tvOSを拡張する|iOS|
 |KeithYokoma|-|Android|
 |Motoki Narita|-|iOS|
 
