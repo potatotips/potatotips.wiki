@@ -24,7 +24,7 @@ http://connpass.com/event/21750
 |長谷川智希|-|iOS|
 |operandoOS|-|Android|
 |yimajo|-|iOS|
-|hkusu|-|Android|
+|hkusu|手軽にAPIサーバのスタブを準備する(仮)|Android|
 |daisuke0131|-|iOS|
 |Yoshida Nozomi|-|Android|
 |YuichiroTakahashi |-|iOS|
