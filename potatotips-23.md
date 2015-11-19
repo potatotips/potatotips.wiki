@@ -32,7 +32,7 @@ http://connpass.com/event/21750
 |TachibanaKaoru|-|iOS|
 |Kenju|-|Android|
 |Noritaka Kamiya|tvOSを拡張する|iOS|
-|KeithYokoma|-|Android|
+|KeithYokoma|UI optimization for night|Android|
 |Motoki Narita|-|iOS|
 
 ## 欠席のご連絡
