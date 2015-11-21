@@ -23,7 +23,7 @@ http://connpass.com/event/21750
 |shaunkawano|-|Android|
 |長谷川智希|-|iOS|
 |operandoOS|-|Android|
-|yimajo|-|iOS|
+|yimajo|最近のCocoa PodsとAFNetworking|iOS|
 |hkusu|手軽にAPIサーバのスタブを準備する(仮)|Android|
 |daisuke0131|-|iOS|
 |Yoshida Nozomi|-|Android|
