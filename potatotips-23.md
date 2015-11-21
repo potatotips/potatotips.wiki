@@ -26,7 +26,7 @@ http://connpass.com/event/21750
 |yimajo|最近のCocoa PodsとAFNetworking|iOS|
 |hkusu|手軽にAPIサーバのスタブを準備する(仮)|Android|
 |daisuke0131|-|iOS|
-|Yoshida Nozomi|-|Android|
+|Yoshida Nozomi|Design Support Libraryの部品をカスタマイズする前に覚えておきたかった3つのこと|Android|
 |YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|-|Android|
 |TachibanaKaoru|-|iOS|
