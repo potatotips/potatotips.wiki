@@ -23,7 +23,7 @@ http://connpass.com/event/21750
 |shaunkawano|-|Android|
 |長谷川智希|-|iOS|
 |operandoOS|-|Android|
-|yimajo|最近のCocoa PodsとAFNetworking|iOS|
+|yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
 |hkusu|手軽にAPIサーバのスタブを準備する(仮)|Android|
 |daisuke0131|-|iOS|
 |Yoshida Nozomi|Design Support Libraryの部品をカスタマイズする前に覚えておきたかった3つのこと|Android|
