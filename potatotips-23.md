@@ -30,7 +30,7 @@ http://connpass.com/event/21750
 |YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|-|Android|
 |TachibanaKaoru|-|iOS|
-|Kenju|-|Android|
+|Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
 |Noritaka Kamiya|tvOSを拡張する|iOS|
 |KeithYokoma|UI optimization for night|Android|
 |Motoki Narita|-|iOS|
