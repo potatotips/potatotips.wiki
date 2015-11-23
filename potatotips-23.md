@@ -21,7 +21,7 @@ http://connpass.com/event/21750
 |-|-|Android|
 |susieyy|状態管理とビューデータバインディング|iOS|
 |shaunkawano|-|Android|
-|長谷川智希|-|iOS|
+|tomzoh|tvOSネイティブアプリを作る|iOS|
 |operandoOS|-|Android|
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
 |hkusu|手軽にAPIサーバのスタブを準備する(仮)|Android|
