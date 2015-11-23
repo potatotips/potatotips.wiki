@@ -26,7 +26,7 @@ http://connpass.com/event/21750
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
 |hkusu|手軽にAPIサーバのスタブを準備する(仮)|Android|
 |daisuke0131|UITestsに新しく対応したfastlane snapshotを触ってみる（仮）|iOS|
-|Yoshida Nozomi|Design Support Libraryの部品をカスタマイズする前に覚えておきたかった3つのこと|Android|
+|Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|-|Android|
 |TachibanaKaoru|-|iOS|
