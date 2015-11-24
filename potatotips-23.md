@@ -22,7 +22,7 @@ http://connpass.com/event/21750
 |susieyy|状態管理とビューデータバインディング|iOS|
 |shaunkawano|[App Indexing API](https://speakerdeck.com/shaunkawano/intro-to-app-indexing-api)|Android|
 |tomzoh|tvOSネイティブアプリを作る|iOS|
-|operandoOS|隕石という名のスクリーンショットをSlackに落下させる話|Android|
+|operandoOS|[隕石という名のスクリーンショットをSlackに落下させる話](http://www.slideshare.net/shinobuokano7/slack-55455661)|Android|
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
 |izumin5210|"Predictable state container" and Data Binding|Android|
 |yoshimikeisui|Simple Graph|iOS|
