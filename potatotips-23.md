@@ -20,7 +20,7 @@ http://connpass.com/event/21750
 |-|-|iOS|
 |-|-|Android|
 |susieyy|状態管理とビューデータバインディング|iOS|
-|shaunkawano|AppIndexing API|Android|
+|shaunkawano|[App Indexing API](https://speakerdeck.com/shaunkawano/intro-to-app-indexing-api)|Android|
 |tomzoh|tvOSネイティブアプリを作る|iOS|
 |operandoOS|隕石という名のスクリーンショットをSlackに落下させる話|Android|
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
