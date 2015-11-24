@@ -31,7 +31,7 @@ http://connpass.com/event/21750
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|Androidでライブラリを作る|Android|
-|TachibanaKaoru|-|iOS|
+|TachibanaKaoru|[Xcode7時代のアプリ配布](http://www.slideshare.net/toyship/xcode7)|iOS|
 |Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
 |Noritaka Kamiya|tvOSを拡張する|iOS|
 |KeithYokoma|[UI optimization for night](https://speakerdeck.com/keithyokoma/ui-optimization-for-night)|Android|
