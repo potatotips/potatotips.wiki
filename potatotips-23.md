@@ -24,12 +24,14 @@ http://connpass.com/event/21750
 |tomzoh|tvOSネイティブアプリを作る|iOS|
 |operandoOS|-|Android|
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
+|izumin5210|"Predictable state container" and Data Binding|Android|
+|yoshimikeisui|Simple Graph|iOS|
 |hkusu|手軽にHTTPでJSONにアクセスできる環境を用意する|Android|
-|daisuke0131|Viewの観測tips|iOS|
+|daisuke0131|UITestsに新しく対応したfastlane snapshotを触ってみる（仮）|iOS|
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
-|YuichiroTakahashi |Swift Scriptingのすゝめ|iOS|
+|YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|Androidでライブラリを作る|Android|
-|TachibanaKaoru|Xcode7時代のiOS App Distribution|iOS|
+|TachibanaKaoru|-|iOS|
 |Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
 |Noritaka Kamiya|tvOSを拡張する|iOS|
 |KeithYokoma|UI optimization for night|Android|
