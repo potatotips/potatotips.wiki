@@ -27,7 +27,7 @@ http://connpass.com/event/21750
 |izumin5210|"Predictable state container" and Data Binding|Android|
 |yoshimikeisui|Simple Graph|iOS|
 |hkusu|手軽にHTTPでJSONにアクセスできる環境を用意する|Android|
-|daisuke0131|UITestsに新しく対応したfastlane snapshotを触ってみる（仮）|iOS|
+|daisuke0131|View観測tips|iOS|
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|Androidでライブラリを作る|Android|
