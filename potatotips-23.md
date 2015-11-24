@@ -26,7 +26,7 @@ http://connpass.com/event/21750
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
 |izumin5210|"Predictable state container" and Data Binding|Android|
 |yoshimikeisui|Simple Graph|iOS|
-|hkusu|手軽にHTTPでJSONにアクセスできる環境を用意する|Android|
+|hkusu|[手軽にHTTPでJSONにアクセスできる環境を用意する](http://www.slideshare.net/hiroyukikusu/potatotips-23httpjson)|Android|
 |daisuke0131|[View観測tips](http://www.slideshare.net/daisukeyamashita180/view-monitoring-tips)|iOS|
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |-|iOS|
