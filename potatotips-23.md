@@ -29,7 +29,7 @@ http://connpass.com/event/21750
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |Swift Scriptingのすゝめ|iOS|
 |Shigeki Yamato|Androidでライブラリを作る|Android|
-|TachibanaKaoru|-|iOS|
+|TachibanaKaoru|Xcode7時代のiOS App Distribution|iOS|
 |Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
 |Noritaka Kamiya|tvOSを拡張する|iOS|
 |KeithYokoma|UI optimization for night|Android|
