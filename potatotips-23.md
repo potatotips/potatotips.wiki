@@ -27,7 +27,7 @@ http://connpass.com/event/21750
 |hkusu|手軽にHTTPでJSONにアクセスできる環境を用意する|Android|
 |daisuke0131|Viewの観測tips|iOS|
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
-|YuichiroTakahashi |-|iOS|
+|YuichiroTakahashi |Swift Scriptingのすゝめ|iOS|
 |Shigeki Yamato|Androidでライブラリを作る|Android|
 |TachibanaKaoru|-|iOS|
 |Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
