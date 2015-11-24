@@ -24,7 +24,7 @@ http://connpass.com/event/21750
 |tomzoh|tvOSネイティブアプリを作る|iOS|
 |operandoOS|-|Android|
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
-|hkusu|手軽にAPIサーバのスタブを準備する(仮)|Android|
+|hkusu|手軽にHTTPでJSONにアクセスできる環境を用意する|Android|
 |daisuke0131|UITestsに新しく対応したfastlane snapshotを触ってみる（仮）|iOS|
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |-|iOS|
