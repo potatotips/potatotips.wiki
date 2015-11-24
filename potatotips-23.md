@@ -22,7 +22,7 @@ http://connpass.com/event/21750
 |susieyy|状態管理とビューデータバインディング|iOS|
 |shaunkawano|-|Android|
 |tomzoh|tvOSネイティブアプリを作る|iOS|
-|operandoOS|-|Android|
+|operandoOS|Slackに隕石という名のスクリーンショットを落下させる話|Android|
 |yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
 |izumin5210|"Predictable state container" and Data Binding|Android|
 |yoshimikeisui|Simple Graph|iOS|
