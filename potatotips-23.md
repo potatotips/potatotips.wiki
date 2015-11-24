@@ -28,7 +28,7 @@ http://connpass.com/event/21750
 |daisuke0131|UITestsに新しく対応したfastlane snapshotを触ってみる（仮）|iOS|
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |-|iOS|
-|Shigeki Yamato|-|Android|
+|Shigeki Yamato|Androidでライブラリを作る|Android|
 |TachibanaKaoru|-|iOS|
 |Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
 |Noritaka Kamiya|tvOSを拡張する|iOS|
