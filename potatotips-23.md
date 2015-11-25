@@ -30,7 +30,7 @@ http://connpass.com/event/21750
 |daisuke0131|[View観測tips](http://www.slideshare.net/daisukeyamashita180/view-monitoring-tips)|iOS|
 |Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
 |YuichiroTakahashi |-|iOS|
-|Shigeki Yamato|Androidでライブラリを作る|Android|
+|Shigeki Yamato|[Androidでライブラリを作る](http://www.slideshare.net/heki1224/android-55457891)|Android|
 |TachibanaKaoru|[Xcode7時代のアプリ配布](http://www.slideshare.net/toyship/xcode7)|iOS|
 |Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
 |Noritaka Kamiya|[tvOSを拡張する](https://speakerdeck.com/nolili/tvoswokuo-zhang-suru)|iOS|
