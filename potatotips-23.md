@@ -32,7 +32,7 @@ http://connpass.com/event/21750
 |YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|[Androidでライブラリを作る](http://www.slideshare.net/heki1224/android-55457891)|Android|
 |TachibanaKaoru|[Xcode7時代のアプリ配布](http://www.slideshare.net/toyship/xcode7)|iOS|
-|Kenju|Don't Reinvent The Wheel ~ For All Android Beginners ~|Android|
+|Kenju|[Don't Reinvent The Wheel ~ For All Android Beginners ~](http://www.slideshare.net/KENJUWAGATSUMA/dont-reinvent-the-wheel-for-all-android-beginners)|Android|
 |Noritaka Kamiya|[tvOSを拡張する](https://speakerdeck.com/nolili/tvoswokuo-zhang-suru)|iOS|
 |KeithYokoma|[UI optimization for night](https://speakerdeck.com/keithyokoma/ui-optimization-for-night)|Android|
 |Motoki Narita|watchOS2 tips|iOS|
