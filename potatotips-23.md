@@ -23,7 +23,7 @@ http://connpass.com/event/21750
 |shaunkawano|[App Indexing API](https://speakerdeck.com/shaunkawano/intro-to-app-indexing-api)|Android|
 |tomzoh|tvOSネイティブアプリを作る|iOS|
 |operandoOS|[隕石という名のスクリーンショットをSlackに落下させる話](http://www.slideshare.net/shinobuokano7/slack-55455661)|Android|
-|yimajo|Health Kitでまとめてデータを取得する(仮)|iOS|
+|yimajo|[HealthKitで日別のデータを一度に取得する](http://www.slideshare.net/YoshinoriImajo/healthkit-55457080)|iOS|
 |izumin5210|["Predictable state container" and Data Binding](https://speakerdeck.com/izumin5210/predictable-state-container-and-databinding)|Android|
 |yoshimikeisui|Simple Graph|iOS|
 |hkusu|[手軽にHTTPでJSONにアクセスできる環境を用意する](http://www.slideshare.net/hiroyukikusu/potatotips-23httpjson)|Android|
