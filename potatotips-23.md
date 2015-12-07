@@ -28,7 +28,7 @@ http://connpass.com/event/21750
 |yoshimikeisui|Simple Graph|iOS|
 |hkusu|[手軽にHTTPでJSONにアクセスできる環境を用意する](http://www.slideshare.net/hiroyukikusu/potatotips-23httpjson)|Android|
 |daisuke0131|[View観測tips](http://www.slideshare.net/daisukeyamashita180/view-monitoring-tips)|iOS|
-|Yoshida Nozomi|Design Support Libraryをいじる際に気をつけていること|Android|
+|Yoshida Nozomi|[Design Support Libraryをいじる際に気をつけていること](https://speakerdeck.com/woshidan/design-support-librarywoiziruji-niqi-wotuketeirukoto)|Android|
 |YuichiroTakahashi |-|iOS|
 |Shigeki Yamato|[Androidでライブラリを作る](http://www.slideshare.net/heki1224/android-55457891)|Android|
 |TachibanaKaoru|[Xcode7時代のアプリ配布](http://www.slideshare.net/toyship/xcode7)|iOS|
