@@ -20,19 +20,18 @@ http://connpass.com/event/23065
 |-|-|-|iOS|
 |-|-|-|Android|
 |長谷川智希|-|-|iOS|
-|tarotaro|-|-|Android|
-|shoby|-|-|iOS|
 |nankiti|-|-|Android|
-|kishikawa katsumi|-|-|iOS|
+|shoby|-|-|iOS|
 |joao|-|-|Android|
-|giginet|-|-|iOS|
+|kishikawa katsumi|-|-|iOS|
 |dagezi|-|-|Android|
-|TachibanaKaoru|-|-|iOS|
+|giginet|-|-|iOS|
 |Shun Nakahara|-|-|Android|
-|Noritaka Kamiya|-|-|iOS|
+|TachibanaKaoru|-|-|iOS|
 |Koichi\_Kukino|-|-|Android|
-|Motoki Narita|-|-|iOS|
+|Noritaka Kamiya|-|-|iOS|
 |Kenju|-|-|Android|
+|Motoki Narita|-|-|iOS|
 
 ## 欠席のご連絡
 
