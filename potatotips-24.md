@@ -29,7 +29,7 @@ http://connpass.com/event/23065
 |giginet|-|-|iOS|
 |（休憩）|-|-|-|
 |hi6484|-|-|Android|
-|roothybrid7|-|-|iOS|
+|roothybrid7|-|既存アプリに3D Touchを実装した時のTips|iOS|
 |Shun Nakahara|-|-|Android|
 |TachibanaKaoru|@TachibanaKaoru|What's new in Swift3|iOS|
 |Koichi\_Kukino|-|-|Android|
