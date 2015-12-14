@@ -19,6 +19,7 @@ http://connpass.com/event/23065
 |------|-----|------|------|
 |-|-|-|iOS|
 |-|-|-|Android|
+|sagaraya|-|iOSでテーマ(着せ替え)機能を実装した時のTips|iOS|
 |長谷川智希|-|-|iOS|
 |nankiti|-|-|Android|
 |shoby|-|-|iOS|
@@ -26,6 +27,9 @@ http://connpass.com/event/23065
 |kishikawa katsumi|-|-|iOS|
 |dagezi|-|-|Android|
 |giginet|-|-|iOS|
+|（休憩）|-|-|-|
+|hi6484|-|-|Android|
+|roothybrid7|-|-|iOS|
 |Shun Nakahara|-|-|Android|
 |TachibanaKaoru|-|-|iOS|
 |Koichi\_Kukino|-|-|Android|
