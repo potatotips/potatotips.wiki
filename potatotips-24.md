@@ -28,7 +28,7 @@ http://connpass.com/event/23065
 |dagezi|-|-|Android|
 |giginet|-|-|iOS|
 |（休憩）|-|-|-|
-|hi6484|はしもと|Swig|Android|
+|hi6484|はしもと|SWIG for Android|Android|
 |roothybrid7|-|既存アプリに3D Touchを実装した時のTips|iOS|
 |Shun Nakahara|-|-|Android|
 |TachibanaKaoru|@TachibanaKaoru|What's new in Swift3|iOS|
