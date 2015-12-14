@@ -31,7 +31,7 @@ http://connpass.com/event/23065
 |hi6484|-|-|Android|
 |roothybrid7|-|-|iOS|
 |Shun Nakahara|-|-|Android|
-|TachibanaKaoru|@TachibanaKaoru|What's new in Swift3.0|iOS|
+|TachibanaKaoru|@TachibanaKaoru|What's new in Swift3|iOS|
 |Koichi\_Kukino|-|-|Android|
 |Noritaka Kamiya|-|-|iOS|
 |Kenju|-|-|Android|
