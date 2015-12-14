@@ -33,7 +33,7 @@ http://connpass.com/event/23065
 |Shun Nakahara|-|-|Android|
 |TachibanaKaoru|@TachibanaKaoru|What's new in Swift3|iOS|
 |Koichi\_Kukino|-|-|Android|
-|Noritaka Kamiya|-|-|iOS|
+|Noritaka Kamiya|かみや|On Demand Resourcesを意識したコンテンツ制作|iOS|
 |Kenju|-|-|Android|
 |Motoki Narita|-|-|iOS|
 
