@@ -34,7 +34,7 @@ http://connpass.com/event/23065
 |TachibanaKaoru|@TachibanaKaoru|What's new in Swift3|iOS|
 |Koichi\_Kukino|-|-|Android|
 |Noritaka Kamiya|かみや|On Demand Resourcesを意識したコンテンツ制作|iOS|
-|Kenju|-|-|Android|
+|Kenju|わがつまけんじゅ|Is Activity God? ~ The MVP Architecture ~|Android|
 |Motoki Narita|-|-|iOS|
 
 ## 欠席のご連絡
