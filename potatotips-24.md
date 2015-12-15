@@ -23,7 +23,7 @@ http://connpass.com/event/23065
 |tomzoh|とむぞう|tvOSでWebSocketを使う|iOS|
 |nankiti|-|-|Android|
 |shoby|-|-|iOS|
-|joao|じょー|Analytics ~ event properties ~|Android|
+|João Orui|じょー|Analytics ~ event properties ~|Android|
 |kishikawa katsumi|-|-|iOS|
 |dagezi|-|-|Android|
 |giginet|-|-|iOS|
