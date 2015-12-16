@@ -23,7 +23,7 @@ http://connpass.com/event/23065
 |tomzoh|とむぞう|tvOSでWebSocketを使う|iOS|
 |nankiti|-|-|Android|
 |shoby|しょびー|iOS7をサポート対象外にして開発を健全化する|iOS|
-|João Orui|じょー|Analytics ~ event properties ~|Android|
+|João Orui|じょー|[Analytics ~ event properties ~](http://www.slideshare.net/JoaoOrui/potatotips-24-analytigs-and-event-properties)|Android|
 |kishikawa katsumi|-|xcconfigで複数ターゲットのビルド設定をまとめる|iOS|
 |dagezi|だげじ|9patchの異常な仕様|Android|
 |giginet|-|-|iOS|
