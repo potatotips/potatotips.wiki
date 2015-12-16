@@ -29,7 +29,7 @@ http://connpass.com/event/23065
 |giginet|-|-|iOS|
 |（休憩）|-|-|-|
 |hi6484|はしもと|SWIG for Android|Android|
-|roothybrid7|-|3D Touch Enhancements|iOS|
+|roothybrid7|-|Enhancements with 3D Touch|iOS|
 |Shun Nakahara|-|-|Android|
 |TachibanaKaoru|たちばなかおる|What's new in Swift3|iOS|
 |Koichi\_Kukino|-|-|Android|
