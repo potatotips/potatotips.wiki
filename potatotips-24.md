@@ -31,7 +31,7 @@ http://connpass.com/event/23065
 |hi6484|はしもと|SWIG for Android|Android|
 |roothybrid7|-|3D Touch Enhancements|iOS|
 |Shun Nakahara|-|-|Android|
-|TachibanaKaoru|@TachibanaKaoru|What's new in Swift3|iOS|
+|TachibanaKaoru|たちばなかおる|What's new in Swift3|iOS|
 |Koichi\_Kukino|-|-|Android|
 |Noritaka Kamiya|かみや|On Demand Resourcesを意識したコンテンツ制作|iOS|
 |Kenju|わがつまけんじゅ|Is Activity God? ~ The MVP Architecture ~|Android|
