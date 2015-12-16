@@ -25,7 +25,7 @@ http://connpass.com/event/23065
 |shoby|しょびー|iOS7をサポート対象外にして開発を健全化する|iOS|
 |João Orui|じょー|Analytics ~ event properties ~|Android|
 |kishikawa katsumi|-|-|iOS|
-|dagezi|-|-|Android|
+|dagezi|だげじ|9patchの異常な仕様|Android|
 |giginet|-|-|iOS|
 |（休憩）|-|-|-|
 |hi6484|はしもと|SWIG for Android|Android|
