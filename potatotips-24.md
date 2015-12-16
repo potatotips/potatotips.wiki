@@ -26,7 +26,6 @@ http://connpass.com/event/23065
 |João Orui|じょー|[Analytics ~ event properties ~](http://www.slideshare.net/JoaoOrui/potatotips-24-analytigs-and-event-properties)|Android|
 |kishikawa katsumi|-|xcconfigで複数ターゲットのビルド設定をまとめる|iOS|
 |dagezi|だげじ|[9patchの異常な仕様](http://dagezi.github.io/potatotips-24/) ([src](https://github.com/dagezi/potatotips-24/blob/master/content.md))|Android|
-|giginet|-|-|iOS|
 |（休憩）|-|-|-|
 |hi6484|はしもと|SWIG for Android|Android|
 |roothybrid7|-|Enhancements with 3D Touch|iOS|
