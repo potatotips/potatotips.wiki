@@ -19,7 +19,7 @@ http://connpass.com/event/23065
 |------|-----|------|------|
 |-|-|-|iOS|
 |-|-|-|Android|
-|sagaraya|-|iOSでテーマ(着せ替え)機能を実装した時のTips|iOS|
+|sagaraya|しげた|iOSでテーマ(着せ替え)機能を実装した時のTips|iOS|
 |tomzoh|とむぞう|tvOSでWebSocketを使う|iOS|
 |nankiti|-|-|Android|
 |shoby|-|-|iOS|
