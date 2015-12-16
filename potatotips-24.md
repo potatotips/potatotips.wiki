@@ -22,7 +22,7 @@ http://connpass.com/event/23065
 |sagaraya|しげた|iOSでテーマ(着せ替え)機能を実装した時のTips|iOS|
 |tomzoh|とむぞう|tvOSでWebSocketを使う|iOS|
 |nankiti|-|-|Android|
-|shoby|-|-|iOS|
+|shoby|しょびー|iOS 7をサポート対象外にしてアプリ開発を健全化する|iOS|
 |João Orui|じょー|Analytics ~ event properties ~|Android|
 |kishikawa katsumi|-|-|iOS|
 |dagezi|-|-|Android|
