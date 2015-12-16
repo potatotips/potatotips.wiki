@@ -35,7 +35,7 @@ http://connpass.com/event/23065
 |Noritaka Kamiya|かみや|On Demand Resourcesを意識したコンテンツ制作|iOS|
 |Kenju|わがつまけんじゅ|[Is Activity God? ~ The MVP Architecture ~](http://www.slideshare.net/KENJUWAGATSUMA/is-activity-god-the-mvp-architecture)|Android|
 |Motoki Narita|なりたもとき| enumerate |iOS|
-|yuichi_maekawa|-|-|Android|
+|yuichi_maekawa|まえかわゆういち(かえらえら)|リソースの整理整頓|Android|
 
 ## 欠席のご連絡
 
