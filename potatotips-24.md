@@ -34,7 +34,7 @@ http://connpass.com/event/23065
 |Koichi\_Kukino|（欠席）|（欠席）|Android|
 |Noritaka Kamiya|かみや|On Demand Resourcesを意識したコンテンツ制作|iOS|
 |Kenju|わがつまけんじゅ|[Is Activity God? ~ The MVP Architecture ~](http://www.slideshare.net/KENJUWAGATSUMA/is-activity-god-the-mvp-architecture)|Android|
-|Motoki Narita|-|-|iOS|
+|Motoki Narita|なりたもとき| enumerate |iOS|
 |yuichi_maekawa|-|-|Android|
 
 ## 欠席のご連絡
