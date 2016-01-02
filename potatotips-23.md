@@ -35,7 +35,7 @@ http://connpass.com/event/21750
 |Kenju|[Don't Reinvent The Wheel ~ For All Android Beginners ~](http://www.slideshare.net/KENJUWAGATSUMA/dont-reinvent-the-wheel-for-all-android-beginners)|Android|
 |Noritaka Kamiya|[tvOSを拡張する](https://speakerdeck.com/nolili/tvoswokuo-zhang-suru)|iOS|
 |KeithYokoma|[UI optimization for night](https://speakerdeck.com/keithyokoma/ui-optimization-for-night)|Android|
-|Motoki Narita|watchOS2 tips|iOS|
+|Motoki Narita|[watchOS2 tips](http://www.slideshare.net/motokinarita7/watchos2-tips-55465866)|iOS|
 
 ## 欠席のご連絡
 
