@@ -23,7 +23,7 @@ http://connpass.com/event/20240
 |izumin5210|[Groovy/Spock for Android app testing](https://speakerdeck.com/izumin5210/spock-for-android-app-testing)|Android|
 |TachibanaKaoru|はじめての tvOS|iOS|
 |KeithYokoma|[Regular Expression in Android and Java](https://speakerdeck.com/keithyokoma/regular-expression-in-android-and-java)|Android|
-|mnat44|個人で開発したアプリがベスト新着Appに選ばれた話|iOS|
+|mnat44|[個人で開発したアプリがベスト新着Appに選ばれた話](http://www.slideshare.net/motokinarita7/ss-53871895)|iOS|
 |androhi|(続)エンジニアのためのSketch3入門|Android|
 |gooichi|[Objective-C Generics](http://www.slideshare.net/GoichiHirakawa/objectivec-generics) ([LT版](http://www.slideshare.net/GoichiHirakawa/objectivec-generics-lt-version))|iOS|
 |ooba|Swift 2.0でRxSwift、ReactKit、ReactiveCocoaを使ってみた|iOS|
