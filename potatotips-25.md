@@ -19,6 +19,7 @@ http://connpass.com/event/24223
 |------|-----|------|------|
 |-|-|-|iOS|
 |-|-|-|Android|
+|[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
 
 ## 欠席のご連絡
 
