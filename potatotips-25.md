@@ -17,10 +17,18 @@ http://connpass.com/event/24223
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-|-|-|-|iOS|
-|-|-|-|Android|
-|[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
+|kitasuke|||iOS|
+|kato_takaharu|||Android|
+|yoneapp|||iOS|
 |[@mapyo](https://twitter.com/mapyo)|ぼいらー|僕がAndroid開発する時にちょっと便利だと思うTips|Android|
+|wont|||iOS|
+|tikidunpon|||iOS|
+|[@petitviolet](https://twitter.com/petitviolet)|ぷちばいおれっと|RxJavaにまつわるモジュールたち|Android|
+|cocominap|||iOS|
+|Reyurnile|||Android|
+|satoshi0212|||iOS|
+|[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
+|Noritaka Kamiya|||iOS|
 
 ## 欠席のご連絡
 
