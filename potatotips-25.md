@@ -25,7 +25,7 @@ http://connpass.com/event/24223
 |tikidunpon|||iOS|
 |[@petitviolet](https://twitter.com/petitviolet)|ぷちばいおれっと|RxJavaにまつわるモジュールたち|Android|
 |cocominap|||iOS|
-|Reyurnile|||Android|
+|Reyurnile| ほさか | AndroidのアニメーションをRxで処理する |Android|
 |satoshi0212|||iOS|
 |[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
 |Noritaka Kamiya|||iOS|
