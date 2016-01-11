@@ -17,7 +17,7 @@ http://connpass.com/event/24223
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-|kitasuke|||iOS|
+|kitasuke|きた|SwiftCoreを読んで|iOS|
 |kato_takaharu|||Android|
 |yoneapp|||iOS|
 |[@mapyo](https://twitter.com/mapyo)|ぼいらー|僕がAndroid開発する時にちょっと便利だと思うTips|Android|
