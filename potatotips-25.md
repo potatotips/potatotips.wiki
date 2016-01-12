@@ -22,7 +22,7 @@ http://connpass.com/event/24223
 |[@yoneapp](https://twitter.com/yoneapp)|よねあっぷ|チャット文化と相性の良いアプリ配布方法など|iOS|
 |[@mapyo](https://twitter.com/mapyo)|ぼいらー|僕がAndroid開発する時にちょっと便利だと思うTips|Android|
 |[@woxtu](https://twitter.com/woxtu)|をつ|Facebookに動画を投稿する|iOS|
-|tikidunpon|たなか|ParseなどのBaaSについて何か|iOS|
+|@tsukiyodrum|たなか|ParseなどのBaaSについて何か|iOS|
 |[@petitviolet](https://twitter.com/petitviolet)|ぷちばいおれっと|RxJavaにまつわるモジュールたち|Android|
 |cocominap|たみや|LaunchKit|iOS|
 |Reyurnile| ほさか | AndroidのアニメーションをRxで処理する |Android|
