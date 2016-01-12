@@ -19,7 +19,7 @@ http://connpass.com/event/24223
 |------|-----|------|------|
 |kitasuke|きた|SwiftCoreを読んで|iOS|
 |kato_takaharu|||Android|
-|@yoneapp(https://twitter.com/yoneapp)|よねあっぷ|チャット文化と相性の良いアプリ配布方法など|iOS|
+|[@yoneapp](https://twitter.com/yoneapp)|よねあっぷ|チャット文化と相性の良いアプリ配布方法など|iOS|
 |[@mapyo](https://twitter.com/mapyo)|ぼいらー|僕がAndroid開発する時にちょっと便利だと思うTips|Android|
 |[@woxtu](https://twitter.com/woxtu)|をつ|Facebookに動画を投稿する|iOS|
 |tikidunpon|たなか|ParseなどのBaaSについて何か|iOS|
