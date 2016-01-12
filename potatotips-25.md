@@ -29,7 +29,7 @@ http://connpass.com/event/24223
 |satoshi0212|さとし|iOSアプリでの音声認識実装について|iOS|
 |[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
 |Noritaka Kamiya|||iOS|
-
+|[@kiharekato](https://twitter.com/k_kihare)|きはれかとう|Best Practices 的なの|Android|
 ## 欠席のご連絡
 
 connpass上でご連絡をお願いします。
