@@ -27,7 +27,7 @@ http://connpass.com/event/24223
 |[@Reyurnile](https://twitter.com/Recursible)| ほさか | AndroidのアニメーションをReactiveに処理する |Android|
 |cocominap|たみや|LaunchKit|iOS|
 |[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
-|satoshi0212|さとし|iOSアプリでの音声認識実装について|iOS|
+|satoshi0212(https://twitter.com/shmdevelop)|さとし|[iOSアプリでの音声認識実装について](http://qiita.com/satoshi0212/items/af4928b808b4fbba8091)|iOS|
 |[kato_takaharu](https://twitter.com/k_kihare)|かとう|Best Practices 的なの|Android|
 |nolili|かみや|100台のiOSデバイスにアプリをインストールする|iOS| 
 ## 欠席のご連絡
