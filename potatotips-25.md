@@ -18,7 +18,6 @@ http://connpass.com/event/24223
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 |kitasuke|きた|SwiftCoreを読んで|iOS|
-|kato_takaharu|||Android|
 |[@yoneapp](https://twitter.com/yoneapp)|よねあっぷ|チャット文化と相性の良いアプリ配布方法など|iOS|
 |[@mapyo](https://twitter.com/mapyo)|ぼいらー|僕がAndroid開発する時にちょっと便利だと思うTips|Android|
 |[@woxtu](https://twitter.com/woxtu)|をつ|Facebookに動画を投稿する|iOS|
@@ -29,7 +28,7 @@ http://connpass.com/event/24223
 |satoshi0212|さとし|iOSアプリでの音声認識実装について|iOS|
 |[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
 |nolili|かみや|100台のiOSデバイスにアプリをインストールする|iOS| 
-|[@kiharekato](https://twitter.com/k_kihare)|きはれかとう|Best Practices 的なの|Android|
+|[kato_takaharu](https://twitter.com/k_kihare)|きはれかとう|Best Practices 的なの|Android|
 |tomosooon|とみ|Androidでカスタムキーボードやってみた|Android|
 ## 欠席のご連絡
 
