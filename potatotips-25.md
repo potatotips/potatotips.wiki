@@ -20,7 +20,7 @@ http://connpass.com/event/24223
 |kitasuke|きた|SwiftCoreを読んで|iOS|
 |[@mapyo](https://twitter.com/mapyo)|ぼいらー|僕がAndroid開発する時にちょっと便利だと思うTips|Android|
 |[@yoneapp](https://twitter.com/yoneapp)|よねあっぷ|チャット文化と相性の良いアプリ配布方法など|iOS|
-|tomosooon|とみー|Androidでカスタムキーボードやってみた|Android|
+|[@tomosooon](https://www.facebook.com/tomosooon)|とみー|Androidでカスタムキーボードやってみた|Android|
 |[@woxtu](https://twitter.com/woxtu)|をつ|Facebookに動画を投稿する|iOS|
 |[@petitviolet](https://twitter.com/petitviolet)|ぷちばいおれっと|RxJavaにまつわるモジュールたち|Android|
 |[@tikidunpon](https://twitter.com/tikidunpon)|たなか|ParseなどのBaaSについて何か|iOS|
