@@ -24,7 +24,7 @@ http://connpass.com/event/24223
 |[@woxtu](https://twitter.com/woxtu)|をつ|Facebookに動画を投稿する|iOS|
 |[@petitviolet](https://twitter.com/petitviolet)|ぷちばいおれっと|RxJavaにまつわるモジュールたち|Android|
 |[@tikidunpon](https://twitter.com/tikidunpon)|たなか|ParseなどのBaaSについて何か|iOS|
-|[@Reyurnile](https://twitter.com/Recursible)| ほさか | AndroidのアニメーションをRxで処理する |Android|
+|[@Reyurnile](https://twitter.com/Recursible)| ほさか | AndroidのアニメーションをReactiveに処理する |Android|
 |cocominap|たみや|LaunchKit|iOS|
 |[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
 |satoshi0212|さとし|iOSアプリでの音声認識実装について|iOS|
