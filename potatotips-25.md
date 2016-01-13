@@ -28,7 +28,7 @@ http://connpass.com/event/24223
 |satoshi0212|さとし|iOSアプリでの音声認識実装について|iOS|
 |[@nafu003](https://twitter.com/nafu003)|なふ|Fastlane For Androidによる継続的デリバリー|Android|
 |nolili|かみや|100台のiOSデバイスにアプリをインストールする|iOS| 
-|[kato_takaharu](https://twitter.com/k_kihare)|きはれかとう|Best Practices 的なの|Android|
+|[kato_takaharu](https://twitter.com/k_kihare)|かとう|Best Practices 的なの|Android|
 |tomosooon|とみ|Androidでカスタムキーボードやってみた|Android|
 ## 欠席のご連絡
 
