@@ -21,7 +21,7 @@ http://connpass.com/event/24223
 |[@mapyo](https://twitter.com/mapyo)|ぼいらー|僕がAndroid開発する時にちょっと便利だと思うTips|Android|
 |[@yoneapp](https://twitter.com/yoneapp)|よねあっぷ|チャット文化と相性の良いアプリ配布方法|iOS|
 |[@tomosooon](https://www.facebook.com/tomosooon)|とみー|Androidでカスタムキーボードやってみた|Android|
-|[@woxtu](https://twitter.com/woxtu)|をつ|Facebookに動画を投稿する|iOS|
+|[@woxtu](https://twitter.com/woxtu)|をつ|[Facebookに動画を投稿する](https://speakerdeck.com/woxtu/how-do-i-post-videos-to-facebook)|iOS|
 |[@petitviolet](https://twitter.com/petitviolet)|ぷちばいおれっと|RxJavaにまつわるモジュールたち|Android|
 |[@tikidunpon](https://twitter.com/tikidunpon)|たなか|ParseなどのBaaSについて何か|iOS|
 |[@Reyurnile](https://twitter.com/Recursible)| ほさか | AndroidのアニメーションをReactiveに処理する |Android|
