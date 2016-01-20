@@ -25,7 +25,7 @@ http://connpass.com/event/24223
 |[@petitviolet](https://twitter.com/petitviolet)|こむ|[RxJavaにまつわるモジュールたち](https://speakerdeck.com/petitviolet/rxjava-modules)|Android|
 |[@tikidunpon](https://twitter.com/tikidunpon)|たなか|ParseなどのBaaSについて何か|iOS|
 |[@Reyurnile](https://twitter.com/Recursible)| ほさか | AndroidのアニメーションをReactiveに処理する |Android|
-|cocominap|たみや|LaunchKit|iOS|
+|cocominap|たみや|[LaunchKit](http://www.slideshare.net/cocominap/launchkit)|iOS|
 |[@nafu003](https://twitter.com/nafu003)|なふ|[Fastlane For Androidによる継続的デリバリー](http://www.slideshare.net/nafu003/fastlane-for-android)|Android|
 |[satoshi0212](https://twitter.com/shmdevelop)|さとし|[iOSアプリでの音声認識実装について](http://qiita.com/satoshi0212/items/af4928b808b4fbba8091)|iOS|
 |[kato_takaharu](https://twitter.com/k_kihare)|かとう|Best Practices 的なの|Android|
