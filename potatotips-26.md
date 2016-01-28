@@ -18,7 +18,7 @@ http://connpass.com/event/25401
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 |-|-|-|iOS|
-|-|-|-|Android|
+|[@rei_m](https://twitter.com/rei_m)|れいえむ|Kotlinで書いたAndroidアプリをリリースした所感|Android|
 
 ## 欠席のご連絡
 
