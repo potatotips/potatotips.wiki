@@ -15,10 +15,28 @@ http://connpass.com/event/25401
 
 ## 発表者一覧（敬称略）
 
+発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
+
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-|-|-|-|iOS|
 |[@rei_m](https://twitter.com/rei_m)|れいえむ|Kotlinで書いたAndroidアプリをリリースした所感|Android|
+| jyegan |-|-|Android|
+| TachibanaKaoru |-|-|iOS|
+| tetsutan |-|-|Android|
+| korodroid |-|-|Android|
+| hayashi311 |-|-|iOS|
+| stsn_jp |-|-|Android|
+| funnythings |-|-|Android|
+| yoneapp |-|-|iOS|
+| hkusu |-|-|Android|
+| niwatako |-|-|iOS|
+| sakebook |-|-|Android|
+| satoshi0212 |-|-|iOS|
+| joao |-|-|Android|
+| mogmet |-|-|iOS|
+| kato_takaharu |-|-|Android|
+| yukiasai |-|-|iOS|
+| woshidan |-|-|Android|
 
 ## 欠席のご連絡
 
