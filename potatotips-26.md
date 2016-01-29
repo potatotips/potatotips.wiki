@@ -23,7 +23,7 @@ http://connpass.com/event/25401
 | jyegan |-|-|Android|
 | TachibanaKaoru |-|-|iOS|
 | tetsutan |-|-|Android|
-| korodroid |-|-|Android|
+| [@korodroid](https://twitter.com/korodroid) |Kenichi Kambara|AndroidアプリのUI/UX改善例|Android|
 | hayashi311 |-|-|iOS|
 | stsn_jp |-|-|Android|
 | funnythingz |-|-|Android|
