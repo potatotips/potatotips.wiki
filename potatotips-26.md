@@ -26,7 +26,7 @@ http://connpass.com/event/25401
 | korodroid |-|-|Android|
 | hayashi311 |-|-|iOS|
 | stsn_jp |-|-|Android|
-| funnythings |-|-|Android|
+| funnythingz |-|-|Android|
 | yoneapp |-|-|iOS|
 | hkusu |-|-|Android|
 | niwatako |-|-|iOS|
