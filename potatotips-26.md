@@ -33,7 +33,7 @@ http://connpass.com/event/25401
 | sakebook |-|-|Android|
 | satoshi0212 |-|-|iOS|
 | joao |-|-|Android|
-| mogmet |-|-|iOS|
+| [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者|iOS|
 | kato_takaharu |-|-|Android|
 | yukiasai |-|-|iOS|
 | woshidan |-|-|Android|
