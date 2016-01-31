@@ -25,7 +25,7 @@ http://connpass.com/event/25401
 | tetsutan |-|-|Android|
 | [@korodroid](https://twitter.com/korodroid) |Kenichi Kambara|AndroidアプリのUI/UX改善例|Android|
 | hayashi311 |-|-|iOS|
-| stsn_jp |-|-|Android|
+| stsn_jp |さとしゅん|Androidでテストを書いて気をつけたこと|Android|
 | funnythingz |-|-|Android|
 | yoneapp |-|-|iOS|
 | hkusu |-|-|Android|
