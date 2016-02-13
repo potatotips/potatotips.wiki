@@ -34,7 +34,7 @@ http://connpass.com/event/25401
 | satoshi0212 |-|-|iOS|
 | joao |-|-|Android|
 | [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者|iOS|
-| kato_takaharu |-|-|Android|
+| kato_takaharu |かとう|-|Android|
 | yukiasai |-|-|iOS|
 | woshidan |うぉしだん|Kotlinプロジェクトと引き継いでみての感想(仮)|Android|
 
