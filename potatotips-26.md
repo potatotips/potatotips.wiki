@@ -37,6 +37,7 @@ http://connpass.com/event/25401
 | kato_takaharu |かとう|Foreground検知|Android|
 | yukiasai |-|-|iOS|
 | woshidan |うぉしだん|Kotlinプロジェクトと引き継いでみての感想(仮)|Android|
+| tokorom |-|-|iOS|
 
 ## 欠席のご連絡
 
