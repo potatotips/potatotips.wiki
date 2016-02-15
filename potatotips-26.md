@@ -28,7 +28,7 @@ http://connpass.com/event/25401
 | stsn_jp |さとしゅん|Androidでテストを書いて気をつけたこと|Android|
 | funnythingz |-|-|Android|
 | yoneapp |-|-|iOS|
-| hkusu |-|Replace the EventBus in RxJava/RxAndroid|Android|
+| hkusu |Hiroyuki Kusu|Replace the EventBus in RxJava/RxAndroid|Android|
 | niwatako |-|-|iOS|
 | sakebook |-|-|Android|
 | satoshi0212 |-|-|iOS|
