@@ -20,7 +20,7 @@ http://connpass.com/event/25401
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 |[@rei_m](https://twitter.com/rei_m)|れいえむ|Kotlinで書いたAndroidアプリをリリースした所感|Android|
-|[@jyegan](https://twitter.com/jyegan)|かしま|すぐ使えるGradle Tips|Android|
+|[@jyegan](https://twitter.com/jyegan)|かしま|動画のあれこれ|Android|
 | TachibanaKaoru |-|-|iOS|
 | tetsutan |てつたん|最近出会った面白い挙動紹介|Android|
 | [@korodroid](https://twitter.com/korodroid) |Kenichi Kambara|AndroidアプリのUI/UX改善例|Android|
