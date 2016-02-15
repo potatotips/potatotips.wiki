@@ -26,7 +26,7 @@ http://connpass.com/event/25401
 | [@korodroid](https://twitter.com/korodroid) |Kenichi Kambara|AndroidアプリのUI/UX改善例|Android|
 | hayashi311 |-|-|iOS|
 | stsn_jp |さとしゅん|Androidでテストを書いて気をつけたこと|Android|
-| [funnythingz](https://twitter.com/funnythingz) |ふぁにぃ|アンサー Androidの話|Android|
+| [@funnythingz](https://twitter.com/funnythingz) |oiwa|アンサー Androidの話|Android|
 | yoneapp |-|-|iOS|
 |[hkusu](https://twitter.com/hkusu_)|Hiroyuki Kusu|Replace the EventBus in RxJava/RxAndroid|Android|
 | niwatako |-|-|iOS|
