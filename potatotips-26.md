@@ -24,7 +24,7 @@ http://connpass.com/event/25401
 | TachibanaKaoru |-|-|iOS|
 | tetsutan |てつたん|最近出会った面白い挙動紹介|Android|
 | [@korodroid](https://twitter.com/korodroid) |Kenichi Kambara|AndroidアプリのUI/UX改善例|Android|
-| hayashi311 |-|-|iOS|
+| [@hayashi311](https://github.com/hayashi311) |はやし|5分でわかるTextKit|iOS|
 | stsn_jp |さとしゅん|Androidでテストを書いて気をつけたこと|Android|
 | [@funnythingz](https://twitter.com/funnythingz) |Hiroki Oiwa|アンサー Androidの話|Android|
 | yoneapp |-|-|iOS|
