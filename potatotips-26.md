@@ -32,7 +32,7 @@ http://connpass.com/event/25401
 | niwatako |-|-|iOS|
 | sakebook |さけぶっく|ViewPager#PageTransformerについて話します(タイトル未定)|Android|
 | satoshi0212 |-|-|iOS|
-| joao |-|-|Android|
+| joao |じょー|開発ブランチはどうわける？|Android|
 | [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者|iOS|
 | kato_takaharu |かとう|Foreground検知|Android|
 | yukiasai |-|-|iOS|
