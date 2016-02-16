@@ -29,7 +29,7 @@ http://connpass.com/event/25401
 | [@funnythingz](https://twitter.com/funnythingz) |Hiroki Oiwa|アンサー Androidの話|Android|
 | yoneapp |-|-|iOS|
 |[@hkusu_](https://twitter.com/hkusu_)|Hiroyuki Kusu|Replace EventBus with RxJava/RxAndroid|Android|
-| niwatako |-|-|iOS|
+| niwatako |にわたこ|iOSの通信と認証|iOS|
 | sakebook |さけぶっく|ViewPager#PageTransformerについて話します(タイトル未定)|Android|
 | satoshi0212 |-|-|iOS|
 | joao |じょー|開発ブランチはどうわける？|Android|
