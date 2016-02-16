@@ -30,7 +30,7 @@ http://connpass.com/event/25401
 | yoneapp |-|-|iOS|
 |[hkusu](https://twitter.com/hkusu_)|Hiroyuki Kusu|Replace the EventBus in RxJava/RxAndroid|Android|
 | niwatako |-|-|iOS|
-| sakebook |-|-|Android|
+| sakebook |さけぶっく|ViewPager#PageTransformerについて話します(タイトル未定)|Android|
 | satoshi0212 |-|-|iOS|
 | joao |-|-|Android|
 | [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者|iOS|
