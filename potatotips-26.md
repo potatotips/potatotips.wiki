@@ -33,7 +33,7 @@ http://connpass.com/event/25401
 | sakebook |さけぶっく|ViewPager#PageTransformerについて話します(タイトル未定)|Android|
 | satoshi0212 |-|-|iOS|
 | joao |じょー|開発ブランチはどうわける？|Android|
-| [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者|iOS|
+| [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者するための2つのきっかけ|iOS|
 | kato_takaharu |かとう|Foreground検知|Android|
 | [@yukiasai](https://github.com/yukiasai) |あさい|HTTPリクエストをフックしてハック|iOS|
 | woshidan |うぉしだん|Kotlinプロジェクトと引き継いでみての感想(仮)|Android|
