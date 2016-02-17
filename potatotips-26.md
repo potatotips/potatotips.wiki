@@ -37,7 +37,7 @@ http://connpass.com/event/25401
 | kato_takaharu |かとう|Foreground検知|Android|
 | [@yukiasai](https://github.com/yukiasai) |あさい|HTTPリクエストをフックしてハック|iOS|
 | woshidan |うぉしだん|Kotlinプロジェクトと引き継いでみての感想(仮)|Android|
-| tokorom |ところ|古き良きsendAction|iOS|
+| tokorom |ところ|[古き良きsendAction](https://speakerdeck.com/tokorom/gu-kiliang-kisendaction-in-potatotips-number-26)|iOS|
 
 ## 欠席のご連絡
 
