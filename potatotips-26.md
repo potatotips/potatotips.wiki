@@ -35,7 +35,7 @@ http://connpass.com/event/25401
 | joao |じょー|開発ブランチはどうわける？|Android|
 | [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者|iOS|
 | kato_takaharu |かとう|Foreground検知|Android|
-| yukiasai |-|-|iOS|
+| [@yukiasai](https://github.com/yukiasai) |あさい|HTTPリクエストをフックしてハック|iOS|
 | woshidan |うぉしだん|Kotlinプロジェクトと引き継いでみての感想(仮)|Android|
 | tokorom |-|-|iOS|
 
