@@ -22,7 +22,7 @@ http://connpass.com/event/25401
 |[@rei_m](https://twitter.com/rei_m)|れいえむ|Kotlinで書いたAndroidアプリをリリースした所感|Android|
 |[@jyegan](https://twitter.com/jyegan)|かしま|動画のあれこれ|Android|
 | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) |たちばなかおる|Can we live in a pure Swift world?|iOS|
-| tetsutan |てつたん|最近出会った面白い挙動紹介|Android|
+| tetsutan |てつたん|[最近出会った面白い挙動紹介](http://tetsutan.github.io/potatotips26/)|Android|
 | [@korodroid](https://twitter.com/korodroid) |Kenichi Kambara|AndroidアプリのUI/UX改善例|Android|
 | [@hayashi311](https://github.com/hayashi311) |はやし|5分でわかるTextKit|iOS|
 | stsn_jp |さとしゅん|Androidでテストを書いて気をつけたこと|Android|
