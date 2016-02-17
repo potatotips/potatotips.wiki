@@ -32,7 +32,7 @@ http://connpass.com/event/25401
 | [@niwatako](https://twitter.com/niwatako) |にわたこ|iOSの通信と認証|iOS|
 | sakebook |さけぶっく|ViewPager#PageTransformerについて話します(タイトル未定)|Android|
 | satoshi0212 |さとし|皆に相談したい「私の現場での試行錯誤後のiOS開発方針」|iOS|
-| joao |じょー|開発ブランチはどうわける？|Android|
+| joao |じょー|欠席<s>開発ブランチはどうわける？</s>|Android|
 | [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者するための2つのきっかけ|iOS|
 | kato_takaharu |かとう|Foreground検知|Android|
 | [@yukiasai](https://github.com/yukiasai) |あさい|HTTPリクエストをフックしてハック|iOS|
