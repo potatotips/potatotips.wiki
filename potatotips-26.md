@@ -31,7 +31,7 @@ http://connpass.com/event/25401
 |[@hkusu_](https://twitter.com/hkusu_)|Hiroyuki Kusu|Replace EventBus with RxJava/RxAndroid|Android|
 | [@niwatako](https://twitter.com/niwatako) |にわたこ|iOSの通信と認証|iOS|
 | sakebook |さけぶっく|ViewPager#PageTransformerについて話します(タイトル未定)|Android|
-| satoshi0212 |-|-|iOS|
+| satoshi0212 |さとし|皆に相談したい「私の現場での試行錯誤後のiOS開発方針」|iOS|
 | joao |じょー|開発ブランチはどうわける？|Android|
 | [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者するための2つのきっかけ|iOS|
 | kato_takaharu |かとう|Foreground検知|Android|
