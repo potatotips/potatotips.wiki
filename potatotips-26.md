@@ -28,7 +28,7 @@ http://connpass.com/event/25401
 | stsn_jp |さとしゅん|Androidでテストを書いて気をつけたこと|Android|
 | [@funnythingz](https://twitter.com/funnythingz) |Hiroki Oiwa|アンサー Androidの話|Android|
 | [@yoneapp](twitter.com/yoneapp) |よねあっぷ|[PUSH通知の許可をよりもらうためのUI考察など](http://www.slideshare.net/yoneapp/pushui)|iOS|
-|[@hkusu_](https://twitter.com/hkusu_)|Hiroyuki Kusu|Replace EventBus with RxJava/RxAndroid|Android|
+|[@hkusu_](https://twitter.com/hkusu_)|Hiroyuki Kusu|[Replace EventBus with RxJava/RxAndroid](http://www.slideshare.net/hiroyukikusu/potatotips-26replace-eventbus-with-rxjavarxandroid)|Android|
 | [@niwatako](https://twitter.com/niwatako) |にわたこ|iOSの通信と認証|iOS|
 | sakebook |さけぶっく|ViewPager#PageTransformerについて話します(タイトル未定)|Android|
 | [@satoshi0212](https://twitter.com/shmdevelop) |さとし|[皆に相談したい「私の現場での試行錯誤後のiOS開発方針」](http://qiita.com/satoshi0212/items/327639ca4d1e64a5a1f3)|iOS|
