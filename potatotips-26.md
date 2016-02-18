@@ -33,7 +33,7 @@ http://connpass.com/event/25401
 | [@sakebook](https://twitter.com/sakebook) |さけぶっく|[チュートリアルをリッチにしよう](http://www.slideshare.net/sakebook/ss-58370529)|Android|
 | [@satoshi0212](https://twitter.com/shmdevelop) |さとし|[皆に相談したい「私の現場での試行錯誤後のiOS開発方針」](http://qiita.com/satoshi0212/items/327639ca4d1e64a5a1f3)|iOS|
 | joao |じょー|欠席<s>開発ブランチはどうわける？</s>|Android|
-| [@mogmet](https://twitter.com/mogmet) |もぐめっと|脱swift初心者するための2つのきっかけ|iOS|
+| [@mogmet](https://twitter.com/mogmet) |もぐめっと|[脱swift初心者するための2つのきっかけ](http://www.slideshare.net/mogmet/swift2-58350415)|iOS|
 | kato_takaharu |かとう|Foreground検知|Android|
 | [@yukiasai](https://github.com/yukiasai) |あさい|HTTPリクエストをフックしてハック|iOS|
 | woshidan |うぉしだん|[元Railsエンジニアが 現場で引き継いで使ってみたKotlin](https://speakerdeck.com/woshidan/yuan-railsenziniaga-xian-chang-deyin-kiji-ideshi-tutemitakotlin)|Android|
