@@ -20,7 +20,7 @@ http://connpass.com/event/27156
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | xxx | xxx |-|iOS|
-| xxx | xxx |-|Android|
+| けにょっぷ | けにょっぷ | Go Mobileで作ったライブラリーを作ってみて辛かったこと |Android|
 
 ## 欠席のご連絡
 
