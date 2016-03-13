@@ -21,6 +21,7 @@ http://connpass.com/event/27156
 |------|-----|------|------|
 | xxx | xxx |-|iOS|
 | けにょっぷ | けにょっぷ | Go Mobileで作ったライブラリーを作ってみて辛かったこと |Android|
+|[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
 
 ## 欠席のご連絡
 
