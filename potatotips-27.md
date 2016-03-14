@@ -25,7 +25,7 @@ http://connpass.com/event/27156
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
-| [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法 2016年版 |iOS|
+| [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法 2016年3月版 |iOS|
 ## 欠席のご連絡
 
 connpass上でご連絡をお願いします。
