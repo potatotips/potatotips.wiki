@@ -27,6 +27,7 @@ http://connpass.com/event/27156
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
 | [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法は何がベストか？ 2016年版 |iOS|
 |[@tomzoh](https://twitter.com/tomzoh)|とむぞう|App Submission Feedback|iOS|
+|[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
 
 ## 欠席のご連絡
 
