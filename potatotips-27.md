@@ -20,7 +20,7 @@ http://connpass.com/event/27156
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | xxx | xxx |-|iOS|
-| けにょっぷ | けにょっぷ | Go Mobileで作ったライブラリーを作ってみて辛かったこと |Android|
+|[@kmizutani0222](https://twitter.com/mizutani0222) | ミズタニ | Go Mobileで作ったライブラリーを作ってみて辛かったこと |Android|
 |[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
