@@ -28,7 +28,7 @@ http://connpass.com/event/27156
 | [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法は何がベストか？ 2016年版 |iOS|
 |[@tomzoh](https://twitter.com/tomzoh)|とむぞう|App Submission Feedback|iOS|
 |[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
-
+|[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|ProvisioningProfile 差し替えTips|iOS|
 ## 欠席のご連絡
 
 connpass上でご連絡をお願いします。
