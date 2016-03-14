@@ -24,6 +24,7 @@ http://connpass.com/event/27156
 |[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
+| ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
 
 ## 欠席のご連絡
 
