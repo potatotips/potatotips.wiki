@@ -25,7 +25,7 @@ http://connpass.com/event/27156
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS(tvOS)|
 | konifar | こにふぁー | App size diet |Android|
 |[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|ProvisioningProfile 差し替えTips|iOS|
-| Keisuke Kobayashi | （ヨミガナ） | - |Android|
+| Keisuke Kobayashi | こばやしけいすけ | Automated translation on CI（仮） |Android|
 | yukiasai | （ヨミガナ） | - |iOS|
 | nankiti | （ヨミガナ） | - |Android|
 | Motoki Narita | （ヨミガナ） | - |iOS|
