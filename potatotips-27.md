@@ -22,7 +22,7 @@ http://connpass.com/event/27156
 |[@kmizutani0222](https://twitter.com/mizutani0222) | ミズタニ | GoMobileでModuleを作った話 |Android|
 |[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
-|GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS|
+|GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS(tvOS)|
 | konifar | こにふぁー | App size diet |Android|
 |[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|ProvisioningProfile 差し替えTips|iOS|
 | Keisuke Kobayashi | （ヨミガナ） | - |Android|
