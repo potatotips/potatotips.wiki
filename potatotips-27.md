@@ -19,16 +19,23 @@ http://connpass.com/event/27156
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | xxx |-|iOS|
 |[@kmizutani0222](https://twitter.com/mizutani0222) | ミズタニ | GoMobileでModuleを作った話 |Android|
 |[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
-|GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS|
-|[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
-| [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法は何がベストか？ 2016年版 |iOS|
-|[@tomzoh](https://twitter.com/tomzoh)|とむぞう|App Submission Feedback|iOS|
-|[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
+|GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS|
+| konifar | （ヨミガナ） | - |Android|
 |[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|ProvisioningProfile 差し替えTips|iOS|
+| Keisuke Kobayashi | （ヨミガナ） | - |Android|
+| yukiasai | （ヨミガナ） | - |iOS|
+| nankiti | （ヨミガナ） | - |Android|
+| Motoki Narita | （ヨミガナ） | - |iOS|
+| __gfx__ | （ヨミガナ） | - |Android|
+|[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
+|[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
+| [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法は何がベストか？ 2016年版 |iOS|
+| izumin5210 | （ヨミガナ） | - |Android|
+|[@tomzoh](https://twitter.com/tomzoh)|とむぞう|App Submission Feedback|iOS|
+
 ## 欠席のご連絡
 
 connpass上でご連絡をお願いします。
