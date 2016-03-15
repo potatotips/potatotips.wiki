@@ -33,7 +33,7 @@ http://connpass.com/event/27156
 |[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
 | [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法は何がベストか？ 2016年版 |iOS|
-| izumin5210 | いずみん | RxJavaPlugins/RxAndroidPlugins with unittesting |Android|
+| izumin5210 | いずみん | Rx{Java,RxAndroid}Plugins with unittesting |Android|
 |[@tomzoh](https://twitter.com/tomzoh)|とむぞう|App Submission Feedback|iOS|
 
 ## 欠席のご連絡
