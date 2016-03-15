@@ -24,7 +24,7 @@ http://connpass.com/event/27156
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS(tvOS)|
 | konifar | こにふぁー | App size diet |Android|
-|[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|ProvisioningProfile 差し替えTips|iOS|
+|[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|iBeacon Tips|iOS|
 | [@kobakei](https://github.com/kobakei) | こばけい | Automated translation on CI（仮） |Android|
 | yukiasai | （ヨミガナ） | - |iOS|
 | nankiti | （ヨミガナ） | - |Android|
