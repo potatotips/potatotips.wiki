@@ -27,7 +27,7 @@ http://connpass.com/event/27156
 |[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|iBeacon Tips|iOS|
 | [@kobakei](https://github.com/kobakei) | こばけい | Automated translation on CI（仮） |Android|
 | yukiasai | （ヨミガナ） | - |iOS|
-| nankiti | （ヨミガナ） | - |Android|
+| nankiti | ナンキチ| Android Wear |Android|
 | Motoki Narita | ナリタモトキ | tuple tips |iOS|
 | __gfx__ | （ヨミガナ） | - |Android|
 |[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
