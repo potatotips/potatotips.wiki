@@ -18,7 +18,7 @@ http://connpass.com/event/27156
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS| 資料URL |
-|------|-----|------|------|
+|------|-----|------|------|-----|
 |[@kmizutani0222](https://twitter.com/mizutani0222) | ミズタニ | GoMobileでModuleを作った話 |Android|
 |[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
