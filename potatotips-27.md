@@ -28,7 +28,7 @@ http://connpass.com/event/27156
 | [@kobakei](https://github.com/kobakei) | こばけい | Automated translation on CI（仮） |Android|
 | yukiasai | （欠席） | （欠席） |iOS|
 | nankiti | ナンキチ| Android Wear |Android|
-| Motoki Narita | ナリタモトキ | tuple tips |iOS|
+| [Motoki Narita](https://twitter.com/mo_to_44) | ナリタモトキ | [tuple tips](https://speakerdeck.com/mnat44/tuple-tips) |iOS|
 | @\_\_gfx\_\_ | ジーエフエックス | ORMの選び方（Android編） |Android|
 |[@yoichitgy](https://github.com/yoichitgy)|よういち|[SwiftでDependency Injection](https://speakerdeck.com/yoichitgy/dependency-injection-in-swift-potatotips-number-27)|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|[超速CI](https://speakerdeck.com/keithyokoma/super-fast-ci)|Android|https://speakerdeck.com/keithyokoma/super-fast-ci|
