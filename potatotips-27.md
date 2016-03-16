@@ -30,7 +30,7 @@ http://connpass.com/event/27156
 | nankiti | ナンキチ| Android Wear |Android|
 | Motoki Narita | ナリタモトキ | tuple tips |iOS|
 | @\_\_gfx\_\_ | ジーエフエックス | ORMの選び方（Android編） |Android|
-|[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
+|[@yoichitgy](https://github.com/yoichitgy)|よういち|[SwiftでDependency Injection](https://speakerdeck.com/yoichitgy/dependency-injection-in-swift-potatotips-number-27)|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
 | [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法は何がベストか？ 2016年版 |iOS|
 | izumin5210 | いずみん | Rx{Java,RxAndroid}Plugins with unittesting |Android|
