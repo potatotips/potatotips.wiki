@@ -24,7 +24,7 @@ http://connpass.com/event/27156
 | ヤマグチケイスケ | ヤマグチケイスケ | [Networkの切り替え感知について](http://www.slideshare.net/keisukeyamaguchi180410/ss-59627084) |Android|
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS(tvOS)|
 | [@konifar](https://twitter.com/konifar) | こにふぁー | Apk size diet |Android| https://speakerdeck.com/konifar/apk-size-diet |
-|[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|iBeacon Tips|iOS|
+|[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|[iBeacon Tips](http://www.slideshare.net/hikarusatoh/ibeacon-tipspotatotips27-59637949)|iOS|
 | [@kobakei](https://github.com/kobakei) | こばけい | Automated translation on CI（仮） |Android|
 | yukiasai | （欠席） | （欠席） |iOS|
 | nankiti | ナンキチ| Android Wear |Android|
