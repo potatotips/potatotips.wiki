@@ -17,13 +17,13 @@ http://connpass.com/event/27156
 
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
 
-|発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
+|発表者|ヨミガナ（or 呼称/本名など）|内容|OS| 資料URL |
 |------|-----|------|------|
 |[@kmizutani0222](https://twitter.com/mizutani0222) | ミズタニ | GoMobileでModuleを作った話 |Android|
 |[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS(tvOS)|
-| konifar | こにふぁー | App size diet |Android|
+| konifar | こにふぁー | Apk size diet |Android|
 |[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|iBeacon Tips|iOS|
 | [@kobakei](https://github.com/kobakei) | こばけい | Automated translation on CI（仮） |Android|
 | yukiasai | （ヨミガナ） | - |iOS|
