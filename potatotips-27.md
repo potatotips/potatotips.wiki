@@ -28,7 +28,7 @@ http://connpass.com/event/27156
 | [@kobakei](https://github.com/kobakei) | こばけい | Automated translation on CI（仮） |Android|
 | yukiasai | （ヨミガナ） | - |iOS|
 | nankiti | （ヨミガナ） | - |Android|
-| Motoki Narita | （ヨミガナ） | - |iOS|
+| Motoki Narita | ナリタモトキ | tuple tips |iOS|
 | __gfx__ | （ヨミガナ） | - |Android|
 |[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
