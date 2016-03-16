@@ -23,7 +23,7 @@ http://connpass.com/event/27156
 |[@takasek](https://twitter.com/takasek)|たかせけー|NSNotification.userInfoを Swiftyに扱おう|iOS|
 | ヤマグチケイスケ | ヤマグチケイスケ | Networkの切り替え感知について |Android|
 |GoroOtsubo|おおつぼごろう|Focus Engineに願いを|iOS(tvOS)|
-| konifar | こにふぁー | Apk size diet |Android|
+| [@konifar](https://twitter.com/konifar) | こにふぁー | Apk size diet |Android|
 |[@SatoHikaruDev](https://twitter.com/SatoHikaruDev)|さとうひかる|iBeacon Tips|iOS|
 | [@kobakei](https://github.com/kobakei) | こばけい | Automated translation on CI（仮） |Android|
 | yukiasai | （ヨミガナ） | - |iOS|
