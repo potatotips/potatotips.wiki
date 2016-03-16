@@ -29,7 +29,7 @@ http://connpass.com/event/27156
 | yukiasai | （ヨミガナ） | - |iOS|
 | nankiti | ナンキチ| Android Wear |Android|
 | Motoki Narita | ナリタモトキ | tuple tips |iOS|
-| __gfx__ | （ヨミガナ） | - |Android|
+| @\_\_gfx\_\_ | ジーエフエックス | ORMの選び方（Android編） |Android|
 |[@yoichitgy](https://github.com/yoichitgy)|よういち|SwiftでDependency Injection|iOS|
 |[@KeithYokoma](https://twitter.com/keithyokoma)|きーすよこま|超速CI|Android|
 | [@yoneapp](https://twitter.com/yoneapp) | ヨネアップ | WebとiOSの連携方法は何がベストか？ 2016年版 |iOS|
