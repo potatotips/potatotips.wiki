@@ -19,8 +19,23 @@ http://connpass.com/event/28780
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | （ヨミガナ） | - |iOS|
-| xxx | （ヨミガナ） | - |Android|
+| milkit | （ヨミガナ） | - |iOS|
+| yuyakaido | （ヨミガナ） | - |Android|
+| shingt | （ヨミガナ） | - |iOS|
+| shihochan | （ヨミガナ） | - |Android|
+| Motoki Narita | （ヨミガナ） | - |iOS|
+| Shigeki Yamato | （ヨミガナ） | - |Android|
+| y.imajo | （ヨミガナ） | - |iOS|
+| tarotaro | （ヨミガナ） | - |Android|
+| 休憩 | - | - | - |
+| naoty | （ヨミガナ） | - |iOS|
+| kgmyshin | （ヨミガナ） | - |Android|
+| koutalou | （ヨミガナ） | - |iOS|
+| KeithYokoma | （ヨミガナ） | - |Android|
+| shu223 | （ヨミガナ） | - |iOS|
+| nankiti | （ヨミガナ） | - |Android|
+| TachibanaKaoru | （ヨミガナ） | - |iOS|
+| magiepooh | （ヨミガナ） | - |Android|
 
 ## 欠席のご連絡
 
