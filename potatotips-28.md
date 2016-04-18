@@ -30,7 +30,7 @@ http://connpass.com/event/28780
 | 休憩 | - | - | - |
 | naoty | （ヨミガナ） | - |iOS|
 | kgmyshin | （ヨミガナ） | - |Android|
-| koutalou | （ヨミガナ） | - |iOS|
+| koutalou | （ヨミガナ） | tvOS関連の話の予定 |iOS|
 | KeithYokoma | （ヨミガナ） | - |Android|
 | shu223 | （ヨミガナ） | - |iOS|
 | nankiti | （ヨミガナ） | - |Android|
