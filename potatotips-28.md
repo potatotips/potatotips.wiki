@@ -30,7 +30,7 @@ http://connpass.com/event/28780
 | 休憩 | - | - | - |
 | naoty | なおてぃー | Repository pattern in Swift |iOS|
 | kgmyshin | （ヨミガナ） | - |Android|
-| koutalou | （ヨミガナ） | tvOS tips |iOS|
+| koutalou | コウタロウ | tvOS tips |iOS|
 | KeithYokoma | （ヨミガナ） | - |Android|
 | shu223 | （ヨミガナ） | - |iOS|
 | nankiti | （ヨミガナ） | - |Android|
