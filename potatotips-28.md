@@ -21,7 +21,7 @@ http://connpass.com/event/28780
 |------|-----|------|------|
 | milkit | （ヨミガナ） | - |iOS|
 | yuyakaido | （ヨミガナ） | - |Android|
-| shingt | （ヨミガナ） | WatchOS関連の話の予定 |iOS|
+| shingt | しんじーてぃー | WatchOS Notification tips |iOS|
 | shihochan | （ヨミガナ） | - |Android|
 | Motoki Narita | （ヨミガナ） | - |iOS|
 | Shigeki Yamato | （ヨミガナ） | - |Android|
