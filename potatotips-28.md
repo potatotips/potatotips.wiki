@@ -25,10 +25,10 @@ http://connpass.com/event/28780
 | shihochan | （ヨミガナ） | - |Android|
 | Motoki Narita | （ヨミガナ） | - |iOS|
 | Shigeki Yamato | （ヨミガナ） | - |Android|
-| y.imajo | イマジョウ | （仮）Swiftにわか勢な自分がMacアプリを作ってRxSwiftを使えるようになった話 |iOS|
+| y.imajo | イマジョウ | （仮）Swiftにわか勢な自分がMacアプリを作ってRxSwiftを使えるようになった話 |iOS|
 | tarotaro | （ヨミガナ） | - |Android|
 | 休憩 | - | - | - |
-| naoty | （ヨミガナ） | - |iOS|
+| naoty | なおてぃー | Repository pattern in Swift |iOS|
 | kgmyshin | （ヨミガナ） | - |Android|
 | koutalou | （ヨミガナ） | tvOS関連の話の予定 |iOS|
 | KeithYokoma | （ヨミガナ） | - |Android|
