@@ -25,7 +25,7 @@ http://connpass.com/event/28780
 | shihochan | （ヨミガナ） | - |Android|
 | Motoki Narita | （ヨミガナ） | - |iOS|
 | Shigeki Yamato | （ヨミガナ） | - |Android|
-| y.imajo | （ヨミガナ） | - |iOS|
+| y.imajo | イマジョウ | （仮）Swiftにわか勢な自分がMacアプリを作ってRxSwiftを使えるようになった話 |iOS|
 | tarotaro | （ヨミガナ） | - |Android|
 | 休憩 | - | - | - |
 | naoty | （ヨミガナ） | - |iOS|
