@@ -19,7 +19,7 @@ http://connpass.com/event/28780
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| milkit | （ヨミガナ） | - |iOS|
+| milkit | ミルキット | PlaygroundでカスタムUIのプロトタイピング |iOS|
 | yuyakaido | （ヨミガナ） | - |Android|
 | shingt | しんじーてぃー | watchOS Notification話 |iOS|
 | shihochan | （ヨミガナ） | - |Android|
