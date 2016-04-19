@@ -31,7 +31,7 @@ http://connpass.com/event/28780
 | naoty | なおてぃー | Repository pattern in Swift |iOS|
 | kgmyshin | （ヨミガナ） | - |Android|
 | koutalou | コウタロウ | tvOS tips |iOS|
-| KeithYokoma | キースヨコマ | Building application using CustomViews |Android|
+| KeithYokoma | キースヨコマ | i18n and L10N |Android|
 | shu223 | （ヨミガナ） | - |iOS|
 | nankiti | （ヨミガナ） | - |Android|
 | TachibanaKaoru | （ヨミガナ） | - |iOS|
