@@ -29,7 +29,7 @@ http://connpass.com/event/28780
 | tarotaro | （ヨミガナ） | - |Android|
 | 休憩 | - | - | - |
 | naoty | なおてぃー | Repository pattern in Swift |iOS|
-| kgmyshin | （ヨミガナ） | - |Android|
+| kgmyshin | （自分でもなんて呼んで良いかわからない） | CQRSの考え方をモバイルに適用してみる |Android|
 | koutalou | コウタロウ | tvOS tips |iOS|
 | KeithYokoma | キースヨコマ | i18n and L10N |Android|
 | shu223 | （ヨミガナ） | - |iOS|
