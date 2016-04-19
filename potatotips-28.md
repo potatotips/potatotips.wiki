@@ -21,7 +21,7 @@ http://connpass.com/event/28780
 |------|-----|------|------|
 | milkit | ミルキット | PlaygroundでカスタムUIのプロトタイピング |iOS|
 | yuyakaido | （ヨミガナ） | - |Android|
-| shingt | しんじーてぃー | watchOS Notification話 |iOS|
+| shingt | しんじーてぃー | watchOS Notification Debugging話 |iOS|
 | shihochan | （ヨミガナ） | - |Android|
 | Motoki Narita | （ヨミガナ） | - |iOS|
 | Shigeki Yamato | （ヨミガナ） | - |Android|
