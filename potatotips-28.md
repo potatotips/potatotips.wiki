@@ -33,9 +33,9 @@ http://connpass.com/event/28780
 | koutalou | コウタロウ | tvOS tips |iOS|
 | KeithYokoma | キースヨコマ | i18n and L10N |Android|
 | shu223 | シューツツミ | 国際カンファレンスに登壇する - 応募編 |iOS|
-| nankiti | （ヨミガナ） | - |Android|
-| TachibanaKaoru | たちばなかおる | iOS Universal Linkについて |iOS|
 | magiepooh | （ヨミガナ） | - |Android|
+| TachibanaKaoru | たちばなかおる | iOS Universal Linkについて |iOS|
+
 
 ## 欠席のご連絡
 
