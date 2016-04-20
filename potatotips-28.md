@@ -22,7 +22,7 @@ http://connpass.com/event/28780
 | milkit | ミルキット | PlaygroundでカスタムUIのプロトタイピング |iOS|
 | yuyakaido | （ヨミガナ） | - |Android|
 | shingt | しんじーてぃー | Debug Remote / Local Notification on watchOS |iOS|
-| shihochan | シホチャン | Chrome Custom Tabs を導入した話 |Android|
+| shihochan | しほちゃん | Chrome Custom Tabs を導入した話 |Android|
 | Motoki Narita | （ヨミガナ） | - |iOS|
 | Shigeki Yamato | シゲキヤマト | 広告SDKのお話 |Android|
 | y.imajo | イマジョウ | （仮）Swiftにわか勢な自分がMacアプリを作ってRxSwiftを使えるようになった話 |iOS|
