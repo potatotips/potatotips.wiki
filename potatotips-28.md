@@ -34,7 +34,7 @@ http://connpass.com/event/28780
 | KeithYokoma | キースヨコマ | i18n and L10N |Android|
 | shu223 | シューツツミ | 国際カンファレンスに登壇する - 応募編 |iOS|
 | nankiti | （ヨミガナ） | - |Android|
-| TachibanaKaoru | （ヨミガナ） | - |iOS|
+| TachibanaKaoru | たちばなかおる | iOS Universal Linkについて |iOS|
 | magiepooh | （ヨミガナ） | - |Android|
 
 ## 欠席のご連絡
