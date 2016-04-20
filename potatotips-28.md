@@ -33,7 +33,7 @@ http://connpass.com/event/28780
 | koutalou | コウタロウ | tvOS tips |iOS|
 | KeithYokoma | キースヨコマ | i18n and L10N |Android|
 | shu223 | シューツツミ | 国際カンファレンスに登壇する - 応募編 |iOS|
-| magiepooh | まぎーぷー | StatusBarとNavigationBarに関する辛みと苦しみ |Android|
+| magiepooh | まぎーぷー | AppLaunchChecker |Android|
 | TachibanaKaoru | たちばなかおる | iOS Universal Linkについて |iOS|
 
 
