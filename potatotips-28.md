@@ -32,7 +32,7 @@ http://connpass.com/event/28780
 | kgmyshin | （自分でもなんて呼んで良いかわからない） | CQRSの考え方をモバイルに適用してみる |Android|
 | koutalou | コウタロウ | tvOS tips |iOS|
 | KeithYokoma | キースヨコマ | i18n and L10N |Android|
-| shu223 | （ヨミガナ） | - |iOS|
+| shu223 | シューツツミ | 国際カンファレンスに登壇する - 応募編 |iOS|
 | nankiti | （ヨミガナ） | - |Android|
 | TachibanaKaoru | （ヨミガナ） | - |iOS|
 | magiepooh | （ヨミガナ） | - |Android|
