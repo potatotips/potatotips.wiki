@@ -32,7 +32,7 @@ http://connpass.com/event/28780
 | kgmyshin | （自分でもなんて呼んで良いかわからない） | CQRSの考え方をモバイルに適用してみる |Android|
 | koutalou | コウタロウ | tvOS tips |iOS|
 | KeithYokoma | キースヨコマ | [Building apps using CustomViews](https://speakerdeck.com/keithyokoma/building-apps-using-customviews) |Android|
-| shu223 | シューツツミ | 国際カンファレンスに登壇する - 応募編 |iOS|
+| shu223 | シューツツミ | [国際カンファレンスに登壇する - 応募編](http://d.hatena.ne.jp/shu223/20160420/1461152194) |iOS|
 | magiepooh | まぎーぷー | AppLaunchChecker |Android|
 | TachibanaKaoru | たちばなかおる | iOS Universal Linkについて |iOS|
 
