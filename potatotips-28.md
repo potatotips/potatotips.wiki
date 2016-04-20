@@ -26,6 +26,7 @@ http://connpass.com/event/28780
 | Motoki Narita | ナリタモトキ | RxSwiftのDriver |iOS|
 | Shigeki Yamato | シゲキヤマト | 広告SDKのお話 |Android|
 | y.imajo | イマジョウ | （仮）Swiftにわか勢な自分がMacアプリを作ってRxSwiftを使えるようになった話 |iOS|
+| tarotaro | たろたろ | AndroidScreenMonitorのアンチパターンWindows編 |Android|
 | 休憩 | - | - | - |
 | naoty | なおてぃー | Repository pattern in Swift |iOS|
 | kgmyshin | （自分でもなんて呼んで良いかわからない） | CQRSの考え方をモバイルに適用してみる |Android|
