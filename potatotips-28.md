@@ -24,7 +24,7 @@ http://connpass.com/event/28780
 | shingt | しんじーてぃー | watchOS Notification Debugging話 |iOS|
 | shihochan | （ヨミガナ） | - |Android|
 | Motoki Narita | （ヨミガナ） | - |iOS|
-| Shigeki Yamato | （ヨミガナ） | - |Android|
+| Shigeki Yamato | シゲキヤマト | 広告SDKのお話 |Android|
 | y.imajo | イマジョウ | （仮）Swiftにわか勢な自分がMacアプリを作ってRxSwiftを使えるようになった話 |iOS|
 | tarotaro | （ヨミガナ） | - |Android|
 | 休憩 | - | - | - |
