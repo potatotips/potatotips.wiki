@@ -33,7 +33,7 @@ http://connpass.com/event/28780
 | koutalou | コウタロウ | tvOS tips |iOS|
 | KeithYokoma | キースヨコマ | [Building apps using CustomViews](https://speakerdeck.com/keithyokoma/building-apps-using-customviews) |Android|
 | shu223 | シューツツミ | [国際カンファレンスに登壇する - 応募編](http://d.hatena.ne.jp/shu223/20160420/1461152194) |iOS|
-| magiepooh | まぎーぷー | AppLaunchChecker |Android|
+| magiepooh | まぎーぷー | [AppLaunchChecker](https://speakerdeck.com/magiepooh/applaunchchecker) |Android|
 | TachibanaKaoru | たちばなかおる | iOS Universal Linkについて |iOS|
 
 
