@@ -20,7 +20,7 @@ http://connpass.com/event/28780
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | milkit | ミルキット | PlaygroundでカスタムUIのプロトタイピング |iOS|
-| yuyakaido | ゆーやかいどー | - |Android|
+| yuyakaido | ゆーやかいどー | [API仕様書をいい感じに管理する](https://speakerdeck.com/yuyakaido/potatotips-28) |Android|
 | shingt | しんじーてぃー | Debug Remote / Local Notification on watchOS |iOS|
 | shihochan | しほちゃん | Chrome Custom Tabs を導入した話 |Android|
 | Motoki Narita | ナリタモトキ | RxSwiftのDriver |iOS|
