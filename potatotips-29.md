@@ -18,7 +18,7 @@ http://connpass.com/event/30510
 |------|-----|------|------|
 | xxx | （ヨミガナ） | - |iOS|
 | xxx | （ヨミガナ） | - |Android|
-| JPMartha | マーサ | Swift Package Manager（仮） |iOS|
+| JPMartha | マーサ | Swift Package Manager そして海外進出（仮） |iOS|
 
 ## 欠席のご連絡
 
