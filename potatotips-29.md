@@ -19,7 +19,7 @@ http://connpass.com/event/30510
 | xxx | （ヨミガナ） | - |iOS|
 | xxx | （ヨミガナ） | - |Android|
 | JPMartha | マーサ | Swift Package Manager（仮） |iOS|
-| hikarusato | サトウヒカル | About Older Version of Apps in App Store（仮） |iOS|
+| hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
 
 ## 欠席のご連絡
 
