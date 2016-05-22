@@ -20,6 +20,7 @@ http://connpass.com/event/30510
 | xxx | （ヨミガナ） | - |Android|
 | JPMartha | マーサ | Swift Package Manager（仮） |iOS|
 | hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
+| dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
 
 ## 欠席のご連絡
 
