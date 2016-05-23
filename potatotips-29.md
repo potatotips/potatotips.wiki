@@ -18,7 +18,7 @@ http://connpass.com/event/30510
 |------|-----|------|------|
 | xxx | （ヨミガナ） | - |iOS|
 | xxx | （ヨミガナ） | - |Android|
-| JPMartha | マーサ | Swift Package Manager（仮） |iOS|
+| JPMartha | ジェイピーマーサ | Swift Package Manager (SwiftSM, SPM) |iOS|
 | hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
 | dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
 | hydrakecat | クロカワヒロシ | 5 RxJava Tips You Might Not Know | Android |
