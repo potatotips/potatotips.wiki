@@ -22,6 +22,7 @@ http://connpass.com/event/30510
 | hydrakecat | クロカワヒロシ | 5 RxJava Tips You Might Not Know | Android |
 | tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
 | yamacraft | ヤマクラフト | Multi-Window上での「共有」について | Android |
+| shaunkawano | ショーンカワノ | Delightful Android DB Development | Android |
 
 ## 欠席のご連絡
 
