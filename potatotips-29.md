@@ -23,6 +23,7 @@ http://connpass.com/event/30510
 | dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
 | hydrakecat | クロカワヒロシ | 5 RxJava Tips You Might Not Know | Android |
 | tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
+| yamacraft | ヤマクラフト | Multi-Window上での「共有」について | Android |
 
 ## 欠席のご連絡
 
