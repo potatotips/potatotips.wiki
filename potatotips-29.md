@@ -27,7 +27,7 @@ http://connpass.com/event/30510
 | hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
 | hydrakecat | クロカワヒロシ | 5 RxJava Tips You Might Not Know | Android |
 | dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
-| Yoshida Nozomi | - | - | Android |
+| woshidan | うぉしだん | メモリリークに関するウワサの今昔(仮) | Android |
 | JPMartha | ジェイピーマーサ | Swift Package Manager (SwiftPM, SPM) |iOS|
 | OE_uia | - | - | Android |
 
