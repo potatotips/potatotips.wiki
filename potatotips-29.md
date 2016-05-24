@@ -18,7 +18,7 @@ http://connpass.com/event/30510
 |------|-----|------|------|
 | satoshi0212 | - | - | iOS |
 | yamacraft | ヤマクラフト | Multi-Window上での「共有」について | Android |
-| mogmet | - | - | iOS |
+| mogmet | もぐめっと | WWDC初参加の方に送る 6つのおすすめな巡り方 | iOS |
 | tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
 | kurikazu | - | - | iOS |
 | shihochan | シホチャン | New Layout Editor with ConstraintLayout | Android |
