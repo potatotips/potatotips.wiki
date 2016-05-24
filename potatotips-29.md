@@ -16,8 +16,6 @@ http://connpass.com/event/30510
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | （ヨミガナ） | - |iOS|
-| xxx | （ヨミガナ） | - |Android|
 | JPMartha | ジェイピーマーサ | Swift Package Manager (SwiftPM, SPM) |iOS|
 | hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
 | dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
