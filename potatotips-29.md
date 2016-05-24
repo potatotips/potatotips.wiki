@@ -16,14 +16,20 @@ http://connpass.com/event/30510
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| JPMartha | ジェイピーマーサ | Swift Package Manager (SwiftPM, SPM) |iOS|
-| hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
-| dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
-| hydrakecat | クロカワヒロシ | 5 RxJava Tips You Might Not Know | Android |
-| tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
+| satoshi0212 | - | - | iOS |
 | yamacraft | ヤマクラフト | Multi-Window上での「共有」について | Android |
-| shaunkawano | ショーンカワノ | Delightful Android DB Development | Android |
+| mogmet | - | - | iOS |
+| tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
+| kurikazu | - | - | iOS |
 | shihochan | シホチャン | New Layout Editor with ConstraintLayout | Android |
+| hirose_yudai | - | - | iOS |
+| shaunkawano | ショーンカワノ | Delightful Android DB Development | Android |
+| hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
+| hydrakecat | クロカワヒロシ | 5 RxJava Tips You Might Not Know | Android |
+| dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
+| Yoshida Nozomi | - | - | Android |
+| JPMartha | ジェイピーマーサ | Swift Package Manager (SwiftPM, SPM) |iOS|
+| OE_uia | - | - | Android |
 
 ## 欠席のご連絡
 
