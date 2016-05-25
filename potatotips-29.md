@@ -24,7 +24,7 @@ http://connpass.com/event/30510
 | hirose_yudai | - | - | iOS |
 | shaunkawano | ショーンカワノ | Delightful Android DB Development | Android |
 | hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
-| hydrakecat | クロカワヒロシ | 5 RxJava Tips You Might Not Know | Android |
+| hydrakecat | クロカワヒロシ | [5 RxJava Tips You Might Not Know](https://speakerdeck.com/hkurokawa/5-rxjava-tips-you-might-not-know) | Android |
 | dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
 | woshidan | うぉしだん | メモリリークに関するウワサの今昔(仮) | Android |
 | JPMartha | ジェイピーマーサ | [Swift Package Manager (SwiftPM, SPM)](https://speakerdeck.com/jpmartha/swift-package-manager-swiftpm-spm) |iOS|
