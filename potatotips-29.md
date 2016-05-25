@@ -21,7 +21,7 @@ http://connpass.com/event/30510
 | tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
 | kurikazu | くりかず | BITRISEを使っています | iOS |
 | shihochan | シホチャン | New Layout Editor with ConstraintLayout | Android |
-| hirose_yudai | - | - | iOS |
+| hirose_yudai | ヒロセユウダイ | [Segueを使いやすくするTips](https://docs.google.com/presentation/d/1xvx3DbMWpyB9wxBy6bqZuogB8p1yxIkvA3UBypFnDQg/edit#slide=id.g142270c9d6_0_0) | iOS |
 | shaunkawano | ショーンカワノ | Delightful Android DB Development | Android |
 | hikarusato | サトウヒカル | [AppStoreから旧バージョンアプリをDLする方法](https://speakerdeck.com/hikarusato/appstoredezui-xin-baziyonyi-wai-falseiosapuriwodownloadsurufang-fa) |iOS|
 | hydrakecat | クロカワヒロシ | [5 RxJava Tips You Might Not Know](https://speakerdeck.com/hkurokawa/5-rxjava-tips-you-might-not-know) | Android |
