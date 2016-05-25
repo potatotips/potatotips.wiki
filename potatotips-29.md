@@ -17,7 +17,7 @@ http://connpass.com/event/30510
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | yamacraft | ヤマクラフト | Multi-Window上での「共有」について | Android |
-| mogmet | もぐめっと | WWDC初参加の方に送る 6つのおすすめな巡り方 | iOS |
+| mogmet | もぐめっと | [WWDC初参加の方に送る 6つのおすすめな巡り方](http://www.slideshare.net/mogmet/wwdc6) | iOS |
 | tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
 | kurikazu | くりかず | BITRISEを使っています | iOS |
 | shihochan | シホチャン | New Layout Editor with ConstraintLayout | Android |
