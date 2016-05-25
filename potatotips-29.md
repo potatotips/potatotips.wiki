@@ -23,7 +23,7 @@ http://connpass.com/event/30510
 | shihochan | シホチャン | New Layout Editor with ConstraintLayout | Android |
 | hirose_yudai | - | - | iOS |
 | shaunkawano | ショーンカワノ | Delightful Android DB Development | Android |
-| hikarusato | サトウヒカル | AppStoreの旧バージョンアプリについて（仮） |iOS|
+| hikarusato | サトウヒカル | [AppStoreから旧バージョンアプリをDLする方法](https://speakerdeck.com/hikarusato/appstoredezui-xin-baziyonyi-wai-falseiosapuriwodownloadsurufang-fa) |iOS|
 | hydrakecat | クロカワヒロシ | [5 RxJava Tips You Might Not Know](https://speakerdeck.com/hkurokawa/5-rxjava-tips-you-might-not-know) | Android |
 | dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
 | woshidan | うぉしだん | メモリリークに関するウワサの今昔(仮) | Android |
