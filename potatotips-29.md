@@ -28,7 +28,7 @@ http://connpass.com/event/30510
 | dealforest | ディールフォレスト | [Introducing Anglerfish](https://speakerdeck.com/dealforest/introducing-anglerfish) | iOS |
 | woshidan | うぉしだん | メモリリークに関するウワサの今昔(仮) | Android |
 | JPMartha | ジェイピーマーサ | [Swift Package Manager (SwiftPM, SPM)](https://speakerdeck.com/jpmartha/swift-package-manager-swiftpm-spm) |iOS|
-| OE_uia | おえういあ | Android BLEのつらみ予防 | Android |
+| OE_uia | おえういあ | [Android BLEのつらみを予防するTips](http://www.slideshare.net/TaisukeOe/android-bletips) | Android |
 
 ## 欠席のご連絡
 
