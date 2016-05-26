@@ -19,7 +19,7 @@ http://connpass.com/event/30510
 | yamacraft | ヤマクラフト | Multi-Window上での「共有」について | Android |
 | mogmet | もぐめっと | [WWDC初参加の方に送る 6つのおすすめな巡り方](http://www.slideshare.net/mogmet/wwdc6) | iOS |
 | tsuyoyo | ヨシオカツヨシ | Tips to learn "DI" | Android |
-| kurikazu | くりかず | BITRISEを使っています | iOS |
+| kurikazu | くりかず | [BITRISEを使っています](http://www.slideshare.net/kurikazu/bitrise-62409912) | iOS |
 | shihochan | シホチャン | New Layout Editor with ConstraintLayout | Android |
 | hirose_yudai | ヒロセユウダイ | [Segueを使いやすくするTips](https://docs.google.com/presentation/d/1xvx3DbMWpyB9wxBy6bqZuogB8p1yxIkvA3UBypFnDQg/edit#slide=id.g142270c9d6_0_0) | iOS |
 | shaunkawano | ショーンカワノ | Delightful Android DB Development | Android |
