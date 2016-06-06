@@ -16,8 +16,25 @@ http://connpass.com/event/32665
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | - | - | Android |
-| xxx | - | - | Android |
+| xxx | - | （主催者枠） | iOS |
+| xxx | - | （主催者枠） | iOS |
+| nankiti | - | - | Android |
+| Motoki Narita | - | - | iOS |
+| hkusu | - | - | Android |
+| Ryota Hayashi | - | - | iOS |
+| Keisuke Kobayashi | - | - | Android |
+| nekoe | - | - | iOS |
+| Fumihiko Shiroyama | - | - | Android |
+| y_koh | - | - | iOS |
+| shaunkawano | - | - | Android |
+| takasek | - | - | iOS |
+| yamacraft | - | - | Android |
+| dealforest | - | - | iOS |
+| magiepooh | - | - | Android |
+| noppoman | - | - | iOS |
+
+※発表順は以下のアプリで決定しました
+http://www.daiichi-g.co.jp/osusume/forfun/01_jyunn/01.html
 
 ## 欠席のご連絡
 
