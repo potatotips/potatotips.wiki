@@ -33,7 +33,7 @@ http://connpass.com/event/32665
 | magiepooh | - | - | Android |
 | noppoman | - | - | iOS |
 
-※発表順は以下のアプリで決定しました
+※発表順は以下のアプリで決定しました  
 http://www.daiichi-g.co.jp/osusume/forfun/01_jyunn/01.html
 
 ## 欠席のご連絡
