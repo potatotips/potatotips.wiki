@@ -19,7 +19,7 @@ http://connpass.com/event/32665
 | xxx | - | （主催者枠） | iOS |
 | xxx | - | （主催者枠） | iOS |
 | nankiti | - | - | Android |
-| Motoki Narita | - | - | iOS |
+| Motoki Narita | - | SiriKit | iOS |
 | hkusu | - | - | Android |
 | Ryota Hayashi | - | - | iOS |
 | Keisuke Kobayashi | - | - | Android |
