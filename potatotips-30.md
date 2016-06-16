@@ -21,7 +21,7 @@ http://connpass.com/event/32665
 | nankiti | - | - | Android |
 | Motoki Narita | - | SiriKit | iOS |
 | hkusu | - | - | Android |
-| Ryota Hayashi | - | - | iOS |
+| hayashi311 | はやし | BNNS | iOS |
 | Keisuke Kobayashi | - | - | Android |
 | nekoe | - | - | iOS |
 | Fumihiko Shiroyama | - | - | Android |
