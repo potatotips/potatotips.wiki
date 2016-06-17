@@ -23,7 +23,7 @@ http://connpass.com/event/32665
 | hkusu | - | - | Android |
 | hayashi311 | はやし | BNNS | iOS |
 | Keisuke Kobayashi | - | - | Android |
-| nekoe | - | - | iOS |
+| nekoe | ねこえ | - | iOS |
 | Fumihiko Shiroyama | - | - | Android |
 | y_koh | - | - | iOS |
 | shaunkawano | - | - | Android |
