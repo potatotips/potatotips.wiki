@@ -17,7 +17,7 @@ http://connpass.com/event/32665
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | nk5 | nakagawa keigo |Proactive Suggestions| iOS |
-| DayBySay | - | Speech Recognition | iOS |
+| DayBySay | せい | Speech Recognition | iOS |
 | nankiti | - | - | Android |
 | Motoki Narita | - | SiriKit | iOS |
 | hkusu | - | - | Android |
