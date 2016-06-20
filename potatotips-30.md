@@ -16,7 +16,7 @@ http://connpass.com/event/32665
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | - | （主催者枠） | iOS |
+| nk5 | nakagawa keigo |Proactive Suggestionsをまとめてみた | iOS |
 | xxx | - | （主催者枠） | iOS |
 | nankiti | - | - | Android |
 | Motoki Narita | - | SiriKit | iOS |
