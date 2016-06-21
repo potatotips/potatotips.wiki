@@ -26,7 +26,7 @@ http://connpass.com/event/32665
 | nekoe | ねこえ | - | iOS |
 | Fumihiko Shiroyama | - | - | Android |
 | y_koh | - | - | iOS |
-| shaunkawano | - | - | Android |
+| shaunkawano | しょーんかわの | - | Android |
 | takasek | - | - | iOS |
 | yamacraft | - | - | Android |
 | dealforest | - | - | iOS |
