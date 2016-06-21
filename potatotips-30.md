@@ -20,7 +20,7 @@ http://connpass.com/event/32665
 | DayBySay | せい | Speech Recognition | iOS |
 | nankiti | - | - | Android |
 | Motoki Narita | - | SiriKit | iOS |
-| hkusu | - | - | Android |
+| hkusu | くす | RxJavaの使いどころ３パターン | Android |
 | hayashi311 | はやし | BNNS | iOS |
 | Keisuke Kobayashi | - | - | Android |
 | nekoe | ねこえ | - | iOS |
