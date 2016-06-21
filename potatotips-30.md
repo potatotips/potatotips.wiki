@@ -28,7 +28,7 @@ http://connpass.com/event/32665
 | y_koh | - | - | iOS |
 | shaunkawano | しょーんかわの | - | Android |
 | takasek | - | - | iOS |
-| yamacraft | - | - | Android |
+| yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
 | dealforest | - | - | iOS |
 | magiepooh | - | - | Android |
 | noppoman | - | - | iOS |
