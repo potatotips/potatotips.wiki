@@ -25,7 +25,7 @@ http://connpass.com/event/32665
 | Keisuke Kobayashi | - | - | Android |
 | nekoe | ねこえ | - | iOS |
 | Fumihiko Shiroyama | - | - | Android |
-| y_koh | - | - | iOS |
+| y_koh | こう | Xcode Extension | iOS |
 | shaunkawano | しょーんかわの | - | Android |
 | takasek | - | - | iOS |
 | yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
