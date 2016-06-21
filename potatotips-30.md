@@ -31,7 +31,7 @@ http://connpass.com/event/32665
 | yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
 | dealforest | - | - | iOS |
 | magiepooh | - | - | Android |
-| noppoman | - | - | iOS |
+| noppoman | のっぽまん | Server side swift framework Slimneの紹介 | iOS |
 
 ※発表順は以下のアプリで決定しました  
 http://www.daiichi-g.co.jp/osusume/forfun/01_jyunn/01.html
