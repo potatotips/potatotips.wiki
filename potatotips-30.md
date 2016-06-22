@@ -24,7 +24,7 @@ http://connpass.com/event/32665
 | hayashi311 | はやし | BNNS | iOS |
 | Keisuke Kobayashi | - | - | Android |
 | nekoe | ねこえ | - | iOS |
-| Fumihiko Shiroyama | - | - | Android |
+| Fumihiko Shiroyama | しろやま | Realm for Android Tips | Android |
 | y_koh | こう | Xcode Extension | iOS |
 | shaunkawano | しょーんかわの | - | Android |
 | takasek | - | - | iOS |
