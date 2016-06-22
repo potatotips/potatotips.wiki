@@ -21,7 +21,7 @@ http://connpass.com/event/32665
 | nankiti | - | - | Android |
 | Motoki Narita | - | SiriKit | iOS |
 | hkusu | くす | RxJavaの使いどころ３パターン | Android |
-| hayashi311 | はやし | BNNS | iOS |
+| hayashi311 | はやし | FIDO | iOS |
 | Keisuke Kobayashi | - | - | Android |
 | nekoe | ねこえ | - | iOS |
 | Fumihiko Shiroyama | しろやま | Realm for Android Tips | Android |
