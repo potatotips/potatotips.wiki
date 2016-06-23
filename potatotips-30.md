@@ -20,7 +20,7 @@ http://connpass.com/event/32665
 | DayBySay | せい | Speech Recognition | iOS |
 | nankiti | - | - | Android |
 | Motoki Narita | - | SiriKit | iOS |
-| hkusu | くす | RxJavaを活用する３つのユースケース | Android |
+| hkusu | くす | [RxJavaを活用する３つのユースケース](http://www.slideshare.net/hiroyukikusu/potatotips-30rxjava) | Android |
 | hayashi311 | はやし | FIDO | iOS |
 | ~~Keisuke Kobayashi~~ | - | - | Android |
 | nekoe | ねこえ | プッシュ通知の「開封」を検知する方法 | Android |
