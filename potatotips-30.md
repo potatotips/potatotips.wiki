@@ -27,7 +27,7 @@ http://connpass.com/event/32665
 | Fumihiko Shiroyama | しろやま | Realm for Android Tips | Android |
 | y_koh | こう | Xcode Extension | iOS |
 | shaunkawano | しょーんかわの | Introduction to AutoValue | Android |
-| takasek | - | - | iOS |
+| takasek | たかせけー | さらに便利になったR.swiftの実力を見るがいい | iOS |
 | yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
 | dealforest | でぃーるふぉれすと | RIP Xcode Plugin 🙏 | iOS |
 | magiepooh | まぎーぷー | How to detect phone call | Android |
