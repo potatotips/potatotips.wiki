@@ -30,7 +30,7 @@ http://connpass.com/event/32665
 | takasek | - | - | iOS |
 | yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
 | dealforest | でぃーるふぉれすと | RIP Xcode Plugin 🙏 | iOS |
-| magiepooh | - | - | Android |
+| magiepooh | まぎーぷー | How to detect phone call | Android |
 | noppoman | のっぽまん | Server side swift framework Slimneの紹介 | iOS |
 
 ※発表順は以下のアプリで決定しました  
