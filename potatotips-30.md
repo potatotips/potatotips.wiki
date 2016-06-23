@@ -29,7 +29,7 @@ http://connpass.com/event/32665
 | shaunkawano | しょーんかわの | - | Android |
 | takasek | - | - | iOS |
 | yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
-| dealforest | - | - | iOS |
+| dealforest | でぃーるふぉれすと | RIP Xcode Plugin 🙏 | iOS |
 | magiepooh | - | - | Android |
 | noppoman | のっぽまん | Server side swift framework Slimneの紹介 | iOS |
 
