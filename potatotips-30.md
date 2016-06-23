@@ -26,7 +26,7 @@ http://connpass.com/event/32665
 | nekoe | ねこえ | - | iOS |
 | Fumihiko Shiroyama | しろやま | Realm for Android Tips | Android |
 | y_koh | こう | Xcode Extension | iOS |
-| shaunkawano | しょーんかわの | - | Android |
+| shaunkawano | しょーんかわの | Introduction to AutoValue | Android |
 | takasek | - | - | iOS |
 | yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
 | dealforest | でぃーるふぉれすと | RIP Xcode Plugin 🙏 | iOS |
