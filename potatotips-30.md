@@ -22,7 +22,7 @@ http://connpass.com/event/32665
 | Motoki Narita | - | SiriKit | iOS |
 | hkusu | くす | RxJavaを活用する３つのユースケース | Android |
 | hayashi311 | はやし | FIDO | iOS |
-| Keisuke Kobayashi | - | - | Android |
+| ~~Keisuke Kobayashi~~ | - | - | Android |
 | nekoe | ねこえ | - | iOS |
 | Fumihiko Shiroyama | しろやま | Realm for Android Tips | Android |
 | y_koh | こう | Xcode Extension | iOS |
