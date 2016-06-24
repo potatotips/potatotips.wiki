@@ -19,7 +19,7 @@ http://connpass.com/event/32665
 | nk5 | nakagawa keigo |Proactive Suggestions| iOS |
 | DayBySay | せい | Speech Recognition | iOS |
 | nankiti | - | - | Android |
-| Motoki Narita | - | SiriKit | iOS |
+| Motoki Narita | - | [SiriKit](https://speakerdeck.com/mnat44/sirikit) | iOS |
 | hkusu | くす | [RxJavaを活用する３つのユースケース](http://www.slideshare.net/hiroyukikusu/potatotips-30rxjava) | Android |
 | hayashi311 | はやし | FIDO | iOS |
 | ~~Keisuke Kobayashi~~ | - | - | Android |
