@@ -30,7 +30,7 @@ http://connpass.com/event/32665
 | takasek | たかせけー | さらに便利になったR.swiftの実力を見るがいい | iOS |
 | yamacraft | やまくらふと | FirebaseのAuth機能 | Android |
 | dealforest | でぃーるふぉれすと | RIP Xcode Plugin 🙏 | iOS |
-| magiepooh | まぎーぷー | How to detect phone call | Android |
+| magiepooh | まぎーぷー | [How to detect phone call](https://speakerdeck.com/magiepooh/how-to-detect-phone-call) | Android |
 | noppoman | のっぽまん | Server side swift framework Slimneの紹介 | iOS |
 
 ※発表順は以下のアプリで決定しました  
