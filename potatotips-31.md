@@ -24,7 +24,7 @@ http://connpass.com/event/34614
 | nekoe | - | - | Android |
 | woxtu | - | - | iOS |
 | ikamooon | いかだ | 周辺beaconを取得するwearアプリを追加してローンチするまで  | Android |
-| d_date | まつだて | Sketch + Sympliで楽にUIを組もう！ | iOS |
+| d_date | まつだて | SketchでUIを楽に組もう！ - ZeplinとSympli - | iOS |
 | magiepooh | - | - | Android |
 | fumiyasac | - | - | iOS |
 | yuichi_maekawa | - | - | Android |
