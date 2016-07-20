@@ -20,7 +20,7 @@ http://connpass.com/event/34614
 | y_matsuwitter | まつもと | Puree+Kinesisでのログ収集パターン | Android |
 | EndoMari | えんどう | UIPageViewControllerをつかって無限スクロールできるタブUIを実装した話 | iOS |
 | Takao Sumitomo | すみとも | AdapterToolboxでRecyclerViewを楽にする | Android |
-| mafmoff | - | - | iOS |
+| mafmoff | やまもと | iOSアプリ100個考察してみた（中間報告） | iOS |
 | nekoe | - | - | Android |
 | woxtu | - | - | iOS |
 | ikamooon | - | - | Android |
