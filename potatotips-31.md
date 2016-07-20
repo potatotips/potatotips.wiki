@@ -18,7 +18,7 @@ http://connpass.com/event/34614
 |------|-----|------|------|
 | 平松 亮介 | - | - | iOS |
 | y_matsuwitter | まつもと | Puree+Kinesisでのログ収集パターン | Android |
-| EndoMari | - | - | iOS |
+| EndoMari | えんどう | UIPageViewControllerをつかって無限スクロールできるタブUIを実装した話 | iOS |
 | Takao Sumitomo | すみとも | AdapterToolboxでRecyclerViewを楽にする | Android |
 | mafmoff | - | - | iOS |
 | nekoe | - | - | Android |
