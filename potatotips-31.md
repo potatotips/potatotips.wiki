@@ -24,7 +24,7 @@ http://connpass.com/event/34614
 | nekoe | - | - | Android |
 | woxtu | - | - | iOS |
 | ikamooon | - | - | Android |
-| d_date | - | - | iOS |
+| d_date | まつだて | Sketch + Sympliで楽にUIを組もう！ | iOS |
 | magiepooh | - | - | Android |
 | fumiyasac | - | - | iOS |
 | yuichi_maekawa | - | - | Android |
