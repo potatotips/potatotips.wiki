@@ -28,7 +28,7 @@ http://connpass.com/event/34614
 | magiepooh | - | - | Android |
 | fumiyasac | - | - | iOS |
 | yuichi_maekawa | - | - | Android |
-| TachibanaKaoru | - | - | iOS |
+| TachibanaKaoru | たちばなかおる | Notification in iOS10 | iOS |
 | tarotaro | - | - | Android |
 
 ## 欠席のご連絡
