@@ -19,7 +19,7 @@ http://connpass.com/event/34614
 | 平松 亮介 | - | - | iOS |
 | y_matsuwitter | まつもと | Puree+Kinesisでのログ収集パターン | Android |
 | EndoMari | - | - | iOS |
-| Takao Sumitomo | - | - | Android |
+| Takao Sumitomo | すみとも | AdapterToolboxでRecyclerViewの改修を楽にする | Android |
 | mafmoff | - | - | iOS |
 | nekoe | - | - | Android |
 | woxtu | - | - | iOS |
