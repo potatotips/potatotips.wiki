@@ -17,7 +17,7 @@ http://connpass.com/event/34614
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | 平松 亮介 | - | - | iOS |
-| y_matsuwitter | - | - | Android |
+| y_matsuwitter | まつもと | Puree+Kinesisでのログ収集パターン | Android |
 | EndoMari | - | - | iOS |
 | Takao Sumitomo | - | - | Android |
 | mafmoff | - | - | iOS |
