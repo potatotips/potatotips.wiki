@@ -16,8 +16,20 @@ http://connpass.com/event/34614
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | タロウ | - | iOS |
-| xxx | エックス | - | Android |
+| 平松 亮介 | - | - | iOS |
+| y_matsuwitter | - | - | Android |
+| EndoMari | - | - | iOS |
+| Takao Sumitomo | - | - | Android |
+| mafmoff | - | - | iOS |
+| nekoe | - | - | Android |
+| woxtu | - | - | iOS |
+| ikamooon | - | - | Android |
+| d_date | - | - | iOS |
+| magiepooh | - | - | Android |
+| fumiyasac | - | - | iOS |
+| yuichi_maekawa | - | - | Android |
+| TachibanaKaoru | - | - | iOS |
+| tarotaro | - | - | Android |
 
 ## 欠席のご連絡
 
