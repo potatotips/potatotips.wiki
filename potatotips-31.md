@@ -23,7 +23,7 @@ http://connpass.com/event/34614
 | mafmoff | やまもと | iOSアプリ100個考察してみた（中間報告） | iOS |
 | nekoe | - | - | Android |
 | woxtu | - | - | iOS |
-| ikamooon | - | - | Android |
+| ikamooon | いかだ | 周辺beaconを取得するwearアプリを追加してローンチするまで  | Android |
 | d_date | まつだて | Sketch + Sympliで楽にUIを組もう！ | iOS |
 | magiepooh | - | - | Android |
 | fumiyasac | - | - | iOS |
