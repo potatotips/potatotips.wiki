@@ -16,7 +16,7 @@ http://connpass.com/event/34614
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| 平松 亮介 | - | - | iOS |
+| himara2 | ひらまつ | UICollectionViewでインタラクティブなCellの並び替え | iOS |
 | y_matsuwitter | まつもと | Puree+Kinesisでのログ収集パターン | Android |
 | EndoMari | えんどう | UIPageViewControllerをつかって無限スクロールできるタブUIを実装した話 | iOS |
 | Takao Sumitomo | すみとも | AdapterToolboxでRecyclerViewを楽にする | Android |
