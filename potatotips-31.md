@@ -29,7 +29,6 @@ http://connpass.com/event/34614
 | fumiyasac | さかい | 実装とアプリ開発と独学でiOSアプリ開発と向き合うこと | iOS |
 | yuichi_maekawa | まえかわ | OGPでURLをリッチに見せる | Android |
 | TachibanaKaoru | たちばなかおる | Notification in iOS10 | iOS |
-| tarotaro | - | 直前繰上のため発表キャンセル | Android |
 | akio0911 | あきお | [iOS 10] Programmatically creating a custom Sticker application | iOS |
 
 ## 欠席のご連絡
