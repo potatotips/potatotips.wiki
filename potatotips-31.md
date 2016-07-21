@@ -27,7 +27,7 @@ http://connpass.com/event/34614
 | d_date | まつだて | SketchでUIを楽に組もう！ - ZeplinとSympli - | iOS |
 | magiepooh | - | - | Android |
 | fumiyasac | - | - | iOS |
-| yuichi_maekawa | - | - | Android |
+| yuichi_maekawa | まえかわ | OGPでURLをリッチに見せる | Android |
 | TachibanaKaoru | たちばなかおる | Notification in iOS10 | iOS |
 | tarotaro | - | 直前繰上のため発表キャンセル | Android |
 | akio0911 | - | Message Extension | iOS |
