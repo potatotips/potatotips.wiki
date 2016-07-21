@@ -29,7 +29,7 @@ http://connpass.com/event/34614
 | fumiyasac | - | - | iOS |
 | yuichi_maekawa | - | - | Android |
 | TachibanaKaoru | たちばなかおる | Notification in iOS10 | iOS |
-| tarotaro | - | - | Android |
+| tarotaro | - | 直前繰上のため発表キャンセル | Android |
 
 ## 欠席のご連絡
 
