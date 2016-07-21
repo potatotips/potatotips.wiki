@@ -22,7 +22,7 @@ http://connpass.com/event/34614
 | Takao Sumitomo | すみとも | AdapterToolboxでRecyclerViewを楽にする | Android |
 | mafmoff | やまもと | iOSアプリ100個考察してみた（中間報告） | iOS |
 | nekoe | ねこえ | Activityのライフサイクルイベントを監視する | Android |
-| woxtu | - | - | iOS |
+| woxtu | おつ | Binding Realm | iOS |
 | ikamooon | いかだ | 周辺beaconを取得するwearアプリを追加してローンチするまで  | Android |
 | d_date | まつだて | SketchでUIを楽に組もう！ - ZeplinとSympli - | iOS |
 | magiepooh | - | - | Android |
