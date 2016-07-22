@@ -23,7 +23,7 @@ http://connpass.com/event/34614
 | mafmoff | やまもと | iOSアプリ100個考察してみた（中間報告） | iOS |
 | nekoe | ねこえ | Activityのライフサイクルイベントを監視する | Android |
 | woxtu | おつ | [Binding Realm](https://speakerdeck.com/woxtu/binding-realm) | iOS |
-| ikamooon | いかだ | 周辺beaconを取得するwearアプリを追加してローンチするまで  | Android |
+| ikamooon | いかだ | [周辺beaconを取得するwearアプリを追加してローンチするまで](http://www.slideshare.net/IkadaKaori/beaconwear)  | Android |
 | d_date | まつだて | SketchでUIを楽に組もう！ - ZeplinとSympli - | iOS |
 | magiepooh | まぎーぷー | How to get StatusBar and NavigationBar size | Android |
 | fumiyasac | さかい | 実装とアプリ開発と独学でiOSアプリ開発と向き合うこと | iOS |
