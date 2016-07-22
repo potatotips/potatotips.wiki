@@ -27,7 +27,7 @@ http://connpass.com/event/34614
 | d_date | まつだて | SketchでUIを楽に組もう！ - ZeplinとSympli - | iOS |
 | magiepooh | まぎーぷー | How to get StatusBar and NavigationBar size | Android |
 | fumiyasac | さかい | 実装とアプリ開発と独学でiOSアプリ開発と向き合うこと | iOS |
-| yuichi_maekawa | まえかわ | OGPでURLをリッチに見せる | Android |
+| [kaelaela](https://github.com/kaelaela) | まえかわ | [OpenGraphでURLをリッチに表示する](http://qiita.com/kaelaela/items/934fa1096e6181ee1a54) | Android |
 | TachibanaKaoru | たちばなかおる | Notification in iOS10 | iOS |
 | akio0911 | あきお | [iOS 10] Programmatically creating a custom Sticker application | iOS |
 
