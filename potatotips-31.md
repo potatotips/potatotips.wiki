@@ -25,7 +25,7 @@ http://connpass.com/event/34614
 | woxtu | おつ | [Binding Realm](https://speakerdeck.com/woxtu/binding-realm) | iOS |
 | ikamooon | いかだ | [周辺beaconを取得するwearアプリを追加してローンチするまで](http://www.slideshare.net/IkadaKaori/beaconwear)  | Android |
 | d_date | まつだて | SketchでUIを楽に組もう！ - Zeplinと[Sympli](https://sympli.io/) - | iOS |
-| magiepooh | まぎーぷー | How to get StatusBar and NavigationBar size | Android |
+| [magiepooh](https://github.com/magiepooh) | まぎーぷー | [How to get size of NavigationBar and StatusBar](https://speakerdeck.com/magiepooh/how-to-get-size-of-navigationbar-and-statusbar) | Android |
 | fumiyasac | さかい | 実装とアプリ開発と独学でiOSアプリ開発と向き合うこと | iOS |
 | [kaelaela](https://github.com/kaelaela) | まえかわ | [OpenGraphでURLをリッチに表示する](http://qiita.com/kaelaela/items/934fa1096e6181ee1a54) | Android |
 | TachibanaKaoru | たちばなかおる | Notification in iOS10 | iOS |
