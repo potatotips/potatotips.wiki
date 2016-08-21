@@ -16,7 +16,7 @@ http://connpass.com/event/36346
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| 小野将之 | オノマサユキ, mono | サーバーサイドSwiftの現状 | iOS |
+| 小野将之 | オノマサユキ, mono | Swift Package Manager(SPM)の最新動向 | iOS |
 | xxx | - | - | Android |
 
 ## 欠席のご連絡
