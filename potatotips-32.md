@@ -16,8 +16,21 @@ http://connpass.com/event/36346
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| JPMartha | - | - | iOS |
+| bird_nitryn | - | - | Android |
+| yoichitgy | - | - | iOS |
+| shaunkawano | - | - | Android |
+| kitasuke | - | - | iOS |
+| RyuKATO | - | - | Android |
 | 小野将之 | オノマサユキ, mono | Swift Package Manager(SPM)の最新動向 | iOS |
-| xxx | - | - | Android |
+| katsutomu | - | - | Android | 
+| akatsuki174 | - | - | iOS |
+| まえすとろ | - | - | Android |
+| marty-suzuki | - | - | iOS |
+| kaelaela | - | - | Android |
+| ikamooon | - | - | iOS |
+| nekoe | - | - | Android |
+
 
 ## 欠席のご連絡
 
