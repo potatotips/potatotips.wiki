@@ -18,7 +18,7 @@ http://connpass.com/event/36346
 |------|-----|------|------|
 | JPMartha | - | - | iOS |
 | bird_nitryn | - | - | Android |
-| yoichitgy | - | - | iOS |
+| yoichitgy | たがや | WWDC2016で話されたDependency Injectionを活用してリファクタリング | iOS |
 | Shuma Yoshioka | よしおか | - | Android |
 | shaunkawano | - | - | Android |
 | kitasuke | - | - | iOS |
