@@ -20,7 +20,7 @@ http://connpass.com/event/36346
 | bird_nitryn | - | - | Android |
 | yoichitgy | たがや | WWDC2016で話されたDependency Injectionを活用してリファクタリング | iOS |
 | Shuma Yoshioka | よしおか | - | Android |
-| [shaunkawano](https://twitter.com/shaunkawano) | しょーんかわの | Taking Glance at RxJava 2 | Android |
+| [shaunkawano](https://twitter.com/shaunkawano) | しょーんかわの | Taking glance at RxJava 2 | Android |
 | kitasuke | - | - | iOS |
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
 | [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく待った方が良さそうと思った話 | iOS |
