@@ -19,6 +19,7 @@ http://connpass.com/event/36346
 | JPMartha | - | - | iOS |
 | bird_nitryn | - | - | Android |
 | yoichitgy | - | - | iOS |
+| Shuma Yoshioka | よしおか | - | Android |
 | shaunkawano | - | - | Android |
 | kitasuke | - | - | iOS |
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
