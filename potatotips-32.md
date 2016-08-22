@@ -26,6 +26,7 @@ http://connpass.com/event/36346
 | katsutomu | - | - | Android | 
 | akatsuki174 | - | - | iOS |
 | まえすとろ | - | - | Android |
+| susieyy | すーじー | Realm Centered Design | iOS |
 | marty-suzuki | - | - | iOS |
 | kaelaela | カエラエラ/まえかわ | WebSocket for Android | Android |
 | ikamooon | - | - | iOS |
