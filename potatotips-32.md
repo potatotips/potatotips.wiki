@@ -25,7 +25,7 @@ http://connpass.com/event/36346
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
 | [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく待った方が良さそうと思った話 | iOS |
 | katsutomu | - | - | Android | 
-| akatsuki174 | - | - | iOS |
+| [akatsuki174](https://twitter.com/akatsuki174) | あかつき | OnBoardingに作れるライブラリをいじってみた | iOS |
 | まえすとろ | - | - | Android |
 | susieyy | すーじー | Realm Centered Design | iOS |
 | [marty-suzuki](https://github.com/marty-suzuki) | マーティ鈴木 | プロジェクト内でのURL管理のTips | iOS |
