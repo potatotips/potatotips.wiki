@@ -28,7 +28,7 @@ http://connpass.com/event/36346
 | akatsuki174 | - | - | iOS |
 | まえすとろ | - | - | Android |
 | susieyy | すーじー | Realm Centered Design | iOS |
-| marty-suzuki | - | - | iOS |
+| [marty-suzuki](https://github.com/marty-suzuki) | マーティ鈴木 | プロジェクト内でのURL管理のTips | iOS |
 | kaelaela | カエラエラ/まえかわ | WebSocket for Android | Android |
 | ikamooon | - | - | iOS |
 | nekoe | - | - | Android |
