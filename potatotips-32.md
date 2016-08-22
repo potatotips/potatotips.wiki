@@ -27,7 +27,7 @@ http://connpass.com/event/36346
 | akatsuki174 | - | - | iOS |
 | まえすとろ | - | - | Android |
 | marty-suzuki | - | - | iOS |
-| kaelaela | - | - | Android |
+| kaelaela | かえらえら/まえかわゆういち | WebSocket for Android | Android |
 | ikamooon | - | - | iOS |
 | nekoe | - | - | Android |
 
