@@ -22,7 +22,7 @@ http://connpass.com/event/36346
 | shaunkawano | - | - | Android |
 | kitasuke | - | - | iOS |
 | RyuKATO | - | - | Android |
-| 小野将之 | オノマサユキ, mono | iOSアプリのライブラリ依存管理としてSwift Package Managerを使うのはまだ待った方が良さそうと思った話 | iOS |
+| 小野将之 | オノマサユキ, mono | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだ待った方が良さそうと思った話 | iOS |
 | katsutomu | - | - | Android | 
 | akatsuki174 | - | - | iOS |
 | まえすとろ | - | - | Android |
