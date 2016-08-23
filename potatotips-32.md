@@ -24,7 +24,7 @@ http://connpass.com/event/36346
 | kitasuke | - | - | iOS |
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
 | [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく先かなと思った話 | iOS |
-| katsutomu | - | - | Android | 
+| [katsutomu](https://twitter.com/katsutomu) | かつとむ | RuntimePermissionをAOPで解決する | Android | 
 | [akatsuki174](https://twitter.com/akatsuki174) | あかつき | OnBoardingを簡単に作れるライブラリをいじってみた | iOS |
 | [まえすとろ](https://twitter.com/maestro_L_jp) | まえすとろ/Tanimoto | DeviceOwnerのお話 | Android |
 | [marty-suzuki](https://github.com/marty-suzuki) | マーティ鈴木 | プロジェクト内でのURL管理のTips | iOS |
