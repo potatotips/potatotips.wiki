@@ -27,9 +27,9 @@ http://connpass.com/event/36346
 | katsutomu | - | - | Android | 
 | [akatsuki174](https://twitter.com/akatsuki174) | あかつき | OnBoardingを簡単に作れるライブラリをいじってみた | iOS |
 | [まえすとろ](https://twitter.com/maestro_L_jp) | まえすとろ/Tanimoto | DeviceOwnerのお話 | Android |
-| susieyy | すーじー | Realm Centered Design | iOS |
 | [marty-suzuki](https://github.com/marty-suzuki) | マーティ鈴木 | プロジェクト内でのURL管理のTips | iOS |
 | [kaelaela](https://twitter.com/kaelaela31) | カエラエラ/まえかわ | WebSocket for Android | Android |
+| susieyy | すーじー | Realm Centered Design | iOS |
 | [ikamooon](https://twitter.com/ikamooon) | いかもん(Kaori Ikada) | チーム開発にSwiftLintを導入してみた | iOS |
 | nekoe | - | - | Android |
 
