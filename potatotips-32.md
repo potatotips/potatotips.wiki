@@ -17,7 +17,7 @@ http://connpass.com/event/36346
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | [JPMartha](https://twitter.com/JPMartha_jp) | ジェイピーマーサ | CocoaPods / Carthage | iOS |
-| [bird_nitryn](https://twitter.com/bird_nitryn) | たーみー | I/O 2016 で発表された Awareness API をいじってみた所感 | Android |
+| [bird_nitryn](https://twitter.com/bird_nitryn) | たーみー | I/O 2016 で発表された Awareness API をいじってみた | Android |
 | yoichitgy | たがや | WWDC2016で話されたDependency Injectionを活用してリファクタリング | iOS |
 | Shuma Yoshioka | よしおか | 暗黙的IntentをプログラマブルにするTips | Android |
 | [shaunkawano](https://twitter.com/shaunkawano) | しょーんかわの | Taking glance at RxJava 2 | Android |
