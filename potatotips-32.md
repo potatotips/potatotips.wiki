@@ -27,7 +27,7 @@ http://connpass.com/event/36346
 | [katsutomu](https://twitter.com/katsutomu) | かつとむ | RuntimePermissionをAOPで解決する | Android | 
 | [akatsuki174](https://twitter.com/akatsuki174) | あかつき | OnBoardingを簡単に作れるライブラリをいじってみた | iOS |
 | [まえすとろ](https://twitter.com/maestro_L_jp) | まえすとろ/Tanimoto | DeviceOwnerのお話 | Android |
-| [marty-suzuki](https://github.com/marty-suzuki) | マーティ鈴木 | プロジェクト内のURLをAssociated Valuesで管理してみる | iOS |
+| [marty-suzuki](https://github.com/marty-suzuki) | マーティ鈴木 | [プロジェクト内のURLをAssociated Valuesで管理してみる](https://speakerdeck.com/martysuzuki/hurosiekutonei-falseurlwo-associated-valueste-guan-li-sitemiru) | iOS |
 | [kaelaela](https://twitter.com/kaelaela31) | カエラエラ/まえかわ | WebSocket for Android | Android |
 | susieyy | すーじー | Realm Centered Design | iOS |
 | [ikamooon](https://twitter.com/ikamooon) | いかもん(Kaori Ikada) | チーム開発にSwiftLintを導入してみた | iOS |
