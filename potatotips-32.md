@@ -23,7 +23,7 @@ http://connpass.com/event/36346
 | [shaunkawano](https://twitter.com/shaunkawano) | しょーんかわの | Taking glance at RxJava 2 | Android |
 | kitasuke | - | - | iOS |
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
-| [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく待った方が良さそうと思った話 | iOS |
+| [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく先かなと思った話 | iOS |
 | katsutomu | - | - | Android | 
 | [akatsuki174](https://twitter.com/akatsuki174) | あかつき | OnBoardingを簡単に作れるライブラリをいじってみた | iOS |
 | [まえすとろ](https://twitter.com/maestro_L_jp) | まえすとろ/Tanimoto | DeviceOwnerのお話 | Android |
