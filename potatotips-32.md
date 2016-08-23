@@ -21,7 +21,7 @@ http://connpass.com/event/36346
 | yoichitgy | たがや | WWDC2016で話されたDependency Injectionを活用してリファクタリング | iOS |
 | Shuma Yoshioka | よしおか | 暗黙的IntentをプログラマブルにするTips | Android |
 | [shaunkawano](https://twitter.com/shaunkawano) | しょーんかわの | Taking glance at RxJava 2 | Android |
-| kitasuke | - | - | iOS |
+| [kitasuke](https://twitter.com/kitasuke) | きたすけ | サンフランシスコで就活してみた話 | iOS |
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
 | [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく先かなと思った話 | iOS |
 | [katsutomu](https://twitter.com/katsutomu) | かつとむ | RuntimePermissionをAOPで解決する | Android | 
