@@ -25,7 +25,7 @@ http://connpass.com/event/36346
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
 | [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく先かなと思った話 | iOS |
 | [katsutomu](https://twitter.com/katsutomu) | かつとむ | RuntimePermissionをAOPで解決する | Android | 
-| [akatsuki174](https://twitter.com/akatsuki174) | あかつき | OnBoardingを簡単に作れるライブラリをいじってみた | iOS |
+| [akatsuki174](https://twitter.com/akatsuki174) | あかつき | [OnBoardingを簡単に作れるライブラリをいじってみた](https://speakerdeck.com/akatsuki174/onboardingwojian-dan-nizuo-reruraiburariwoizitutemita) | iOS |
 | [まえすとろ](https://twitter.com/maestro_L_jp) | まえすとろ/Tanimoto | DeviceOwnerのお話 | Android |
 | [marty-suzuki](https://github.com/marty-suzuki) | マーティ鈴木 | [プロジェクト内のURLをAssociated Valuesで管理してみる](https://speakerdeck.com/martysuzuki/hurosiekutonei-falseurlwo-associated-valueste-guan-li-sitemiru) | iOS |
 | [kaelaela](https://twitter.com/kaelaela31) | カエラエラ/まえかわ | WebSocket for Android | Android |
