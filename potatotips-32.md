@@ -20,7 +20,7 @@ http://connpass.com/event/36346
 | [bird_nitryn](https://twitter.com/bird_nitryn) | たーみー | I/O 2016 で発表された Awareness API をいじってみた | Android |
 | [yoichitgy](https://github.com/yoichitgy) | たがや | [WWDC2016で話されたDependency Injectionを活用してリファクタリング](https://speakerdeck.com/yoichitgy/wwdc2016dehua-saretadependency-injectionwohuo-yong-siterihuakutaringu) | iOS |
 | [Shuma Yoshioka](https://twitter.com/shuma_yoshioka) | よしおか | [暗黙的IntentをプログラマブルにするTips](https://www.wantedly.com/companies/wantedly/post_articles/33719) | Android |
-| [shaunkawano](https://twitter.com/shaunkawano) | しょーんかわの | Taking glance at RxJava 2.0 | Android |
+| [shaunkawano](https://twitter.com/shaunkawano) | しょーんかわの | [Taking glance at RxJava 2.0 | Android](https://speakerdeck.com/shaunkawano/taking-glance-at-rxjava-2-dot-0#stargazers) |
 | [kitasuke](https://twitter.com/kitasuke) | きたすけ | サンフランシスコで就活してみた話 | iOS |
 | RyuKATO | カトウリュウ | 今日からはじめるAndroidCI | Android |
 | [mono](https://twitter.com/_mono) | モノ | iOSアプリのライブラリ依存管理ツールとしてSwift Package Managerを使うのはまだしばらく先かなと思った話 | iOS |
