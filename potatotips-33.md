@@ -18,6 +18,7 @@ http://connpass.com/event/xxx
 |------|-----|------|------|
 | xxx | - | - | iOS |
 | xxx | - | - | Android |
+| lvla0805 | 愛澤 | Ormaのハマリポイント | Android |
 
 ## 欠席のご連絡
 
