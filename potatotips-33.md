@@ -28,7 +28,7 @@ http://potatotips.connpass.com/event/38557/
 |bina1204|-|-|Android|
 |satomi_suyama|-|-|iOS|
 |kaelaela|-|-|Android|
-|Noritaka Kamiya |-|-|iOS|
+|Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
 |horie1024|-|-|Android|
 
 ## 欠席のご連絡
