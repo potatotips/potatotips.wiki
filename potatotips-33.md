@@ -29,7 +29,7 @@ http://potatotips.connpass.com/event/38557/
 |satomi_suyama|-|-|iOS|
 |kaelaela|-|-|Android|
 |Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
-|horie1024|ほりえ|Firebase Test Labの5つのtips|Android|
+|horie1024|ほりえ|Firebase Test Lab 5つのtips|Android|
 
 ## 欠席のご連絡
 
