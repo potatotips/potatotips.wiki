@@ -19,7 +19,7 @@ http://potatotips.connpass.com/event/38557/
 |teruto_yamasaki|-|-|iOS|
 |nankiti|-|-|Android|
 |takasek|-|-|iOS|
-|futabooo|-|-|Android|
+|futabooo|ふたぶー|Battery Historian v2|Android|
 |marty-suzuki|-|-|iOS|
 |lVlA0805|愛澤|Ormaのハマリポイント|Android|
 |nafu003|-|-|iOS|
