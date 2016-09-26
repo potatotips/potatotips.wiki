@@ -16,9 +16,20 @@ http://connpass.com/event/xxx
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | - | - | iOS |
-| xxx | - | - | Android |
-| lvla0805 | 愛澤 | Ormaのハマリポイント | Android |
+|teruto_yamasaki|-|-|iOS|
+|nankiti|-|-|Android|
+|takasek|-|-|iOS|
+|futabooo|-|-|Android|
+|marty-suzuki|-|-|iOS|
+|lVlA0805|愛澤|Ormaのハマリポイント|Android|
+|nafu003|-|-|iOS|
+|yuyakaido |-|-|Android|
+|pika_shi|-|-|iOS|
+|bina1204|-|-|Android|
+|satomi_suyama|-|-|iOS|
+|kaelaela|-|-|Android|
+|Noritaka Kamiya |-|-|iOS|
+|horie1024|-|-|Android|
 
 ## 欠席のご連絡
 
