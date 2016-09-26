@@ -20,7 +20,7 @@ http://potatotips.connpass.com/event/38557/
 |nankiti|-|-|Android|
 |takasek|-|-|iOS|
 |futabooo|ふたぶー|Battery Historian v2|Android|
-|marty-suzuki|-|-|iOS|
+|marty-suzuki|まーてぃすずき|UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする|iOS|
 |lVlA0805|愛澤|Ormaのハマリポイント|Android|
 |nafu003|-|-|iOS|
 |yuyakaido |-|-|Android|
