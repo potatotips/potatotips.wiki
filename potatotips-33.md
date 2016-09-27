@@ -26,7 +26,7 @@ http://potatotips.connpass.com/event/38557/
 |yuyakaido |-|-|Android|
 |pika_shi|-|-|iOS|
 |bina1204|-|-|Android|
-|satomi_suyama|-|-|iOS|
+|satomiretriever|さとみ|コーディングに慣れない人やめんどくさがりな人ほどStoryboardは使わない方がいいかも|iOS|
 |kaelaela|-|-|Android|
 |Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
 |horie1024|ほりえ|Firebase Test Lab 5つのtips|Android|
