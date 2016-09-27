@@ -25,7 +25,7 @@ http://potatotips.connpass.com/event/38557/
 |nafu003|なふ|Xcode8のCI事情|iOS|
 |yuyakaido |-|-|Android|
 |pika_shi|-|-|iOS|
-|bina1204|-|-|Android|
+|bina1204|びな|Activity Transition Animation|Android|
 |satomiretriever|さとみ|Storyboardを使わない為には|iOS|
 |kaelaela|-|-|Android|
 |Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
