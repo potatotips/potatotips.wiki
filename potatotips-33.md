@@ -22,7 +22,7 @@ http://potatotips.connpass.com/event/38557/
 |futabooo|ふたぶー|Battery Historian v2|Android|
 |motokiee |なりた|(仮)Firebaseでインスタグラム風アプリを作った話|iOS|
 |lVlA0805|愛澤|Ormaのハマリポイント|Android|
-|marty-suzuki|まーてぃすずき|UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする|iOS|
+|[marty-suzuki](https://github.com/marty-suzuki)|まーてぃすずき|[UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする](https://speakerdeck.com/martysuzuki/uitableviewfalsesukurorunihe-wasete-uiviewcontrollerwozong-fang-xiang-nipezingusuru)|iOS|
 |mootoh||gRPC(仮)|Android|
 |nafu003|なふ|Xcode8のCI事情|iOS|
 |yuyakaido|ゆうやかいどう|ページングの状態管理から開放されたい|Android|
