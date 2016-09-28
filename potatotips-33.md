@@ -26,7 +26,7 @@ http://potatotips.connpass.com/event/38557/
 |mootoh||gRPC(仮)|Android|
 |nafu003|なふ|Xcode8のCI事情|iOS|
 |yuyakaido |-|-|Android|
-|pika_shi|-|-|iOS|
+|d-date|-|-|iOS|
 |bina1204|びな|Activity Transition Animation|Android|
 |がんじー | がんじー | BPGの話 |iOS|
 |kaelaela|-|-|Android|
