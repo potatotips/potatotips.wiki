@@ -25,7 +25,7 @@ http://potatotips.connpass.com/event/38557/
 |marty-suzuki|まーてぃすずき|UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする|iOS|
 |mootoh||gRPC(仮)|Android|
 |nafu003|なふ|Xcode8のCI事情|iOS|
-|yuyakaido |-|-|Android|
+|yuyakaido|ゆうやかいどう|ページングの状態管理から開放されたい|Android|
 |d-date|-|(繰り上がったのが昨日で、準備間に合わないのでスキップお願いします)|iOS|
 |bina1204|びな|Activity Transition Animation|Android|
 |がんじー | がんじー | BPGの話 |iOS|
