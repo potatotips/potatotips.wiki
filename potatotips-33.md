@@ -20,14 +20,18 @@ http://potatotips.connpass.com/event/38557/
 |nankiti|-|-|Android|
 |takasek|-|-|iOS|
 |futabooo|ふたぶー|Battery Historian v2|Android|
-|marty-suzuki|まーてぃすずき|UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする|iOS|
+|motokiee |||iOS|
 |lVlA0805|愛澤|Ormaのハマリポイント|Android|
+|marty-suzuki|まーてぃすずき|UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする|iOS|
+|mootoh||gRPC(仮)|Android|
 |nafu003|なふ|Xcode8のCI事情|iOS|
 |yuyakaido |-|-|Android|
 |pika_shi|-|-|iOS|
 |bina1204|びな|Activity Transition Animation|Android|
-|satomiretriever|さとみ|Storyboardを使わない為には|iOS|
+|がんじー | がんじー | BPGの話 |iOS|
 |kaelaela|-|-|Android|
+|satomiretriever|さとみ|Storyboardを使わない為には|iOS|
+|hashimoto||（仮）ヌガー対応|Android|
 |Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
 |horie1024|ほりえ|Firebase Test Lab 5つのtips|Android|
 
