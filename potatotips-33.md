@@ -16,7 +16,7 @@ http://potatotips.connpass.com/event/38557/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-|teruto_yamasaki|-|-|iOS|
+|teruto_yamasaki|やまさき|facebookやslackのタイムラインで、オフライン時に上から出てくるバーを作る|iOS|
 |nankiti|-|-|Android|
 |takasek|たかせっく|大で小を兼ねるな|iOS|
 |futabooo|ふたぶー|Battery Historian v2|Android|
