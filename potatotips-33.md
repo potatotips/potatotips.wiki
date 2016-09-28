@@ -29,7 +29,7 @@ http://potatotips.connpass.com/event/38557/
 |d-date|-|(繰り上がったのが昨日で、準備間に合わないのでスキップお願いします)|iOS|
 |bina1204|びな|Activity Transition Animation|Android|
 |がんじー | がんじー | BPGの話 |iOS|
-|kaelaela|-|-|Android|
+|[kaelaela](https://twitter.com/kaelaela31)|かえらえら|WebSocket for Android v3|Android|
 |satomiretriever|さとみ|使いたくないStoryboardを使わないでよくする為には|iOS|
 |hashimoto||（仮）ヌガー対応|Android|
 |Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
