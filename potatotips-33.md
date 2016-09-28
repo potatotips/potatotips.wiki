@@ -20,7 +20,7 @@ http://potatotips.connpass.com/event/38557/
 |nankiti|-|-|Android|
 |takasek|-|-|iOS|
 |futabooo|ふたぶー|Battery Historian v2|Android|
-|motokiee |||iOS|
+|motokiee ||(仮)Firebaseでインスタグラム風アプリを作った話|iOS|
 |lVlA0805|愛澤|Ormaのハマリポイント|Android|
 |marty-suzuki|まーてぃすずき|UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする|iOS|
 |mootoh||gRPC(仮)|Android|
