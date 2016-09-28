@@ -30,7 +30,7 @@ http://potatotips.connpass.com/event/38557/
 |bina1204|びな|Activity Transition Animation|Android|
 |がんじー | がんじー | BPGの話 |iOS|
 |kaelaela|-|-|Android|
-|satomiretriever|さとみ|Storyboardを使わない為には|iOS|
+|satomiretriever|さとみ|使いたくないStoryboardを使わないでよくする為には|iOS|
 |hashimoto||（仮）ヌガー対応|Android|
 |Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
 |horie1024|ほりえ|Firebase Test Lab 5つのtips|Android|
