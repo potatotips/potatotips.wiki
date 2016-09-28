@@ -18,7 +18,7 @@ http://potatotips.connpass.com/event/38557/
 |------|-----|------|------|
 |teruto_yamasaki|-|-|iOS|
 |nankiti|-|-|Android|
-|takasek|-|-|iOS|
+|takasek|たかせっく|大で小を兼ねるな|iOS|
 |futabooo|ふたぶー|Battery Historian v2|Android|
 |motokiee |なりた|(仮)Firebaseでインスタグラム風アプリを作った話|iOS|
 |lVlA0805|愛澤|Ormaのハマリポイント|Android|
