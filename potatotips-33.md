@@ -33,7 +33,7 @@ http://potatotips.connpass.com/event/38557/
 |satomiretriever|さとみ|使いたくないStoryboardを使わないでよくする為には|iOS|
 |hashimoto||（仮）ヌガー対応|Android|
 |Noritaka Kamiya |カミヤ|最近のCoreDataについて|iOS|
-|horie1024|ほりえ|Firebase Test Lab 5つのtips|Android|
+|[horie1024](https://twitter.com/Horie1024)|ほりえ|Firebase Test Lab 5つのtips|Android|
 
 ## 欠席のご連絡
 
