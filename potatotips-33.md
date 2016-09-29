@@ -24,7 +24,7 @@ http://potatotips.connpass.com/event/38557/
 |lVlA0805|愛澤|Ormaのハマリポイント|Android|
 |[marty-suzuki](https://github.com/marty-suzuki)|まーてぃすずき|[UITableViewのスクロールに合わせてUIViewControllerを縦方向にページングする](https://speakerdeck.com/martysuzuki/uitableviewfalsesukurorunihe-wasete-uiviewcontrollerwozong-fang-xiang-nipezingusuru)|iOS|
 |mootoh||gRPC(仮)|Android|
-|nafu003|なふ|Xcode8のCI事情|iOS|
+|[nafu003](https://github.com/nafu)|なふ|[Xcode8のCI事情](https://speakerdeck.com/nafu/xcode-8-ci-with-fastlane)|iOS|
 |yuyakaido|ゆうやかいどう|ページングの状態管理から開放されたい|Android|
 |d-date|-|(繰り上がったのが昨日で、準備間に合わないのでスキップお願いします)|iOS|
 |bina1204|びな|Activity Transition Animation|Android|
