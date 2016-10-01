@@ -27,7 +27,7 @@ http://potatotips.connpass.com/event/38557/
 |[nafu003](https://github.com/nafu)|なふ|[Xcode8のCI事情](https://speakerdeck.com/nafu/xcode-8-ci-with-fastlane)|iOS|
 |yuyakaido|ゆうやかいどう|ページングの状態管理から開放されたい|Android|
 |d-date|-|(繰り上がったのが昨日で、準備間に合わないのでスキップお願いします)|iOS|
-|bina1204|びな|Activity Transition Animation|Android|
+|[bina1204](https://twitter.com/bina1204)|びな|[Activity Transition Animation](http://www.slideshare.net/bina1204/activity-transition-animation-potatotips33)|Android|
 |がんじー | がんじー | BPGの話 |iOS|
 |[kaelaela](https://twitter.com/kaelaela31)|かえらえら|WebSocket for Android v3(仮)|Android|
 |satomiretriever|さとみ|使いたくないStoryboardを使わないでよくする為には|iOS|
