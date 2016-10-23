@@ -16,7 +16,7 @@ http://connpass.com/event/41363
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | - | - | iOS |
+| jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
 | xxx | - | - | Android |
 
 
