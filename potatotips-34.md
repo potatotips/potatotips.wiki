@@ -18,6 +18,7 @@ http://connpass.com/event/41363
 |------|-----|------|------|
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
 | KeithYokoma | きーすよこま | TransactionTooLargeException | Android |
+| [laiso](https://github.com/laiso)| レイソー | 5分でApple Pay | iOS |
 
 
 ## 欠席のご連絡
