@@ -24,7 +24,7 @@ http://connpass.com/event/41363
 | nankiti  | - | - | Android |
 | giginet | - | - | iOS |
 | Keisuke Kobayashi | - | - | Android |
-| kgmyshin | - | - | iOS |
+| kgmyshin | クギミヤ | Layered Architectureで各層の依存関係解決をSwinjectを用いて行う | iOS |
 | shaunkawano | - | - | Android |
 | [laiso](https://github.com/laiso)| レイソー | 5分でApple Pay | iOS |
 | KeithYokoma | きーすよこま | TransactionTooLargeException | Android |
