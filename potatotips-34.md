@@ -18,7 +18,7 @@ http://connpass.com/event/41363
 |------|-----|------|------|
 | sassy_man_yuichi | - | - | iOS |
 | Reyurnible | - | - | Android |
-| takasek | - | - | iOS |
+| takasek | たかせっく | SE-0116(id-as-any) | iOS |
 | kozmats | マツバラコウジ | - | Android |
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
 | nankiti  | - | - | Android |
