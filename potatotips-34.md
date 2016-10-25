@@ -21,7 +21,7 @@ http://connpass.com/event/41363
 | takasek | たかせっく | 5分でわかる[SE-0116(id-as-any)](https://github.com/apple/swift-evolution/blob/master/proposals/0116-id-as-any.md) | iOS |
 | kozmats | マツバラコウジ | - | Android |
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
-| nankiti  | なんきち | BottomNavigation | Android |
+| nankiti  | なんきち | BottomNavigationView | Android |
 | giginet | ぎぎねっと | Useful Command Line Tools in Swift 3 | iOS |
 | kobakei | こばけい | Grenade - Type safe intent builder | Android |
 | kgmyshin | クギミヤ | Layered Architectureで各層の依存関係解決をSwinjectを用いて行う | iOS |
