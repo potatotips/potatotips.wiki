@@ -22,7 +22,7 @@ http://connpass.com/event/41363
 | kozmats | マツバラコウジ | - | Android |
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
 | nankiti  | - | - | Android |
-| giginet | - | - | iOS |
+| giginet | ぎぎねっと | Useful Command Line Tools in Swift 3 | iOS |
 | Keisuke Kobayashi | - | - | Android |
 | kgmyshin | クギミヤ | Layered Architectureで各層の依存関係解決をSwinjectを用いて行う | iOS |
 | shaunkawano | カワノ | - | Android |
