@@ -23,7 +23,7 @@ http://connpass.com/event/41363
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
 | nankiti  | - | - | Android |
 | giginet | ぎぎねっと | Useful Command Line Tools in Swift 3 | iOS |
-| Keisuke Kobayashi | - | - | Android |
+| kobakei | こばけい | Grenade - Type safe intent builder | Android |
 | kgmyshin | クギミヤ | Layered Architectureで各層の依存関係解決をSwinjectを用いて行う | iOS |
 | shaunkawano | カワノ | - | Android |
 | [laiso](https://github.com/laiso)| レイソー | 5分でApple Pay | iOS |
