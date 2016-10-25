@@ -16,9 +16,20 @@ http://connpass.com/event/41363
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| sassy_man_yuichi | - | - | iOS |
+| Reyurnible | - | - | Android |
+| takasek | - | - | iOS |
+| kozmats | - | - | Android |
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
-| KeithYokoma | きーすよこま | TransactionTooLargeException | Android |
+| nankiti  | - | - | Android |
+| giginet | - | - | iOS |
+| Keisuke Kobayashi | - | - | Android |
+| kgmyshin | - | - | iOS |
+| shaunkawano | - | - | Android |
 | [laiso](https://github.com/laiso)| レイソー | 5分でApple Pay | iOS |
+| KeithYokoma | きーすよこま | TransactionTooLargeException | Android |
+| codelynx | - | - | iOS |
+
 
 
 ## 欠席のご連絡
