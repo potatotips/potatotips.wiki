@@ -24,7 +24,7 @@ http://connpass.com/event/41363
 | nankiti  | なんきち | BottomNavigationView | Android |
 | giginet | ぎぎねっと | Useful Command Line Tools in Swift 3 | iOS |
 | kobakei | こばけい | Grenade - Type safe intent builder | Android |
-| kgmyshin | クギミヤ | Layered Architectureで各層の依存関係解決をSwinjectを用いて行う | iOS |
+| kgmyshin | クギミヤ | [Layered Architectureで各層の依存関係解決をSwinjectを用いて行う](https://speakerdeck.com/kgmyshin/layered-arch-with-swinject) | iOS |
 | shaunkawano | カワノ | Redex | Android |
 | [laiso](https://github.com/laiso)| レイソー | [5分でApple Pay](http://qiita.com/laiso/items/1bc02e05ffde8b8cec36) | iOS |
 | KeithYokoma | きーすよこま | [TransactionTooLargeException](https://speakerdeck.com/keithyokoma/transactiontoolargeexception) | Android |
