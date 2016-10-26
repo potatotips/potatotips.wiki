@@ -22,7 +22,7 @@ http://connpass.com/event/41363
 | kozmats | マツバラコウジ | 忌しきStackOverFlowをどうにかする | Android |
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
 | nankiti  | なんきち | BottomNavigationView | Android |
-| giginet | ぎぎねっと | Useful Command Line Tools in Swift 3 | iOS |
+| giginet | ぎぎねっと | [Useful Command Line Tools in Swift 3](https://speakerdeck.com/giginet/useful-command-line-tools-in-swift-3) | iOS |
 | kobakei | こばけい | Grenade - Type safe intent builder | Android |
 | kgmyshin | クギミヤ | [Layered Architectureで各層の依存関係解決をSwinjectを用いて行う](https://speakerdeck.com/kgmyshin/layered-arch-with-swinject) | iOS |
 | shaunkawano | カワノ | [Redex](https://speakerdeck.com/shaunkawano/redex-a-bytecode-optimizer-for-android-apps) | Android |
