@@ -17,7 +17,7 @@ http://connpass.com/event/41363
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | sassy_man_yuichi | - | - | iOS |
-| Reyurnible | ほさか | DownloadManagerのイベントをRxJavaで処理したらいい感じだった | Android |
+| Reyurnible | ほさか | [DownloadManagerのイベントをRxJavaで処理したらいい感じだった](https://speakerdeck.com/reyurnible/rxdownloader) | Android |
 | takasek | たかせっく | 5分でわかる[SE-0116(id-as-any)](https://github.com/apple/swift-evolution/blob/master/proposals/0116-id-as-any.md) | iOS |
 | kozmats | マツバラコウジ | 忌しきStackOverFlowをどうにかする | Android |
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
