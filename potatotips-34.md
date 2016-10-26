@@ -27,7 +27,7 @@ http://connpass.com/event/41363
 | kgmyshin | クギミヤ | Layered Architectureで各層の依存関係解決をSwinjectを用いて行う | iOS |
 | shaunkawano | カワノ | Redex | Android |
 | [laiso](https://github.com/laiso)| レイソー | 5分でApple Pay | iOS |
-| KeithYokoma | きーすよこま | TransactionTooLargeException | Android |
+| KeithYokoma | きーすよこま | [TransactionTooLargeException](https://speakerdeck.com/keithyokoma/transactiontoolargeexception) | Android |
 | d-date | - | （当日キャンセルによる滑り込みのため、もしLTをご準備いただけたら発表をお願いします。必須ではありません。） | iOS |
 
 
