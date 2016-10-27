@@ -19,7 +19,7 @@ http://connpass.com/event/41363
 | sassy_man_yuichi | - | - | iOS |
 | Reyurnible | ほさか | [DownloadManagerのイベントをRxJavaで処理したらいい感じだった](https://speakerdeck.com/reyurnible/rxdownloader) | Android |
 | takasek | たかせっく | 5分でわかる[SE-0116(id-as-any)](https://github.com/apple/swift-evolution/blob/master/proposals/0116-id-as-any.md) | iOS |
-| kozmats | マツバラコウジ | 忌しきStackOverFlowをどうにかする | Android |
+| kozmats | マツバラコウジ | [忌しきStackOverFlowをどうにかする](http://www.slideshare.net/kozmats/androidstackoverflow) | Android |
 | jpmartha | ジェイピーマーサ | try!Swift NYC と Brooklyn Swift Developers にいってきましたよ | iOS |
 | nankiti  | なんきち | BottomNavigationView | Android |
 | giginet | ぎぎねっと | [Useful Command Line Tools in Swift 3](https://speakerdeck.com/giginet/useful-command-line-tools-in-swift-3) | iOS |
