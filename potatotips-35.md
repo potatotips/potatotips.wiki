@@ -17,7 +17,7 @@ http://connpass.com/event/43344
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | y_koh | - | - | iOS |
-| kumapo | - | - | iOS |
+| kumapo | くまぽ | - | iOS |
 | kozmats | - | - | Android |
 | y.imajo | - | - | iOS |
 | tomoima525 | - | - | Android |
