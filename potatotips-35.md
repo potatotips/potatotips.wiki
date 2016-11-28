@@ -20,7 +20,7 @@ http://connpass.com/event/43344
 | kozmats | - | - | Android |
 | y.imajo | - | - | iOS |
 | tomoima525 | - | - | Android |
-| ikamooon | - | - | iOS |
+| ikamooon | いかもん | GitLab CI for iOS | iOS |
 | yamacraft | - | - | Android |
 | TachibanaKaoru  | - | - | iOS |
 | nankiti | - | - | Android |
