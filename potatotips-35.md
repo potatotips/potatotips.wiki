@@ -29,7 +29,7 @@ http://connpass.com/event/43344
 | nafu003 | - | - | iOS |
 | koichi_adachi_7  | - | - | Android |
 | Ryota Hayashi | - | - | iOS |
-| horie1024 | - | - | Android |
+| horie1024 | ほりえ | Fabric Betaのオプションまとめ | Android |
 
 ## 欠席のご連絡
 
