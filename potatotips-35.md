@@ -21,7 +21,7 @@ http://connpass.com/event/43344
 | y.imajo | - | - | iOS |
 | tomoima525 | - | - | Android |
 | ikamooon | いかもん | GitLab CI for iOS | iOS |
-| yamacraft | - | - | Android |
+| yamacraft | ヤマクラフト | Firebase-UI v1.0.0 | Android |
 | TachibanaKaoru  | - | - | iOS |
 | nankiti | - | - | Android |
 | Yuta Hoshino | - | - | iOS |
