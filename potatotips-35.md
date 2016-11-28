@@ -24,7 +24,7 @@ http://connpass.com/event/43344
 | yamacraft | ヤマクラフト | Firebase-UI v1.0.0 | Android |
 | TachibanaKaoru  | - | - | iOS |
 | nankiti | - | - | Android |
-| Yuta Hoshino | - | - | iOS |
+| Yuta Hoshino | ホシノユウタ | Popoverの実装比較 | iOS |
 | Gazyu | - | - | Android |
 | nafu003 | - | - | iOS |
 | koichi_adachi_7  | - | - | Android |
