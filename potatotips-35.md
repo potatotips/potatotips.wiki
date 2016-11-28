@@ -16,9 +16,20 @@ http://connpass.com/event/43344
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| xxx | - | - | iOS |
-| xxx | - | - | Android |
-
+| kumapo | - | - | iOS |
+| kozmats | - | - | Android |
+| y.imajo | - | - | iOS |
+| tomoima525 | - | - | Android |
+| ikamooon | - | - | iOS |
+| yamacraft | - | - | Android |
+| TachibanaKaoru  | - | - | iOS |
+| nankiti | - | - | Android |
+| Yuta Hoshino | - | - | iOS |
+| Gazyu | - | - | Android |
+| nafu003 | - | - | iOS |
+| koichi_adachi_7  | - | - | Android |
+| Ryota Hayashi | - | - | iOS |
+| horie1024 | - | - | Android |
 
 ## 欠席のご連絡
 
