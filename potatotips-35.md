@@ -30,7 +30,7 @@ http://connpass.com/event/43344
 | nafu003 | なふ | Firebaseのススメ | iOS |
 | koichi_adachi_7  | - | Android, iOS, Web開発を一人で回すコツ | Android |
 | hayashi311 | はやし | UIコンポーネントを磨く | iOS |
-| horie1024 | ほりえ | Fabric Betaのオプションまとめ | Android |
+| horie1024 | ほりえ | [Fabric Betaのオプションまとめ](https://speakerdeck.com/horie1024/fabric-betafalseopusiyonmatome) | Android |
 
 ## 欠席のご連絡
 
