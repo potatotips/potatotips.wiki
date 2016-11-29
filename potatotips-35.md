@@ -27,7 +27,7 @@ http://connpass.com/event/43344
 | nankiti | - | - | Android |
 | Yuta Hoshino | ホシノユウタ | Popoverの実装比較 | iOS |
 | Gazyu | - | - | Android |
-| nafu003 | - | - | iOS |
+| nafu003 | なふ | Firebaseのススメ | iOS |
 | koichi_adachi_7  | - | - | Android |
 | Ryota Hayashi | - | - | iOS |
 | horie1024 | ほりえ | Fabric Betaのオプションまとめ | Android |
