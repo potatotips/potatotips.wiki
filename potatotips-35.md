@@ -22,7 +22,7 @@ http://connpass.com/event/43344
 | y.imajo | - | - | iOS |
 | tomoima525 | - | - | Android |
 | ikamooon | いかもん | GitLab CI for iOS | iOS |
-| yamacraft | ヤマクラフト | Firebase-UI v1.0.0 | Android |
+| yamacraft | ヤマクラフト | FirebaseUI-Android | Android |
 | TachibanaKaoru  | - | - | iOS |
 | nankiti | - | - | Android |
 | Yuta Hoshino | ホシノユウタ | Popoverの実装比較 | iOS |
