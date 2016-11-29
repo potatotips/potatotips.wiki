@@ -29,7 +29,7 @@ http://connpass.com/event/43344
 | Gazyu | がじゅ | 一人で3アプリ同時並行して作ったら死にそうになった話 | Android |
 | nafu003 | なふ | Firebaseのススメ | iOS |
 | koichi_adachi_7  | - | Android, iOS, Web開発を一人で回すコツ | Android |
-| Ryota Hayashi | - | - | iOS |
+| hayashi311 | はやし | UIコンポーネントを磨く | iOS |
 | horie1024 | ほりえ | Fabric Betaのオプションまとめ | Android |
 
 ## 欠席のご連絡
