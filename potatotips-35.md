@@ -26,7 +26,7 @@ http://connpass.com/event/43344
 | TachibanaKaoru  | - | - | iOS |
 | nankiti | （欠席） | （欠席） | Android |
 | Yuta Hoshino | ホシノユウタ | Popoverの実装比較 | iOS |
-| Gazyu | - | - | Android |
+| Gazyu | がじゅ | 一人で3アプリ同時並行して作ったら死にそうになった話 | Android |
 | nafu003 | なふ | Firebaseのススメ | iOS |
 | koichi_adachi_7  | - | Android, iOS, Web開発を一人で回すコツ | Android |
 | Ryota Hayashi | - | - | iOS |
