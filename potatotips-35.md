@@ -17,7 +17,7 @@ http://connpass.com/event/43344
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | y_koh | - | - | iOS |
-| kumapo | くまぽ | - | iOS |
+| kumapo | くまぽ | MVVM で Protocol Oriented をやってみた話 | iOS |
 | kozmats | （欠席） | （欠席） | Android |
 | y.imajo | - | - | iOS |
 | tomoima525 | - | - | Android |
