@@ -23,7 +23,7 @@ http://connpass.com/event/43344
 | tomoima525 | tomoima525 | Goodbye, JavascriptInterface! | Android |
 | ikamooon | いかもん | GitLab CI for iOS | iOS |
 | yamacraft | ヤマクラフト | FirebaseUI-Android | Android |
-| TachibanaKaoru  | - | - | iOS |
+| TachibanaKaoru  | たちばなかおる | Embedded Framework in Action | iOS |
 | nankiti | （欠席） | （欠席） | Android |
 | Yuta Hoshino | ホシノユウタ | Popoverの実装比較 | iOS |
 | Gazyu | がじゅ | 一人で3アプリ同時並行して作ったら死にそうになった話 | Android |
