@@ -18,13 +18,13 @@ http://connpass.com/event/43344
 |------|-----|------|------|
 | y_koh | - | - | iOS |
 | kumapo | くまぽ | - | iOS |
-| kozmats | - | - | Android |
+| kozmats | （欠席） | （欠席） | Android |
 | y.imajo | - | - | iOS |
 | tomoima525 | - | - | Android |
 | ikamooon | いかもん | GitLab CI for iOS | iOS |
 | yamacraft | ヤマクラフト | FirebaseUI-Android | Android |
 | TachibanaKaoru  | - | - | iOS |
-| nankiti | - | - | Android |
+| nankiti | （欠席） | （欠席） | Android |
 | Yuta Hoshino | ホシノユウタ | Popoverの実装比較 | iOS |
 | Gazyu | - | - | Android |
 | nafu003 | なふ | Firebaseのススメ | iOS |
