@@ -19,7 +19,7 @@ http://connpass.com/event/43344
 | y_koh | - | - | iOS |
 | kumapo | くまぽ | MVVM で Protocol Oriented をやってみた話 | iOS |
 | kozmats | （欠席） | （欠席） | Android |
-| y.imajo | - | - | iOS |
+| y.imajo | - | iOSアプリ開発者なら簡単にできる!! TouchBarにツイートを表示するTips | iOS |
 | tomoima525 | tomoima525 | Goodbye, JavascriptInterface! | Android |
 | ikamooon | いかもん | GitLab CI for iOS | iOS |
 | yamacraft | ヤマクラフト | FirebaseUI-Android | Android |
