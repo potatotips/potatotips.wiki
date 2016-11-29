@@ -20,7 +20,7 @@ http://connpass.com/event/43344
 | kumapo | くまぽ | MVVM で Protocol Oriented をやってみた話 | iOS |
 | kozmats | （欠席） | （欠席） | Android |
 | y.imajo | - | - | iOS |
-| tomoima525 | - | - | Android |
+| tomoima525 | tomoima525 | Goodbye, JavascriptInterface! | Android |
 | ikamooon | いかもん | GitLab CI for iOS | iOS |
 | yamacraft | ヤマクラフト | FirebaseUI-Android | Android |
 | TachibanaKaoru  | - | - | iOS |
