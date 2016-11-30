@@ -17,7 +17,7 @@ http://connpass.com/event/43344
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | y_koh | - | - | iOS |
-| kumapo | くまぽ | MVVM で Protocol Oriented をやってみた話 | iOS |
+| kumapo | くまぽ | [MVVM で Protocol Oriented をやってみた話](https://speakerdeck.com/kumapo/mvvmdeprotocol-oriented-woyatutemitahua) | iOS |
 | kozmats | （欠席） | （欠席） | Android |
 | y.imajo | - | iOSアプリ開発者なら簡単にできる!! TouchBarにツイートを表示するTips | iOS |
 | tomoima525 | tomoima525 | Goodbye, JavascriptInterface! | Android |
