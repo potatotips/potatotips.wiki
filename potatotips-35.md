@@ -27,7 +27,7 @@ http://connpass.com/event/43344
 | nankiti | （欠席） | （欠席） | Android |
 | Yuta Hoshino | ホシノユウタ | [Popoverを使うとiPhone/iPadの開発フローを簡単化できる](http://www.slideshare.net/YutaHoshino/popoveriphoneipadpotatotips35) | iOS |
 | Gazyu | がじゅ | 一人で3アプリ同時並行して作ったら死にそうになった話 | Android |
-| nafu003 | なふ | Firebaseのススメ | iOS |
+| nafu003 | なふ | [Firebaseのススメ](https://speakerdeck.com/nafu/encouragement-of-firebase) | iOS |
 | koichi_adachi_7  | - | Android, iOS, Web開発を一人で回すコツ | Android |
 | hayashi311 | はやし | UIコンポーネントを磨く | iOS |
 | horie1024 | ほりえ | [Fabric Betaのオプションまとめ](https://speakerdeck.com/horie1024/fabric-betafalseopusiyonmatome) | Android |
