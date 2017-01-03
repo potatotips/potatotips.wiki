@@ -16,7 +16,7 @@ http://connpass.com/event/xxx
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
+| jpmartha | - | Swift Package Manager（仮） | iOS |
 | bar | - | - | Android |
 
 ## 欠席のご連絡
