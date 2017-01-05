@@ -18,6 +18,7 @@ http://connpass.com/event/xxx
 |------|-----|------|------|
 | jpmartha | - | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | bar | - | - | Android |
+| giginet | ギギニャン | 👾 & ⌚️ | iOS |
 
 ## 欠席のご連絡
 
