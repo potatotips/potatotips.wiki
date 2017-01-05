@@ -16,7 +16,7 @@ http://connpass.com/event/xxx
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| jpmartha | - | giginet/xcprofiler をいじり倒す | iOS |
+| jpmartha | - | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | bar | - | - | Android |
 
 ## 欠席のご連絡
