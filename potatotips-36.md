@@ -19,6 +19,7 @@ https://potatotips.connpass.com/event/46832/
 | jpmartha | - | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | bar | - | - | Android |
 | giginet | ギギニャン | 👾 & ⌚️ | iOS |
+| GoroOtsubo | 大坪五郎 | 自力で音声インタフェースを作ると何が起こるか | iOS |
 
 ## 欠席のご連絡
 
