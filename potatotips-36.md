@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/46832/
 | operandoOS | - | - | Android |
 | hiragram | ヒラグラム | iOSアプリチームがCIでやってること | iOS |
 | nankiti| - | - | Android |
-| Nonchalant| - | - | iOS |
+| Nonchalant| のほほん | Translatorのススメ | iOS |
 
 
 ## 欠席のご連絡
