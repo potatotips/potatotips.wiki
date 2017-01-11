@@ -16,11 +16,18 @@ https://potatotips.connpass.com/event/46832/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| SatoshiN211 | - | - | iOS |
 | jpmartha | - | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
-| bar | - | - | Android |
+| yoichitgy| - | - | Android |
 | giginet | ギギニャン | 👾 & ⌚️ | iOS |
+| kengoScal| - | - | Android |
 | GoroOtsubo | 大坪五郎 | 自力で音声インタフェースを作ると何が起こるか | iOS |
+| ooba| - | - | iOS |
+| operandoOS | - | - | Android |
 | hiragram | ヒラグラム | iOSアプリチームがCIでやってること | iOS |
+| nankiti| - | - | Android |
+| Nonchalant| - | - | iOS |
+
 
 ## 欠席のご連絡
 
