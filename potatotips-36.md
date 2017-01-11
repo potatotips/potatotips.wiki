@@ -16,17 +16,21 @@ https://potatotips.connpass.com/event/46832/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| [koutalou](https://github.com/koutalou) | - | - | iOS & Android |
 | SatoshiN211 | - | - | iOS |
 | jpmartha | - | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | yoichitgy| - | - | Android |
 | giginet | ギギニャン | 👾 & ⌚️ | iOS |
 | kengoScal| - | - | Android |
+| [hachinobu](https://github.com/hachinobu) | - | - | iOS |
+| [shimesaba](https://github.com/shimesaba9) | - | - | iOS |
 | GoroOtsubo | 大坪五郎 | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | ooba| - | - | iOS |
 | operandoOS | - | - | Android |
 | hiragram | ヒラグラム | iOSアプリチームがCIでやってること | iOS |
 | nankiti| - | - | Android |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
+| [bannzai](https://github.com/bannzai) | - | - | iOS |
 
 
 ## 欠席のご連絡
