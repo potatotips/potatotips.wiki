@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/46832/
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | [koutalou](https://github.com/koutalou) | - | - | iOS & Android |
-| SatoshiN211 | - | - | iOS |
+| [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
 | jpmartha | - | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | yoichitgy| - | - | Android |
 | giginet | ギギニャン | 👾 & ⌚️ | iOS |
