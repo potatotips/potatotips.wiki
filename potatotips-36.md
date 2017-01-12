@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/46832/
 | [koutalou](https://github.com/koutalou) | こうたろう | - | iOS & Android |
 | [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
 | jpmartha | - | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
-| yoichitgy| - | - | Android |
+| yoichitgy| Yoichi Tagaya | OSSライブラリ導入の判断材料になるパラメータについて | Android |
 | giginet | ギギニャン | 👾 & ⌚️ | iOS |
 | kengoScal| けんごすかる | - | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
