@@ -31,6 +31,7 @@ https://potatotips.connpass.com/event/46832/
 | nankiti| - | - | Android |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
 | [bannzai](https://github.com/bannzai) | ばんざい | - | iOS |
+| KeithYokoma | よこまく | Resource management in Robolectric | Android |
 
 
 ## 欠席のご連絡
