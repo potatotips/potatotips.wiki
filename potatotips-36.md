@@ -22,9 +22,9 @@ https://potatotips.connpass.com/event/46832/
 | yoichitgy| - | - | Android |
 | giginet | ギギニャン | 👾 & ⌚️ | iOS |
 | kengoScal| けんごすかる | - | Android |
+| GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | [hachinobu](https://github.com/hachinobu) | はちのぶ | - | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
-| GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | ooba| - | - | iOS |
 | operandoOS | - | - | Android |
 | hiragram | ヒラグラム | iOSアプリチームがCIでやってること | iOS |
