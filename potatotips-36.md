@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/46832/
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
 | [ooba](https://twitter.com/ooba)| おおば | サーバサイドエンジニアと効率よく開発するためにやっていること | iOS |
-| operandoOS | - | - | Android |
+| [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | AndroidのLayout Parseがクソすぎるので助けてAsyncLayoutInflater！！ | Android |
 | [hiragram](https://twitter.com/hiragram) | ヒラグラム | CarthageでビルドしたバイナリをTravisCIでキャッシュし時間短縮 | iOS |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
 | KeithYokoma | よこまく | Resource management in Robolectric | Android |
