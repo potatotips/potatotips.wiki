@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/46832/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| [koutalou](https://github.com/koutalou) | こうたろう | - | iOS & Android |
+| [koutalou](https://github.com/koutalou) | こうたろう | 実際Xamarinってどうなの？ | iOS & Android |
 | [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | yoichitgy| Yoichi Tagaya | GitHubでみるOSSライブラリ導入の判断材料 | Android |
