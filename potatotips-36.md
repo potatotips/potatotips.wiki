@@ -23,13 +23,13 @@ https://potatotips.connpass.com/event/46832/
 | [kengoScal]((https://github.com/hachinobu))| けんごすかる | 本当にあった怖い脆弱性の話 | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
-| [ooba](https://twitter.com/ooba)| おおば | サーバサイドエンジニアと効率よく開発するためにやっていること | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | AndroidのLayout Parseがクソすぎるので助けてAsyncLayoutInflater！！ | Android |
 | [hiragram](https://twitter.com/hiragram) | ヒラグラム | CarthageでビルドしたバイナリをTravisCIでキャッシュし時間短縮 | iOS |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
 | [KeithYokoma](https://github.com/KeithYokoma) | よこまく | [Resource management in Robolectric](https://speakerdeck.com/keithyokoma/resource-management-in-robolectric) | Android |
 | [bannzai](https://github.com/bannzai) | ばんざい | - | iOS |
 | [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
+| [ooba](https://twitter.com/ooba)| おおば | サーバサイドエンジニアと効率よく開発するためにやっていること | iOS |
 
 
 ## 欠席のご連絡
