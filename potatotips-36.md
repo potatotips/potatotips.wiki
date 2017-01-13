@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/46832/
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | AndroidのLayout Parseがクソすぎるので助けてAsyncLayoutInflater！！ | Android |
 | [hiragram](https://twitter.com/hiragram) | ヒラグラム | CarthageでビルドしたバイナリをTravisCIでキャッシュし時間短縮 | iOS |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
-| KeithYokoma | よこまく | Resource management in Robolectric | Android |
+| [KeithYokoma](https://github.com/KeithYokoma) | よこまく | [Resource management in Robolectric](https://speakerdeck.com/keithyokoma/resource-management-in-robolectric) | Android |
 | [bannzai](https://github.com/bannzai) | ばんざい | - | iOS |
 | [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
 
