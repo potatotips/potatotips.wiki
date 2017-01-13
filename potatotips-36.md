@@ -13,6 +13,7 @@ https://potatotips.connpass.com/event/46832/
 ## 発表者一覧（敬称略）
 
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
+
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | [koutalou](https://github.com/koutalou) | こうたろう | 実際Xamarinってどうなの？ | iOS & Android |
