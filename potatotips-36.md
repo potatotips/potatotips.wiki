@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/46832/
 | giginet | ギギニャン | 👾 & ⌚️ | iOS |
 | kengoScal| けんごすかる | - | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
-| [hachinobu](https://github.com/hachinobu) | はちのぶ | - | iOS |
+| [hachinobu](https://github.com/hachinobu) | はちのぶ | カスタムな画面遷移OSSをつくった話 | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
 | ooba| - | - | iOS |
 | operandoOS | - | - | Android |
