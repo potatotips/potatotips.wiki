@@ -23,8 +23,8 @@ https://potatotips.connpass.com/event/46832/
 | kengoScal| けんごすかる | - | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
-| operandoOS | - | - | Android |
 | ooba| - | - | iOS |
+| operandoOS | - | - | Android |
 | [hiragram](https://twitter.com/hiragram) | ヒラグラム | CarthageでビルドしたバイナリをTravisCIでキャッシュし時間短縮 | iOS |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
 | KeithYokoma | よこまく | Resource management in Robolectric | Android |
