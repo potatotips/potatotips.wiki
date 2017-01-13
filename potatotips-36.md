@@ -13,23 +13,22 @@ https://potatotips.connpass.com/event/46832/
 ## 発表者一覧（敬称略）
 
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
-
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | [koutalou](https://github.com/koutalou) | こうたろう | 実際Xamarinってどうなの？ | iOS & Android |
-| [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | yoichitgy| Yoichi Tagaya | GitHubでみるOSSライブラリ導入の判断指標 | Android |
 | [hachinobu](https://github.com/hachinobu) | はちのぶ | カスタムな画面遷移OSSをつくった話 | iOS |
 | kengoScal| けんごすかる | - | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
-| ooba| - | - | iOS |
 | operandoOS | - | - | Android |
+| ooba| - | - | iOS |
 | [hiragram](https://twitter.com/hiragram) | ヒラグラム | CarthageでビルドしたバイナリをTravisCIでキャッシュし時間短縮 | iOS |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
 | KeithYokoma | よこまく | Resource management in Robolectric | Android |
 | [bannzai](https://github.com/bannzai) | ばんざい | - | iOS |
+| [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
 
 
 ## 欠席のご連絡
