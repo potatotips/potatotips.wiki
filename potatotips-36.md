@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/46832/
 |------|-----|------|------|
 | [koutalou](https://github.com/koutalou) | こうたろう | 実際Xamarinってどうなの？ | iOS & Android |
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
-| yoichitgy| Yoichi Tagaya | GitHubでみるOSSライブラリ導入の判断指標 | Android |
+| [yoichitgy](https://github.com/yoichitgy)| Yoichi Tagaya | [GitHubでみるOSSライブラリ導入の判断指標](https://speakerdeck.com/yoichitgy/githubdemiruossraiburaridao-ru-falsepan-duan-zhi-biao-potato-tips-number-36) | Android |
 | [hachinobu](https://github.com/hachinobu) | はちのぶ | カスタムな画面遷移OSSをつくった話 | iOS |
 | [kengoScal]((https://github.com/hachinobu))| けんごすかる | 本当にあった怖い脆弱性の話 | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
