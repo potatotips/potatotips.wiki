@@ -28,7 +28,6 @@ https://potatotips.connpass.com/event/46832/
 | ooba| - | - | iOS |
 | operandoOS | - | - | Android |
 | hiragram | ヒラグラム | iOSアプリチームがCIでやってること | iOS |
-| nankiti| - | - | Android |
 | Nonchalant| のほほん | Translatorのススメ | iOS |
 | KeithYokoma | よこまく | Resource management in Robolectric | Android |
 | [bannzai](https://github.com/bannzai) | ばんざい | - | iOS |
