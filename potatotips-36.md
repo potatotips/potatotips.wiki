@@ -20,10 +20,9 @@ https://potatotips.connpass.com/event/46832/
 | [SatoshiN21](https://github.com/satoshin21) | さとしん | フォントの基本からUIFontDescriptorまで | iOS |
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | yoichitgy| Yoichi Tagaya | GitHubでみるOSSライブラリ導入の判断指標 | Android |
-| giginet | ギギニャン | 👾 & ⌚️ | iOS |
+| [hachinobu](https://github.com/hachinobu) | はちのぶ | カスタムな画面遷移OSSをつくった話 | iOS |
 | kengoScal| けんごすかる | - | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
-| [hachinobu](https://github.com/hachinobu) | はちのぶ | カスタムな画面遷移OSSをつくった話 | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
 | ooba| - | - | iOS |
 | operandoOS | - | - | Android |
