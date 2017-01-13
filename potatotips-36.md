@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/46832/
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | yoichitgy| Yoichi Tagaya | GitHubでみるOSSライブラリ導入の判断指標 | Android |
 | [hachinobu](https://github.com/hachinobu) | はちのぶ | カスタムな画面遷移OSSをつくった話 | iOS |
-| kengoScal| けんごすかる | - | Android |
+| [kengoScal]((https://github.com/hachinobu))| けんごすかる | 本当にあった怖い脆弱性の話 | Android |
 | GoroOtsubo | 大坪五郎(おおつぼ　ごろう) | 自力で音声インタフェースを作ると何が起こるか | iOS |
 | [shimesaba](https://github.com/shimesaba9) | しめさば | - | iOS |
 | ooba| - | - | iOS |
