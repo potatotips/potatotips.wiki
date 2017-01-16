@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/46832/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| [koutalou](https://github.com/koutalou) | こうたろう | 実際Xamarinってどうなの？ | iOS & Android |
+| [koutalou](https://github.com/koutalou) | こうたろう | [実際Xamarinってどうなの？](https://speakerdeck.com/koutalou/shi-ji-xamarintutedounafalse) | iOS & Android |
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | [giginet/xcprofiler](https://github.com/giginet/xcprofiler) をいじり倒す | iOS |
 | [yoichitgy](https://github.com/yoichitgy)| Yoichi Tagaya | [GitHubでみるOSSライブラリ導入の判断指標](https://speakerdeck.com/yoichitgy/githubdemiruossraiburaridao-ru-falsepan-duan-zhi-biao-potato-tips-number-36) | Android |
 | [hachinobu](https://github.com/hachinobu) | はちのぶ | カスタムな画面遷移OSSをつくった話 | iOS |
