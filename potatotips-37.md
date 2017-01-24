@@ -18,6 +18,7 @@ https://potatotips.connpass.com/event/hoge/
 |------|-----|------|------|
 | foo | - | - | iOS |
 | bar | - | - | Android |
+| tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
 
 ## 欠席のご連絡
 
