@@ -1,6 +1,6 @@
 ## イベントページ
 
-https://potatotips.connpass.com/event/hoge/
+https://potatotips.connpass.com/event/48618/
 
 ## 主催、開催日時、会場など
 
