@@ -19,6 +19,7 @@ https://potatotips.connpass.com/event/48618/
 | foo | - | - | iOS |
 | bar | - | - | Android |
 | tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
+| fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
 
 ## 欠席のご連絡
 
