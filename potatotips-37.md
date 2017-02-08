@@ -20,7 +20,6 @@ https://potatotips.connpass.com/event/48618/
 | bar | - | - | Android |
 | tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
-| jpmartha | ジェイピーマーサ | How do I say these terms? | iOS |
 
 ## 欠席のご連絡
 
