@@ -16,10 +16,17 @@ https://potatotips.connpass.com/event/48618/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | - | Android |
+| jpmartha | - | - | iOS |
+| kaelaela | - | - | Android |
 | tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
+| fgfgtkm | - | - | Android |
+| y.imajo | - | - | iOS |
+| わさびーふ  | - | - | Android |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
+| kengoScal | - | - | Android |
+| SatoshiN211 | - | - | iOS |
+| shaunkawano | - | - | Android |
+
 
 ## 欠席のご連絡
 
