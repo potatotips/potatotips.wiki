@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/48618/
 | わさびーふ  | - | - | Android |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
 | kengoScal | - | - | Android |
-| SatoshiN211 | - | - | iOS |
+| [satoshin21](https://github.com/satoshin21) | さとしん | プロトコル指向フレンズになるために - class to struct - | iOS |
 | shaunkawano | - | - | Android |
 
 
