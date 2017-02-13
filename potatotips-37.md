@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/48618/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| jpmartha | - | - | iOS |
+| [jpmartha](https://twitter.com/jpmartha_jp) | - | - | iOS |
 | kaelaela | - | - | Android |
 | tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
 | fgfgtkm | - | - | Android |
