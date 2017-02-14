@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/48618/
 | [kazuhiro4949](https://github.com/kazuhiro4949) | - | - | iOS |
 | [duane0728](https://twitter.com/duane0728) | - | - | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | プロトコル指向フレンズになるために - class to struct - | iOS |
-| shaunkawano | - | - | Android |
+| [shaunkawano](https://github.com/shaunkawano) | へいへい | Eliminate RecyclerView Boilerplates | Android |
 
 
 ## 欠席のご連絡
