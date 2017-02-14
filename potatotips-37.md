@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/48618/
 | [takahirom](https://github.com/takahirom) | - | - | Android |
 | [tattn](https://github.com/tattn) | - | - | iOS |
 | fgfgtkm | - | - | Android |
-| y.imajo | - | - | iOS |
+| y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
 | わさびーふ  | - | - | Android |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
 | kengoScal | - | - | Android |
