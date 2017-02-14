@@ -19,11 +19,15 @@ https://potatotips.connpass.com/event/48618/
 | [jpmartha](https://twitter.com/jpmartha_jp) | - | - | iOS |
 | kaelaela | - | - | Android |
 | tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
+| [takahirom](https://github.com/takahirom) | - | - | Android |
+| [tattn](https://github.com/tattn) | - | - | iOS |
 | fgfgtkm | - | - | Android |
 | y.imajo | - | - | iOS |
 | わさびーふ  | - | - | Android |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
 | kengoScal | - | - | Android |
+| [kazuhiro4949](https://github.com/kazuhiro4949) | - | - | iOS |
+| [duane0728](https://twitter.com/duane0728) | - | - | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | プロトコル指向フレンズになるために - class to struct - | iOS |
 | shaunkawano | - | - | Android |
 
