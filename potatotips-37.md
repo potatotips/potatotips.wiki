@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/48618/
 | y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
 | wasabeef | わさびーふ | Lottie for You | Android |
 | [fumiyasac](https://twitter.com/fumiyasac) | サカイ | [RxSwiftでの実装練習の記録ノートとはじめの一歩](http://www.slideshare.net/fumiyasakai37/rxswift-72129568) | iOS |
-| kengoScal | - | - | Android |
+| kengoScal | けんご | Android Custom lintを初めて作った | Android |
 | [kazuhiro4949](https://github.com/kazuhiro4949) | かずひろしくしく |  [編集距離によるUITableViewの差分更新](https://speakerdeck.com/kazuhiro4949/bian-ji-ju-li-niyoru-uitableviewfalsechai-fen-geng-xin-potatotips-number-37) | iOS |
 | [duane0728](https://twitter.com/duane0728) | とやま | コードで 事前条件を表明する | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | プロトコル指向フレンズになるために - class to struct - | iOS |
