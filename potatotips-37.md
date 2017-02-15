@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/48618/
 | [kaelaela](https://github.com/kaelaela) | まえかわ | [greenDAO2ObjectBox](https://speakerdeck.com/kaelaela/greendao2objectbox) | Android |
 | tomzoh | トムゾウ | (欠席） | iOS |
 | [takahirom](https://github.com/takahirom) | たかひろむ | Android Transition | Android |
-| [tattn](https://github.com/tattn) | たなか | 通信処理を差し替えてみた話 | iOS |
+| [tattn](https://github.com/tattn) | たなか | [通信処理を差し替えてみた話](https://speakerdeck.com/tattn/tong-xin-chu-li-wochai-siti-etemitahua) | iOS |
 | [fgfgtkm](https://twitter.com/fgfgtkm) | たくま | [Crashlyticsの Non-Fatalに救われた話](https://speakerdeck.com/tkmnzm/crashlyticsfalse-non-fatalnijiu-waretahua) | Android |
 | y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
 | [wasabeef](https://twitter.com/wasabeef_jp) | わさびーふ | [Lottie for You](https://speakerdeck.com/wasabeef/lottie-for-you) | Android |
