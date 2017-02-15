@@ -26,8 +26,7 @@ https://potatotips.connpass.com/event/48618/
 | わさびーふ  | - | - | Android |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
 | kengoScal | - | - | Android |
-| [kazuhiro4949](https://github.com/kazuhiro4949) | かずひろしくしく | レーベンシュタイン距離による
-UITableViewの差分更新 | iOS |
+| [kazuhiro4949](https://github.com/kazuhiro4949) | かずひろしくしく | レーベンシュタイン距離によるUITableViewの差分更新 | iOS |
 | [duane0728](https://twitter.com/duane0728) | - | - | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | プロトコル指向フレンズになるために - class to struct - | iOS |
 | [shaunkawano](https://github.com/shaunkawano) | へいへい | Eliminate RecyclerView Boilerplates | Android |
