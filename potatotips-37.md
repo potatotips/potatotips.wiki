@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/48618/
 | [kaelaela](https://github.com/kaelaela) | まえかわ | greenDAO2ObjectBox | Android |
 | tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
 | [takahirom](https://github.com/takahirom) | - | - | Android |
-| [tattn](https://github.com/tattn) | - | - | iOS |
+| [tattn](https://github.com/tattn) | たなか | 通信処理を差し替えてみた話 | iOS |
 | fgfgtkm | - | - | Android |
 | y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
 | wasabeef | わさびーふ | Lottie | Android |
