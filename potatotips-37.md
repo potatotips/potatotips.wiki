@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/48618/
 | [fgfgtkm](https://twitter.com/fgfgtkm) | たくま | [Crashlyticsの Non-Fatalに救われた話](https://speakerdeck.com/tkmnzm/crashlyticsfalse-non-fatalnijiu-waretahua) | Android |
 | y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
 | wasabeef | わさびーふ | Lottie for You | Android |
-| fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
+| [fumiyasac](https://twitter.com/fumiyasac) | サカイ | [RxSwiftでの実装練習の記録ノートとはじめの一歩](http://www.slideshare.net/fumiyasakai37/rxswift-72129568) | iOS |
 | kengoScal | - | - | Android |
 | [kazuhiro4949](https://github.com/kazuhiro4949) | かずひろしくしく | 編集距離によるUITableViewの差分更新 | iOS |
 | [duane0728](https://twitter.com/duane0728) | とやま | コードで 事前条件を表明する | Android |
