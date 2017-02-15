@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/48618/
 | [tattn](https://github.com/tattn) | - | - | iOS |
 | fgfgtkm | - | - | Android |
 | y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
-| わさびーふ  | - | - | Android |
+| wasabeef | わさびーふ | Lottie | Android |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
 | kengoScal | - | - | Android |
 | [kazuhiro4949](https://github.com/kazuhiro4949) | かずひろしくしく | レーベンシュタイン距離によるUITableViewの差分更新 | iOS |
