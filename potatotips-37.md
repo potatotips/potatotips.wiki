@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/48618/
 | [tattn](https://github.com/tattn) | たなか | 通信処理を差し替えてみた話 | iOS |
 | [fgfgtkm](https://twitter.com/fgfgtkm) | たくま | [Crashlyticsの Non-Fatalに救われた話](https://speakerdeck.com/tkmnzm/crashlyticsfalse-non-fatalnijiu-waretahua) | Android |
 | y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
-| wasabeef | わさびーふ | Lottie for You | Android |
+| wasabeef | わさびーふ | [Lottie for You](https://speakerdeck.com/wasabeef/lottie-for-you) | Android |
 | [fumiyasac](https://twitter.com/fumiyasac) | サカイ | [RxSwiftでの実装練習の記録ノートとはじめの一歩](http://www.slideshare.net/fumiyasakai37/rxswift-72129568) | iOS |
 | kengoScal | けんご | Android Custom lintを初めて作った | Android |
 | [kazuhiro4949](https://github.com/kazuhiro4949) | かずひろしくしく |  [編集距離によるUITableViewの差分更新](https://speakerdeck.com/kazuhiro4949/bian-ji-ju-li-niyoru-uitableviewfalsechai-fen-geng-xin-potatotips-number-37) | iOS |
