@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/48618/
 | tomzoh | トムゾウ | (欠席） | iOS |
 | [takahirom](https://github.com/takahirom) | - | - | Android |
 | [tattn](https://github.com/tattn) | たなか | 通信処理を差し替えてみた話 | iOS |
-| fgfgtkm | - | - | Android |
+| [fgfgtkm](https://twitter.com/fgfgtkm) | たくま | [Crashlyticsの Non-Fatalに救われた話](https://speakerdeck.com/tkmnzm/crashlyticsfalse-non-fatalnijiu-waretahua) | Android |
 | y.imajo | いまじょう | AppRootControllerのご提案（簡略説明版） | iOS |
 | wasabeef | わさびーふ | Lottie | Android |
 | fumiyasac | サカイ | RxSwiftでの実装練習の記録ノートとはじめのいっぽ(仮) | iOS |
