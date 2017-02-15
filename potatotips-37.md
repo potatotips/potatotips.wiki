@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/48618/
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | International Conferences | iOS |
-| kaelaela | - | - | Android |
+| [kaelaela](https://github.com/kaelaela) | まえかわ | greenDAO2ObjectBox | Android |
 | tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
 | [takahirom](https://github.com/takahirom) | - | - | Android |
 | [tattn](https://github.com/tattn) | - | - | iOS |
