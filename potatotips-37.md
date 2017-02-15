@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/48618/
 |------|-----|------|------|
 | [jpmartha](https://twitter.com/jpmartha_jp) | ジェイピーマーサ | International Conferences | iOS |
 | [kaelaela](https://github.com/kaelaela) | まえかわ | greenDAO2ObjectBox | Android |
-| tomzoh | トムゾウ | Swift2アプリをSwift3化した話 | iOS |
+| tomzoh | トムゾウ | (欠席） | iOS |
 | [takahirom](https://github.com/takahirom) | - | - | Android |
 | [tattn](https://github.com/tattn) | たなか | 通信処理を差し替えてみた話 | iOS |
 | fgfgtkm | - | - | Android |
