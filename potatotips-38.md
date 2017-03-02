@@ -1,6 +1,6 @@
 ## イベントページ
 
-https://potatotips.connpass.com/event/未決定/
+https://potatotips.connpass.com/event/50155
 
 ## 主催、開催日時、会場など
 
