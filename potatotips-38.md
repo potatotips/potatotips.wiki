@@ -16,8 +16,20 @@ https://potatotips.connpass.com/event/50155
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | - | Android |
+| thiasa1 | - | - | iOS |
+| Keisuke Kobayashi | - | - | Android |
+| HayashiKazuhiro  | - | - | iOS |
+| r21nomi | - | - | Android |
+| hirose_yudai | - | - | iOS |
+| Arvanista | - | - | Android |
+| Yoshikuni Kato | - | - | iOS |
+| androhi | - | - | Android |
+| yoneapp | - | - | iOS |
+| pside  | - | - | Android |
+| ezura | - | - | iOS |
+| nankiti | - | - | Android |
+| color_box | - | - | iOS |
+| Yoshida Nozomi | - | - | Android |
 
 ## 欠席のご連絡
 
