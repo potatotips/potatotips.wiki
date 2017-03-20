@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/50155
 | yoneapp | - | - | iOS |
 | pside  | - | - | Android |
 | ezura | - | - | iOS |
-| nankiti | - | - | Android |
+| nankiti | - | App Links Assistant | Android |
 | color_box | - | - | iOS |
 | Yoshida Nozomi | - | - | Android |
 
