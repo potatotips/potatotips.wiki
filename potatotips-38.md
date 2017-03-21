@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/50155
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | thiasa1 | - | - | iOS |
-| Keisuke Kobayashi | - | - | Android |
+| Keisuke Kobayashi | こばけい | Practical Implementation of Up Navigation | Android |
 | HayashiKazuhiro  | - | - | iOS |
 | r21nomi | - | - | Android |
 | hirose_yudai | - | - | iOS |
