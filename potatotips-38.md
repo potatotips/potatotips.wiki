@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/50155
 | hirose_yudai | - | - | iOS |
 | Arvanista | - | - | Android |
 | Yoshikuni Kato | - | - | iOS |
-| androhi | - | - | Android |
+| androhi | あんどろひ | ConstraintLayout再入門 | Android |
 | yoneapp | - | - | iOS |
 | pside  | - | - | Android |
 | ezura | - | - | iOS |
