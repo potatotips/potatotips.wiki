@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/50155
 | thiasa1 | - | - | iOS |
 | Keisuke Kobayashi | こばけい | Practical Implementation of Up Navigation | Android |
 | HayashiKazuhiro  | - | - | iOS |
-| r21nomi | - | - | Android |
+| r21nomi | ニイノミ | Let’s make Photo Frame with Android Things | Android |
 | hirose_yudai | - | - | iOS |
 | Arvanista | - | - | Android |
 | Yoshikuni Kato | - | - | iOS |
