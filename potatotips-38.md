@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/50155
 | pside  | - | - | Android |
 | ezura | - | - | iOS |
 | nankiti | - | App Links Assistant | Android |
-| color_box | - | - | iOS |
+| color_box | からーぼっくす | １人開発体制からチーム開発体制移行時にやることやったこと+α(仮) | iOS |
 | Yoshida Nozomi | - | - | Android |
 
 ## 欠席のご連絡
