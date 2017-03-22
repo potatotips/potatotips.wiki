@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/50155
 | HayashiKazuhiro  | - | - | iOS |
 | r21nomi | ニイノミ | Let’s make Photo Frame with Android Things | Android |
 | hirose_yudai | - | - | iOS |
-| Arvanista | - | - | Android |
+| Arvanista | （欠席） | （欠席） | Android |
 | Yoshikuni Kato | - | - | iOS |
 | androhi | あんどろひ | ConstraintLayout再入門 | Android |
 | yoneapp | - | - | iOS |
@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/50155
 | ezura | - | - | iOS |
 | nankiti | - | App Links Assistant | Android |
 | color_box | からーぼっくす | １人開発体制からチーム開発体制移行時にやることやったこと+α(仮) | iOS |
-| Yoshida Nozomi | - | - | Android |
+| Yoshida Nozomi | （欠席） | （欠席） | Android |
 
 ## 欠席のご連絡
 
