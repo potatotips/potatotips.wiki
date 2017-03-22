@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/50155
 | Keisuke Kobayashi | こばけい | Practical Implementation of Up Navigation | Android |
 | HayashiKazuhiro  | - | - | iOS |
 | r21nomi | ニイノミ | Let’s make Photo Frame with Android Things | Android |
-| hirose_yudai | - | - | iOS |
+| r-plus | - | （キャンセルによる繰り上がりのため、もしご準備ができていたら発表お願いします） | iOS |
 | Arvanista | （欠席） | （欠席） | Android |
 | Yoshikuni Kato | - | - | iOS |
 | androhi | あんどろひ | ConstraintLayout再入門 | Android |
