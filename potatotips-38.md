@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/50155
 | Yoshikuni Kato | - | - | iOS |
 | androhi | あんどろひ | ConstraintLayout再入門 | Android |
 | yoneapp | - | - | iOS |
-| pside  | - | - | Android |
+| pside  | ピーサイド | MediaSessionの話 | Android |
 | ezura | - | - | iOS |
 | nankiti | - | App Links Assistant | Android |
 | color_box | からーぼっくす | １人開発体制からチーム開発体制移行時にやることやったこと+α(仮) | iOS |
