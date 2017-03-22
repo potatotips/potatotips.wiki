@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/50155
 |------|-----|------|------|
 | thiasa1 | - | - | iOS |
 | Keisuke Kobayashi | こばけい | Practical Implementation of Up Navigation | Android |
-| HayashiKazuhiro  | かずひろしくしく | 任意のテキストをパワポみたいにおしゃれに動かしたい | iOS |
+| HayashiKazuhiro  | かずひろしくしく | [任意のテキストをパワポみたいにおしゃれに動かしたい](https://speakerdeck.com/kazuhiro4949/ren-yi-falsetekisutowopawapomitainiosiyarenidong-kasitai-potatotips-number-38) | iOS |
 | r21nomi | ニイノミ | Let’s make Photo Frame with Android Things | Android |
 | r-plus | - | （キャンセルによる繰り上がりのため、もしご準備ができていたら発表お願いします） | iOS |
 | Arvanista | （欠席） | （欠席） | Android |
