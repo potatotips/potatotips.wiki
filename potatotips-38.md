@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/50155
 | r21nomi | ニイノミ | Let’s make Photo Frame with Android Things | Android |
 | r-plus | - | （キャンセルによる繰り上がりのため、もしご準備ができていたら発表お願いします） | iOS |
 | Arvanista | （欠席） | （欠席） | Android |
-| Yoshikuni Kato | かとう | Coordinatorの実践 | iOS |
+| Yoshikuni Kato | かとう | [Coordinatorパターンの実践](https://speakerdeck.com/yoching/coordinatorpatanfalseshi-jian) | iOS |
 | androhi | あんどろひ | ConstraintLayout再入門 | Android |
 | yoneapp | - | - | iOS |
 | pside  | ピーサイド | MediaSessionの話 | Android |
