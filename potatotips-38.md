@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/50155
 | Yoshikuni Kato | かとう | [Coordinatorパターンの実践](https://speakerdeck.com/yoching/coordinatorpatanfalseshi-jian) | iOS |
 | androhi | あんどろひ | [ConstraintLayout再入門](https://speakerdeck.com/androhi/constraintlayoutzai-ru-men) | Android |
 | yoneapp | よねあっぷ | [いまさらですがRxSwiftつかってみました](https://speakerdeck.com/yoneapp/imasaratesukarxswifttukatutemimasita) | iOS |
-| pside  | ピーサイド | MediaSessionの話 | Android |
+| pside  | ピーサイド | [MediaSessionの話](https://docs.google.com/presentation/d/1yeqnMogV9S4L92aoTQl5jG7vhniHOMeWXHfz3l2p9uE/edit?usp=sharing) | Android |
 | ezura | - | - | iOS |
 | nankiti | （欠席） | （欠席）App Links Assistant | Android |
 | color_box | からーぼっくす | １人開発体制からチーム開発体制移行時にやることやったこと+α(仮) | iOS |
