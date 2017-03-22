@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/50155
 | yoneapp | - | - | iOS |
 | pside  | ピーサイド | MediaSessionの話 | Android |
 | ezura | - | - | iOS |
-| nankiti | - | App Links Assistant | Android |
+| nankiti | （欠席） | （欠席）App Links Assistant | Android |
 | color_box | からーぼっくす | １人開発体制からチーム開発体制移行時にやることやったこと+α(仮) | iOS |
 | Yoshida Nozomi | （欠席） | （欠席） | Android |
 
