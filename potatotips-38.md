@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/50155
 | Arvanista | （欠席） | （欠席） | Android |
 | Yoshikuni Kato | かとう | [Coordinatorパターンの実践](https://speakerdeck.com/yoching/coordinatorpatanfalseshi-jian) | iOS |
 | androhi | あんどろひ | ConstraintLayout再入門 | Android |
-| yoneapp | よねあっぷ | いまさらですがRxSwiftつかってみました | iOS |
+| yoneapp | よねあっぷ | [いまさらですがRxSwiftつかってみました](https://speakerdeck.com/yoneapp/imasaratesukarxswifttukatutemimasita) | iOS |
 | pside  | ピーサイド | MediaSessionの話 | Android |
 | ezura | - | - | iOS |
 | nankiti | （欠席） | （欠席）App Links Assistant | Android |
