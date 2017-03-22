@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/50155
 | r-plus | - | （キャンセルによる繰り上がりのため、もしご準備ができていたら発表お願いします） | iOS |
 | Arvanista | （欠席） | （欠席） | Android |
 | Yoshikuni Kato | かとう | [Coordinatorパターンの実践](https://speakerdeck.com/yoching/coordinatorpatanfalseshi-jian) | iOS |
-| androhi | あんどろひ | ConstraintLayout再入門 | Android |
+| androhi | あんどろひ | [ConstraintLayout再入門](https://speakerdeck.com/androhi/constraintlayoutzai-ru-men) | Android |
 | yoneapp | よねあっぷ | [いまさらですがRxSwiftつかってみました](https://speakerdeck.com/yoneapp/imasaratesukarxswifttukatutemimasita) | iOS |
 | pside  | ピーサイド | MediaSessionの話 | Android |
 | ezura | - | - | iOS |
