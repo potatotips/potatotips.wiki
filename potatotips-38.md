@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/50155
 | Keisuke Kobayashi | こばけい | Practical Implementation of Up Navigation | Android |
 | HayashiKazuhiro  | かずひろしくしく | [任意のテキストをパワポみたいにおしゃれに動かしたい](https://speakerdeck.com/kazuhiro4949/ren-yi-falsetekisutowopawapomitainiosiyarenidong-kasitai-potatotips-number-38) | iOS |
 | r21nomi | ニイノミ | [Let’s make Photo Frame with Android Things](https://speakerdeck.com/r21nomi/lets-make-photo-frame-with-android-things) | Android |
-| r-plus | あーる | PropertyObserverとinoutでやらかした話 | iOS |
+| r-plus | あーる | [PropertyObserverとinoutでやらかした話](https://speakerdeck.com/r_plus/propertyobservertoinoutdeyarakasitahua) | iOS |
 | Arvanista | （欠席） | （欠席） | Android |
 | Yoshikuni Kato | かとう | [Coordinatorパターンの実践](https://speakerdeck.com/yoching/coordinatorpatanfalseshi-jian) | iOS |
 | androhi | あんどろひ | [ConstraintLayout再入門](https://speakerdeck.com/androhi/constraintlayoutzai-ru-men) | Android |
