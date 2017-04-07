@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/51176
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| GoroOtsubo | - | - | iOS |
+| GoroOtsubo | おおつぼごろう |Swiftでプレゼンしようとしたら何が起こったか| iOS |
 | Kensuke Hoshikawa | - | - | Android |
 | d_date | - | - | iOS |
 | shanonim | - | - | Android |
