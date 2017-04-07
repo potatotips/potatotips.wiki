@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/51176
 | omochimetaru | - | - | iOS |
 | imakei | - | - | Android |
 | y.imajo | - | - | iOS |
-| KeithYokoma | - | - | Android |
+| KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
 | yukiasai | - | - | iOS |
 | Keisuke Kobayashi | - | - | Android |
 | 星野恵瑠 | - | - | iOS |
