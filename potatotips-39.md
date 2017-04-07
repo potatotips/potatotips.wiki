@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/51176
 | y.imajo | - | - | iOS |
 | KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
 | yukiasai | - | - | iOS |
-| Keisuke Kobayashi | - | - | Android |
+| Keisuke Kobayashi | こばけい | 俺たちが欲しかった 下タブはコレジャナイ | Android |
 | 星野恵瑠 | - | - | iOS |
 | magiepooh | - | - | Android |
 
