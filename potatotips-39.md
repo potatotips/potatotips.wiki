@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/51176
 | shanonim | - | - | Android |
 | shihochan | - | - | iOS |
 | stsn_jp | - | - | Android |
-| omochimetaru | - | - | iOS |
+| omochimetaru | おもちめたる | Swift の struct の stored property は var にしよう | iOS |
 | imakei | - | - | Android |
 | y.imajo | - | - | iOS |
 | KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
