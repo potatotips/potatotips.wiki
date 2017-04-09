@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/51176
 | d_date | - | - | iOS |
 | shanonim | - | - | Android |
 | shihochan | - | - | iOS |
-| stsn_jp | - | - | Android |
+| stsn_jp | さとしゅん | AutoDisposeとRxLifeCycleの話 | Android |
 | omochimetaru | おもちめたる | Swift の struct の stored property は var にしよう | iOS |
 | imakei | - | - | Android |
 | y.imajo | - | - | iOS |
