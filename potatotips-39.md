@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/51176
 | GoroOtsubo | おおつぼごろう |Swiftでプレゼンしようとしたら何が起こったか| iOS |
 | Kensuke Hoshikawa | - | - | Android |
 | d_date | - | - | iOS |
-| shanonim | - | - | Android |
+| shanonim | しゃのん | Android Javaの既存プロダクトをKotlinで書き換えている話 | Android |
 | shihochan | - | - | iOS |
 | stsn_jp | さとしゅん | AutoDisposeとRxLifeCycleの話 | Android |
 | omochimetaru | おもちめたる | Swift の struct の stored property は var にしよう | iOS |
