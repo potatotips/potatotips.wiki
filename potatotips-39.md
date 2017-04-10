@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/51176
 | KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
 | yukiasai | - | - | iOS |
 | Keisuke Kobayashi | こばけい | 俺たちが欲しかった 下タブはコレジャナイ | Android |
-| 星野恵瑠 | - | - | iOS |
+| 星野恵瑠 | ほしのえる | 冴えない彼女（UserInfo）の育て方 | iOS |
 | magiepooh | - | - | Android |
 
 ## 欠席のご連絡
