@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/51176
 | imakei | いまけい | Sending Simple Data to Other Apps | Android |
 | y.imajo | - | - | iOS |
 | KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
-| yukiasai | - | - | iOS |
+| jpmartha | ぱんけーき | Learning Firebase | iOS |
 | Keisuke Kobayashi | こばけい | 俺たちが欲しかった 下タブはコレジャナイ | Android |
 | 星野恵瑠 | ほしのえる | 冴えない彼女（UserInfo）の育て方 | iOS |
 | magiepooh | まぎーぷー | Autofill Framework | Android |
