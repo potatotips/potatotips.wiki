@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/51176
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| GoroOtsubo | おおつぼごろう |Swiftでプレゼンしようとしたら何が起こったか| iOS |
+| GoroOtsubo | おおつぼごろう |Swiftでプレゼンしたら何が起こったか| iOS |
 | Kensuke Hoshikawa | すたーほし | fastlane android(仮) | Android |
 | d_date | - | - | iOS |
 | shanonim | しゃのん | Android Javaの既存プロダクトをKotlinで書き換えている話 | Android |
