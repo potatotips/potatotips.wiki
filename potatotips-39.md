@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/51176
 |------|-----|------|------|
 | GoroOtsubo | おおつぼごろう |Swiftでプレゼンしたら何が起こったか| iOS |
 | Kensuke Hoshikawa | すたーほし | fastlane android(仮) | Android |
-| d_date | - | - | iOS |
+| d_date | でぃーでいと | [SE-0160] Limiting @objc inference | iOS |
 | shanonim | しゃのん | Android Javaの既存プロダクトをKotlinで書き換えている話 | Android |
 | shihochan | - | - | iOS |
 | stsn_jp | さとしゅん | AutoDisposeとRxLifeCycleの話 | Android |
