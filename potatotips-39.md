@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/51176
 | yukiasai | - | - | iOS |
 | Keisuke Kobayashi | こばけい | 俺たちが欲しかった 下タブはコレジャナイ | Android |
 | 星野恵瑠 | ほしのえる | 冴えない彼女（UserInfo）の育て方 | iOS |
-| magiepooh | - | - | Android |
+| magiepooh | まぎーぷー | Autofill Framework | Android |
 
 ## 欠席のご連絡
 
