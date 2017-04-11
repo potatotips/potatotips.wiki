@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/51176
 | shihochan | - | - | iOS |
 | stsn_jp | さとしゅん | AutoDisposeとRxLifeCycleの話 | Android |
 | omochimetaru | おもちめたる | Swift の struct の stored property は var にしよう | iOS |
-| imakei | - | - | Android |
+| imakei | いまけい | Sending Simple Data to Other Apps | Android |
 | y.imajo | - | - | iOS |
 | KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
 | yukiasai | - | - | iOS |
