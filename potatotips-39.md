@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/51176
 | stsn_jp | さとしゅん | AutoDisposeとRxLifeCycleの話 | Android |
 | omochimetaru | おもちめたる | Swift の struct の stored property は var にしよう | iOS |
 | imakei | いまけい | Sending Simple Data to Other Apps | Android |
-| y.imajo | - | - | iOS |
+| y.imajo | イマジョウ | UICollectionViewDataSourceはViewControllerと別にして実装しないほうが良いと最近思う | iOS |
 | KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
 | d_date | でぃーでいと | [SE-0160] Limiting @objc inference | iOS |
 | Keisuke Kobayashi | こばけい | 俺たちが欲しかった 下タブはコレジャナイ | Android |
