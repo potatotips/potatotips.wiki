@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/51176
 | omochimetaru | おもちめたる | Swift の struct の stored property は var にしよう | iOS |
 | imakei | いまけい | Sending Simple Data to Other Apps | Android |
 | y.imajo | イマジョウ | UICollectionViewDataSourceはViewControllerと別にして実装しないほうが良いと最近思う | iOS |
-| KeithYokoma | きーすよこま | What’s new in Android O WindowManager | Android |
+| KeithYokoma | きーすよこま | [What’s new in Android O WindowManager](https://speakerdeck.com/keithyokoma/whats-new-in-android-o-windowmanager) | Android |
 | d_date | でぃーでいと | [SE-0160] Limiting @objc inference | iOS |
 | Keisuke Kobayashi | こばけい | 俺たちが欲しかった 下タブはコレジャナイ | Android |
 | 星野恵瑠 | ほしのえる | 冴えない彼女（UserInfo）の育て方 | iOS |
