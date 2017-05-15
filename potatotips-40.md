@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/55019
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
+| mono | モノ | LicensePlist - A license list generator of all your dependencies for iOS applications (作ったCLIツールの紹介 + 開発Tips) | iOS |
 | bar | - | - | Android |
 
 ## 欠席のご連絡
