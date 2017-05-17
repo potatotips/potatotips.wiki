@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/55019
 | satoshi0212 | - | - | iOS |
 | Sam  | - | - | Android |
 | Ridwy | - | - | iOS |
-| tomoya0x00 | - | - | Android |
+| tomoya0x00 | トモヤゼロエックスゼロゼロ | (仮)フル Kotlin で Mastodon クライアントアプリを作ってみて | Android |
 | pancake | パンケイキ | （仮）kishikawakatsumi/SpreadsheetView 活用事例 | iOS |
 | shanonim | - | - | Android |
 | Motoki Narita | - | - | iOS |
