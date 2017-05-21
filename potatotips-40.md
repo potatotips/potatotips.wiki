@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/55019
 | hikaru_satoh | - | - | Android |
 | satoshi0212 | - | - | iOS |
 | Sam  | - | - | Android |
-| Ridwy | - | - | iOS |
+| Ridwy | ナメキ | Universal Links対応をした話 | iOS |
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | (仮)フル Kotlin で Mastodon クライアントアプリを作ってみて | Android |
 | pancake | パンケイキ | （仮）kishikawakatsumi/SpreadsheetView 活用事例 | iOS |
 | shanonim | - | - | Android |
