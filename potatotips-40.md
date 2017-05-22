@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/55019
 | Sam  | サム | （仮）Instant App Tips | Android |
 | Ridwy | ナメキ | Universal Links対応をした話 | iOS |
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | (仮)フル Kotlin で Mastodon クライアントアプリを作ってみて | Android |
-| pancake | パンケイキ | （仮）kishikawakatsumi/SpreadsheetView 活用事例 | iOS |
+| [pancake](https://twitter.com/jpmartha_jp) | パンケイキ | （仮）[kishikawakatsumi/SpreadsheetView](https://github.com/kishikawakatsumi/SpreadsheetView) 活用事例 | iOS |
 | shanonim | - | - | Android |
 | Motoki Narita | - | - | iOS |
 | TakuSemba | - | - | Android |
