@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/55019
 | [pancake](https://twitter.com/jpmartha_jp) | パンケイキ | （仮）[kishikawakatsumi/SpreadsheetView](https://github.com/kishikawakatsumi/SpreadsheetView) 活用事例 | iOS |
 | shanonim | - | - | Android |
 | Motoki Narita | - | - | iOS |
-| [TakuSemba](https://twitter.com/takusemba) | センバタク | protocol buffers | Android |
+| [TakuSemba](https://twitter.com/takusemba) | センバタク | protocol buffers (19:00に間に合わないかもなので、できたら中盤以降がよいです。。。) | Android |
 | [mono](https://twitter.com/_mono) | モノ | LicensePlist - A license list generator of all your dependencies for iOS applications (作ったCLIツールの紹介 + 開発Tips) ※19時に間に合わない可能性があるので中盤以降の順番希望です🙇 | iOS |
 | nankiti | - | - | Android |
 
