@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/55019
 | Keisuke Kobayashi | - | - | Android |
 | shu223  | ツツミ | ゲームアプリの「ドット絵」をディープラーニングで自動生成する | iOS |
 | hikaru_satoh | - | - | Android |
-| satoshi0212 | サトシ | シークバーサムネイル作成Tips共有 | iOS |
+| satoshi0212 | サトシ | シークバーサムネイル表示作成Tips | iOS |
 | Sam  | サム | （仮）Instant App Tips | Android |
 | Ridwy | ナメキ | Universal Links対応をした話 | iOS |
 | [tomoya0x00](https://twitter.com/tomoya0x00) | トモヤゼロエックスゼロゼロ | フル Kotlin で Mastodon クライアントを作ってみて | Android |
