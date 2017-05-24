@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/55019
 | kosako | コサコ | どうしたらログがちゃんと管理できるのか? | iOS |
 | Keisuke Kobayashi | コバケイ | Modern Java Libraries with Kotlin  | Android |
 | shu223  | ツツミ | ゲームアプリの「ドット絵」をディープラーニングで自動生成する | iOS |
-| hikaru_satoh | - | - | Android |
+| hikaru_satoh | サトウ | Kotlin Reflection | Android |
 | satoshi0212 | サトシ | シークバーサムネイル表示作成Tips | iOS |
 | Sam  | サム | （仮）Instant App Tips | Android |
 | Ridwy | ナメキ | Universal Links対応をした話 | iOS |
