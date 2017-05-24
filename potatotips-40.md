@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/55019
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | kosako | コサコ | どうしたらログがちゃんと管理できるのか? | iOS |
-| Keisuke Kobayashi | - | - | Android |
+| Keisuke Kobayashi | コバケイ | Modern Java Libraries with Kotlin  | Android |
 | shu223  | ツツミ | ゲームアプリの「ドット絵」をディープラーニングで自動生成する | iOS |
 | hikaru_satoh | - | - | Android |
 | satoshi0212 | サトシ | シークバーサムネイル表示作成Tips | iOS |
