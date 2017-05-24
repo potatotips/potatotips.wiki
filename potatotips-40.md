@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/55019
 | shanonim | - | - | Android |
 | Motoki Narita | - | - | iOS |
 | [TakuSemba](https://twitter.com/takusemba) | センバタク | protocol buffers (19:00に間に合わないかもなので、できたら中盤以降がよいです。。。) | Android |
-| [mono](https://twitter.com/_mono) | モノ | LicensePlist - A license list generator of all your dependencies for iOS applications (作ったCLIツールの紹介 + 開発Tips) ※19時に間に合わない可能性があるので中盤以降の順番希望です🙇 | iOS |
+| [mono](https://twitter.com/_mono) | モノ | LicensePlist - A license list generator of all your dependencies for iOS applications (作ったCLIツールの紹介 + 開発Tips) | iOS |
 | nankiti | - | - | Android |
 
 ## 欠席のご連絡
