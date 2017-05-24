@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/55019
 | shanonim | シャノン | 「Lottie」でお手軽Animation実装 | Android |
 | Motoki Narita | ナリタ | Lightweight Dependency Injection tips | iOS |
 | [TakuSemba](https://twitter.com/takusemba) | センバタク | protocol buffers (19:00に間に合わないかもなので、できたら中盤以降がよいです。。。) | Android |
-| [mono](https://twitter.com/_mono) | モノ | LicensePlist - A license list generator of all your dependencies for iOS applications (作ったCLIツールの紹介 + 開発Tips) | iOS |
+| [mono](https://twitter.com/_mono) | モノ | [LicensePlist - A license list generator of all your dependencies for iOS applications](https://www.slideshare.net/mono0926/licenseplist-a-license-list-generator-of-all-your-dependencies-for-ios-applications) (作ったCLIツールの紹介 + 開発Tips) | iOS |
 | nankiti | （欠席） | （欠席） | Android |
 
 ## 欠席のご連絡
