@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/55019
 |------|-----|------|------|
 | kosako | - | - | iOS |
 | Keisuke Kobayashi | - | - | Android |
-| shu223  | - | - | iOS |
+| shu223  | ツツミ | ゲームアプリの「ドット絵」をディープラーニングで自動生成する | iOS |
 | hikaru_satoh | - | - | Android |
 | satoshi0212 | - | - | iOS |
 | Sam  | サム | （仮）Instant App Tips | Android |
