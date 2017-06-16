@@ -16,7 +16,7 @@ https://connpass.com/event/57585
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
+| d_date | ディーダテ | Swift4で何が変わるのか(要約版) | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
 
 ## 欠席のご連絡
