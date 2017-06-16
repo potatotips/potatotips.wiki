@@ -17,7 +17,7 @@ https://connpass.com/event/57585
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | foo | - | - | iOS |
-| bar | - | - | Android |
+| KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
 
 ## 欠席のご連絡
 
