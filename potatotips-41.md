@@ -23,7 +23,7 @@ https://connpass.com/event/57585
 | uecchi | - | - | Android |
 | Kazumasa Kumamoto | - | - | iOS |
 | kgmyshin | - | - | Android |
-| y.imajo | - | - | iOS |
+| y.imajo | イマジョウ | [View 用に Entity を Struct に変換したくなるとき Protocol を使う](http://qiita.com/yimajo/items/be04c963499f85270702) | iOS |
 | bina1204  | - | - | Android |
 | takasek | - | - | iOS |
 | とし | - | - | Android |
