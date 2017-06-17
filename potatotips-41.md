@@ -17,9 +17,9 @@ https://connpass.com/event/57585
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | d_date | ディーダテ | アプリの起動時間とFirebase Performance Monitoring  | iOS |
-| Rui Kowase | - | - | Android |
+| rkowase | - | - | Android |
 | Kazumasa Kumamoto | - | - | iOS |
-| Amane Nikaido | - | - | Android |
+| anikaido | - | - | Android |
 | Yusuke Hosonuma | - | - | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | Moya Customization for Pairs(jp) | iOS |
