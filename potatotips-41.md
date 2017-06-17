@@ -19,7 +19,7 @@ https://connpass.com/event/57585
 | d_date | ディーダテ | Swift4で何が変わるのか(要約版) | iOS |
 | Yusuke Hosonuma | - | - | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
-| satoshin21 | - | - | iOS |
+| [satoshin21](https://github.com/satoshin21) | さとしん | Moya Customization for Pairs(jp) | iOS |
 | uecchi | - | - | Android |
 | Kazumasa Kumamoto | - | - | iOS |
 | kgmyshin | - | - | Android |
