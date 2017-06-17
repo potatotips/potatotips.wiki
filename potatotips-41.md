@@ -17,7 +17,18 @@ https://connpass.com/event/57585
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | d_date | ディーダテ | Swift4で何が変わるのか(要約版) | iOS |
+| Yusuke Hosonuma | - | - | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
+| satoshin21 | - | - | iOS |
+| uecchi | - | - | Android |
+| Kazumasa Kumamoto | - | - | iOS |
+| kgmyshin | - | - | Android |
+| y.imajo | - | - | iOS |
+| bina1204  | - | - | Android |
+| takasek | - | - | iOS |
+| とし | - | - | Android |
+| Nonchalant | - | - | iOS |
+
 
 ## 欠席のご連絡
 
