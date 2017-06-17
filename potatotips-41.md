@@ -29,7 +29,7 @@ https://connpass.com/event/57585
 | bina1204  | - | - | Android |
 | takasek | - | - | iOS |
 | とし | - | - | Android |
-| Nonchalant | - | - | iOS |
+| Nonchalant | のんちゃらんと | [SwiftPM - コマンドラインツール作成入門](https://speakerdeck.com/nonchalant/swiftpm-komandorainturuzuo-cheng-ru-men) | iOS |
 
 
 ## 欠席のご連絡
