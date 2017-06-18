@@ -17,7 +17,7 @@ https://connpass.com/event/57585
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | d_date | ディーダテ | [App Startup Time: Optimization & Monitoring](https://speakerdeck.com/d_date/app-startup-time-optimization-and-monitoring)  | iOS |
-| rkowase | - | - | Android |
+| rkowase | あーるこわせ | [Physics-based Animations](http://qiita.com/rkowase/items/aa0549b83836b083116a) | Android |
 | Kazumasa Kumamoto | - | - | iOS |
 | anikaido | - | - | Android |
 | Yusuke Hosonuma | - | - | iOS |
