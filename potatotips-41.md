@@ -23,7 +23,7 @@ https://connpass.com/event/57585
 | Yusuke Hosonuma | - | - | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | Moya Customization for Pairs(jp) | iOS |
-| uecchi | - | - | Android |
+| uecchi | うえっち | Android Font Updates | Android |
 | kgmyshin | - | - | Android |
 | y.imajo | イマジョウ | [View 用に Entity を Struct に変換したくなるとき Protocol を使う](http://qiita.com/yimajo/items/be04c963499f85270702) | iOS |
 | bina1204  | - | - | Android |
