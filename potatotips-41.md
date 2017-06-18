@@ -19,7 +19,7 @@ https://connpass.com/event/57585
 | d_date | ディーダテ | [App Startup Time: Optimization & Monitoring](https://speakerdeck.com/d_date/app-startup-time-optimization-and-monitoring)  | iOS |
 | rkowase | あーるこわせ | [Physics-based Animations](http://qiita.com/rkowase/items/aa0549b83836b083116a) | Android |
 | Kazumasa Kumamoto | - | - | iOS |
-| anikaido | - | - | Android |
+| anikaido | にかいどう | Icon Fonts in XML | Android |
 | Yusuke Hosonuma | - | - | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | Moya Customization for Pairs(jp) | iOS |
