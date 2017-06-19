@@ -28,7 +28,7 @@ https://connpass.com/event/57585
 | y.imajo | イマジョウ | [View 用に Entity を Struct に変換したくなるとき Protocol を使う](http://qiita.com/yimajo/items/be04c963499f85270702) | iOS |
 | bina1204  | - | - | Android |
 | takasek | たかせっく | Hashableを誤解していました | iOS |
-| とし | - | - | Android |
+| とし | - | 自動テストが無ければDeviceFarmを使おう | Android |
 | Nonchalant | のんちゃらんと | [SwiftPM - コマンドラインツール作成入門](https://speakerdeck.com/nonchalant/swiftpm-komandorainturuzuo-cheng-ru-men) | iOS |
 
 
