@@ -24,7 +24,7 @@ https://connpass.com/event/57585
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
 | y.imajo | イマジョウ | [View 用に Entity を Struct に変換したくなるとき Protocol を使う](http://qiita.com/yimajo/items/be04c963499f85270702) | iOS |
 | uecchi | うえっち | [Android Font Updates](https://speakerdeck.com/tsuyosh/android-font-updates) | Android |
-| takasek | たかせっく | Hashableを誤解していました | iOS |
+| takasek | たかせっく | [Hashableを誤解していました](https://speakerdeck.com/takasek/20170619-number-potatotips) | iOS |
 | kgmyshin | くぎみや | swagger-codegenでpojo生成 | Android |
 | Nonchalant | のんちゃらんと | [SwiftPM - コマンドラインツール作成入門](https://speakerdeck.com/nonchalant/swiftpm-komandorainturuzuo-cheng-ru-men) | iOS |
 | bina1204  | びな | Instant Apps | Android |
