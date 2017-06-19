@@ -18,7 +18,7 @@ https://connpass.com/event/57585
 |------|-----|------|------|
 | d_date | ディーダテ | [App Startup Time: Optimization & Monitoring](https://speakerdeck.com/d_date/app-startup-time-optimization-and-monitoring)  | iOS |
 | rkowase | あーるこわせ | [Physics-based Animations](http://qiita.com/rkowase/items/aa0549b83836b083116a) | Android |
-| Kazumasa Kumamoto | - | - | iOS |
+| kumamo_tone | くまもと (くまもとーん) | Visual Studio for Mac で Xamarin 入門しました | iOS |
 | anikaido | にかいどう | Icon Fonts in XML | Android |
 | Yusuke Hosonuma | - | - | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
