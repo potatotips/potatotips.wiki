@@ -26,7 +26,7 @@ https://connpass.com/event/57585
 | uecchi | うえっち | Android Font Updates | Android |
 | kgmyshin | - | - | Android |
 | y.imajo | イマジョウ | [View 用に Entity を Struct に変換したくなるとき Protocol を使う](http://qiita.com/yimajo/items/be04c963499f85270702) | iOS |
-| bina1204  | - | - | Android |
+| bina1204  | びな | Instant Apps | Android |
 | takasek | たかせっく | Hashableを誤解していました | iOS |
 | とし | - | 自動テストが無ければDeviceFarmを使おう | Android |
 | Nonchalant | のんちゃらんと | [SwiftPM - コマンドラインツール作成入門](https://speakerdeck.com/nonchalant/swiftpm-komandorainturuzuo-cheng-ru-men) | iOS |
