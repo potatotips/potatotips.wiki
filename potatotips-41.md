@@ -20,7 +20,7 @@ https://connpass.com/event/57585
 | rkowase | あーるこわせ | [Physics-based Animations](http://qiita.com/rkowase/items/aa0549b83836b083116a) | Android |
 | kumamo_tone | くまもと (くまもとーん) | Visual Studio for Mac で Xamarin 入門しました | iOS |
 | anikaido | にかいどう | Icon Fonts in XML | Android |
-| Yusuke Hosonuma | - | - | iOS |
+| Yusuke Hosonuma | ホソヌマ | UIテストコードの保守性を上げる リファクタリングTips | iOS |
 | KeithYokoma | きーすよこま | [AsyncLayoutInflater vs Litho](https://speakerdeck.com/keithyokoma/asynclayoutinflater-vs-litho) | Android |
 | [satoshin21](https://github.com/satoshin21) | さとしん | Moya Customization for Pairs(jp) | iOS |
 | uecchi | うえっち | Android Font Updates | Android |
