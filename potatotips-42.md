@@ -16,8 +16,21 @@ https://connpass.com/event/60015
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| YuyaHorita | - | - | iOS |
+| amyu_san | - | - | Android |
+| tattn | - | - | iOS |
+| Keisuke Kobayashi | - | - | Android |
+| hirose_yudai | - | - | iOS |
+| stsn_jp | - | - | Android |
+| Motoki Narita | - | - | iOS |
+| Kenichi Kambara | - | - | Android |
 | pancake | パンケイキ | （仮）海外カンファレンスに招待された事情 | iOS |
-| bar | - | - | Android |
+| ssoejima | - | - | Android |
+| hiragram | - | - | iOS |
+| どくぴー | - | - | Android |
+| ezura  | - | - | iOS |
+| Sam  | - | - | Android |
+
 
 ## 欠席のご連絡
 
