@@ -25,7 +25,7 @@ https://connpass.com/event/60015
 | Motoki Narita | - | - | iOS |
 | Kenichi Kambara | - | - | Android |
 | pancake | パンケイキ | （仮）海外カンファレンスに招待された事情 | iOS |
-| ssoejima | - | - | Android |
+| ssoejima | そえじま | Play Billing Library | Android |
 | hiragram | - | - | iOS |
 | どくぴー | - | - | Android |
 | ezura  | - | - | iOS |
