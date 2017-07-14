@@ -30,6 +30,7 @@ https://connpass.com/event/60015
 | どくぴー | - | - | Android |
 | ezura  | - | - | iOS |
 | Sam  | - | - | Android |
+| nakajijapan | - | - | iOS |
 
 
 ## 欠席のご連絡
