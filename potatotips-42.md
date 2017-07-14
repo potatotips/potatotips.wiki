@@ -19,7 +19,7 @@ https://connpass.com/event/60015
 | YuyaHorita | - | - | iOS |
 | amyu_san | - | - | Android |
 | tattn | - | - | iOS |
-| Keisuke Kobayashi | - | - | Android |
+| Keisuke Kobayashi | こばけい | Circle CI 2.0（仮） | Android |
 | hirose_yudai | - | - | iOS |
 | stsn_jp | - | - | Android |
 | Motoki Narita | - | - | iOS |
