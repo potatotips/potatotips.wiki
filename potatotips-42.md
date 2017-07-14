@@ -29,7 +29,7 @@ https://connpass.com/event/60015
 | hiragram | - | - | iOS |
 | どくぴー | - | - | Android |
 | ezura  | - | - | iOS |
-| Sam  | - | - | Android |
+| Sam  | サム | Firebase Dynamic Links | Android |
 | nakajijapan | - | - | iOS |
 
 
