@@ -27,7 +27,7 @@ https://connpass.com/event/60015
 | pancake | パンケイキ | （仮）海外カンファレンスに招待された事情 | iOS |
 | ssoejima | そえじま | Play Billing Library | Android |
 | hiragram | - | - | iOS |
-| どくぴー | - | - | Android |
+| e10dokup | どくぴー | CustomView in Kotlin | Android |
 | ezura  | - | - | iOS |
 | Sam  | サム | Firebase Dynamic Links | Android |
 | nakajijapan | - | - | iOS |
