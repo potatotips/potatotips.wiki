@@ -31,6 +31,7 @@ https://connpass.com/event/60015
 | ezura  | - | - | iOS |
 | Sam  | サム | Firebase Dynamic Links | Android |
 | nakajijapan | - | - | iOS |
+| uzzu | うづ | RxJavaを1.x -> 2.xに移行する話 | Android |
 
 
 ## 欠席のご連絡
