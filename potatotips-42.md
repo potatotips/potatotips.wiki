@@ -22,7 +22,7 @@ https://connpass.com/event/60015
 | Keisuke Kobayashi | こばけい | Circle CI 2.0（仮） | Android |
 | hirose_yudai | - | - | iOS |
 | stsn_jp | さとしゅん | (仮) Dagger Androidモジュール | Android |
-| Motoki Narita | - | - | iOS |
+| Motoki Narita | なりた | Vision | iOS |
 | Kenichi Kambara | - | - | Android |
 | pancake | パンケイキ | （仮）海外カンファレンスに招待された事情 | iOS |
 | ssoejima | そえじま | Play Billing Library | Android |
