@@ -16,7 +16,7 @@ https://connpass.com/event/60015
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| YuyaHorita | ほりた | HLS in iOS11 | iOS |
+| YuyaHorita | ほりた | HLS in iOS11 (仮) | iOS |
 | amyu_san | - | - | Android |
 | tattn | - | - | iOS |
 | Keisuke Kobayashi | こばけい | Circle CI 2.0（仮） | Android |
