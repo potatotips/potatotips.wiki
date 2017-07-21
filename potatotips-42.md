@@ -21,7 +21,7 @@ https://connpass.com/event/60015
 | tattn | - | - | iOS |
 | Keisuke Kobayashi | こばけい | Circle CI 2.0（仮） | Android |
 | hirose_yudai | - | - | iOS |
-| stsn_jp | さとしゅん | (仮) Dagger Androidモジュール | Android |
+| stsn_jp | さとしゅん | (仮) Groupieを導入した話 | Android |
 | Motoki Narita | なりた | Vision Framework | iOS |
 | Kenichi Kambara | - | - | Android |
 | pancake | パンケイキ | （仮）海外カンファレンスに招待された事情 | iOS |
