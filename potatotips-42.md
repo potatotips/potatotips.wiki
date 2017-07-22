@@ -28,7 +28,7 @@ https://connpass.com/event/60015
 | ssoejima | そえじま | Play Billing Library | Android |
 | hiragram | - | - | iOS |
 | e10dokup | どくぴー | CustomView in Kotlin | Android |
-| ezura  | - | - | iOS |
+| ezura  | えづら | Swift4 で進化した Range | iOS |
 | Sam  | サム | Firebase Dynamic Links | Android |
 | nakajijapan | - | - | iOS |
 | uzzu | うづ | RxJavaを1.x -> 2.xに移行する話 | Android |
