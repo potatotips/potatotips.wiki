@@ -23,7 +23,7 @@ https://connpass.com/event/60015
 | hirose_yudai | - | - | iOS |
 | stsn_jp | さとしゅん | (仮) Groupieを導入した話 | Android |
 | Motoki Narita | なりた | Vision Framework | iOS |
-| Kenichi Kambara | - | - | Android |
+| Kenichi Kambara | かんばらけんいち | Android O (Picture In Picture) 入門＋実装例 | Android |
 | pancake | パンケイキ | （仮）海外カンファレンスに招待された事情 | iOS |
 | ssoejima | そえじま | Play Billing Library | Android |
 | hiragram | - | - | iOS |
