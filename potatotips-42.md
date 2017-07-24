@@ -24,7 +24,7 @@ https://connpass.com/event/60015
 | stsn_jp | さとしゅん | (仮) Groupieを導入した話 | Android |
 | Motoki Narita | なりた | Vision Framework | iOS |
 | Kenichi Kambara | かんばらけんいち | Android O (Picture In Picture) 入門＋実装例 | Android |
-| pancake | パンケイキ | （仮）海外カンファレンスに招待された事情 | iOS |
+| pancake | パンケイキ | 海外カンファレンスに招待された事情 | iOS |
 | ssoejima | そえじま | Play Billing Library | Android |
 | hiragram | ひらぐらむ | LLDBプラグイン、意外とサクッと作れる | iOS |
 | e10dokup | どくぴー | CustomView in Kotlin | Android |
