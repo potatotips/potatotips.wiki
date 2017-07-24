@@ -32,7 +32,6 @@ https://connpass.com/event/60015
 | Sam  | サム | Firebase Dynamic Links | Android |
 | nakajijapan | - | - | iOS |
 | uzzu | うづ | RxJavaを1.x -> 2.xに移行する話 | Android |
-| kazy | かじー | RecyclerViewヘルパーライブラリの比較 | Android |
 
 ## 欠席のご連絡
 
