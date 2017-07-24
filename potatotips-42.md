@@ -30,7 +30,7 @@ https://connpass.com/event/60015
 | e10dokup | どくぴー | CustomView in Kotlin | Android |
 | ezura  | えづら | Swift4 で進化した Range | iOS |
 | Sam  | サム | Firebase Dynamic Links | Android |
-| nakajijapan | - | - | iOS |
+| nakajijapan | なかじじゃぱん | Introducing Feedback Tool - Ajimi  | iOS |
 | uzzu | うづ | RxJavaを1.x -> 2.xに移行する話 | Android |
 
 ## 欠席のご連絡
