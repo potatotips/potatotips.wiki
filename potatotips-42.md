@@ -18,7 +18,7 @@ https://connpass.com/event/60015
 |------|-----|------|------|
 | YuyaHorita | ほりた | HLS in iOS11 (仮) | iOS |
 | amyu_san | - | - | Android |
-| tattn | - | - | iOS |
+| tattn | たっつん | CoreMotionを使って気づいたこととiOS11での新機能 | iOS |
 | Keisuke Kobayashi | こばけい | Circle CI 2.0（仮） | Android |
 | hirose_yudai | - | - | iOS |
 | stsn_jp | さとしゅん | (仮) Groupieを導入した話 | Android |
