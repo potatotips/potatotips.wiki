@@ -32,6 +32,7 @@ https://connpass.com/event/60015
 | Sam  | サム | Firebase Dynamic Links | Android |
 | nakajijapan | なかじじゃぱん | Introducing Feedback Tool - Ajimi  | iOS |
 | uzzu | うづ | RxJavaを1.x -> 2.xに移行する話 | Android |
+| nein37 | エヌ・イー・アイ・エヌ・サン・ナナ | Androidのセキュリティ良くなってきた話 | Android |
 
 ## 欠席のご連絡
 
