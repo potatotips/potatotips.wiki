@@ -20,7 +20,7 @@ https://connpass.com/event/60015
 | amyu_san | あみゅー | ビルドを早くした話 | Android |
 | tattn | たっつん | CoreMotionを使って気づいたこととiOS11での新機能 | iOS |
 | Keisuke Kobayashi | こばけい | Circle CI 2.0 | Android |
-| hirose_yudai | - | - | iOS |
+| hirose_yudai | ひろせ | 簡単に激安感を表現するライブラリを作りました | iOS |
 | stsn_jp | さとしゅん | (仮) Groupieを導入した話 | Android |
 | Motoki Narita | なりた | Vision Framework | iOS |
 | Kenichi Kambara | かんばらけんいち | Android O (Picture In Picture) 入門＋実装例 | Android |
