@@ -26,7 +26,7 @@ https://connpass.com/event/60015
 | Kenichi Kambara | かんばらけんいち | Android O (Picture In Picture) 入門＋実装例 | Android |
 | pancake | パンケイキ | 海外カンファレンスに招待された事情 | iOS |
 | ssoejima | そえじま | Play Billing Library | Android |
-| hiragram | ひらぐらむ | LLDBプラグイン、意外とサクッと作れる | iOS |
+| hiragram | ひらぐらむ | AutoLayoutのデバッグを少しだけ賢くやる | iOS |
 | e10dokup | どくぴー | CustomView in Kotlin | Android |
 | ezura  | えづら | Swift4 で進化した Range | iOS |
 | Sam  | サム | Firebase Dynamic Links | Android |
