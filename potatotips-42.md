@@ -21,7 +21,7 @@ https://connpass.com/event/60015
 | tattn | たっつん | CoreMotionを使って気づいたこととiOS11での新機能 | iOS |
 | Keisuke Kobayashi | こばけい | Circle CI 2.0 | Android |
 | hirose_yudai | ひろせ | 簡単に激安感を表現するライブラリを作りました | iOS |
-| stsn_jp | さとしゅん | (仮) Groupieを導入した話 | Android |
+| stsn_jp | さとしゅん | Groupieを使ってみて | Android |
 | Motoki Narita | なりた | Vision Framework | iOS |
 | Kenichi Kambara | かんばらけんいち | Android O (Picture In Picture) 入門＋実装例 | Android |
 | pancake | パンケイキ | 海外カンファレンスに招待された事情 | iOS |
