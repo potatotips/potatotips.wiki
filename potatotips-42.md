@@ -22,7 +22,6 @@ https://connpass.com/event/60015
 | Keisuke Kobayashi | こばけい | Circle CI 2.0 | Android |
 | hirose_yudai | ひろせ | 簡単に激安感を表現するライブラリを作りました | iOS |
 | stsn_jp | さとしゅん | Groupieを使ってみて | Android |
-| Motoki Narita | なりた | Vision Framework | iOS |
 | Kenichi Kambara | かんばらけんいち | Android O (Picture In Picture) 入門＋実装例 | Android |
 | pancake | パンケイキ | 海外カンファレンスに招待された事情 | iOS |
 | ssoejima | そえじま | Play Billing Library | Android |
@@ -33,6 +32,7 @@ https://connpass.com/event/60015
 | nakajijapan | なかじじゃぱん | Introducing Feedback Tool - Ajimi  | iOS |
 | uzzu | うづ | RxJavaを1.x -> 2.xに移行する話 | Android |
 | nein37 | エヌ・イー・アイ・エヌ・サン・ナナ | Androidのセキュリティ良くなってきた話 | Android |
+| Motoki Narita | なりた | Vision Framework | iOS |
 
 ## 欠席のご連絡
 
