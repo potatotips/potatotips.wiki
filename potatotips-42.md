@@ -17,7 +17,7 @@ https://connpass.com/event/60015
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | YuyaHorita | ほりた | iOS11でのHEVC動画のHLS配信 | iOS |
-| amyu_san | - | - | Android |
+| amyu_san | あみゅー | ビルドを早くした話 | Android |
 | tattn | たっつん | CoreMotionを使って気づいたこととiOS11での新機能 | iOS |
 | Keisuke Kobayashi | こばけい | Circle CI 2.0 | Android |
 | hirose_yudai | - | - | iOS |
