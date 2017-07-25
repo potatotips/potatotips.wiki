@@ -19,7 +19,7 @@ https://connpass.com/event/60015
 | YuyaHorita | ほりた | iOS11でのHEVC動画のHLS配信 | iOS |
 | amyu_san | - | - | Android |
 | tattn | たっつん | CoreMotionを使って気づいたこととiOS11での新機能 | iOS |
-| Keisuke Kobayashi | こばけい | Circle CI 2.0（仮） | Android |
+| Keisuke Kobayashi | こばけい | Circle CI 2.0 | Android |
 | hirose_yudai | - | - | iOS |
 | stsn_jp | さとしゅん | (仮) Groupieを導入した話 | Android |
 | Motoki Narita | なりた | Vision Framework | iOS |
