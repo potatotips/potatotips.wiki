@@ -1,7 +1,6 @@
 ## イベントページ
 
-https://connpass.com/event/xxx
-
+https://connpass.com/event/63472
 ## 主催、開催日時、会場など
 
 上記、イベントページをご参照ください。
