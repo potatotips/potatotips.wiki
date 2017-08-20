@@ -17,7 +17,7 @@ https://connpass.com/event/63472
 |------|-----|------|------|
 | foo | - | - | iOS |
 | bar | - | -| Android |
-
+| TakuSemba | 仙波拓 | Annotation Processing | Android |
 
 ## 欠席のご連絡
 
