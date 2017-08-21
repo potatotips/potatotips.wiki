@@ -15,9 +15,20 @@ https://connpass.com/event/63472
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | -| Android |
+| tsuyoyo | - | - | Android |
+| どくぴー | - | - | Android |
+| daasuu | - | - | Android |
+| Panini | - | - | Android |
+| hkusu | - | - | Android |
+| Keisuke Kobayashi | - | - | Android |
 | TakuSemba | 仙波拓 | Annotation Processing | Android |
+| kboy | - | - | iOS |
+| tomoya0x00 | - | - | iOS |
+| ヤマグチケイスケ | - | - | iOS |
+| jp pancake | - | - | iOS |
+| hiragram | - | - | iOS |
+| tamaki | - | - | iOS |
+| akatsuki174 | - | - | iOS |
 
 ## 欠席のご連絡
 
