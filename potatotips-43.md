@@ -25,7 +25,7 @@ https://connpass.com/event/63472
 | kboy | - | - | iOS |
 | tomoya0x00 | - | - | iOS |
 | ヤマグチケイスケ | - | - | iOS |
-| jp pancake | - | - | iOS |
+| jp pancake | ぱんけいき | - | iOS |
 | hiragram | - | - | iOS |
 | tamaki | - | - | iOS |
 | akatsuki174 | - | - | iOS |
