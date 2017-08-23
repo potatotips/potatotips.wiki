@@ -23,7 +23,7 @@ https://connpass.com/event/63472
 | Keisuke Kobayashi | - | - | Android |
 | TakuSemba | 仙波拓 | Annotation Processing | Android |
 | kboy | - | - | iOS |
-| tomoya0x00 | - | - | iOS |
+| tomoya0x00 | ともやぜろえっくすぜろぜろ | （仮）BLEでハマった事 + Tips | iOS |
 | ヤマグチケイスケ | - | - | iOS |
 | jp pancake | ぱんけいき | - | iOS |
 | hiragram | - | - | iOS |
