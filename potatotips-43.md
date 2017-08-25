@@ -25,7 +25,7 @@ https://connpass.com/event/63472
 | kboy | - | - | iOS |
 | tomoya0x00 | ともやぜろえっくすぜろぜろ | iOSのBLEでハマった事 + Tips | iOS |
 | ヤマグチケイスケ | - | - | iOS |
-| jp pancake | ぱんけいき | - | iOS |
+| jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
 | hiragram | - | - | iOS |
 | tamaki | - | - | iOS |
 | akatsuki174 | - | - | iOS |
