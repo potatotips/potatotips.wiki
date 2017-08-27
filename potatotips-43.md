@@ -22,7 +22,7 @@ https://connpass.com/event/63472
 | hiragram | ヒラグラム | Firebase Realtime Databaseを良さげに抽象化する | iOS |
 | Panini | - | - | Android |
 | kboy | - | - | iOS |
-| daasuu | - | - | Android |
+| daasuu | だーすー | 動画編集アプリの技術選択 | Android |
 | jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
 | Keisuke Kobayashi | - | - | Android |
 | tamaki | - | - | iOS |
