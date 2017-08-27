@@ -15,20 +15,20 @@ https://connpass.com/event/63472
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| tsuyoyo | - | - | Android |
-| どくぴー | - | - | Android |
-| daasuu | - | - | Android |
-| Panini | - | - | Android |
-| hkusu | - | - | Android |
-| Keisuke Kobayashi | - | - | Android |
-| TakuSemba | 仙波拓 | Annotation Processing | Android |
-| kboy | - | - | iOS |
 | tomoya0x00 | ともやぜろえっくすぜろぜろ | iOSのBLEでハマった事 + Tips | iOS |
+| TakuSemba | 仙波拓 | Annotation Processing | Android |
 | ヤマグチケイスケ | - | - | iOS |
-| jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
+| どくぴー | - | - | Android |
 | hiragram | - | - | iOS |
+| Panini | - | - | Android |
+| kboy | - | - | iOS |
+| daasuu | - | - | Android |
+| jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
+| Keisuke Kobayashi | - | - | Android |
 | tamaki | - | - | iOS |
+| hkusu | - | - | Android |
 | akatsuki174 | - | - | iOS |
+| tsuyoyo | - | - | Android |
 
 ## 欠席のご連絡
 
