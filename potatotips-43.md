@@ -28,7 +28,7 @@ https://connpass.com/event/63472
 | tamaki | - | - | iOS |
 | hkusu | - | - | Android |
 | akatsuki174 | - | - | iOS |
-| tsuyoyo | - | - | Android |
+| tsuyoyo | つよよ | dagger2のSubComponentとdependenciesの使い分け | Android |
 
 ## 欠席のご連絡
 
