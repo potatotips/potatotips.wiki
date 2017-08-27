@@ -19,7 +19,7 @@ https://connpass.com/event/63472
 | TakuSemba | 仙波拓 | Annotation Processing | Android |
 | ヤマグチケイスケ | ヤマグチケイスケ | VIPERアーキテクチャのRoutingに関して | iOS |
 | どくぴー | - | - | Android |
-| hiragram | - | - | iOS |
+| hiragram | ヒラグラム | Firebase Realtime Databaseを良さげに抽象化する | iOS |
 | Panini | - | - | Android |
 | kboy | - | - | iOS |
 | daasuu | - | - | Android |
