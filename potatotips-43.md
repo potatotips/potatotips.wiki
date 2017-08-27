@@ -17,7 +17,7 @@ https://connpass.com/event/63472
 |------|-----|------|------|
 | tomoya0x00 | ともやぜろえっくすぜろぜろ | iOSのBLEでハマった事 + Tips | iOS |
 | TakuSemba | 仙波拓 | Annotation Processing | Android |
-| ヤマグチケイスケ | - | - | iOS |
+| ヤマグチケイスケ | ヤマグチケイスケ | VIPERアーキテクチャのRoutingに関して | iOS |
 | どくぴー | - | - | Android |
 | hiragram | - | - | iOS |
 | Panini | - | - | Android |
