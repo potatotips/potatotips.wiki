@@ -27,7 +27,7 @@ https://connpass.com/event/63472
 | Keisuke Kobayashi | - | - | Android |
 | tamaki | - | - | iOS |
 | hkusu | - | - | Android |
-| akatsuki174 | あかつき | Natural Language APIの裏側を覗く | iOS |
+| akatsuki174 | あかつき | Natural Language APIとその裏側を覗く | iOS |
 | tsuyoyo | つよよ | dagger2のSubComponentとdependenciesの使い分け | Android |
 
 ## 欠席のご連絡
