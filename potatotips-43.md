@@ -27,7 +27,7 @@ https://connpass.com/event/63472
 | Keisuke Kobayashi | （欠席） | （欠席） | Android |
 | tamaki | - | - | iOS |
 | hkusu | くす | [ViewPagerの遷移アニメーションをカスタマイズする](http://qiita.com/hkusu/private/4eb13f641b2b3559388a) | Android |
-| akatsuki174 | あかつき | Natural Language APIとその裏側を覗く | iOS |
+| akatsuki174 | あかつき | [Natural Language APIとその裏側を覗く](https://speakerdeck.com/akatsuki174/natural-language-apitosofalseli-ce-wosi-ku-2) | iOS |
 | tsuyoyo | つよよ | dagger2のSubComponentとdependenciesの使い分け | Android |
 
 ## 欠席のご連絡
