@@ -26,7 +26,7 @@ https://connpass.com/event/63472
 | jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
 | Keisuke Kobayashi | （欠席） | （欠席） | Android |
 | tamaki | - | - | iOS |
-| hkusu | - | - | Android |
+| hkusu | くす | [ViewPagerの遷移アニメーションをカスタマイズする](http://qiita.com/hkusu/private/4eb13f641b2b3559388a) | Android |
 | akatsuki174 | あかつき | Natural Language APIとその裏側を覗く | iOS |
 | tsuyoyo | つよよ | dagger2のSubComponentとdependenciesの使い分け | Android |
 
