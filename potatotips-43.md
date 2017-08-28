@@ -18,7 +18,7 @@ https://connpass.com/event/63472
 | tomoya0x00 | ともやぜろえっくすぜろぜろ | iOSのBLEでハマった事 + Tips | iOS |
 | TakuSemba | 仙波拓 | Annotation Processing | Android |
 | ヤマグチケイスケ | ヤマグチケイスケ | VIPERアーキテクチャのRoutingに関して | iOS |
-| どくぴー | - | - | Android |
+| e10dokup | どくぴー | Kotlinコルーチンで作ってみる画像ローダ | Android |
 | hiragram | ヒラグラム | Firebase Realtime Databaseを良さげに抽象化する | iOS |
 | Panini | （欠席） | （欠席） | Android |
 | kboy | 筋肉エンジニア | 認証、DB、画像、プッシュ通知すべてをFirebaseで完結させるTips | iOS |
