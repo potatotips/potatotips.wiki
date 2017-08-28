@@ -19,7 +19,7 @@ https://connpass.com/event/63472
 | TakuSemba | 仙波拓 | Annotation Processing | Android |
 | ヤマグチケイスケ | ヤマグチケイスケ | VIPERアーキテクチャのRoutingに関して | iOS |
 | e10dokup | どくぴー | Kotlinコルーチンで作ってみる画像ローダ | Android |
-| hiragram | ヒラグラム | Firebase Realtime Databaseを良さげに抽象化する | iOS |
+| hiragram | ヒラグラム | [Firebase Realtime Databaseを良さげに抽象化する](https://speakerdeck.com/hiragram/firebase-realtime-databasewoliang-sagenichou-xiang-hua-suru) | iOS |
 | Panini | （欠席） | （欠席） | Android |
 | kboy | 筋肉エンジニア | [FirebaseUIとSDWebImageのコラボでFirebaseStorageの画像を表示する](http://qiita.com/k-boy/private/3d6aa6c26a0c6510320e) | iOS |
 | daasuu | だーすー | 動画編集アプリの技術選択 | Android |
