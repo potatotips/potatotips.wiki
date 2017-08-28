@@ -28,7 +28,7 @@ https://connpass.com/event/63472
 | tamaki | - | - | iOS |
 | hkusu | くす | [ViewPagerの遷移アニメーションをカスタマイズする](http://qiita.com/hkusu/private/4eb13f641b2b3559388a) | Android |
 | akatsuki174 | あかつき | [Natural Language APIとその裏側を覗く](https://speakerdeck.com/akatsuki174/natural-language-apitosofalseli-ce-wosi-ku-2) | iOS |
-| tsuyoyo | つよよ | dagger2のSubComponentとdependenciesの使い分け | Android |
+| tsuyoyo | つよよ | [dagger2のSubComponentとdependenciesの使い分け](https://www.slideshare.net/tsuyoshiyoshioka1/tips-of-dagger2-subcomponent-vs-dependencies) | Android |
 
 ## 欠席のご連絡
 
