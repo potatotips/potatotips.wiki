@@ -21,7 +21,7 @@ https://connpass.com/event/63472
 | e10dokup | どくぴー | Kotlinコルーチンで作ってみる画像ローダ | Android |
 | hiragram | ヒラグラム | Firebase Realtime Databaseを良さげに抽象化する | iOS |
 | Panini | （欠席） | （欠席） | Android |
-| kboy | 筋肉エンジニア | Firebase StorageとRealtimeDatabase連携まわりのTips | iOS |
+| kboy | 筋肉エンジニア | [FirebaseUIとSDWebImageのコラボでFirebaseStorageの画像を表示する](http://qiita.com/k-boy/private/3d6aa6c26a0c6510320e) | iOS |
 | daasuu | だーすー | 動画編集アプリの技術選択 | Android |
 | jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
 | Keisuke Kobayashi | （欠席） | （欠席） | Android |
