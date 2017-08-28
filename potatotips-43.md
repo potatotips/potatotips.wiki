@@ -20,11 +20,11 @@ https://connpass.com/event/63472
 | ヤマグチケイスケ | ヤマグチケイスケ | VIPERアーキテクチャのRoutingに関して | iOS |
 | どくぴー | - | - | Android |
 | hiragram | ヒラグラム | Firebase Realtime Databaseを良さげに抽象化する | iOS |
-| Panini | - | - | Android |
+| Panini | （欠席） | （欠席） | Android |
 | kboy | 筋肉エンジニア | 認証、DB、画像、プッシュ通知すべてをFirebaseで完結させるTips | iOS |
 | daasuu | だーすー | 動画編集アプリの技術選択 | Android |
 | jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
-| Keisuke Kobayashi | - | - | Android |
+| Keisuke Kobayashi | （欠席） | （欠席） | Android |
 | tamaki | - | - | iOS |
 | hkusu | - | - | Android |
 | akatsuki174 | あかつき | Natural Language APIとその裏側を覗く | iOS |
