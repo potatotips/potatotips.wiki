@@ -21,7 +21,7 @@ https://connpass.com/event/63472
 | どくぴー | - | - | Android |
 | hiragram | ヒラグラム | Firebase Realtime Databaseを良さげに抽象化する | iOS |
 | Panini | - | - | Android |
-| kboy | - | - | iOS |
+| kboy | 筋肉エンジニア | 認証、DB、画像、プッシュ通知すべてをFirebaseで完結させるTips | iOS |
 | daasuu | だーすー | 動画編集アプリの技術選択 | Android |
 | jp pancake | ぱんけいき | [danger-swift](https://github.com/danger/danger-swift) | iOS |
 | Keisuke Kobayashi | - | - | Android |
