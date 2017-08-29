@@ -15,7 +15,7 @@ https://connpass.com/event/63472
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| tomoya0x00 | ともやぜろえっくすぜろぜろ | iOSのBLEでハマった事 + Tips | iOS |
+| tomoya0x00 | ともやぜろえっくすぜろぜろ | [iOSのBLEでハマった事 + Tips](http://qiita.com/tomoya0x00/items/980126c2a7757095f41e) | iOS |
 | TakuSemba | 仙波拓 | Annotation Processing | Android |
 | ヤマグチケイスケ | ヤマグチケイスケ | [VIPERアーキテクチャのRoutingに関して](https://www.slideshare.net/keisukeyamaguchi180410/router-module-in-viper-architecture) | iOS |
 | e10dokup | どくぴー | Kotlinコルーチンで作ってみる画像ローダ | Android |
