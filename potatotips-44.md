@@ -18,7 +18,6 @@ https://connpass.com/event/68024
 |------|-----|------|------|
 | foo | - | - | iOS |
 | bar | - | - | Android |
-| takusemba | 仙波拓 (@takusemba) | AbemaTVでVectorDrawableを導入にした話 | Android |
 
 ## 欠席のご連絡
 
