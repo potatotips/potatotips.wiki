@@ -16,8 +16,21 @@ https://connpass.com/event/68024
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | - | Android |
+| TachibanaKaoru | - | - | iOS |
+| わさびーふ | - | - | Android |
+| hiragram | - | - | iOS |
+| どくぴー | - | - | Android |
+| YuyaHorita | - | - | iOS |
+| tomoya0x00 | - | - | Android |
+| Yusuke Takahashi | - | - | iOS |
+| TakuSemba | - | - | Android |
+| hotpepsi | - | - | iOS |
+| shaunkawano | - | - | Android |
+| Motoki Narita | - | - | iOS |
+| eneim | - | - | Android |
+| r_plus | - | - | iOS |
+| Yuji Koketsu | - | - | Android |
+
 
 ## 欠席のご連絡
 
