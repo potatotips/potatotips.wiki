@@ -24,7 +24,7 @@ https://connpass.com/event/68024
 | tomoya0x00 | - | - | Android |
 | Yusuke Takahashi | - | - | iOS |
 | TakuSemba | - | - | Android |
-| hotpepsi | - | - | iOS |
+| hotpepsi | - | WKWebViewのキャッシュ | iOS |
 | shaunkawano | へいへい | Color blending | Android |
 | Motoki Narita | - | - | iOS |
 | eneim | - | - | Android |
