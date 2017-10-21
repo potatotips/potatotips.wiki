@@ -25,7 +25,7 @@ https://connpass.com/event/68024
 | Yusuke Takahashi | - | - | iOS |
 | TakuSemba | - | - | Android |
 | hotpepsi | - | - | iOS |
-| shaunkawano | - | - | Android |
+| shaunkawano | へいへい | Color blending | Android |
 | Motoki Narita | - | - | iOS |
 | eneim | - | - | Android |
 | r_plus | - | - | iOS |
