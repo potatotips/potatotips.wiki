@@ -21,7 +21,7 @@ https://connpass.com/event/68024
 | hiragram | - | - | iOS |
 | どくぴー | - | - | Android |
 | YuyaHorita | - | - | iOS |
-| tomoya0x00 | - | - | Android |
+| tomoya0x00 | トモヤゼロエックスゼロゼロ | Android端末のKiosk化 ～ダイジェスト版～ | Android |
 | Yusuke Takahashi | - | - | iOS |
 | TakuSemba | - | - | Android |
 | hotpepsi | - | WKWebViewのキャッシュ | iOS |
