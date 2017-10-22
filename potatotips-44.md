@@ -19,7 +19,7 @@ https://connpass.com/event/68024
 | TachibanaKaoru | - | - | iOS |
 | わさびーふ | - | - | Android |
 | hiragram | - | - | iOS |
-| どくぴー | - | - | Android |
+| e10dokup | どくぴー | BLE AdvertiseはRxで何かが変わるのか | Android |
 | YuyaHorita | - | - | iOS |
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | Android端末のKiosk化 ～ダイジェスト版～ | Android |
 | Yusuke Takahashi | - | - | iOS |
