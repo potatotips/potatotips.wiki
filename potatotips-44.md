@@ -20,7 +20,7 @@ https://connpass.com/event/68024
 | わさびーふ | - | - | Android |
 | hiragram | - | - | iOS |
 | e10dokup | どくぴー | BLE AdvertiseはRxで何かが変わるのか | Android |
-| YuyaHorita | - | - | iOS |
+| YuyaHorita | ほりた | Showcase Library について | iOS |
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | Android端末のKiosk化 ～ダイジェスト版～ | Android |
 | Yusuke Takahashi | - | - | iOS |
 | TakuSemba | @takusemba (仙波拓) | AbemaTVでVectorDrawable導入しようと思ったけど断念した話。 | Android |
