@@ -27,7 +27,7 @@ https://connpass.com/event/68024
 | hotpepsi | - | WKWebViewのキャッシュ | iOS |
 | shaunkawano | へいへい | Color blending | Android |
 | Motoki Narita | - | - | iOS |
-| eneim | - | - | Android |
+| eneim | ナム | Some thought on Video playback on RecyclerView | Android |
 | r_plus | - | - | iOS |
 | Yuji Koketsu | - | - | Android |
 
