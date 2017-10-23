@@ -18,7 +18,7 @@ https://connpass.com/event/68024
 |------|-----|------|------|
 | TachibanaKaoru | - | - | iOS |
 | わさびーふ | - | - | Android |
-| hiragram | - | - | iOS |
+| hiragram | ひらぐらむ | WebAPIを最強に抽象化する方法 | iOS |
 | e10dokup | どくぴー | BLE AdvertiseはRxで何かが変わるのか | Android |
 | YuyaHorita | ほりた | Showcase Library について | iOS |
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | AndroidのKiosk端末化  ～ダイジェスト版～ | Android |
