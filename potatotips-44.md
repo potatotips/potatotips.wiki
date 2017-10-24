@@ -16,7 +16,7 @@ https://connpass.com/event/68024
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| TachibanaKaoru | - | - | iOS |
+| TachibanaKaoru | たちばなかおる | ARとFaceTracking | iOS |
 | わさびーふ | - | - | Android |
 | hiragram | ひらぐらむ | WebAPIを最強に抽象化する方法 | iOS |
 | e10dokup | どくぴー | BLE AdvertiseはRxで何かが変わるのか | Android |
