@@ -21,7 +21,7 @@ https://connpass.com/event/68024
 | hiragram | ひらぐらむ | WebAPIを最強に抽象化する方法 | iOS |
 | e10dokup | どくぴー | BLE AdvertiseはRxJavaで何かが変わるのか | Android |
 | YuyaHorita | ほりた | Showcase Library について | iOS |
-| tomoya0x00 | トモヤゼロエックスゼロゼロ | AndroidのKiosk端末化  ～ダイジェスト版～ | Android |
+| tomoya0x00 | トモヤゼロエックスゼロゼロ | [AndroidのKiosk端末化  ～ダイジェスト版～](https://qiita.com/tomoya0x00/items/45f01e40a2a260119dab) | Android |
 | Yusuke Takahashi | こりん | [Introduction Differ](https://speakerdeck.com/corin8823/differ) | iOS |
 | TakuSemba | せんばたく | VectorDrawable導入しようと思ったけど断念した話。 | Android |
 | hotpepsi | ほっとぺぷし | WKWebViewのキャッシュ | iOS |
