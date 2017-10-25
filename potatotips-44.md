@@ -24,7 +24,7 @@ https://connpass.com/event/68024
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | AndroidのKiosk端末化  ～ダイジェスト版～ | Android |
 | Yusuke Takahashi | こりん | Introduction Differ | iOS |
 | TakuSemba | せんばたく | VectorDrawable導入しようと思ったけど断念した話。 | Android |
-| hotpepsi | - | WKWebViewのキャッシュ | iOS |
+| hotpepsi | ほっとぺぷし | WKWebViewのキャッシュ | iOS |
 | shaunkawano | へいへい | Color blending | Android |
 | Motoki Narita | なりた | 入力を型で表現する | iOS |
 | eneim | ナム | Some thought on Video playback on RecyclerView | Android |
