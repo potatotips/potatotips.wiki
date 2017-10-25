@@ -26,7 +26,7 @@ https://connpass.com/event/68024
 | TakuSemba | せんばたく | VectorDrawable導入しようと思ったけど断念した話。 | Android |
 | hotpepsi | - | WKWebViewのキャッシュ | iOS |
 | shaunkawano | へいへい | Color blending | Android |
-| Motoki Narita | - | - | iOS |
+| Motoki Narita | なりた | 入力を型で表現する | iOS |
 | eneim | ナム | Some thought on Video playback on RecyclerView | Android |
 | r_plus | アール | carthage verify | iOS |
 | kettsun0123 | けっつん（こうけつゆうじ） | Switch to dagger.android | Android |
