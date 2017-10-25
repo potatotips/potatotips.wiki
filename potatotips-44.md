@@ -27,7 +27,7 @@ https://connpass.com/event/68024
 | hotpepsi | ほっとぺぷし | WKWebViewのキャッシュ | iOS |
 | shaunkawano | へいへい | Color blending | Android |
 | Motoki Narita | なりた | 入力を型で表現する | iOS |
-| eneim | ナム | Some thought on Video playback on RecyclerView | Android |
+| eneim | ナム | [Some thought on Video playback on RecyclerView](https://speakerdeck.com/eneim/some-thought-about-video-playback-on-recyclerview) | Android |
 | r_plus | アール | carthage verify | iOS |
 | kettsun0123 | けっつん（こうけつゆうじ） | Replace with dagger.android | Android |
 
