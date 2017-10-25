@@ -22,7 +22,7 @@ https://connpass.com/event/68024
 | e10dokup | どくぴー | BLE AdvertiseはRxJavaで何かが変わるのか | Android |
 | YuyaHorita | ほりた | Showcase Library について | iOS |
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | AndroidのKiosk端末化  ～ダイジェスト版～ | Android |
-| Yusuke Takahashi | こりん | Differ | iOS |
+| Yusuke Takahashi | こりん | Introduction Differ | iOS |
 | TakuSemba | せんばたく | VectorDrawable導入しようと思ったけど断念した話。 | Android |
 | hotpepsi | - | WKWebViewのキャッシュ | iOS |
 | shaunkawano | へいへい | Color blending | Android |
