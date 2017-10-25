@@ -16,7 +16,7 @@ https://connpass.com/event/68024
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| TachibanaKaoru | たちばなかおる | ARとFaceTracking | iOS |
+| TachibanaKaoru | たちばなかおる | [AR Face Detection](https://speakerdeck.com/toyship/ar-face-detection) | iOS |
 | wasabeef | わさびーふ | Danger for Android | Android |
 | hiragram | ひらぐらむ | WebAPIを最強に抽象化する方法 | iOS |
 | e10dokup | どくぴー | BLE AdvertiseはRxJavaで何かが変わるのか | Android |
