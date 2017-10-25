@@ -23,7 +23,7 @@ https://connpass.com/event/68024
 | YuyaHorita | ほりた | Showcase Library について | iOS |
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | AndroidのKiosk端末化  ～ダイジェスト版～ | Android |
 | Yusuke Takahashi | こりん | Differ | iOS |
-| TakuSemba | @takusemba (仙波拓) | AbemaTVでVectorDrawable導入しようと思ったけど断念した話。 | Android |
+| TakuSemba | せんばたく | VectorDrawable導入しようと思ったけど断念した話。 | Android |
 | hotpepsi | - | WKWebViewのキャッシュ | iOS |
 | shaunkawano | へいへい | Color blending | Android |
 | Motoki Narita | - | - | iOS |
