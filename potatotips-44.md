@@ -28,7 +28,7 @@ https://connpass.com/event/68024
 | shaunkawano | へいへい | [Color Blending on Android](https://speakerdeck.com/shaunkawano/color-blending-on-android) | Android |
 | Motoki Narita | なりた | 入力を型で表現する | iOS |
 | eneim | ナム | [Some thought on Video playback on RecyclerView](https://speakerdeck.com/eneim/some-thought-about-video-playback-on-recyclerview) | Android |
-| r_plus | アール | carthage verify | iOS |
+| r_plus | アール | [carthage verify](https://speakerdeck.com/r_plus/carthage-verify) | iOS |
 | kettsun0123 | けっつん（こうけつゆうじ） | Replace with dagger.android | Android |
 
 
