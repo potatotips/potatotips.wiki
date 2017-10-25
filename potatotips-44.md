@@ -29,7 +29,7 @@ https://connpass.com/event/68024
 | Motoki Narita | なりた | 入力を型で表現する | iOS |
 | eneim | ナム | Some thought on Video playback on RecyclerView | Android |
 | r_plus | アール | carthage verify | iOS |
-| kettsun0123 | けっつん（こうけつゆうじ） | Switch to dagger.android | Android |
+| kettsun0123 | けっつん（こうけつゆうじ） | Replace with dagger.android | Android |
 
 
 ## 欠席のご連絡
