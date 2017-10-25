@@ -29,7 +29,7 @@ https://connpass.com/event/68024
 | Motoki Narita | - | - | iOS |
 | eneim | ナム | Some thought on Video playback on RecyclerView | Android |
 | r_plus | アール | carthage verify | iOS |
-| Yuji Koketsu | - | - | Android |
+| kettsun0123 | けっつん（こうけつゆうじ） | DaggerApplicationへの移行 | Android |
 
 
 ## 欠席のご連絡
