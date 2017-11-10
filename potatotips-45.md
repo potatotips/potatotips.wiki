@@ -17,6 +17,7 @@ https://connpass.com/event/70161
 |------|-----|------|------|
 | foo | - | - | iOS |
 | bar | - | - | Android |
+| @vespid | べすぴっど（やまざき） | 複数のScrollViewを使用した再利用可能なContainerViewController | iOS |
 
 ## 欠席のご連絡
 
