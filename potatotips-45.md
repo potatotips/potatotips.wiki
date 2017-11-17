@@ -18,7 +18,7 @@ https://connpass.com/event/70161
 | @EndoMari | - | - | Android |
 | @d_date | - | - | iOS |
 | @Yuji Koketsu | - | - | Android |
-| @Nonchalant | - | - | iOS |
+| @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
 | @どくぴー | - | - | Android |
 | @sealives3333 | - | - | iOS |
 | @niba1122 | - | - | Android |
