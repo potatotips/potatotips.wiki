@@ -32,7 +32,7 @@ https://connpass.com/event/70161
 | @konifar | - | - | Android |
 | @vespid | べすぴっど（やまざき） | 複数のScrollViewを使用した再利用可能なContainerViewController | iOS |
 | @satsukies | さつき | 今さらInstantAppsに入門してみる(仮) | Android |
-| @yukiasai | - | - | iOS |
+| @yukiasai | ゆうきあさい | ReactNative+GraphQLで作る | iOS |
 | @kgmyshin | - | - | Android |
 
 
