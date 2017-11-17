@@ -15,10 +15,25 @@ https://connpass.com/event/70161
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | - | Android |
+| @EndoMari | - | - | Android |
+| @d_date | - | - | iOS |
+| @Yuji Koketsu | - | - | Android |
+| @Nonchalant | - | - | iOS |
+| @どくぴー | - | - | Android |
+| @sealives3333 | - | - | iOS |
+| @niba1122 | - | - | Android |
+| @tattn | - | - | iOS |
+| @nobuoka | - | - | Android |
+| @NatsukiIdota | - | - | iOS |
+| @horie1024 | - | - | Android |
+| @fumiyasac | - | - | iOS |
+| @KeithYokoma | - | - | Android |
+| @sakmt | - | - | iOS |
+| @konifar | - | - | Android |
 | @vespid | べすぴっど（やまざき） | 複数のScrollViewを使用した再利用可能なContainerViewController | iOS |
 | @satsukies | さつき | 今さらInstantAppsに入門してみる(仮) | Android |
+| @yukiasai | - | - | iOS |
+| @kgmyshin | - | - | Android |
 
 
 ## 欠席のご連絡
