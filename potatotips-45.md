@@ -23,7 +23,7 @@ https://connpass.com/event/70161
 | @sealives3333 | - | - | iOS |
 | @niba1122 | - | - | Android |
 | @tattn | - | - | iOS |
-| @nobuoka | - | - | Android |
+| @nobuoka | のぶおか | ライフサイクルについて (仮) | Android |
 | @NatsukiIdota | - | - | iOS |
 | @horie1024 | - | - | Android |
 | @fumiyasac | - | - | iOS |
