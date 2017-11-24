@@ -25,7 +25,7 @@ https://connpass.com/event/70161
 | @tattn | - | - | iOS |
 | @nobuoka | のぶおか | ライフサイクルについて (仮) | Android |
 | @NatsukiIdota | - | - | iOS |
-| @horie1024 | - | - | Android |
+| @horie1024 | ほりえ | data層を自動生成 | Android |
 | @fumiyasac | - | - | iOS |
 | @KeithYokoma | きーすよこま | WebView😇😇😇 | Android |
 | @sakmt | - | - | iOS |
