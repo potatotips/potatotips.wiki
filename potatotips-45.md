@@ -15,7 +15,7 @@ https://connpass.com/event/70161
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| @EndoMari | - | - | Android |
+| @EndoMari | えんどう | Upボタンについて | Android |
 | @d_date | - | - | iOS |
 | @Yuji Koketsu | - | - | Android |
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
