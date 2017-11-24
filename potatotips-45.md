@@ -21,7 +21,7 @@ https://connpass.com/event/70161
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
 | @どくぴー | - | - | Android |
 | @sealives3333 | - | - | iOS |
-| @niba1122 | - | - | Android |
+| @niba1122 | いばらき | Activityにblue処理を掛ける | Android |
 | @tattn | - | - | iOS |
 | @nobuoka | のぶおか | ライフサイクルについて (仮) | Android |
 | @NatsukiIdota | - | - | iOS |
