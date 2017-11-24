@@ -27,7 +27,7 @@ https://connpass.com/event/70161
 | @NatsukiIdota | - | - | iOS |
 | @horie1024 | - | - | Android |
 | @fumiyasac | - | - | iOS |
-| @KeithYokoma | - | - | Android |
+| @KeithYokoma | きーすよこま | WebView😇😇😇 | Android |
 | @sakmt | - | - | iOS |
 | @konifar | - | - | Android |
 | @vespid | べすぴっど（やまざき） | 複数のScrollViewを使用した再利用可能なContainerViewController | iOS |
