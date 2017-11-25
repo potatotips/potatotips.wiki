@@ -26,7 +26,7 @@ https://connpass.com/event/70161
 | @nobuoka | のぶおか | ライフサイクルについて (仮) | Android |
 | @NatsukiIdota | - | - | iOS |
 | @horie1024 | ほりえ | data層を自動生成 | Android |
-| @fumiyasac | - | - | iOS |
+| @fumiyasac | さかい | できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ | iOS |
 | @KeithYokoma | きーすよこま | WebView😇😇😇 | Android |
 | @sakmt | - | - | iOS |
 | @konifar | - | - | Android |
