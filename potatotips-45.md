@@ -19,7 +19,7 @@ https://connpass.com/event/70161
 | @d_date | - | - | iOS |
 | @Yuji Koketsu | - | - | Android |
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
-| @どくぴー | - | - | Android |
+| @e10dokup | どくぴー | InViewとOutView ~Viewの表示を検知する~ | Android |
 | @sealives3333 | - | - | iOS |
 | @niba1122 | いばらき | Activityにblue処理を掛ける | Android |
 | @tattn | - | - | iOS |
