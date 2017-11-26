@@ -25,7 +25,7 @@ https://connpass.com/event/70161
 | @tattn | - | - | iOS |
 | @nobuoka | のぶおか | ライフサイクルについて (仮) | Android |
 | @NatsukiIdota | - | - | iOS |
-| @horie1024 | ほりえ | data層を自動生成 | Android |
+| @horie1024 | ほりえ | Swaggerで定義したAPI仕様からRetrofitで使用するinterfaceを自動生成してみる | Android |
 | @fumiyasac | さかい | できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ | iOS |
 | @KeithYokoma | きーすよこま | WebView😇😇😇 | Android |
 | @sakmt | - | - | iOS |
