@@ -22,7 +22,7 @@ https://connpass.com/event/70161
 | @e10dokup | どくぴー | InViewとOutView 〜Viewの表示を検知する〜 | Android |
 | @sealives3333 | - | - | iOS |
 | @niba1122 | いばらき | Activityにblue処理を掛ける | Android |
-| @tattn | - | - | iOS |
+| @tattn | たなか | Codable Tips集 | iOS |
 | @nobuoka | のぶおか | ライフサイクルについて (仮) | Android |
 | @NatsukiIdota | - | - | iOS |
 | @horie1024 | ほりえ | Swaggerで定義したAPI仕様からRetrofitで使用するinterfaceを自動生成してみる | Android |
