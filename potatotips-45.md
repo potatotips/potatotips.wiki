@@ -28,7 +28,7 @@ https://connpass.com/event/70161
 | @horie1024 | ほりえ | Swaggerで定義したAPI仕様からRetrofitで使用するinterfaceを自動生成してみる | Android |
 | @fumiyasac | さかい | できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ | iOS |
 | @KeithYokoma | きーすよこま | WebView😇😇😇 | Android |
-| @sakmt | - | - | iOS |
+| @sakmt | さかもと | AutoLayoutやUIStackViewとかの活用事情（仮） | iOS |
 | @konifar | - | - | Android |
 | @vespid | べすぴっど（やまざき） | 複数のScrollViewを使用した再利用可能なContainerViewController | iOS |
 | @satsukies | さつき | 今さらInstantAppsに入門してみる(仮) | Android |
