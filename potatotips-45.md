@@ -23,7 +23,7 @@ https://connpass.com/event/70161
 | @sealives3333 | - | - | iOS |
 | @niba1122 | いばらき | Activityの背景をぼかす | Android |
 | @tattn | たなか | Codable Tips集 | iOS |
-| @nobuoka | のぶおか | Android におけるライフサイクル | Android |
+| @nobuoka | のぶおか | Android におけるライフサイクル (AAC と Dagger の機能) | Android |
 | @NatsukiIdota | - | - | iOS |
 | @horie1024 | ほりえ | Swaggerで定義したAPI仕様からRetrofitで使用するinterfaceを自動生成してみる | Android |
 | @fumiyasac | さかい | できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ | iOS |
