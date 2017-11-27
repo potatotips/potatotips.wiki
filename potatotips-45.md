@@ -21,7 +21,7 @@ https://connpass.com/event/70161
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
 | @e10dokup | どくぴー | InViewとOutView 〜Viewの表示を検知する〜 | Android |
 | @sealives3333 | - | - | iOS |
-| @niba1122 | いばらき | Activityにblue処理を掛ける | Android |
+| @niba1122 | いばらき | ポップアップで出すActivityの背景をぼかす | Android |
 | @tattn | たなか | Codable Tips集 | iOS |
 | @nobuoka | のぶおか | ライフサイクルについて (仮) | Android |
 | @NatsukiIdota | - | - | iOS |
