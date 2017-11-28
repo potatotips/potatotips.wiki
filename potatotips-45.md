@@ -29,7 +29,7 @@ https://connpass.com/event/70161
 | @fumiyasac | さかい | できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ | iOS |
 | @KeithYokoma | きーすよこま | WebView😇😇😇 | Android |
 | @sakmt | さかもと | AutoLayoutやUIStackViewとかを使った開発事情（仮） | iOS |
-| @konifar | - | - | Android |
+| @konifar | こにふぁー | Tasting Flutter Samples | Android/iOS |
 | @vespid | べすぴっど（やまざき） | 複数のScrollViewを使用した再利用可能なContainerViewController | iOS |
 | @satsukies | さつき | 今さらInstantAppsに入門してみる(仮) | Android |
 | @yukiasai | ゆうきあさい | ReactNative+GraphQLでなんか作る | iOS |
