@@ -31,7 +31,7 @@ https://connpass.com/event/70161
 | sakmt | さかもと | UIStackViewとかで快適UI作り事例紹介 | iOS |
 | @konifar | こにふぁー | [Tasting Flutter Samples](https://speakerdeck.com/konifar/tasting-flutter-samples) | Android/iOS |
 | @vespid | べすぴっど（やまざき） | ContainerViewController作成の流れ | iOS |
-| @satsukies | さつき | 今さらInstantAppsに入門してみる(仮) | Android |
+| @satsukies | さつき | 今さら始めるInstantApp | Android |
 | @yukiasai | ゆうきあさい | ReactNative+GraphQLでなんか作る | iOS |
 | @kgmyshin | うぞうむぞう | .classファイルからKotlinだった時の姿を知りたいマン | Android |
 
