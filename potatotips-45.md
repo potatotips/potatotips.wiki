@@ -27,7 +27,7 @@ https://connpass.com/event/70161
 | @NatsukiIdota | いどた | Human Interface Guidelinesを参考にApp Storeを見てみた | iOS |
 | @horie1024 | ほりえ | Swaggerで定義したAPI仕様からRetrofitで使用するinterfaceを自動生成してみる | Android |
 | @fumiyasac | さかい | できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ | iOS |
-| @KeithYokoma | きーすよこま | WebView😇😇😇 | Android |
+| @KeithYokoma | きーすよこま | [WebView😇😇😇](https://speakerdeck.com/keithyokoma/webview) | Android |
 | @sakmt | さかもと | AutoLayoutやUIStackViewとかを使った開発事情（仮） | iOS |
 | @konifar | こにふぁー | Tasting Flutter Samples | Android/iOS |
 | @vespid | べすぴっど（やまざき） | 再利用可能なContainerViewController | iOS |
