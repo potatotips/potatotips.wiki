@@ -20,7 +20,7 @@ https://connpass.com/event/70161
 | @kettsun0123 | けっつん | AutoResizing TextView | Android |
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
 | @e10dokup | どくぴー | InViewとOutView 〜Viewの表示を検知する〜 | Android |
-| @sealives3333 | - | - | iOS |
+| @sealives3333 | さん | stackviewでボタンつくった話 | iOS |
 | @niba1122 | いばらき | Activityの背景をぼかす | Android |
 | @tattn | たなか | Codable Tips集 | iOS |
 | @nobuoka | のぶおか | Android におけるライフサイクル (AAC と Dagger の機能) | Android |
