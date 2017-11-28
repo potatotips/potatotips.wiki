@@ -17,7 +17,7 @@ https://connpass.com/event/70161
 |------|-----|------|------|
 | @EndoMari | えんどう | Upボタンについて | Android |
 | @d_date | でぃーだて | swagger-codegenから眺めるSwift4 | iOS |
-| @Yuji Koketsu | - | - | Android |
+| @kettsun0123 | けっつん | AutoResizing TextView | Android |
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
 | @e10dokup | どくぴー | InViewとOutView 〜Viewの表示を検知する〜 | Android |
 | @sealives3333 | - | - | iOS |
