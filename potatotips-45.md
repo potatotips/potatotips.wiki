@@ -16,7 +16,7 @@ https://connpass.com/event/70161
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | @EndoMari | えんどう | Upボタンについて | Android |
-| @d_date | - | - | iOS |
+| @d_date | でぃーだて | swagger-codegenから眺めるSwift4 | iOS |
 | @Yuji Koketsu | - | - | Android |
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
 | @e10dokup | どくぴー | InViewとOutView 〜Viewの表示を検知する〜 | Android |
