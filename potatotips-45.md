@@ -15,7 +15,7 @@ https://connpass.com/event/70161
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| @EndoMari | えんどう | Upボタンについて | Android |
+| @EndoMari | えんどう | [Upボタンについて](https://speakerdeck.com/endoumari/2017-potatotips-45-up-button/) | Android |
 | @d_date | でぃーだて | swagger-codegenから眺めるSwift4 | iOS |
 | @kettsun0123 | けっつん | AutoResizing TextView | Android |
 | @Nonchalant | のんちゃん | XcodeGenでxcodeprojを卒業する | iOS |
