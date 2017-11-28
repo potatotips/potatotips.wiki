@@ -29,7 +29,7 @@ https://connpass.com/event/70161
 | @fumiyasac | さかい | [できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ](https://www.slideshare.net/fumiyasakai37/ui-82822810) | iOS |
 | @KeithYokoma | きーすよこま | [WebView😇😇😇](https://speakerdeck.com/keithyokoma/webview) | Android |
 | sakmt | さかもと | UIStackViewとかで快適UI作り事例紹介 | iOS |
-| @konifar | こにふぁー | Tasting Flutter Samples | Android/iOS |
+| @konifar | こにふぁー | [Tasting Flutter Samples](https://speakerdeck.com/konifar/tasting-flutter-samples) | Android/iOS |
 | @vespid | べすぴっど（やまざき） | ContainerViewController作成の流れ | iOS |
 | @satsukies | さつき | 今さらInstantAppsに入門してみる(仮) | Android |
 | @yukiasai | ゆうきあさい | ReactNative+GraphQLでなんか作る | iOS |
