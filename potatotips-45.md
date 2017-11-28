@@ -33,7 +33,7 @@ https://connpass.com/event/70161
 | @vespid | べすぴっど（やまざき） | ContainerViewController作成の流れ | iOS |
 | @satsukies | さつき | 今さらInstantAppsに入門してみる(仮) | Android |
 | @yukiasai | ゆうきあさい | ReactNative+GraphQLでなんか作る | iOS |
-| @kgmyshin | くぎみや | .classファイルからKotlinだった時の姿を知りたいマン | Android |
+| @kgmyshin | うぞうむぞう | .classファイルからKotlinだった時の姿を知りたいマン | Android |
 
 
 ## 欠席のご連絡
