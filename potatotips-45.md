@@ -28,7 +28,7 @@ https://connpass.com/event/70161
 | @horie1024 | ほりえ | [Swaggerで定義したAPI仕様からRetrofitで使用するinterfaceを自動生成してみる](https://speakerdeck.com/horie1024/swaggerdeding-yi-sitaapishi-yang-kara-retrofitdeshi-yong-suruinterfacewozi-dong-sheng-cheng-sitemiru) | Android |
 | @fumiyasac | さかい | [できるだけUI系のライブラリを用いないアニメーションを盛り込んだサンプル実装まとめ](https://www.slideshare.net/fumiyasakai37/ui-82822810) | iOS |
 | @KeithYokoma | きーすよこま | [WebView😇😇😇](https://speakerdeck.com/keithyokoma/webview) | Android |
-| sakmt | さかもと | [UIStackViewとかで快適UI作り実例紹介](https://speakerdeck.com/sakmt/uistackviewtokadekuai-shi-uizuo-rishi-li-shao-jie) | iOS |
+| sakmt | さかもと | [UIStackViewとかで快適UI作り実例紹介](https://www.slideshare.net/kirimotch/uistackviewui-82938602) | iOS |
 | @konifar | こにふぁー | [Tasting Flutter Samples](https://speakerdeck.com/konifar/tasting-flutter-samples) | Android/iOS |
 | @vespid | べすぴっど（やまざき） | ContainerViewController作成の流れ | iOS |
 | @satsukies | さつき | 今さら始めるInstantApp | Android |
