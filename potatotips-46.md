@@ -16,8 +16,19 @@ https://connpass.com/event/73328
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | - | Android |
+| r_plus | - | - | iOS |
+| Daisuke Muroyama | - | - | Android |
+| Jiro Nagashima | - | - | iOS |
+| kettsun0123  | - | - | Android |
+| star__hoshi | - | - | iOS |
+| y.imajo | - | - | iOS |
+| androhi | - | - | Android |
+| ezura | - | - | iOS |
+| Kenichi Kambara | - | - | Android |
+| Hideyuki Okuni | - | - | iOS |
+| Toshihiro OYA | - | - | Android |
+| KAMEDAkyosuke | - | - | iOS |
+
 
 ## 欠席のご連絡
 
