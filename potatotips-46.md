@@ -21,7 +21,7 @@ https://connpass.com/event/73328
 | Jiro Nagashima | - | - | iOS |
 | kettsun0123  | - | - | Android |
 | star__hoshi | - | - | iOS |
-| y.imajo | - | - | iOS |
+| y.imajo | イマジョウ | やりたくないけどスプラッシュアニメーションを実装する 2017冬 | iOS |
 | androhi | - | - | Android |
 | ezura | - | - | iOS |
 | Kenichi Kambara | - | - | Android |
