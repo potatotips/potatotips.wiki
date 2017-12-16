@@ -23,7 +23,7 @@ https://connpass.com/event/73328
 | star__hoshi | - | - | iOS |
 | y.imajo | イマジョウ | やりたくないけどスプラッシュアニメーションを実装する 2017冬 | iOS |
 | androhi | - | - | Android |
-| ezura | エヅラ | Swiftアルバム | iOS |
+| ezura | エヅラ | Swiftアルバム ver.4.1 | iOS |
 | Kenichi Kambara | - | - | Android |
 | Hideyuki Okuni | - | - | iOS |
 | Toshihiro OYA | - | - | Android |
