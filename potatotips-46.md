@@ -26,7 +26,7 @@ https://connpass.com/event/73328
 | ezura | エヅラ | Swiftアルバム ver.4.1 | iOS |
 | Kenichi Kambara | - | - | Android |
 | Hideyuki Okuni | - | - | iOS |
-| Toshihiro OYA | - | - | Android |
+| Toshihiro OYA | トシヒロオオヤ | Image Trimming Tips | Android |
 | KAMEDAkyosuke | - | - | iOS |
 
 
