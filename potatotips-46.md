@@ -20,7 +20,7 @@ https://connpass.com/event/73328
 | Daisuke Muroyama | - | - | Android |
 | Jiro Nagashima | - | - | iOS |
 | kettsun0123  | - | - | Android |
-| star__hoshi | - | - | iOS |
+| star__hoshi | ホシカワ | SKStore​Review​Controller でレビューがどんどん増える | iOS |
 | y.imajo | イマジョウ | やりたくないけどスプラッシュアニメーションを実装する 2017冬 | iOS |
 | androhi | - | - | Android |
 | ezura | エヅラ | Swiftアルバム ver.4.1 | iOS |
