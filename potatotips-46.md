@@ -21,7 +21,7 @@ https://connpass.com/event/73328
 | Daisuke Muroyama | ムロヤマ | Realmを導入するなら覚えておきたいライブラリ三選 | Android |
 | Jiro Nagashima | ナガシマ | RxSwift を利用した MVVM 実装をしている人におすすめのフレームワーク | iOS |
 | star__hoshi | ホシカワ | 個人アプリでレビューを高くするためにやっていること | iOS |
-| y.imajo | イマジョウ | やりたくないけどスプラッシュアニメーションを実装する 2017冬 | iOS |
+| y.imajo | イマジョウ | AppRootController を使ってスプラッシュアニメーションを実装する 2017 冬 | iOS |
 | androhi | シモカワタカヒロ | Androidの物理ベースアニメーション | Android |
 | ezura | エヅラ | Swiftアルバム ver.4.1 | iOS |
 | Kenichi Kambara | カンバラケンイチ | Google Assistant対応アプリ開発 3つのポイント | Android |
