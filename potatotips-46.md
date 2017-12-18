@@ -23,7 +23,7 @@ https://connpass.com/event/73328
 | star__hoshi | ホシカワ | 個人アプリでレビューを高くするためにやっていること | iOS |
 | y.imajo | イマジョウ | AppRootController を使ってスプラッシュアニメーションを実装する 2017 冬 | iOS |
 | androhi | シモカワタカヒロ | Androidの物理ベースアニメーション | Android |
-| ezura | エヅラ | Swiftアルバム ver.4.1 | iOS |
+| ezura | エヅラ | [Swiftアルバム ver.4.1](https://speakerdeck.com/ezura/swift-album-ver-dot-4-1) | iOS |
 | Kenichi Kambara | カンバラケンイチ | Google Assistant対応アプリ開発 3つのポイント | Android |
 | Hideyuki Okuni | ヒデユキオオクニ | FaceID、TouchIDを実装してみた | iOS |
 | Toshihiro OYA | トシヒロオオヤ | Image Trimming Tips | Android |
