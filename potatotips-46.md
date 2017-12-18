@@ -26,7 +26,7 @@ https://connpass.com/event/73328
 | Kenichi Kambara | - | - | Android |
 | Hideyuki Okuni | - | - | iOS |
 | Toshihiro OYA | トシヒロオオヤ | Image Trimming Tips | Android |
-| KAMEDAkyosuke | - | - | iOS |
+| KAMEDAkyosuke | カメ | addObserver から考える API インタフェース | iOS |
 
 
 ## 欠席のご連絡
