@@ -23,7 +23,8 @@ https://connpass.com/event/73328
 | y.imajo | イマジョウ | やりたくないけどスプラッシュアニメーションを実装する 2017冬 | iOS |
 | androhi | シモカワタカヒロ | Androidの物理ベースアニメーション | Android |
 | ezura | エヅラ | Swiftアルバム ver.4.1 | iOS |
-| Kenichi Kambara | - | - | Android |
+| Kenichi Kambara | カンバラケンイチ | Google Assistant対応アプリ開発
+3つのポイント | Android |
 | Hideyuki Okuni | - | - | iOS |
 | Toshihiro OYA | トシヒロオオヤ | Image Trimming Tips | Android |
 | KAMEDAkyosuke | カメ | addObserver から考える API インタフェース | iOS |
