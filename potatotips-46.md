@@ -19,7 +19,6 @@ https://connpass.com/event/73328
 | r_plus | - | - | iOS |
 | Daisuke Muroyama | - | - | Android |
 | Jiro Nagashima | - | - | iOS |
-| kettsun0123  | - | - | Android |
 | star__hoshi | ホシカワ | 個人アプリでレビューを高くするためにやっていること | iOS |
 | y.imajo | イマジョウ | やりたくないけどスプラッシュアニメーションを実装する 2017冬 | iOS |
 | androhi | - | - | Android |
