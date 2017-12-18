@@ -16,7 +16,7 @@ https://connpass.com/event/73328
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| r_plus | - | - | iOS |
+| r_plus | アール | CircleCI 2.0 for macOS | iOS |
 | Daisuke Muroyama | ムロヤマ | Realmを導入するなら覚えておきたいライブラリ三選 | Android |
 | Jiro Nagashima | - | - | iOS |
 | star__hoshi | ホシカワ | 個人アプリでレビューを高くするためにやっていること | iOS |
