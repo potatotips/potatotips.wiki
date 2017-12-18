@@ -16,6 +16,7 @@ https://connpass.com/event/73328
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| e-takazawa |  | ネイティブアプリのフルリニューアルを成功に導くための秘訣 | Android |
 | r_plus | アール | CircleCI 2.0 for macOS | iOS |
 | Daisuke Muroyama | ムロヤマ | Realmを導入するなら覚えておきたいライブラリ三選 | Android |
 | Jiro Nagashima | - | - | iOS |
