@@ -16,8 +16,17 @@ https://connpass.com/event/75105
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | - | Android |
+| Hideyuki Okuni | - | - | iOS |
+| d_date | - | - | iOS |
+| taptappun | - | - | Android |
+| tattn | - | - | iOS |
+| kaelaela  | - | - | Android |
+| HaraguchiYumiko | - | - | iOS |
+| kitasuke | - | - | iOS |
+| tsuyoyo | - | - | Android |
+| sun54907 | - | - | iOS |
+| shaunkawano | - | - | Android |
+| SCENEE  | - | - | iOS |
 
 ## 欠席のご連絡
 
