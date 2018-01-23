@@ -26,7 +26,7 @@ https://connpass.com/event/75105
 | tsuyoyo | - | - | Android |
 | sun54907 | - | - | iOS |
 | shaunkawano | へいへい | Introduction to NEW AutoDispose | Android |
-| SCENEE  | - | - | iOS |
+| SCENEE  | シーン | Introduce to Relax -- A release tool for Xcode | iOS |
 
 ## 欠席のご連絡
 
