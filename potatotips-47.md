@@ -22,7 +22,7 @@ https://connpass.com/event/75105
 | tattn | - | - | iOS |
 | kaelaela  | - | - | Android |
 | HaraguchiYumiko | ハラグチ | UXデザインをやるやらないで変わったUIの精度 | iOS |
-| kitasuke | - | - | iOS |
+| kitasuke | キタスケ | 初めてのSwift Intermediate Language | iOS |
 | tsuyoyo | - | - | Android |
 | sun54907 | - | - | iOS |
 | shaunkawano | へいへい | Introduction to NEW AutoDispose | Android |
