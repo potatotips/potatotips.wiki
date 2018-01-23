@@ -21,7 +21,7 @@ https://connpass.com/event/75105
 | taptappun | - | - | Android |
 | tattn | - | - | iOS |
 | kaelaela  | - | - | Android |
-| HaraguchiYumiko | - | - | iOS |
+| HaraguchiYumiko | ハラグチ | UXデザインをやるやらないで変わったUIの精度 | iOS |
 | kitasuke | - | - | iOS |
 | tsuyoyo | - | - | Android |
 | sun54907 | - | - | iOS |
