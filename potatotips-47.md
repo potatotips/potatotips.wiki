@@ -16,7 +16,7 @@ https://connpass.com/event/75105
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| Hideyuki Okuni | - | - | iOS |
+| Hideyuki Okuni | オオクニ | 審査なしでiOSアプリのアイコンを変更する | iOS |
 | d_date | ディーダテ | Advanced Usecase for Codable  | iOS |
 | taptappun | - | - | Android |
 | tattn | - | - | iOS |
