@@ -25,7 +25,7 @@ https://connpass.com/event/75105
 | kitasuke | - | - | iOS |
 | tsuyoyo | - | - | Android |
 | sun54907 | - | - | iOS |
-| shaunkawano | - | - | Android |
+| shaunkawano | へいへい | Introduction to NEW AutoDispose | Android |
 | SCENEE  | - | - | iOS |
 
 ## 欠席のご連絡
