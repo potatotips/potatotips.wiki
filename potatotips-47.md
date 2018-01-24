@@ -27,7 +27,7 @@ https://connpass.com/event/75105
 | shaunkawano | へいへい | Introduction to NEW AutoDispose | Android |
 | kaelaela  | - | - | Android |
 | SCENEE  | シーン | Introducing Relax -- A release tool for Xcode | iOS |
-| Rui Kowase | - | How to Contribute DroidKaigi app | Android |
+| Rui Kowase | るい こわせ | How to Contribute DroidKaigi app | Android |
 
 ## 欠席のご連絡
 
