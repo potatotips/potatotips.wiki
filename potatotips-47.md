@@ -19,7 +19,7 @@ https://connpass.com/event/75105
 | Hideyuki Okuni | オオクニ | 審査なしでiOSアプリのアイコンを変更する | iOS |
 | d_date | ディーダテ | Advanced Usecase for Codable  | iOS |
 | taptappun | （ご欠席） | （ご欠席） | Android |
-| tattn | たなか | Swipe Transition | iOS |
+| tattn | たなか | [Swipe Transition](https://speakerdeck.com/tattn/swipe-transition) | iOS |
 | HaraguchiYumiko | ハラグチ | UXデザインをやるやらないで変わったUIの精度 | iOS |
 | kitasuke | キタスケ | 初めてのSwift Intermediate Language | iOS |
 | tsuyoyo | （ご欠席） | （ご欠席） | Android |
