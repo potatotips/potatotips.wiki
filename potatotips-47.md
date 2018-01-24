@@ -19,7 +19,7 @@ https://connpass.com/event/75105
 | Hideyuki Okuni | オオクニ | 審査なしでiOSアプリのアイコンを変更する | iOS |
 | d_date | ディーダテ | Advanced Usecase for Codable  | iOS |
 | taptappun | - | - | Android |
-| tattn | - | - | iOS |
+| tattn | たなか | Swipe Transition | iOS |
 | kaelaela  | - | - | Android |
 | HaraguchiYumiko | ハラグチ | UXデザインをやるやらないで変わったUIの精度 | iOS |
 | kitasuke | キタスケ | 初めてのSwift Intermediate Language | iOS |
