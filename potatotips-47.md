@@ -20,12 +20,12 @@ https://connpass.com/event/75105
 | d_date | ディーダテ | Advanced Usecase for Codable  | iOS |
 | taptappun | （ご欠席） | （ご欠席） | Android |
 | tattn | たなか | Swipe Transition | iOS |
-| kaelaela  | - | - | Android |
 | HaraguchiYumiko | ハラグチ | UXデザインをやるやらないで変わったUIの精度 | iOS |
 | kitasuke | キタスケ | 初めてのSwift Intermediate Language | iOS |
 | tsuyoyo | （ご欠席） | （ご欠席） | Android |
 | sun54907 | サン | 既存のプロジェクトに、Firestoreを導入してみた | iOS |
 | shaunkawano | へいへい | Introduction to NEW AutoDispose | Android |
+| kaelaela  | - | - | Android |
 | SCENEE  | シーン | Introducing Relax -- A release tool for Xcode | iOS |
 | Rui Kowase | - | How to Contribute DroidKaigi app | Android |
 
