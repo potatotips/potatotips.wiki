@@ -18,7 +18,7 @@ https://connpass.com/event/75105
 |------|-----|------|------|
 | Hideyuki Okuni | オオクニ | 審査なしでiOSアプリのアイコンを変更する | iOS |
 | d_date | ディーダテ | Advanced Usecase for Codable  | iOS |
-| taptappun | - | - | Android |
+| taptappun | （ご欠席） | （ご欠席） | Android |
 | tattn | たなか | Swipe Transition | iOS |
 | kaelaela  | - | - | Android |
 | HaraguchiYumiko | ハラグチ | UXデザインをやるやらないで変わったUIの精度 | iOS |
@@ -27,6 +27,7 @@ https://connpass.com/event/75105
 | sun54907 | サン | 既存のプロジェクトに、Firestoreを導入してみた | iOS |
 | shaunkawano | へいへい | Introduction to NEW AutoDispose | Android |
 | SCENEE  | シーン | Introducing Relax -- A release tool for Xcode | iOS |
+| Rui Kowase | - | How to Contribute DroidKaigi app | Android |
 
 ## 欠席のご連絡
 
