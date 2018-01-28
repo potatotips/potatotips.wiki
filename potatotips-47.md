@@ -21,7 +21,7 @@ https://connpass.com/event/75105
 | taptappun | （ご欠席） | （ご欠席） | Android |
 | tattn | たなか | [Swipe Transition](https://speakerdeck.com/tattn/swipe-transition) | iOS |
 | HaraguchiYumiko | ハラグチ | UXデザインをやるやらないで変わったUIの精度 | iOS |
-| kitasuke | キタスケ | 初めてのSwift Intermediate Language | iOS |
+| kitasuke | キタスケ | [初めてのSwift Intermediate Language](https://www.slideshare.net/kitasuke/sil-for-the-first-time) | iOS |
 | tsuyoyo | （ご欠席） | （ご欠席） | Android |
 | sun54907 | サン | 既存のプロジェクトに、Firestoreを導入してみた | iOS |
 | shaunkawano | へいへい | Introduction to NEW AutoDispose | Android |
