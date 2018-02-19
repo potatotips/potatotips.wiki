@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/77702/
 | take_e10 | - | - | Android |
 | RyoAbe | - | - | iOS |
 | niba1122 | - | - | Android |
-| TachibanaKaoru | - | - | iOS |
+| TachibanaKaoru | たちばなかおる | 初めてのXcode Behavior | iOS |
 | TakuSemba | - | - | Android |
 | YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
