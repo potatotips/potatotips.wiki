@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/77702/
 | YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
 | shu223 | - | - | iOS |
-| magiepooh | - | - | Android |
+| magiepooh | ふじたく | APIのデータのマッピングを約18倍速くした話 | Android |
 | kosako | - | - | iOS |
 | horie1024  | - | - | Android |
 | hirothings  | - | - | iOS |
