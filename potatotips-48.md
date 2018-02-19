@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/77702/
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | kNagadou | - | - | iOS |
-| take_e10 | - | - | Android |
+| take_e10 | えとたけ | Android Instant Apps対応した話 | Android |
 | RyoAbe | - | - | iOS |
 | niba1122 | - | - | Android |
 | TachibanaKaoru | たちばなかおる | 初めてのXcode Behavior | iOS |
