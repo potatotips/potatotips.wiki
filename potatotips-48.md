@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/77702/
 | niba1122 | - | - | Android |
 | TachibanaKaoru | - | - | iOS |
 | TakuSemba | - | - | Android |
-| YuyaHorita | - | - | iOS |
+| YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
 | shu223 | - | - | iOS |
 | magiepooh | - | - | Android |
