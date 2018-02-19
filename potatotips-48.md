@@ -1,6 +1,6 @@
 ## イベントページ
 
-https://connpass.com/event/xxx
+https://potatotips.connpass.com/event/77702/
 
 ## 主催、開催日時、会場など
 
@@ -16,8 +16,20 @@ https://connpass.com/event/xxx
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | - | - | iOS |
-| bar | - | - | Android |
+| kNagadou | - | - | iOS |
+| take_e10 | - | - | Android |
+| RyoAbe | - | - | iOS |
+| niba1122 | - | - | Android |
+| TachibanaKaoru | - | - | iOS |
+| TakuSemba | - | - | Android |
+| YuyaHorita | - | - | iOS |
+| どくぴー | - | - | Android |
+| shu223 | - | - | iOS |
+| magiepooh | - | - | Android |
+| kosako | - | - | iOS |
+| horie1024  | - | - | Android |
+| hirothings  | - | - | iOS |
+| taptappun | - | - | Android |
 
 ## 欠席のご連絡
 
