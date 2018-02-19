@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/77702/
 | TachibanaKaoru | - | - | iOS |
 | TakuSemba | - | - | Android |
 | YuyaHorita | - | - | iOS |
-| どくぴー | - | - | Android |
+| e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
 | shu223 | - | - | iOS |
 | magiepooh | - | - | Android |
 | kosako | - | - | iOS |
