@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/77702/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| kNagadou | - | - | iOS |
+| kNagadou | ながどう | テスト実行時にプロダクションコードを実行しないようにする | iOS |
 | take_e10 | えとたけ | Android Instant Apps対応した話 | Android |
 | RyoAbe | - | - | iOS |
 | niba1122 | - | - | Android |
