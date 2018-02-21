@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/77702/
 | kNagadou | ながどう | テスト実行時にプロダクションコードを実行しないようにする | iOS |
 | take_e10 | えとたけ | Android Instant Apps対応した話 | Android |
 | RyoAbe | - | - | iOS |
-| niba1122 | - | - | Android |
+| niba1122 | いばらき | Androidチームにコンバートされてから半年、いかにしてAndroidエンジニアになったか | Android |
 | TachibanaKaoru | たちばなかおる | 初めてのXcode Behavior | iOS |
 | TakuSemba | - | - | Android |
 | YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
