@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/77702/
 | shu223 | - | - | iOS |
 | magiepooh | ふじたく | APIのデータのマッピングを約18倍速くした話 | Android |
 | kosako | - | - | iOS |
-| horie1024  | - | - | Android |
+| horie1024  | ほりえ | Alexa、APKを配布して | Android |
 | hirothings  | オブジェクティブひろC | iOSなフレームワークViperのススメ | iOS |
 | taptappun | - | - | Android |
 
