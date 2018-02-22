@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/77702/
 | kosako | こさこ | アプリの翻訳管理を楽にする | iOS |
 | horie1024  | ほりえ | [Alexa、APKを配布して](https://speakerdeck.com/horie1024/alexa-apkwopei-bu-site) | Android |
 | hirothings  | オブジェクティブひろC | iOSなフレームワークViperのススメ | iOS |
-| taptappun | たく | RuntimePermissionChecker というライブラリを作った | Android |
+| taptappun | たく | [RuntimePermissionChecker](https://github.com/TakuKobayashi/RuntimePermissionChecker) というライブラリを作った | Android |
 | こすげ | - | （直前での繰り上げ当選のためもし間に合えばで発表をお願いします） | iOS |
 
 ## 欠席のご連絡
