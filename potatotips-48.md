@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/77702/
 | take_e10 | えとたけ | Android Instant Apps対応した話 | Android |
 | RyoAbe | - | （欠席） | iOS |
 | niba1122 | いばらき | Androidチームにコンバートされてから半年、いかにしてAndroidエンジニアになったか | Android |
-| TachibanaKaoru | たちばなかおる | 初めてのXcode Behavior | iOS |
+| TachibanaKaoru | たちばなかおる | Time for Xcode Behavior | iOS |
 | TakuSemba | @takusemba | リリースを自動化した話 | Android |
 | YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
