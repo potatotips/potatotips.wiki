@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/77702/
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
 | shu223 | - | - | iOS |
 | magiepooh | ふじたく | APIのデータのマッピングを約18倍速くした話 | Android |
-| kosako | - | - | iOS |
+| kosako | こさこ | アプリの翻訳管理を楽にする | iOS |
 | horie1024  | ほりえ | Alexa、APKを配布して | Android |
 | hirothings  | オブジェクティブひろC | iOSなフレームワークViperのススメ | iOS |
 | taptappun | - | - | Android |
