@@ -24,7 +24,8 @@ https://potatotips.connpass.com/event/77702/
 | TakuSemba | - | - | Android |
 | YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
-| shu223 | - | - | iOS |
+| shu223 | しゅうツーツーミー | Metal Acceleratedかどうかを調べる方法
+- あなたのアプリのどこでMetalが暗躍しているのか | iOS |
 | magiepooh | ふじたく | APIのデータのマッピングを約18倍速くした話 | Android |
 | kosako | こさこ | アプリの翻訳管理を楽にする | iOS |
 | horie1024  | ほりえ | Alexa、APKを配布して | Android |
