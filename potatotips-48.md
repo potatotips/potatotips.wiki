@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/77702/
 |------|-----|------|------|
 | kNagadou | ながどう | テスト実行時に不要な初期化コードを実行しないようにする | iOS |
 | take_e10 | えとたけ | Android Instant Apps対応した話 | Android |
-| RyoAbe | - | - | iOS |
+| RyoAbe | - | （欠席） | iOS |
 | niba1122 | いばらき | Androidチームにコンバートされてから半年、いかにしてAndroidエンジニアになったか | Android |
 | TachibanaKaoru | たちばなかおる | 初めてのXcode Behavior | iOS |
 | TakuSemba | - | - | Android |
@@ -30,6 +30,7 @@ https://potatotips.connpass.com/event/77702/
 | horie1024  | ほりえ | Alexa、APKを配布して | Android |
 | hirothings  | オブジェクティブひろC | iOSなフレームワークViperのススメ | iOS |
 | taptappun | - | - | Android |
+| こすげ | - | （直前での繰り上げ当選のためもし間に合えばで発表をお願いします） | iOS |
 
 ## 欠席のご連絡
 
