@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/77702/
 | RyoAbe | - | （欠席） | iOS |
 | niba1122 | いばらき | Androidチームにコンバートされてから半年、いかにしてAndroidエンジニアになったか | Android |
 | TachibanaKaoru | たちばなかおる | 初めてのXcode Behavior | iOS |
-| TakuSemba | - | - | Android |
+| TakuSemba | @takusemba | リリースを自動化した話 | Android |
 | YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
 | shu223 | しゅうツーツーミー | Metal Acceleratedかどうかを調べる方法 | iOS |
