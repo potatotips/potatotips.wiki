@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/77702/
 | YuyaHorita | ホリタ | Heckelの差分アルゴリズムについて | iOS |
 | e10dokup | どくぴー | Contact AppっぽいSticky Headerをつくる | Android |
 | shu223 | しゅうツーツーミー | Metal Acceleratedかどうかを調べる方法 | iOS |
-| magiepooh | ふじたく | APIのデータのマッピングを約18倍速くした話 | Android |
+| magiepooh | ふじたく | [APIのデータのマッピングを約18倍速くした話](https://speakerdeck.com/magiepooh/apifalsedetafalsematupinguwo-yue-18bei-su-kusitahua) | Android |
 | kosako | こさこ | アプリの翻訳管理を楽にする | iOS |
 | horie1024  | ほりえ | [Alexa、APKを配布して](https://speakerdeck.com/horie1024/alexa-apkwopei-bu-site) | Android |
 | hirothings  | オブジェクティブひろC | iOSなフレームワークViperのススメ | iOS |
