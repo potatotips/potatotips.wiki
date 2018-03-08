@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/79165/
 | shu223 | - | - | iOS |
 | daasuu | - | - | Android |
 | AkioItaya | - | - | iOS |
-| どくぴー | - | - | Android |
+| e10dokup | どくぴー | shared element基本のき 〜パターンで見るshared element〜 | Android |
 | kazuhiro4949 | - | - | iOS |
 | taptappun | - | - | Android |
 | ryo_aoyama | - | - | iOS |
