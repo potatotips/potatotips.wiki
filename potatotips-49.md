@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/79165/
 | e10dokup | どくぴー | shared element基本のき 〜パターンで見るshared element〜 | Android |
 | kazuhiro4949 | - | - | iOS |
 | taptappun | - | - | Android |
-| ryo_aoyama | - | - | iOS |
+| ryo_aoyama | アオヤマ | ReactiveSwiftに習うCollectionの最適化とパフォーマンスチューニングパターン | iOS |
 | Kenichi Kambara | - | - | Android |
 | 村上幸雄 | ムラカミユキオ | 独自Documentクラス | iOS |
 | HiroYUKI Seto | - | - | Android |
