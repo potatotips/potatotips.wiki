@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/79165/
 | taptappun | - | - | Android |
 | ryo_aoyama | - | - | iOS |
 | Kenichi Kambara | - | - | Android |
-| 村上幸雄 | - | - | iOS |
+| 村上幸雄 | ムラカミユキオ | 独自Documentクラス | iOS |
 | HiroYUKI Seto | - | - | Android |
 | masashi-air | - | - | iOS |
 
