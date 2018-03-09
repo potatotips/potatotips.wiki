@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/79165/
 | ryo_aoyama | アオヤマ | ReactiveSwiftに習うCollectionの最適化とパフォーマンスチューニングパターン | iOS |
 | Kenichi Kambara | - | - | Android |
 | 村上幸雄 | ムラカミユキオ | 独自Documentクラス | iOS |
-| HiroYUKI Seto | - | - | Android |
+| HiroYUKI Seto | せと | Spannable芸〜郵便番号編〜 | Android |
 | masashi-air | - | - | iOS |
 
 ## 欠席のご連絡
