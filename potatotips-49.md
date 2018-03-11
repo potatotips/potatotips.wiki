@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/79165/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| gaopin | がおぴん | XCTestを目的別で分けるすすめ | iOS |
+| gaopin | がおぴん | XCTestを目的別に分けるすすめ | iOS |
 | satsukies | さつき | 「OK google, プロジェクトのbuildして」 | Android |
 | shu223 | - | - | iOS |
 | daasuu | - | - | Android |
