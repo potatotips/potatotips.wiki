@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/79165/
 | kazuhiro4949 | - | - | iOS |
 | taptappun | - | - | Android |
 | ryo_aoyama | アオヤマ | ReactiveSwiftに習うCollectionの最適化とパフォーマンスチューニングパターン | iOS |
-| Kenichi Kambara | - | - | Android |
+| Kenichi Kambara | カンバラケンイチ | “Hello Flutter”の次におさえたいFlutterのポイント | Android |
 | 村上幸雄 | ムラカミユキオ | 独自Documentクラス | iOS |
 | HiroYUKI Seto | せと | Spannable芸〜郵便番号編〜 | Android |
 | masashi-air | ストウマサシ | UITableViewControllerの利点を最大限に活かす使い方 - コードでAutoLayoutを記述する場合 - | iOS |
