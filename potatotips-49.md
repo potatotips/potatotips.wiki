@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/79165/
 |------|-----|------|------|
 | gaopin | がおぴん | XCTestを目的別に分けるすすめ | iOS |
 | satsukies | さつき | 「OK google, プロジェクトのbuildして」 | Android |
-| shu223 | - | - | iOS |
+| shu223 | - | (欠席) | iOS |
 | daasuu | だーすー | ExoPlayerで音遊び | Android |
 | AkioItaya | あっきー | たった２行で本格アプリ！？挫折しないSwift勉強会の裏側 | iOS |
 | e10dokup | どくぴー | shared element基本のき 〜パターンで見るshared element〜 | Android |
