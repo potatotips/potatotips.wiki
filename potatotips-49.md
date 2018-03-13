@@ -18,17 +18,18 @@ https://potatotips.connpass.com/event/79165/
 |------|-----|------|------|
 | gaopin | がおぴん | XCTestを目的別に分けるすすめ | iOS |
 | satsukies | さつき | 「OK google, プロジェクトのbuildして」 | Android |
-| shu223 | - | (ご欠席) | iOS |
+| shu223 | （ご欠席） | (ご欠席) | iOS |
 | daasuu | だーすー | ExoPlayerで音遊び | Android |
 | AkioItaya | あっきー | たった２行で本格アプリ！？挫折しないSwift勉強会の裏側 | iOS |
 | e10dokup | どくぴー | shared element基本のき 〜パターンで見るshared element〜 | Android |
 | kazuhiro4949 | - | - | iOS |
-| taptappun | - | - | Android |
+| taptappun | （ご欠席） | （ご欠席） | Android |
 | ryo_aoyama | アオヤマ | ReactiveSwiftに習うCollectionの最適化とパフォーマンスチューニングパターン | iOS |
 | Kenichi Kambara | カンバラケンイチ | “Hello Flutter”の次におさえたいFlutterのポイント | Android |
 | 村上幸雄 | ムラカミユキオ | 独自Documentクラス | iOS |
 | HiroYUKI Seto | せと | Spannable芸〜郵便番号編〜 | Android |
 | masashi-air | ストウマサシ | UITableViewControllerの利点を最大限に活かす使い方 - コードでAutoLayoutを記述する場合 - | iOS |
+| kobakei | - | (直前での繰り上がりのため、もし間に合えば、でご発表をお願いいたします) | iOS |
 
 ## 欠席のご連絡
 
