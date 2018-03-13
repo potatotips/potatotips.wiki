@@ -22,6 +22,7 @@ https://potatotips.connpass.com/event/79165/
 | daasuu | だーすー | ExoPlayerで音遊び | Android |
 | AkioItaya | あっきー | たった２行で本格アプリ！？挫折しないSwift勉強会の裏側 | iOS |
 | e10dokup | どくぴー | shared element基本のき 〜パターンで見るshared element〜 | Android |
+| toshinarin | ナカムラトシナリ | App Store 予約注文を使ってみた | iOS |
 | kazuhiro4949 | - | - | iOS |
 | taptappun | （ご欠席） | （ご欠席） | Android |
 | ryo_aoyama | アオヤマ | ReactiveSwiftに習うCollectionの最適化とパフォーマンスチューニングパターン | iOS |
@@ -30,6 +31,8 @@ https://potatotips.connpass.com/event/79165/
 | HiroYUKI Seto | せと | Spannable芸〜郵便番号編〜 | Android |
 | masashi-air | ストウマサシ | UITableViewControllerの利点を最大限に活かす使い方 - コードでAutoLayoutを記述する場合 - | iOS |
 | kobakei | - | (直前での繰り上がりのため、もし間に合えば、でご発表をお願いいたします) | iOS |
+| Rui Kowase | るい こわせ | try! Flutter | Android |
+| kitasuke | きたすけ | Introduction to LLVMSwift | iOS |
 
 ## 欠席のご連絡
 
