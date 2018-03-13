@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/79165/
 | AkioItaya | あっきー | たった２行で本格アプリ！？挫折しないSwift勉強会の裏側 | iOS |
 | e10dokup | どくぴー | shared element基本のき 〜パターンで見るshared element〜 | Android |
 | toshinarin | ナカムラトシナリ | App Store 予約注文を使ってみた | iOS |
-| kazuhiro4949 | - | - | iOS |
+| kazuhiro4949 | かずひろ | Swiftバグレポートレポート | iOS |
 | taptappun | （ご欠席） | （ご欠席） | Android |
 | ryo_aoyama | アオヤマ | ReactiveSwiftに習うCollectionの最適化とパフォーマンスチューニングパターン | iOS |
 | Kenichi Kambara | カンバラケンイチ | “Hello Flutter”の次におさえたいFlutterのポイント | Android |
