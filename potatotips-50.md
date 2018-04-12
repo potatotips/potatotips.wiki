@@ -16,9 +16,20 @@ https://potatotips.connpass.com/event/82476/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | フー | - | iOS |
-| bar | バー | - | Android |
-
+| Nonchalant | - | - | iOS |
+| kgmyshin | - | - | Android |
+| to4iki | - | - | iOS |
+| hkusu | - | - | Android |
+| kobakei | - | - | iOS |
+| kettsun0123 | - | - | Android |
+| dakemasaya | - | - | iOS |
+| Kenichi Kambara | - | - | Android |
+| d_date | - | - | iOS |
+| どくぴー | - | - | Android |
+| 5mingame2 | - | - | iOS |
+| morizooo | - | - | Android |
+| nakajijapan | - | - | iOS |
+| Takasy | - | - | Android |
 
 ## 欠席のご連絡
 
