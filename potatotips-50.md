@@ -16,10 +16,10 @@ https://potatotips.connpass.com/event/82476/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| ngtk | - | - | iOS |
-| kubode | - | - | Android |
 | Nonchalant | - | - | iOS |
 | kgmyshin | - | - | Android |
+| ngtk | - | - | iOS |
+| kubode | - | - | Android |
 | to4iki | - | - | iOS |
 | hkusu | - | - | Android |
 | kobakei | - | - | iOS |
