@@ -30,6 +30,8 @@ https://potatotips.connpass.com/event/82476/
 | morizooo | - | - | Android |
 | nakajijapan | - | - | iOS |
 | Takasy | - | - | Android |
+| ngtk | - | - | iOS |
+| kubode | - | Android |
 
 ## 欠席のご連絡
 
