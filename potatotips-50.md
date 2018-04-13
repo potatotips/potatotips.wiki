@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/82476/
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | Kenichi Kambara | - | - | Android |
-| Nonchalant | - | - | iOS |
+| [Nonchalant](https://twitter.com/nonchalant0303) | のんちゃん | [iOSは自動生成の夢を見るか？](https://speakerdeck.com/nonchalant/potatotips-number-50-ioshazi-dong-sheng-cheng-falsemeng-wojian-ruka) | iOS |
 | kgmyshin | - | - | Android |
 | ngtk | - | - | iOS |
 | hkusu | - | - | Android |
