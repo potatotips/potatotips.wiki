@@ -16,6 +16,8 @@ https://potatotips.connpass.com/event/82476/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| ngtk | - | - | iOS |
+| kubode | - | - | Android |
 | Nonchalant | - | - | iOS |
 | kgmyshin | - | - | Android |
 | to4iki | - | - | iOS |
@@ -30,8 +32,7 @@ https://potatotips.connpass.com/event/82476/
 | morizooo | - | - | Android |
 | nakajijapan | - | - | iOS |
 | Takasy | - | - | Android |
-| ngtk | - | - | iOS |
-| kubode | - | Android |
+
 
 ## 欠席のご連絡
 
