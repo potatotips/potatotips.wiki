@@ -16,20 +16,22 @@ https://potatotips.connpass.com/event/82476/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| Kenichi Kambara | - | - | Android |
 | Nonchalant | - | - | iOS |
 | kgmyshin | - | - | Android |
 | ngtk | - | - | iOS |
-| kubode | - | - | Android |
-| to4iki | - | - | iOS |
 | hkusu | - | - | Android |
+| to4iki | - | - | iOS |
+| kubode | - | - | Android |
 | kobakei | - | - | iOS |
 | kettsun0123 | - | - | Android |
 | dakemasaya | - | - | iOS |
-| Kenichi Kambara | - | - | Android |
-| d_date | - | - | iOS |
 | どくぴー | - | - | Android |
+| d_date | - | - | iOS |
+| izumin5210 | - | - | Android |
 | 5mingame2 | - | - | iOS |
 | morizooo | - | - | Android |
+| wakwak3125 | - | - | Android |
 | nakajijapan | - | - | iOS |
 | Takasy | - | - | Android |
 
