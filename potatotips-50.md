@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/82476/
 | [Nonchalant](https://twitter.com/nonchalant0303) | のんちゃん | [iOSは自動生成の夢を見るか？](https://speakerdeck.com/nonchalant/potatotips-number-50-ioshazi-dong-sheng-cheng-falsemeng-wojian-ruka) | iOS |
 | kgmyshin | - | - | Android |
 | ngtk | - | - | iOS |
-| hkusu | - | - | Android |
+| hkusu | Hiroyuki Kusu | Glide 4 with Kotlin | Android |
 | to4iki | - | - | iOS |
 | kubode | - | - | Android |
 | kobakei | - | - | iOS |
