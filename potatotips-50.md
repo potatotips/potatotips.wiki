@@ -30,7 +30,7 @@ https://potatotips.connpass.com/event/82476/
 | d_date | - | - | iOS |
 | izumin5210 | - | - | Android |
 | 5mingame2 | - | - | iOS |
-| morizooo | - | - | Android |
+| morizooo | もりぞー | 消費型課金を導入する | Android |
 | wakwak3125 | - | - | Android |
 | nakajijapan | - | - | iOS |
 | Takasy | - | - | Android |
