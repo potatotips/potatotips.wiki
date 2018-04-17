@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/82476/
 | kobakei | - | - | iOS |
 | kettsun0123 | - | - | Android |
 | dakemasaya | - | - | iOS |
-| どくぴー | - | - | Android |
+| e10dokup | どくぴー | （用途は思いつかないが）Viewのキャプチャを撮ってみる | Android |
 | d_date | - | - | iOS |
 | izumin5210 | - | - | Android |
 | 5mingame2 | - | - | iOS |
