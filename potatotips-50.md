@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/82476/
 | kgmyshin | - | - | Android |
 | ngtk | - | - | iOS |
 | hkusu | Hiroyuki Kusu | Glide 4 with Kotlin | Android |
-| to4iki | - | - | iOS |
+| to4iki | Toshiki Takezawa | 🏷 Tagged | iOS |
 | kubode | - | - | Android |
 | kobakei | こばけい | From ObjectMapper to Codable | iOS |
 | kettsun0123 | - | - | Android |
