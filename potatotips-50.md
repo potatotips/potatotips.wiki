@@ -33,7 +33,7 @@ https://potatotips.connpass.com/event/82476/
 | morizooo | もりぞー | 消費型課金を導入する | Android |
 | wakwak3125 | - | - | Android |
 | nakajijapan | - | - | iOS |
-| Takasy | - | - | Android |
+| Takasy | たかしぃ | ディープリンクを実装した | Android |
 
 
 ## 欠席のご連絡
