@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/82476/
 | hkusu | Hiroyuki Kusu | Glide 4 with Kotlin | Android |
 | to4iki | - | - | iOS |
 | kubode | - | - | Android |
-| kobakei | - | - | iOS |
+| kobakei | こばけい | From ObjectMapper to Codable | iOS |
 | kettsun0123 | - | - | Android |
 | dakemasaya | - | - | iOS |
 | e10dokup | どくぴー | （用途は思いつかないが）Viewのキャプチャを撮ってみる | Android |
