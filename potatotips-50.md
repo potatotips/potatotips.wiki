@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/82476/
 | e10dokup | どくぴー | （用途は思いつかないが）Viewのキャプチャを撮ってみる | Android |
 | d_date | - | - | iOS |
 | izumin5210 | - | - | Android |
-| 5mingame2 | - | - | iOS |
+| 5mingame2 | にしやま | 今更C++でアプリを書く | iOS |
 | morizooo | もりぞー | 消費型課金を導入する | Android |
 | wakwak3125 | - | - | Android |
 | nakajijapan | ナカジジャパン | Introducing Izumo | iOS |
