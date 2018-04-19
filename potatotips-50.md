@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/82476/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| Kenichi Kambara | - | - | Android |
+| Kenichi Kambara | かんばらけんいち | "Hello Flutter"の次におさえたいFlutterのポイントその3 | Android |
 | [Nonchalant](https://twitter.com/nonchalant0303) | のんちゃん | [iOSは自動生成の夢を見るか？](https://speakerdeck.com/nonchalant/potatotips-number-50-ioshazi-dong-sheng-cheng-falsemeng-wojian-ruka) | iOS |
 | [kgmyshin](https://twitter.com/kgmyshin) | くぎみや | recyclerview-selection | Android |
 | ngtk | - | - | iOS |
