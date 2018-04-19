@@ -31,7 +31,7 @@ https://potatotips.connpass.com/event/82476/
 | izumin5210 | - | - | Android |
 | [5mingame2](https://twitter.com/5mingame2) | にしやま | 今更C++でアプリを書く | iOS |
 | morizooo | もりぞー | 消費型課金を導入する | Android |
-| wakwak3125 | - | - | Android |
+| wakwak3125 | わくわく | キーボードの切り替えをいい感じにしたい | Android |
 | nakajijapan | ナカジジャパン | Introducing Izumo | iOS |
 | Takasy | たかしぃ | ディープリンクを実装した | Android |
 | Akkey | あっきー | RxSwift, Codable, Moya で API クッキング！ | iOS |
