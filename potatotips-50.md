@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/82476/
 | kettsun0123 | （ご欠席） | （ご欠席） | Android |
 | dakemasaya | （ご欠席） | （ご欠席） | iOS |
 | e10dokup | どくぴー | （用途は思いつかないが）Viewのキャプチャを撮ってみる | Android |
-| [Nonchalant](https://twitter.com/nonchalant0303) | のんちゃん | [iOSは自動生成の夢を見るか？](https://speakerdeck.com/nonchalant/potatotips-number-50-ioshazi-dong-sheng-cheng-falsemeng-wojian-ruka) | iOS |
+| [Nonchalant](https://twitter.com/nonchalant0303) | のんちゃん | iOSは自動生成の夢を見るか？ | iOS |
 | d_date | （ご欠席） | （ご欠席） | iOS |
 | izumin5210 | - | - | Android |
 | [5mingame2](https://twitter.com/5mingame2) | にしやま | 今更C++でアプリを書く | iOS |
