@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/82476/
 | ngtk | ながた | Yet another simple Logger | iOS |
 | hkusu | Hiroyuki Kusu | Glide 4 with Kotlin | Android |
 | to4iki | Toshiki Takezawa | 🏷 Tagged | iOS |
-| kubode | - | - | Android |
+| kubode | くぼで | DiffUtil and ListAdapter | Android |
 | kobakei | こばけい | From ObjectMapper to Codable | iOS |
 | kettsun0123 | （ご欠席） | （ご欠席） | Android |
 | dakemasaya | （ご欠席） | （ご欠席） | iOS |
