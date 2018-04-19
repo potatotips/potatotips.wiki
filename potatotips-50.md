@@ -32,7 +32,7 @@ https://potatotips.connpass.com/event/82476/
 | 5mingame2 | - | - | iOS |
 | morizooo | もりぞー | 消費型課金を導入する | Android |
 | wakwak3125 | - | - | Android |
-| nakajijapan | - | - | iOS |
+| nakajijapan | ナカジジャパン | Introducing Izumo | iOS |
 | Takasy | たかしぃ | ディープリンクを実装した | Android |
 
 
