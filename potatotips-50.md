@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/82476/
 | Kenichi Kambara | かんばらけんいち | "Hello Flutter"の次におさえたいFlutterのポイントその3 | Android |
 | [Nonchalant](https://twitter.com/nonchalant0303) | のんちゃん | [iOSは自動生成の夢を見るか？](https://speakerdeck.com/nonchalant/potatotips-number-50-ioshazi-dong-sheng-cheng-falsemeng-wojian-ruka) | iOS |
 | [kgmyshin](https://twitter.com/kgmyshin) | くぎみや | recyclerview-selection | Android |
-| ngtk | - | - | iOS |
+| ngtk | ながた | Yet another simple Logger | iOS |
 | hkusu | Hiroyuki Kusu | Glide 4 with Kotlin | Android |
 | to4iki | Toshiki Takezawa | 🏷 Tagged | iOS |
 | kubode | - | - | Android |
