@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/82476/
 |------|-----|------|------|
 | Kenichi Kambara | かんばらけんいち | "Hello Flutter"の次におさえたいFlutterのポイントその3 | Android |
 | [kgmyshin](https://twitter.com/kgmyshin) | くぎみや | recyclerview-selection | Android |
-| ngtk | ながた | Yet another simple Logger | iOS |
+| [ngtk](https://twitter.com/ngtknt) | ながた | [Yet another simple Logger](https://speakerdeck.com/ngtk/yet-another-simple-logger) | iOS |
 | hkusu | Hiroyuki Kusu | Glide 4 with Kotlin | Android |
 | to4iki | Toshiki Takezawa | 🏷 Tagged | iOS |
 | kubode | くぼで | DiffUtil and ListAdapter | Android |
