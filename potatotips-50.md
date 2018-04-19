@@ -35,7 +35,7 @@ https://potatotips.connpass.com/event/82476/
 | nakajijapan | ナカジジャパン | Introducing Izumo | iOS |
 | Takasy | たかしぃ | ディープリンクを実装した | Android |
 | Akkey | あっきー | RxSwift, Codable, Moya で API クッキング！ | iOS |
-| aboy | - | webviewが辛かった話 | iOS |
+| aboy | あぼーい(あぼわい) | webviewが辛かった話 | iOS |
 
 
 ## 欠席のご連絡
