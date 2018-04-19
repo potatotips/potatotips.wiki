@@ -34,7 +34,7 @@ https://potatotips.connpass.com/event/82476/
 | wakwak3125 | - | - | Android |
 | nakajijapan | ナカジジャパン | Introducing Izumo | iOS |
 | Takasy | たかしぃ | ディープリンクを実装した | Android |
-| Akkey | -| （直前での繰り上がりのため、もし、ご準備ができていたらご発表お願いします） | iOS |
+| Akkey | あっきー | RxSwift, Codable, Moya で API クッキング！ | iOS |
 | aboy | - | （直前での繰り上がりのため、もし、ご準備ができていたらご発表お願いします） | iOS |
 
 
