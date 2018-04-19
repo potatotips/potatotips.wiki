@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/82476/
 | e10dokup | どくぴー | （用途は思いつかないが）Viewのキャプチャを撮ってみる | Android |
 | [Nonchalant](https://twitter.com/nonchalant0303) | のんちゃん | iOSは自動生成の夢を見るか？ | iOS |
 | d_date | （ご欠席） | （ご欠席） | iOS |
-| izumin5210 | - | - | Android |
+| [izumin5210](https://github.com/izumin5210) | いずみん | Preferences as a Service | Android |
 | [5mingame2](https://twitter.com/5mingame2) | にしやま | 今更C++でアプリを書く | iOS |
 | morizooo | もりぞー | 消費型課金を導入する | Android |
 | wakwak3125 | わくわく | キーボードの切り替えをいい感じにしたい | Android |
