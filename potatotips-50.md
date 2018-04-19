@@ -24,16 +24,18 @@ https://potatotips.connpass.com/event/82476/
 | to4iki | Toshiki Takezawa | 🏷 Tagged | iOS |
 | kubode | - | - | Android |
 | kobakei | こばけい | From ObjectMapper to Codable | iOS |
-| kettsun0123 | - | - | Android |
-| dakemasaya | - | - | iOS |
+| kettsun0123 | （ご欠席） | （ご欠席） | Android |
+| dakemasaya | （ご欠席） | （ご欠席） | iOS |
 | e10dokup | どくぴー | （用途は思いつかないが）Viewのキャプチャを撮ってみる | Android |
-| d_date | - | - | iOS |
+| d_date | （ご欠席） | （ご欠席） | iOS |
 | izumin5210 | - | - | Android |
 | [5mingame2](https://twitter.com/5mingame2) | にしやま | 今更C++でアプリを書く | iOS |
 | morizooo | もりぞー | 消費型課金を導入する | Android |
 | wakwak3125 | - | - | Android |
 | nakajijapan | ナカジジャパン | Introducing Izumo | iOS |
 | Takasy | たかしぃ | ディープリンクを実装した | Android |
+| Akkey | -| （直前での繰り上がりのため、もし、ご準備ができていたらご発表お願いします） | iOS |
+| aboy | - | （直前での繰り上がりのため、もし、ご準備ができていたらご発表お願いします） | iOS |
 
 
 ## 欠席のご連絡
