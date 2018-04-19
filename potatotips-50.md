@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/82476/
 | hkusu | Hiroyuki Kusu | Glide 4 with Kotlin | Android |
 | to4iki | Toshiki Takezawa | 🏷 Tagged | iOS |
 | kubode | くぼで | DiffUtil and ListAdapter | Android |
-| kobakei | こばけい | From ObjectMapper to Codable | iOS |
+| kobakei | こばけい | APIクライアントをCodableで置き換えた話 | iOS |
 | kettsun0123 | （ご欠席） | （ご欠席） | Android |
 | dakemasaya | （ご欠席） | （ご欠席） | iOS |
 | e10dokup | どくぴー | （用途は思いつかないが）Viewのキャプチャを撮ってみる | Android |
