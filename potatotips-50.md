@@ -32,7 +32,7 @@ https://potatotips.connpass.com/event/82476/
 | [5mingame2](https://twitter.com/5mingame2) | にしやま | [今更C++でアプリを書く](https://www.slideshare.net/5mingame2/cios-94354191) | iOS |
 | morizooo | もりぞー | 消費型課金を導入する | Android |
 | wakwak3125 | わくわく | キーボードの切り替えをいい感じにしたい | Android |
-| nakajijapan | ナカジジャパン | Introducing Izumo | iOS |
+| nakajijapan | ナカジジャパン | [Introducing Izumo](https://speakerdeck.com/nakajijapan/intoducing-izumo) | iOS |
 | Takasy | たかしぃ | ディープリンクを実装した | Android |
 | Akkey | あっきー | RxSwift, Codable, Moya で API クッキング！ | iOS |
 | aboy | あぼーい(あぼわい) | webviewが辛かった話 | iOS |
