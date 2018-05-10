@@ -16,8 +16,7 @@ https://potatotips.connpass.com/event/85025/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | フー | - | iOS |
-| bar | バー | - | Android |
+| @noppefoxwolf | ノッペ | simulator hacking 🦊📲 | iOS |
 
 
 ## 欠席のご連絡
