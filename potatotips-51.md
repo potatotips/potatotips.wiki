@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/85025/
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | @noppefoxwolf | ノッペ | Autolayout(仮) | iOS |
-
+| @konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
 
 ## 欠席のご連絡
 
