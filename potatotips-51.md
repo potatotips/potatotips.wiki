@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/85025/
 | 5mingame2 | - | - | iOS |
 | konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
 | ngtk | - | - | iOS |
-| nakasho | - | - | Android |
+| nakasho | なかしょ | Visual Studio App Center | Android |
 | satoshi0212 | - | - | iOS |
 | aboy | あぼーい | Carthage移行した話 | iOS |
 | kirimin | きりみん |  | Android |
