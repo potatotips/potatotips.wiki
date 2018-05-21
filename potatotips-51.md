@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/85025/
 | moto | - | - | Android |
 | こすげ | - | - | iOS |
 | toshihirooya | おーや | Flutter(仮) | Android |
-| 5mingame2 | - | - | iOS |
+| 5mingame2 | にしやま | あると便利な動作検証用機能 | iOS |
 | konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
 | ngtk | - | - | iOS |
 | nakasho | なかしょ | Visual Studio App Center(仮) | Android |
