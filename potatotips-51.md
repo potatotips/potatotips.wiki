@@ -21,15 +21,15 @@ https://potatotips.connpass.com/event/85025/
 | noppefoxwolf | ノッペ | Self-Sizing | iOS |
 | SCENEE | - | - | iOS |
 | moto | - | - | Android |
-| to4iki | - | - | iOS |
+| こすげ | - | - | iOS |
 | toshihirooya | おーや | Flutter(仮) | Android |
 | 5mingame2 | - | - | iOS |
 | konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
 | ngtk | - | - | iOS |
 | nakasho | なかしょ | Visual Studio App Center(仮) | Android |
 | satoshi0212 | - | - | iOS |
-| aboy | あぼーい | Carthage移行した話 | iOS |
 | kirimin | きりみん |  | Android |
+| aboy | あぼーい | Carthage移行した話 | iOS |
 
 ## 欠席のご連絡
 
