@@ -16,6 +16,8 @@ https://potatotips.connpass.com/event/85025/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
+| nakajijapan | ナカジジャパン | ー | iOS |
+| imota | - | - | Android |
 | noppefoxwolf | ノッペ | Autolayout(仮) | iOS |
 | SCENEE | - | - | iOS |
 | moto | - | - | Android |
