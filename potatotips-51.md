@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/85025/
 |------|-----|------|------|
 | nakajijapan | ナカジジャパン | - | iOS |
 | imota | - | - | Android |
-| noppefoxwolf | ノッペ | Autolayout(仮) | iOS |
+| noppefoxwolf | ノッペ | Self-Sizing | iOS |
 | SCENEE | - | - | iOS |
 | moto | - | - | Android |
 | to4iki | - | - | iOS |
