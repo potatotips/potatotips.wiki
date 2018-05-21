@@ -16,10 +16,18 @@ https://potatotips.connpass.com/event/85025/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| @noppefoxwolf | ノッペ | Autolayout(仮) | iOS |
-| @konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
+| noppefoxwolf | ノッペ | Autolayout(仮) | iOS |
+| SCENEE | - | - | iOS |
+| moto | - | - | Android |
+| to4iki | - | - | iOS |
+| toshihirooya | おーや | Flutter(仮) | Android |
+| 5mingame2 | - | - | iOS |
+| konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
+| ngtk | - | - | iOS |
+| nakasho | - | - | Android |
+| satoshi0212 | - | - | iOS |
 | @aboy | あぼーい | Carthage移行した話 | iOS |
-| @toshihirooya | おーや | Flutter(仮) | Android |
+
 
 ## 欠席のご連絡
 
