@@ -27,6 +27,7 @@ https://potatotips.connpass.com/event/85025/
 | nakasho | - | - | Android |
 | satoshi0212 | - | - | iOS |
 | aboy | あぼーい | Carthage移行した話 | iOS |
+| kirimin | きりみん |  | Android |
 
 ## 欠席のご連絡
 
