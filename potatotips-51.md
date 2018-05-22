@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/85025/
 |------|-----|------|------|
 | nakajijapan | ナカジジャパン | - | iOS |
 | imota | - | - | Android |
-| noppefoxwolf | ノッペ | app protection | iOS |
+| noppefoxwolf | のっぺ | app protection | iOS |
 | scenee | シーン | What's CodeSigning | iOS |
 | moto | もと | Epoxyライブラリについて | Android |
 | こすげ | - | - | iOS |
