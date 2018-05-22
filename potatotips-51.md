@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/85025/
 | ngtk | - | - | iOS |
 | nakasho | なかしょ | Visual Studio App Center(仮) | Android |
 | satoshi0212 | - | - | iOS |
-| kirimin | きりみん |  | Android |
+| kirimin | きりみん | Material Components for Android触ってみる | Android |
 | aboy | あぼーい | Carthage移行した話 | iOS |
 
 ## 欠席のご連絡
