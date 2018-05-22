@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/85025/
 | imota | - | - | Android |
 | noppefoxwolf | ノッペ | Self-Sizing（仮） | iOS |
 | SCENEE | - | - | iOS |
-| moto | - | - | Android |
+| moto | もと | Epoxyライブラリについて | Android |
 | こすげ | - | - | iOS |
 | toshihirooya | おーや | Flutter(仮) | Android |
 | 5mingame2 | にしやま | あると便利な動作検証用機能 | iOS |
