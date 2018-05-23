@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/85025/
 | scenee | シーン | What's CodeSigning | iOS |
 | moto | もと | （ご欠席） | Android |
 | to4iki | （ご欠席） | （ご欠席） | iOS |
-| toshihirooya | おーや | Flutter(仮) | Android |
+| toshihirooya | おーや | Flutter入門 | Android |
 | 5mingame2 | にしやま | あると便利な動作検証用機能 | iOS |
 | konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
 | ngtk | ながた | Xcode Templateを使ってチームで生産性を上げる | iOS |
