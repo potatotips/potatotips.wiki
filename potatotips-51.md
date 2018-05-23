@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/85025/
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | nakajijapan | ナカジジャパン | - | iOS |
-| imota | - | - | Android |
+| imota | イモタ | - | Android |
 | noppefoxwolf | のっぺ | app protection | iOS |
 | scenee | シーン | What's CodeSigning | iOS |
 | moto | もと | Epoxyライブラリについて | Android |
