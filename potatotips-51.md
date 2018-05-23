@@ -30,7 +30,7 @@ https://potatotips.connpass.com/event/85025/
 | satoshi0212 | さとし | ARKit 表示改善 | iOS |
 | kirimin | きりみん | Material Components for Android触ってみる | Android |
 | aboy | あぼーい | Carthage移行した話 | iOS |
-| Akkey | - | （直前での繰り上がりのため、もし、ご準備いただけたらでご発表をお願いします） | iOS |
+| Akkey | あっきー | 忘れないで！mac app！！ コマンド編 | iOS |
 
 ## 欠席のご連絡
 
