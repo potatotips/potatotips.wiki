@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/85025/
 |------|-----|------|------|
 | nakajijapan | ナカジジャパン | Firebaseで頑張ったこと | iOS |
 | imota | イモタ | モバイルアプリための通信デバック入門 | Android |
-| noppefoxwolf | のっぺ | app protection | iOS |
+| noppefoxwolf | のっぺ | [iOSアプリからVPN接続の検出をする](https://speakerdeck.com/noppefoxwolf/iosapurikaravpnjie-sok-falsejian-chu-wosuru) | iOS |
 | scenee | シーン | What's CodeSigning | iOS |
 | moto | もと | （ご欠席） | Android |
 | to4iki | （ご欠席） | （ご欠席） | iOS |
