@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/85025/
 | konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
 | ngtk | - | - | iOS |
 | nakasho | なかしょ | Visual Studio App Center(仮) | Android |
-| satoshi0212 | - | - | iOS |
+| satoshi0212 | さとし | ARKit 表示改善 | iOS |
 | kirimin | きりみん | Material Components for Android触ってみる | Android |
 | aboy | あぼーい | Carthage移行した話 | iOS |
 
