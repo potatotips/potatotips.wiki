@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/85025/
 | noppefoxwolf | のっぺ | app protection | iOS |
 | scenee | シーン | What's CodeSigning | iOS |
 | moto | もと | Epoxyライブラリについて | Android |
-| こすげ | - | - | iOS |
+| to4iki | （ご欠席） | （ご欠席） | iOS |
 | toshihirooya | おーや | Flutter(仮) | Android |
 | 5mingame2 | にしやま | あると便利な動作検証用機能 | iOS |
 | konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
@@ -30,6 +30,7 @@ https://potatotips.connpass.com/event/85025/
 | satoshi0212 | さとし | ARKit 表示改善 | iOS |
 | kirimin | きりみん | Material Components for Android触ってみる | Android |
 | aboy | あぼーい | Carthage移行した話 | iOS |
+| Akkey | - | （直前での繰り上がりのため、もし、ご準備いただけたらでご発表をお願いします） | iOS |
 
 ## 欠席のご連絡
 
