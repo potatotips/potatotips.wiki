@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/85025/
 | 5mingame2 | にしやま | あると便利な動作検証用機能 | iOS |
 | konifar | こにふぁー | [gradle-unused-resources-remover-plugin](https://github.com/konifar/gradle-unused-resources-remover-plugin) | Android |
 | ngtk | ながた | Xcode Templateを使ってチームで生産性を上げる | iOS |
-| nakasho | なかしょ | Visual Studio App Center(仮) | Android |
+| nakasho | なかしょ | Visual Studio App Centerの始め方 | Android |
 | satoshi0212 | さとし | ARKit 表示改善 | iOS |
 | kirimin | きりみん | Material Components for Android触ってみる | Android |
 | aboy | あぼーい | Carthage移行した話 | iOS |
