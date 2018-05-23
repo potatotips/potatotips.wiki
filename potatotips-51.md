@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/85025/
 | imota | イモタ | モバイルアプリための通信デバック入門 | Android |
 | noppefoxwolf | のっぺ | app protection | iOS |
 | scenee | シーン | What's CodeSigning | iOS |
-| moto | もと | Epoxyライブラリについて | Android |
+| moto | もと | （ご欠席） | Android |
 | to4iki | （ご欠席） | （ご欠席） | iOS |
 | toshihirooya | おーや | Flutter(仮) | Android |
 | 5mingame2 | にしやま | あると便利な動作検証用機能 | iOS |
