@@ -16,9 +16,24 @@ https://potatotips.connpass.com/event/xxx/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | フー | - | iOS |
-| bar | バー | - | Android |
-
+| yaraki | - | - | Android |
+| kishikawakatsumi | - | - | iOS |
+| duane0728 | - | - | Android |
+| TachibanaKaoru | - | - | iOS |
+| konifar | - | - | Android |
+| r_plus | - | - | iOS |
+| hiroyuki_mori_1217 | - | - | Android |
+| yoichitgy | - | - | iOS |
+| shaunkawano | - | - | Android |
+| tattn | - | - | iOS |
+| operandoOS | - | - | Android |
+| jkatayama | - | - | iOS |
+| ymnder | - | - | Android |
+| inamiy | - | - | iOS |
+| Ryo Sakaguchi | - | - | Android |
+| kitasuke | - | - | iOS |
+| mhidaka | - | - | Android |
+| noppe | - | - | iOS |
 
 ## 欠席のご連絡
 
