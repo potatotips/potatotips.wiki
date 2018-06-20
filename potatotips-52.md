@@ -33,7 +33,7 @@ https://potatotips.connpass.com/event/xxx/
 | Ryo Sakaguchi | - | - | Android |
 | kitasuke | - | - | iOS |
 | mhidaka | - | - | Android |
-| noppe | - | - | iOS |
+| [noppe](https://github.com/noppefoxwolf) | のっぺ | Video decode on iOS. | iOS |
 
 ## 欠席のご連絡
 
