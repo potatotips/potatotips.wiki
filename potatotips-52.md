@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/xxx/
 | yoichitgy | - | - | iOS |
 | shaunkawano | - | - | Android |
 | tattn | - | - | iOS |
-| operandoOS | - | - | Android |
+| operandoOS | Android P - Restrictions on non-SDK interfaces | おぺらんどおーえす | Android |
 | jkatayama | - | - | iOS |
 | ymnder | - | - | Android |
 | inamiy | - | - | iOS |
