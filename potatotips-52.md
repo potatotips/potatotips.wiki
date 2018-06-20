@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/xxx/
 |------|-----|------|------|
 | yaraki | - | - | Android |
 | kishikawakatsumi | - | - | iOS |
-| duane0728 | - | - | Android |
+| duane0728 | とやま | KotshiからMoshi-codegenに乗り換えた経緯 | Android |
 | TachibanaKaoru | - | - | iOS |
 | konifar | - | - | Android |
 | r_plus | - | - | iOS |
