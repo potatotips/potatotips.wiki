@@ -32,7 +32,7 @@ https://potatotips.connpass.com/event/88164/
 | [inamiy](https://twitter.com/inamiy) | いなみ | Swiftで高カインド多相 | iOS |
 | [Ryo Sakaguchi](https://twitter.com/wakwak3125) | わくわく | Pay attention to the HUGE logs | Android |
 | kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
-| mhidaka | - | - | Android |
+| mhidaka | ひつじ | Hey Guys, I am... | Android |
 | [noppe](https://github.com/noppefoxwolf) | のっぺ | Video decode on iOS. | iOS |
 
 
