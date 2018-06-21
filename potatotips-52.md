@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/88164/
 | yaraki | - | - | Android |
 | kishikawakatsumi | 岸川克己 | WWDCのセッションから、パスワードのAutofillの紹介 | iOS |
 | duane0728 | とやま | KotshiからMoshi-codegenに乗り換えた経緯 | Android |
-| TachibanaKaoru | - | - | iOS |
+| TachibanaKaoru | たちばなかおる | How to Manage Edge Gestures  | iOS |
 | [konifar](https://twitter.com/konifar) | こにふぁー | Kyashで使っているTutorial Library | Android |
 | r_plus | あーる | enum as Option | iOS |
 | [hmori](https://twitter.com/moridroid) | 森 | [XML Object Mapping](https://speakerdeck.com/kobitokaba/xmlfalseobject-mapping) | Android |
