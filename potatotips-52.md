@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/88164/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| yaraki | - | - | Android |
+| yaraki | 荒木 | Roomのできるまで ~InvalidationTracker編~ | Android |
 | kishikawakatsumi | 岸川克己 | WWDCのセッションから、パスワードのAutofillの紹介 | iOS |
 | duane0728 | とやま | KotshiからMoshi-codegenに乗り換えた経緯 | Android |
 | [TachibanaKaoru](https://twitter.com/TachibanaKaoru) | たちばなかおる | [How to Manage Edge Gestures](https://speakerdeck.com/toyship/how-to-manage-edge-gestures)  | iOS |
