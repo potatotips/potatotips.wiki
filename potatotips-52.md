@@ -31,7 +31,7 @@ https://potatotips.connpass.com/event/88164/
 | ymnder | やまんだ | What’s new in Google Play Billing | Android |
 | inamiy | - | - | iOS |
 | Ryo Sakaguchi | - | - | Android |
-| kitasuke | - | - | iOS |
+| kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
 | mhidaka | - | - | Android |
 | [noppe](https://github.com/noppefoxwolf) | のっぺ | Video decode on iOS. | iOS |
 
