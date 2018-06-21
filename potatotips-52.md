@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/88164/
 | [yoichitgy](https://twitter.com/yoichitgy) | よういち | [GDPRについて](https://speakerdeck.com/yoichitgy/gdprnituite) | iOS |
 | [shaunkawano](https://twitter.com/shaunkawano) | へいへい | [Tips for Bitrise Android](https://speakerdeck.com/shaunkawano/tips-for-bitrise-android) | Android |
 | [tattn](https://twitter.com/tanakasan2525) | たなか | [Turi Createを試してみる](https://speakerdeck.com/tattn/turi-createwoshi-sitemiru) | iOS |
-| [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
+| [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | [Android P - Restrictions on non-SDK interfaces](https://speakerdeck.com/operando/android-p-restrictions-on-non-sdk-interfaces-1) | Android |
 | jkatayama | かたやま | 見落としがちなVoiceOver対応 | iOS |
 | ymnder | やまんだ | What’s new in Google Play Billing | Android |
 | [inamiy](https://twitter.com/inamiy) | いなみ | [Swiftで高カインド多相](https://speakerdeck.com/inamiy/swiftdegao-kaindoduo-xiang) | iOS |
