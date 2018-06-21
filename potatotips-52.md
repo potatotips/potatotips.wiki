@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/88164/
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
 | jkatayama | - | - | iOS |
 | ymnder | やまんだ | What’s new in Google Play Billing | Android |
-| inamiy | いなみ | Swiftで高カインド多相 | iOS |
+| [inamiy](https://twitter.com/inamiy) | いなみ | Swiftで高カインド多相 | iOS |
 | Ryo Sakaguchi | - | - | Android |
 | kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
 | mhidaka | - | - | Android |
