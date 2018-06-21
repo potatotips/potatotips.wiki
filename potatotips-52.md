@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/88164/
 | [tattn](https://twitter.com/tanakasan2525) | たなか | [Turi Createを試してみる](https://speakerdeck.com/tattn/turi-createwoshi-sitemiru) | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | [Android P - Restrictions on non-SDK interfaces](https://speakerdeck.com/operando/android-p-restrictions-on-non-sdk-interfaces-1) | Android |
 | jkatayama | かたやま | 見落としがちなVoiceOver対応 | iOS |
-| ymnder | やまんだ | What’s new in Google Play Billing | Android |
+| ymnder | やまんだ | [What’s new in Google Play Billing](https://speakerdeck.com/ymnder/whats-new-in-google-play-billing) | Android |
 | [inamiy](https://twitter.com/inamiy) | いなみ | [Swiftで高カインド多相](https://speakerdeck.com/inamiy/swiftdegao-kaindoduo-xiang) | iOS |
 | [Ryo Sakaguchi](https://twitter.com/wakwak3125) | わくわく | [Pay attention to the HUGE logs](https://speakerdeck.com/wakwak3125/pay-attention-to-the-huge-logs) | Android |
 | kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
