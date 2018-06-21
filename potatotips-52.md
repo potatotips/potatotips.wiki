@@ -30,7 +30,8 @@ https://potatotips.connpass.com/event/88164/
 | jkatayama | かたやま | 見落としがちなVoiceOver対応 | iOS |
 | ymnder | やまんだ | What’s new in Google Play Billing | Android |
 | [inamiy](https://twitter.com/inamiy) | いなみ | Swiftで高カインド多相 | iOS |
-| Ryo Sakaguchi | - | - | Android |
+| [Ryo Sakaguchi](https://twitter.com/wakwak3125) | わくわく | Pay attention to the 
+HUGE logs | Android |
 | kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
 | mhidaka | - | - | Android |
 | [noppe](https://github.com/noppefoxwolf) | のっぺ | Video decode on iOS. | iOS |
