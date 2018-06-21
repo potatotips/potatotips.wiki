@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/88164/
 | r_plus | - | - | iOS |
 | hiroyuki_mori_1217 | - | - | Android |
 | yoichitgy | - | - | iOS |
-| [shaunkawano]((https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
+| [shaunkawano](https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
 | tattn | - | - | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
 | jkatayama | - | - | iOS |
