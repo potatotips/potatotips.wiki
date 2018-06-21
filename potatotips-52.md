@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/88164/
 | tattn | - | - | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
 | jkatayama | - | - | iOS |
-| ymnder | - | - | Android |
+| ymnder | やまんだ | What’s new in Google Play Billing | Android |
 | inamiy | - | - | iOS |
 | Ryo Sakaguchi | - | - | Android |
 | kitasuke | - | - | iOS |
