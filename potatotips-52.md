@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/88164/
 | [konifar](https://twitter.com/konifar) | こにふぁー | Kyashで使っているTutorial Library | Android |
 | r_plus | あーる | enum as Option | iOS |
 | hiroyuki_mori_1217 | - | - | Android |
-| yoichitgy | - | - | iOS |
+| [yoichitgy](https://twitter.com/yoichitgy) | よういち | GDPRについて | iOS |
 | [shaunkawano](https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
 | [tattn](https://twitter.com/tanakasan2525) | たなか | Turi Createを試してみる | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
