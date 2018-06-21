@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/88164/
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
 | yaraki | - | - | Android |
-| kishikawakatsumi | 岸川克己 | WWDCのセッションから、パスワードのAutofill、エクステンションの紹介 | iOS |
+| kishikawakatsumi | 岸川克己 | WWDCのセッションから、パスワードのAutofillの紹介 | iOS |
 | duane0728 | とやま | KotshiからMoshi-codegenに乗り換えた経緯 | Android |
 | TachibanaKaoru | - | - | iOS |
 | [konifar](https://twitter.com/konifar) | こにふぁー | Kyashで使っているTutorial Library | Android |
