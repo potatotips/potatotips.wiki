@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/88164/
 | TachibanaKaoru | - | - | iOS |
 | [konifar](https://twitter.com/konifar) | こにふぁー | Kyashで使っているTutorial Library | Android |
 | r_plus | あーる | enum as Option | iOS |
-| hiroyuki_mori_1217 | - | - | Android |
+| [hmori](https://twitter.com/moridroid) | 森 | [XML Object Mapping](https://speakerdeck.com/kobitokaba/xmlfalseobject-mapping) | Android |
 | [yoichitgy](https://twitter.com/yoichitgy) | よういち | GDPRについて | iOS |
 | [shaunkawano](https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
 | [tattn](https://twitter.com/tanakasan2525) | たなか | Turi Createを試してみる | iOS |
@@ -34,7 +34,7 @@ https://potatotips.connpass.com/event/88164/
 | kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
 | mhidaka | - | - | Android |
 | [noppe](https://github.com/noppefoxwolf) | のっぺ | Video decode on iOS. | iOS |
-| [hmori](https://twitter.com/moridroid) | 森 | [XML Object Mapping](https://speakerdeck.com/kobitokaba/xmlfalseobject-mapping) | Android |
+
 
 ## 欠席のご連絡
 
