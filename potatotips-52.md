@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/88164/
 | hiroyuki_mori_1217 | - | - | Android |
 | yoichitgy | - | - | iOS |
 | [shaunkawano](https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
-| tattn | - | - | iOS |
+| tattn | たなか | Turi Createを試してみる | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
 | jkatayama | - | - | iOS |
 | ymnder | やまんだ | What’s new in Google Play Billing | Android |
