@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/88164/
 | [shaunkawano](https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
 | [tattn](https://twitter.com/tanakasan2525) | たなか | Turi Createを試してみる | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
-| jkatayama | - | - | iOS |
+| jkatayama | かたやま | 見落としがちなVoiceOver対応 | iOS |
 | ymnder | やまんだ | What’s new in Google Play Billing | Android |
 | [inamiy](https://twitter.com/inamiy) | いなみ | Swiftで高カインド多相 | iOS |
 | Ryo Sakaguchi | - | - | Android |
