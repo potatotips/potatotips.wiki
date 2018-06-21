@@ -34,6 +34,7 @@ https://potatotips.connpass.com/event/88164/
 | kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
 | mhidaka | - | - | Android |
 | [noppe](https://github.com/noppefoxwolf) | のっぺ | Video decode on iOS. | iOS |
+| [hmori](https://twitter.com/moridroid) | 森 | [XML Object Mapping](https://speakerdeck.com/kobitokaba/xmlfalseobject-mapping) | Android |
 
 ## 欠席のご連絡
 
