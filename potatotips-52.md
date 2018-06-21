@@ -33,7 +33,7 @@ https://potatotips.connpass.com/event/88164/
 | [Ryo Sakaguchi](https://twitter.com/wakwak3125) | わくわく | [Pay attention to the HUGE logs](https://speakerdeck.com/wakwak3125/pay-attention-to-the-huge-logs) | Android |
 | kitasuke | きたすけ | Contributing to Swift in WWDC | iOS |
 | mhidaka | ひつじ | Hey Guys, I am... | Android |
-| [noppe](https://github.com/noppefoxwolf) | のっぺ | Video decode on iOS. | iOS |
+| [noppe](https://github.com/noppefoxwolf) | のっぺ | [Video decode on iOS.](https://speakerdeck.com/noppefoxwolf/video-decode-on-ios) | iOS |
 
 
 ## 欠席のご連絡
