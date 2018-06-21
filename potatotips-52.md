@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/88164/
 | [konifar](https://twitter.com/konifar) | こにふぁー | Kyashで使っているTutorial Library | Android |
 | r_plus | あーる | enum as Option | iOS |
 | [hmori](https://twitter.com/moridroid) | 森 | [XML Object Mapping](https://speakerdeck.com/kobitokaba/xmlfalseobject-mapping) | Android |
-| [yoichitgy](https://twitter.com/yoichitgy) | よういち | GDPRについて | iOS |
+| [yoichitgy](https://twitter.com/yoichitgy) | よういち | [GDPRについて](https://speakerdeck.com/yoichitgy/gdprnituite) | iOS |
 | [shaunkawano](https://twitter.com/shaunkawano) | へいへい | [Tips for Bitrise Android](https://speakerdeck.com/shaunkawano/tips-for-bitrise-android) | Android |
 | [tattn](https://twitter.com/tanakasan2525) | たなか | [Turi Createを試してみる](https://speakerdeck.com/tattn/turi-createwoshi-sitemiru) | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
