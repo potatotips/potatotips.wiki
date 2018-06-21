@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/88164/
 | duane0728 | とやま | KotshiからMoshi-codegenに乗り換えた経緯 | Android |
 | TachibanaKaoru | - | - | iOS |
 | konifar | - | - | Android |
-| r_plus | - | - | iOS |
+| r_plus | あーる | enum as Option | iOS |
 | hiroyuki_mori_1217 | - | - | Android |
 | yoichitgy | - | - | iOS |
 | [shaunkawano](https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
