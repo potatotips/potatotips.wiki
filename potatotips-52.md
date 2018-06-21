@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/88164/
 | r_plus | あーる | enum as Option | iOS |
 | [hmori](https://twitter.com/moridroid) | 森 | [XML Object Mapping](https://speakerdeck.com/kobitokaba/xmlfalseobject-mapping) | Android |
 | [yoichitgy](https://twitter.com/yoichitgy) | よういち | GDPRについて | iOS |
-| [shaunkawano](https://twitter.com/shaunkawano) | へいへい | Tips for Bitrise Android | Android |
+| [shaunkawano](https://twitter.com/shaunkawano) | へいへい | [Tips for Bitrise Android | Android](https://speakerdeck.com/shaunkawano/tips-for-bitrise-android) |
 | [tattn](https://twitter.com/tanakasan2525) | たなか | Turi Createを試してみる | iOS |
 | [operandoOS](https://twitter.com/operandoOS) | おぺらんどおーえす | Android P - Restrictions on non-SDK interfaces | Android |
 | jkatayama | かたやま | 見落としがちなVoiceOver対応 | iOS |
