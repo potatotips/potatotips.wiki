@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/88164/
 | kishikawakatsumi | 岸川克己 | WWDCのセッションから、パスワードのAutofill、エクステンションの紹介 | iOS |
 | duane0728 | とやま | KotshiからMoshi-codegenに乗り換えた経緯 | Android |
 | TachibanaKaoru | - | - | iOS |
-| konifar | - | - | Android |
+| [konifar](https://twitter.com/konifar) | こにふぁー | Kyashで使っているTutorial Library | Android |
 | r_plus | あーる | enum as Option | iOS |
 | hiroyuki_mori_1217 | - | - | Android |
 | yoichitgy | - | - | iOS |
