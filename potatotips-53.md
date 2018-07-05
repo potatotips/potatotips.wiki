@@ -18,6 +18,7 @@ https://potatotips.connpass.com/event/92905/
 |------|-----|------|------|
 | foo | フー | - | iOS |
 | bar | バー | - | Android |
+| satsukies | さつき | リモートビルドのすヽめ | Android |
 
 
 ## 欠席のご連絡
