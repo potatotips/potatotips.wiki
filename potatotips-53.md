@@ -16,10 +16,9 @@ https://potatotips.connpass.com/event/92905/
 
 |発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
 |------|-----|------|------|
-| foo | フー | - | iOS |
-| bar | バー | - | Android |
 | satsukies | さつき | リモートビルドのすヽめ | Android |
 | [coffeegyunyu](https://twitter.com/coffeegyunyu) | ひゅうが | VoiceOver | iOS |
+| tamadon | たまどん | Optional(2018)年...その後 | iOS |
 
 
 ## 欠席のご連絡
