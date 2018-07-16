@@ -19,6 +19,7 @@ https://potatotips.connpass.com/event/92905/
 | satsukies | さつき | リモートビルドのすヽめ | Android |
 | [coffeegyunyu](https://twitter.com/coffeegyunyu) | ひゅうが | VoiceOver | iOS |
 | tamadon | たまどん | Optional(2018)年...その後 | iOS |
+| stsn | さとしゅん | SdkSearchのアーキテクチャ | Android |
 
 
 ## 欠席のご連絡
