@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/92905/
 | [coffeegyunyu](https://twitter.com/coffeegyunyu) | ひゅうが | VoiceOver | iOS |
 | tamadon | たまどん | Optional(2018)年...その後 | iOS |
 | stsn | さとしゅん | SdkSearchのアーキテクチャ | Android |
-| Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android |
+| [Takao Sumitomo](https://twitter.com/cattaka_net) | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android |
 
 ## 欠席のご連絡
 
