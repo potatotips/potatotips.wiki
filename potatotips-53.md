@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/92905/
 | ぎぎにゃん | - | - | iOS | | |
 | Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android | @cattaka_net | |
 | RyoAbe | - | - | iOS | | |
-| stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | | |
+| stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | @stsn_jp | |
 | coffeegyunyu | ひゅうが | VoiceOver | iOS | @coffeegyunyu | |
 | satsukies | さつき | リモートビルドのすヽめ | Android | | |
 
