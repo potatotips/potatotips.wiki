@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/92905/
 | syarihu | - | - | Android | | |
 | y.imajo | イマジョウ | Kotlin と比較して理解する Swift 5 で実装されるかもしれない async/await について | iOS | @yimajo | |
 | chiiia12 | - | - | Android | | |
-| mcz9mm | - | - | iOS | | |
+| mcz9mm | マタライ カオル| ゆるく学ぶARKit | iOS | @mcz9mm | |
 | shogo.yamada | しょうご　やまだ | Cloud FirestoreでのClient Side Joinについて | Android |@yshogo87 | |
 | KeiKameda | - | - | iOS | | |
 | paraya3636 | - | - | Android | | |
