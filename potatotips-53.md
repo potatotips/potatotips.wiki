@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/92905/
 |------|-----|------|------|------|------|
 | tamadon | たまどん | Optional(2018)年...その後 | iOS | | |
 | syarihu | - | - | Android | | |
-| y.imajo | - | - | iOS | | |
+| y.imajo | イマジョウ | Kotlin と比較して理解する Swift 5 で実装されるかもしれない async/await について | iOS | @yimajo | |
 | chiiia12 | - | - | Android | | |
 | mcz9mm | - | - | iOS | | |
 | shogo.yamada | しょうご　やまだ | Cloud FirestoreでのClient Side Joinについて | Android |@yshogo87 | |
