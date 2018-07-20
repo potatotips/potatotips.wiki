@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/92905/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| tamadon | たまどん | Optional(2018)年...その後 | iOS | | |
+| tamadon | たまどん | Optional(2018)年...その後 | iOS | @tamadon3776 | |
 | syarihu | - | - | Android | | |
 | y.imajo | イマジョウ | Kotlin と比較して理解する Swift 5 で実装されるかもしれない async/await について | iOS | @yimajo | |
 | chiiia12 | - | - | Android | | |
