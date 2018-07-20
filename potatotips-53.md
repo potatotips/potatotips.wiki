@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/92905/
 | paraya3636 | - | - | Android | | |
 | ぎぎにゃん | - | - | iOS | | |
 | Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android | @cattaka_net | |
-| RyoAbe | - | - | iOS | | |
+| RyoAbe | あべ りょう | はじめての VoiceOver で得られたこと | iOS | | |
 | stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | @stsn_jp | |
 | coffeegyunyu | ひゅうが | VoiceOver | iOS | @coffeegyunyu | |
 | satsukies | さつき | リモートビルドのすヽめ | Android | | |
