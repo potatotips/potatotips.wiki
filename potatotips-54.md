@@ -1,6 +1,6 @@
 ## イベントページ
 
-https://potatotips.connpass.com/event/xxx/
+https://potatotips.connpass.com/event/95391/
 
 ## 主催、開催日時、会場など
 
@@ -14,11 +14,10 @@ https://potatotips.connpass.com/event/xxx/
 
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
 
-|発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
-|------|-----|------|------|
-| foo | フー | - | iOS |
-| bar | バー | - | Android |
-
+| 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
+|------|-----|------|------|------|------|
+| foo | - | - | iOS | | |
+| bar | - | - | Android | | |
 
 ## 欠席のご連絡
 
