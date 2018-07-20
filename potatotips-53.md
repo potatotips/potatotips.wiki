@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/92905/
 | y.imajo | - | - | iOS | | |
 | chiiia12 | - | - | Android | | |
 | mcz9mm | - | - | iOS | | |
-| shogo.yamada | - | - | Android | | |
+| shogo.yamada | しょうご　やまだ | Cloud FirestoreでのClient Side Joinについて | Android |@yshogo87 | |
 | KeiKameda | - | - | iOS | | |
 | paraya3636 | - | - | Android | | |
 | ぎぎにゃん | - | - | iOS | | |
