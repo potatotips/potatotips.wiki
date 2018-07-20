@@ -14,13 +14,23 @@ https://potatotips.connpass.com/event/92905/
 
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
 
-|発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
-|------|-----|------|------|
-| satsukies | さつき | リモートビルドのすヽめ | Android |
-| [coffeegyunyu](https://twitter.com/coffeegyunyu) | ひゅうが | VoiceOver | iOS |
-| tamadon | たまどん | Optional(2018)年...その後 | iOS |
-| stsn | さとしゅん | SdkSearchのアーキテクチャ | Android |
-| [Takao Sumitomo](https://twitter.com/cattaka_net) | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android |
+| 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
+|------|-----|------|------|------|------|
+| tamadon | たまどん | Optional(2018)年...その後 | iOS | | |
+| syarihu | - | - | Android | | |
+| y.imajo | - | - | iOS | | |
+| chiiia12 | - | - | Android | | |
+| mcz9mm | - | - | iOS | | |
+| shogo.yamada | - | - | Android | | |
+| KeiKameda | - | - | iOS | | |
+| paraya3636 | - | - | Android | | |
+| ぎぎにゃん | - | - | iOS | | |
+| Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android | @cattaka_net | |
+| RyoAbe | - | - | iOS | | |
+| stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | | |
+| coffeegyunyu | ひゅうが | VoiceOver | iOS | @coffeegyunyu | |
+| satsukies | さつき | リモートビルドのすヽめ | Android | | |
+
 
 ## 欠席のご連絡
 
