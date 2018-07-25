@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/92905/
 | chiiia12 | - | - | Android | | |
 | mcz9mm | マタライ カオル| ゆるく学ぶARKit | iOS | @mcz9mm | |
 | shogo.yamada | しょうご　やまだ | Cloud FirestoreでのClient Side Joinについて | Android |@yshogo87 | |
-| KeiKameda | - | - | iOS | | |
+| kameike | かめいけ | Farewell SnapKit | iOS | @kameike | |
 | paraya3636 | ぱらや | J2Kコンバータをカスタマイズする | Android | @paraya3636 | |
 | ぎぎにゃん | ギギニャン | Custom URL Schemeを支える技術 | iOS | @giginet | |
 | Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android | @cattaka_net | |
