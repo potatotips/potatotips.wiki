@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/92905/
 | tamadon | たまどん | Optional(2018)年...その後 | iOS | @tamadon3776 | |
 | syarihu | しゃりふ | AndroidXに移行するために | Android | @syarihu | |
 | y.imajo | イマジョウ | Kotlin と比較して理解する Swift 5 で実装されるかもしれない async/await について | iOS | @yimajo | |
-| chiiia12 | - | - | Android | | |
+| chiiia12 | よこち | Tips for migrating to Picasso2.71828  | Android | @chiiia12 | |
 | mcz9mm | マタライ カオル| ゆるく学ぶARKit | iOS | @mcz9mm | |
 | shogo.yamada | しょうご　やまだ | Cloud FirestoreでのClient Side Joinについて | Android |@yshogo87 | |
 | kameike | かめいけ | Farewell SnapKit | iOS | @kameike | |
