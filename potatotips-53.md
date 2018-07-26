@@ -29,7 +29,8 @@ https://potatotips.connpass.com/event/92905/
 | RyoAbe | あべ りょう | はじめての VoiceOver 対応 | iOS | @RyoAbe | |
 | stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | @stsn_jp | |
 | coffeegyunyu | ひゅうが | VoiceOverについて超語る | iOS | @coffeegyunyu| |
-| ~satsukies~ | ~さつき~ | ~リモートビルドのすヽめ~ | ~Android~ | ~@satsukies~| |
+| ~satsukies~ | ~さつき~ | ~リモートビルドのすヽめ~ （ご欠席） | ~Android~ | ~@satsukies~| |
+| missileman800 |  | （当日の繰り上がりのため、もしご準備いただけたらご発表お願いします） | Android |  | |
 
 
 ## 欠席のご連絡
