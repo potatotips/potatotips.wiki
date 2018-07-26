@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/92905/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| tamadon | たまどん | Optional(2018)年...その後 | iOS | @tamadon3776 | |
+| tamadon | たまどん | Optional(2018)年...その後 | iOS | [@tamadon3776](https://twitter.com/tamadon3776) |[資料](https://speakerdeck.com/tamadon/optional-2018-nian-dot-dot-dot-sofalsehou) |
 | syarihu | しゃりふ | AndroidXに移行するために | Android | @syarihu | [資料](https://speakerdeck.com/syarihu/androidxniyi-xing-surutameni) |
 | y.imajo | イマジョウ | Kotlin と比較して理解する Swift 5 で実装されるかもしれない async/await について | iOS | @yimajo | |
 | chiiia12 | よこち | Tips for migrating to Picasso2.71828  | Android | @chiiia12 | |
