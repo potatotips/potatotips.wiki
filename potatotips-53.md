@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/92905/
 | shogo.yamada | しょうご　やまだ | Cloud FirestoreでのClient Side Joinについて | Android |@yshogo87 | |
 | kameike | かめいけ | Farewell SnapKit | iOS | @kameike | |
 | paraya3636 | ぱらや | J2Kコンバータをカスタマイズする | Android | @paraya3636 | |
-| ぎぎにゃん | ギギニャン | Custom URL Schemeを支える技術 | iOS | @giginet | |
+| ぎぎにゃん | ギギニャン | [Custom URL Schemeを支える技術](https://speakerdeck.com/giginet/custom-url-schemewozhi-eruji-shu) | iOS | @giginet |  |
 | Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android | @cattaka_net | |
 | RyoAbe | あべ りょう | はじめての VoiceOver 対応 | iOS | @RyoAbe | |
 | stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | @stsn_jp | |
