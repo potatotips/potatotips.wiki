@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/92905/
 | Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android | @cattaka_net | |
 | RyoAbe | あべ りょう | はじめての VoiceOver 対応 | iOS | @RyoAbe | |
 | stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | @stsn_jp | |
-| coffeegyunyu | ひゅうが | VoiceOverについて超語る | iOS | @coffeegyunyu| |
+| coffeegyunyu | ひゅうが | VoiceOverについて超語る | iOS | @coffeegyunyu| [資料](https://www.slideshare.net/tsuyoshihyuga/voice-over20180722) |
 | ~satsukies~ | ~さつき~ | ~リモートビルドのすヽめ~ （ご欠席） | ~Android~ | ~@satsukies~| |
 | missileman800 |  | （当日の繰り上がりのため、もしご準備いただけたらご発表お願いします） | Android |  | |
 
