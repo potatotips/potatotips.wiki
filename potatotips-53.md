@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/92905/
 | paraya3636 | ぱらや | J2Kコンバータをカスタマイズする | Android | @paraya3636 | |
 | ぎぎにゃん | ギギニャン | [Custom URL Schemeを支える技術](https://speakerdeck.com/giginet/custom-url-schemewozhi-eruji-shu) | iOS | @giginet |  |
 | Takao Sumitomo | すみとも たかお | sharedUserIdを使った俺得開発ツールの作り方 | Android | @cattaka_net | |
-| RyoAbe | あべ りょう | はじめての VoiceOver 対応 | iOS | @RyoAbe | |
+| RyoAbe | あべ りょう | はじめての VoiceOver 対応 | iOS | @RyoAbe | [資料](https://speakerdeck.com/ryoabe/hazimetefalsevoiceoverdui-ying) |
 | stsn | さとしゅん | SdkSearchのアーキテクチャ | Android | @stsn_jp | |
 | coffeegyunyu | ひゅうが | VoiceOverについて超語る | iOS | @coffeegyunyu| [資料](https://www.slideshare.net/tsuyoshihyuga/voice-over20180722) |
 | ~satsukies~ | ~さつき~ | ~リモートビルドのすヽめ~ （ご欠席） | ~Android~ | ~@satsukies~| |
