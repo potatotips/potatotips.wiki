@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/95391/
 |------|-----|------|------|------|------|
 | zukkey | ずっきー | １日でできる!ARCoreことはじめ | Android | @zukkey59 | |
 | Rebouh Aymen | | | iOS | | |
-| h-godai | | | Android | | |
+| h-godai |五代さん|OculusGoの開発Tips| Android | | |
 | DayBySay | | | iOS | | |
 | h-godai | | | Android | | |
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | | |
