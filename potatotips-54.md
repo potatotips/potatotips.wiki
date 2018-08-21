@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/95391/
 | h-godai | | | Android | | |
 | DayBySay | | | iOS | | |
 | h-godai | | | Android | | |
-| shiz | | | iOS | | |
+| shiz | しず | モバイルアプリのアクセシビリティ | iOS | | |
 | shaunkawano | | | Android | | |
 | bannzai | | | iOS | | |
 | KensukeIzumi | | | Android | | |
