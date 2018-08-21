@@ -20,7 +20,6 @@ https://potatotips.connpass.com/event/95391/
 | Rebouh Aymen | | | iOS | | |
 | h-godai |五代さん|OculusGoの開発Tips| Android | | |
 | DayBySay | | | iOS | | |
-| h-godai | | | Android | | |
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | | |
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | | | iOS | | |
