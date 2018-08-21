@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/95391/
 | DayBySay | | | iOS | | |
 | h-godai | | | Android | | |
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | | |
-| shaunkawano | | | Android | | |
+| shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | | | iOS | | |
 | KensukeIzumi | | | Android | | |
 | nankiti | | | iOS | | |
