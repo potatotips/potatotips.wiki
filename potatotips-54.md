@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/95391/
 | zukkey | ずっきー | １日でできる!ARCoreことはじめ | Android | @zukkey59 | |
 | Rebouh Aymen | | | iOS | | |
 | h-godai |五代さん|OculusGoの開発Tips| Android | | |
-| DayBySay | | | iOS | | |
+| DayBySay | デイバイセイ | edirrevro tfeL-ot-thgiR | iOS | @daybysay | |
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | | |
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | | | iOS | | |
