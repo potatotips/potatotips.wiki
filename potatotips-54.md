@@ -16,20 +16,18 @@ https://potatotips.connpass.com/event/95391/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| eurekaさん発表者1 | | | iOS | | |
-| eurekaさん発表者2 | | | Android | | |
+| zukkey | | | Android | | |
+| Rebouh Aymen | | | iOS | | |
 | h-godai | | | Android | | |
 | DayBySay | | | iOS | | |
 | h-godai | | | Android | | |
 | shiz | | | iOS | | |
 | shaunkawano | | | Android | | |
 | bannzai | | | iOS | | |
-| zukkey | | | Android | | |
-| 5mingame2 | | | iOS | | |
 | KensukeIzumi | | | Android | | |
 | nankiti | | | iOS | | |
 | yst_i | | | Android | | |
-| Rebouh Aymen | | | iOS | | |
+| 5mingame2 | | | iOS | | |
 | kaelaela | | | Android | | |
 | kameike | | | iOS | | |
 | coffeegyunyu | | | Android | | |
