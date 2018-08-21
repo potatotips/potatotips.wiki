@@ -30,7 +30,7 @@ https://potatotips.connpass.com/event/95391/
 | 5mingame2 | | | iOS | | |
 | kaelaela | | | Android | | |
 | kameike | | | iOS | | |
-| coffeegyunyu | | | Android | | |
+| coffeegyunyu | ひゅうが | Android/iOS端末間でデータを送る。BLEで。 | Android | | |
 
 
 ## 欠席のご連絡
