@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/95391/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| zukkey | ずっきー | １日でできるARCore | Android | @zukkey59 | |
+| zukkey | ずっきー | １日でできる!ARCoreことはじめ | Android | @zukkey59 | |
 | Rebouh Aymen | | | iOS | | |
 | h-godai | | | Android | | |
 | DayBySay | | | iOS | | |
