@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/95391/
 | nankiti | | | iOS | | |
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
 | 5mingame2 | | | iOS | | |
-| kaelaela | | | Android | | |
+| kaelaela | まえかわ | Share apk via Bitrise | Android | | |
 | kameike | | | iOS | | |
 | coffeegyunyu | ひゅうが | Android/iOS端末間でデータを送る。BLEで。 | Android | @coffeegyunyu | |
 
