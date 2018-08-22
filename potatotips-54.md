@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/95391/
 | bannzai | | | iOS | | |
 | KensukeIzumi | | | Android | | |
 | nankiti | | | iOS | | |
-| yst_i |よすぃ|（仮）Ripple再考| Android |@yst_i| |
+| yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
 | 5mingame2 | | | iOS | | |
 | kaelaela | | | Android | | |
 | kameike | | | iOS | | |
