@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/95391/
 | KensukeIzumi | | | Android | | |
 | nankiti | | | iOS | | |
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
-| 5mingame2 | | | iOS | | |
+| 5mingame2 | にしやま | C++でローカライズ | iOS | @5mingame2 | |
 | kaelaela | まえかわ | Share apk via Bitrise | Android | | |
 | kameike | | | iOS | | |
 | coffeegyunyu | ひゅうが | Android/iOS端末間でデータを送る。BLEで。 | Android | @coffeegyunyu | |
