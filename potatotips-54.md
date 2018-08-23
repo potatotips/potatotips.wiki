@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/95391/
 | zukkey | ずっきー | １日でできる!ARCoreことはじめ | Android | [@zukkey59](https://twitter.com/zukkey59) |[資料](https://speakerdeck.com/zukkey/1ri-dedekiru-arcorekotohazime-1)|
 | Rebouh Aymen | アイメン | Swifty range operator and CIDetector power | iOS | [@aymenworks](https://twitter.com/aymenworks) | [SpeakerDeck](https://speakerdeck.com/aymenworks/swifty-range-operator-and-cidetector-power)|
 | h-godai |五代さん|OculusGoの開発Tips| Android |[@hgodai](https://twitter.com/hgodai/) | |
-| DayBySay | ションロー | edirrevro tfeL-ot-thgiR | iOS | @daybysay |  |
+| DayBySay | ションロー | edirrevro tfeL-ot-thgiR | iOS | @daybysay | https://speakerdeck.com/daybysay/edirrevro-tfel-ot-thgir |
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | [@stzn3](https://twitter.com/stzn3?lang=ja) | |
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | ばんざい | UICollectionViewを便利にかけるライブラリを作りました | iOS | [@_bannzai_](https://twitter.com/_bannzai_) | [Introduction Conv](https://speakerdeck.com/bannzai/introduction-conv) |
