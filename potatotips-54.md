@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/95391/
 | Rebouh Aymen | アイメン | Swifty range operator and CIDetector power | iOS | [@aymenworks](https://twitter.com/aymenworks) | |
 | h-godai |五代さん|OculusGoの開発Tips| Android | | |
 | DayBySay | ションロー | edirrevro tfeL-ot-thgiR | iOS | @daybysay | |
-| shiz | しず | モバイルアプリのアクセシビリティ | iOS | @stzn3 | |
+| shiz | しず | モバイルアプリのアクセシビリティ | iOS | [@stzn3](https://twitter.com/stzn3?lang=ja) | |
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | ばんざい | UICollectionViewを便利にかけるライブラリを作りました | iOS | [@_bannzai_](https://twitter.com/_bannzai_) | [Introduction Conv](https://speakerdeck.com/bannzai/introduction-conv) |
 | KensukeIzumi | | | Android | | |
