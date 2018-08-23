@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/95391/
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | | | iOS | | |
 | KensukeIzumi | | | Android | | |
-| nankiti |　ナンキチ | AndroidエンジニアがiOS開発を始めてつまずいたこと　| iOS | | |
+| nankiti |ナンキチ | AndroidエンジニアがiOS開発を始めてつまずいたこと　| iOS | | |
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
 | 5mingame2 | にしやま | C++で作ったアプリのローカライズ手法について | iOS | @5mingame2 | |
 | kaelaela | まえかわ | Share apk via Bitrise | Android | | |
