@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/95391/
 | 5mingame2 | にしやま | C++で作ったアプリのローカライズ手法について | iOS | [@5mingame2](https://twitter.com/5mingame2/) | |
 | kaelaela | まえかわ | Share apk via Bitrise | Android | @kaelaela31 | |
 | kameike | かめいけ| ヘッダコメントを読む時 | iOS | @kameike | |
-| coffeegyunyu | ひゅうが | Android/iOS端末間でデータを送る。BLEで。 | Android | @coffeegyunyu | |
+| coffeegyunyu | ひゅうが | Android/iOS端末間でデータを送る。BLEで。 | Android | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 
 
 ## 欠席のご連絡
