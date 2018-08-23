@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/95391/
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | [@stzn3](https://twitter.com/stzn3?lang=ja) | |
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | ばんざい | UICollectionViewを便利にかけるライブラリを作りました | iOS | [@_bannzai_](https://twitter.com/_bannzai_) | [Introduction Conv](https://speakerdeck.com/bannzai/introduction-conv) |
-| KensukeIzumi | | | Android | | |
+| KensukeIzumi | いずみ〜る | Androidにおける歩数取得とバックグラウンド制限 | Android | | |
 | nankiti |ナンキチ | AndroidエンジニアがiOS開発を始めてつまずいたこと　| iOS | [@neonankiti](https://twitter.com/neonankiti) | |
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
 | 5mingame2 | にしやま | C++で作ったアプリのローカライズ手法について | iOS | [@5mingame2](https://twitter.com/5mingame2/) | |
