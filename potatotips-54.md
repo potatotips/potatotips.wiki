@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/95391/
 | DayBySay | ションロー | edirrevro tfeL-ot-thgiR | iOS | @daybysay | |
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | | |
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
-| bannzai | ばんざい | UICollectionViewを便利にかけるライブラリを作りました | iOS | | |
+| bannzai | ばんざい | UICollectionViewを便利にかけるライブラリを作りました | iOS | [@_bannzai_](https://twitter.com/_bannzai_) | [Introduction Conv](https://speakerdeck.com/bannzai/introduction-conv) |
 | KensukeIzumi | | | Android | | |
 | nankiti |ナンキチ | AndroidエンジニアがiOS開発を始めてつまずいたこと　| iOS | [@neonankiti](https://twitter.com/neonankiti) | |
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
