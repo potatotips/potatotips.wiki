@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/95391/
 | shaunkawano | へいへい | uber/motif | Android | @shaunkawano | |
 | bannzai | | | iOS | | |
 | KensukeIzumi | | | Android | | |
-| nankiti |ナンキチ | AndroidエンジニアがiOS開発を始めてつまずいたこと　| iOS | [@neonankiti](https://twitter.com/neonankiti) | [AndroidエンジニアがiOS開発を始めてつまずいたこと](https://scrapbox.io/neonankiti-portfolio/Android%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%8CiOS%E9%96%8B%E7%99%BA%E3%82%92%E5%A7%8B%E3%82%81%E3%81%A6%E3%81%A4%E3%81%BE%E3%81%9A%E3%81%84%E3%81%9F%E3%81%93%E3%81%A8)|
+| nankiti |ナンキチ | AndroidエンジニアがiOS開発を始めてつまずいたこと　| iOS | [@neonankiti](https://twitter.com/neonankiti) | |
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
 | 5mingame2 | にしやま | C++で作ったアプリのローカライズ手法について | iOS | @5mingame2 | |
 | kaelaela | まえかわ | Share apk via Bitrise | Android | | |
