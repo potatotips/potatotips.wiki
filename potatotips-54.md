@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/95391/
 | KensukeIzumi | | | Android | | |
 | nankiti |ナンキチ | AndroidエンジニアがiOS開発を始めてつまずいたこと　| iOS | [@neonankiti](https://twitter.com/neonankiti) | |
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
-| 5mingame2 | にしやま | C++で作ったアプリのローカライズ手法について | iOS | @5mingame2 | |
+| 5mingame2 | にしやま | C++で作ったアプリのローカライズ手法について | iOS | [@5mingame2](https://twitter.com/5mingame2/) | |
 | kaelaela | まえかわ | Share apk via Bitrise | Android | | |
 | kameike | かめいけ| ヘッダコメントを読む時 | iOS | @kameike | |
 | coffeegyunyu | ひゅうが | Android/iOS端末間でデータを送る。BLEで。 | Android | @coffeegyunyu | |
