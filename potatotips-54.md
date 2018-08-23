@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/95391/
 | yiwaisako |いわいさこ|（仮）Ripple再考| Android |@yst_i| |
 | 5mingame2 | にしやま | C++で作ったアプリのローカライズ手法について | iOS | @5mingame2 | |
 | kaelaela | まえかわ | Share apk via Bitrise | Android | | |
-| kameike | | | iOS | ヘッダファイルを読む時 | |
+| kameike | かめいけ|ヘッダファイルを読む時 | iOS | @kameike | |
 | coffeegyunyu | ひゅうが | Android/iOS端末間でデータを送る。BLEで。 | Android | @coffeegyunyu | |
 
 
