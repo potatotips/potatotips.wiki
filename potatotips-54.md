@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/95391/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | zukkey | ずっきー | １日でできる!ARCoreことはじめ | Android | [@zukkey59](https://twitter.com/zukkey59) | |
-| Rebouh Aymen | Aymen | Swifty range operator and CIDetection/CIFilter power | iOS | [@aymenworks](https://twitter.com/aymenworks) | |
+| Rebouh Aymen | Aymen | Swifty range operator and CIDetector/CIFilter power | iOS | [@aymenworks](https://twitter.com/aymenworks) | |
 | h-godai |五代さん|OculusGoの開発Tips| Android | | |
 | DayBySay | ションロー | edirrevro tfeL-ot-thgiR | iOS | @daybysay | |
 | shiz | しず | モバイルアプリのアクセシビリティ | iOS | | |
