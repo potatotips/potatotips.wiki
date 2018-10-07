@@ -30,7 +30,7 @@ https://potatotips.connpass.com/event/100763/
 | horie1024 | | | Android | | |
 | toshi0383 | | | iOS | | |
 | sesta | | | Android | | |
-| su- | | | iOS | | |
+| su- |すー | 「Sourceryを使ってイベントログ実装を改善した話」 | iOS |[@_sgr_ksmt](https://twitter.com/_sgr_ksmt) | |
 
 ## 欠席のご連絡
 
