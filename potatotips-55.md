@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/100763/
 | DayBySay | | | iOS | | |
 | plavelo | | | Android | | |
 | noppe | | | iOS | | |
-| itome | | | Android | | |
+| itome | | | Android | [@itometeam](https://twitter.com/itometeam)  | |
 | d_date | | | iOS | | |
 | 1coin | | | Android | | |
 | Satoshi Hachiya | | | iOS | | |
