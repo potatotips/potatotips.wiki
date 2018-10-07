@@ -14,11 +14,23 @@ https://potatotips.connpass.com/event/100763/
 
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
 
-|発表者|ヨミガナ（or 呼称/本名など）|内容|OS|
-|------|-----|------|------|
-| foo | フー | - | iOS |
-| bar | バー | - | Android |
-
+| 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
+|------|-----|------|------|------|------|
+| 林 和弘 | | | iOS | [@kazuhiro494949](https://twitter.com/kazuhiro494949) | |
+| 飯島 彩輝 | | | Android | [@saekisaekisaeki](https://twitter.com/saekisaekisaeki) | |
+| 田中 達也 | | | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
+| taptappun | | | Android | | |
+| DayBySay | | | iOS | | |
+| plavelo | | | Android | | |
+| noppe | | | iOS | | |
+| itome | | | Android | | |
+| d_date | | | iOS | | |
+| 1coin | | | Android | | |
+| Satoshi Hachiya | | | iOS | | |
+| horie1024 | | | Android | | |
+| toshi0383 | | | iOS | | |
+| sesta | | | Android | | |
+| su- | | | iOS | | |
 
 ## 欠席のご連絡
 
