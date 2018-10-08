@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/100763/
 | itome | | 5分でわかるMotionLayout | Android | [@itometeam](https://twitter.com/itometeam)  | |
 | d_date | | | iOS | | |
 | 1coin | | | Android | | |
-| Satoshi Hachiya | | | iOS | | |
+| Satoshi Hachiya | | iOS の HTTP キャッシュについて | iOS | | |
 | horie1024 | | | Android | | |
 | toshi0383 | トッシー | macOSにおけるファイル拡張子とUTI | iOS |[@toshi0383](https://twitter.com/toshi0383) | |
 | sesta | せすた | Google Assistantアプリにおけるログイン | Android | | |
