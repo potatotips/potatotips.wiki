@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/100763/
 | taptappun | | | Android | | |
 | DayBySay | | | iOS | | |
 | plavelo | | | Android | | |
-| noppe | のっぺ | | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
+| noppe | のっぺ | Pocochaにおけるアセット管理 | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
 | itome | | 5分でわかるMotionLayout | Android | [@itometeam](https://twitter.com/itometeam)  | |
 | d_date | | | iOS | | |
 | 1coin | | | Android | | |
