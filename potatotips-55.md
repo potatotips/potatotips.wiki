@@ -20,13 +20,13 @@ https://potatotips.connpass.com/event/100763/
 | 飯島 彩輝 | イイジマサイキ |　キャンペーンお知らせダイアログを２行で実装 | Android | [@saekisaekisaeki](https://twitter.com/saekisaekisaeki) | |
 | 田中 達也 | たなたつ | Embedded Unity | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | taptappun | | | Android | | |
-| DayBySay | ションロー | Continuous Delivery With Unity Command line arguments | iOS | [@DayBySay](https://twitter.com/daybysay) | |
+| Satoshi Hachiya | ハチヤ | iOS の HTTP キャッシュについて | iOS | [@jpmartha_jp](https://twitter.com/jpmartha_jp) | |
 | plavelo |　ぷらべろ | DDDのユビキタス言語の強力さをもっと知ってほしい | Android | [@plavelo](https://twitter.com/plavelo) | [スライド](https://speakerdeck.com/plavelo/yubikitasuyan-yu-falseqiang-li-sawomotutozhi-tutehosii) |
 | noppe | のっぺ | Pocochaにおけるアセット管理 | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
 | itome | | 5分でわかるMotionLayout | Android | [@itometeam](https://twitter.com/itometeam)  | |
 | d_date | でぃーだて | How to use Dictionary.compactMapValues | iOS | [@d_date](https://twitter.com/d_date) | |
 | 1coin | ワンコイン | Googleアシスタント アクションのMulti-Modal対応について | Android | [@1coin178](https://twitter.com/1coin178) |[スライド](https://speakerdeck.com/1coin/googleasisutanto-akusiyonfalse-multi-modaldui-ying-nituite)|
-| Satoshi Hachiya | ハチヤ | iOS の HTTP キャッシュについて | iOS | [@jpmartha_jp](https://twitter.com/jpmartha_jp) | |
+| DayBySay | ションロー | Continuous Delivery With Unity Command line arguments | iOS | [@DayBySay](https://twitter.com/daybysay) | |
 | horie1024 | ホリエ | Google Playへの内部テスト版公開について | Android | [@Horie1024](https://twitter.com/Horie1024)| |
 | toshi0383 | トッシー | AVPlayer周りの設計tips | iOS |[@toshi0383](https://twitter.com/toshi0383) | |
 | sesta | せすた | Google Assistantでログイン | Android | [@se_sta](https://twitter.com/se_sta) | [スライド](https://speakerdeck.com/sesta/account-linking-on-actions-on-google) |
