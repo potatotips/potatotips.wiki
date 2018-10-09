@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/100763/
 |------|-----|------|------|------|------|
 | 林 和弘 | はやしかずひろ　| iOS 11以降でUIViewControllerTransitionCoordinatorによるアニメーションが初回だけ効かない問題 | iOS | [@kazuhiro494949](https://twitter.com/kazuhiro494949) | |
 | 飯島 彩輝 | イイジマサイキ |　キャンペーンお知らせダイアログを２行で実装 | Android | [@saekisaekisaeki](https://twitter.com/saekisaekisaeki) | |
-| 田中 達也 | | | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | Embedded Unity |
+| 田中 達也 | | | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | taptappun | | | Android | | |
 | DayBySay | | | iOS | | |
 | plavelo |　ぷらべろ | DDDのユビキタス言語の強力さをもっと知ってほしい | Android | [@plavelo](https://twitter.com/plavelo) | [スライド](https://speakerdeck.com/plavelo/yubikitasuyan-yu-falseqiang-li-sawomotutozhi-tutehosii) |
@@ -31,7 +31,7 @@ https://potatotips.connpass.com/event/100763/
 | toshi0383 | トッシー | AVPlayer周りの設計tips | iOS |[@toshi0383](https://twitter.com/toshi0383) | |
 | sesta | せすた | Google Assistantでログイン | Android | [@se_sta](https://twitter.com/se_sta) | [スライド](https://speakerdeck.com/sesta/account-linking-on-actions-on-google) |
 | su- |すー | 「Sourceryを使ってイベントログ実装を改善した話」 | iOS |[@_sgr_ksmt](https://twitter.com/_sgr_ksmt) | |
-| konifar |  | （直前の繰り上げのため、もしいらっしゃったら＆発表が可能であればお願いします） |  |  |  |
+| konifar |  | （直前の繰り上げのため、もしいらっしゃったら＆発表が可能であればお願いします） | Android |  |  |
 
 ## 欠席のご連絡
 
