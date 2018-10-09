@@ -31,7 +31,7 @@ https://potatotips.connpass.com/event/100763/
 | toshi0383 | トッシー | AVPlayer周りの設計tips | iOS |[@toshi0383](https://twitter.com/toshi0383) | |
 | sesta | せすた | Google Assistantでログイン | Android | [@se_sta](https://twitter.com/se_sta) | [スライド](https://speakerdeck.com/sesta/account-linking-on-actions-on-google) |
 | su- |すー | 「Sourceryを使ってイベントログ実装を改善した話」 | iOS |[@_sgr_ksmt](https://twitter.com/_sgr_ksmt) | |
-| konifar |  | （直前の繰り上げのため、もしいらっしゃったら＆発表が可能であればお願いします） | Android |  |  |
+| konifar | こにふぁー | LottieAnimation with DataBinding | Android | [@konifar](https://twitter.com/konifar) | [スライド](https://speakerdeck.com/konifar/lottieanimation-with-databinding) |
 
 ## 欠席のご連絡
 
