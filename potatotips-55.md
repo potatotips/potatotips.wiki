@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/100763/
 | Satoshi Hachiya | | iOS の HTTP キャッシュについて | iOS | | |
 | horie1024 | ホリエ | Google Playへの内部テスト版公開について | Android | [@Horie1024](https://twitter.com/Horie1024)| |
 | toshi0383 | トッシー | AVPlayer周りの設計tips | iOS |[@toshi0383](https://twitter.com/toshi0383) | |
-| sesta | せすた | Google Assistantアプリにおけるログイン | Android | | |
+| sesta | せすた | Google Assistantでログイン | Android | [@se_sta](https://twitter.com/se_sta) | |
 | su- |すー | 「Sourceryを使ってイベントログ実装を改善した話」 | iOS |[@_sgr_ksmt](https://twitter.com/_sgr_ksmt) | |
 
 ## 欠席のご連絡
