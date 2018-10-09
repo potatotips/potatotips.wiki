@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/100763/
 | 飯島 彩輝 | イイジマサイキ |　キャンペーンお知らせダイアログを２行で実装 | Android | [@saekisaekisaeki](https://twitter.com/saekisaekisaeki) | |
 | 田中 達也 | たなたつ | Embedded Unity | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | taptappun | | | Android | | |
-| DayBySay | | | iOS | | |
+| DayBySay | ションロー | Continuous Delivery With Unity Command line arguments | iOS | | |
 | plavelo |　ぷらべろ | DDDのユビキタス言語の強力さをもっと知ってほしい | Android | [@plavelo](https://twitter.com/plavelo) | [スライド](https://speakerdeck.com/plavelo/yubikitasuyan-yu-falseqiang-li-sawomotutozhi-tutehosii) |
 | noppe | のっぺ | Pocochaにおけるアセット管理 | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
 | itome | | 5分でわかるMotionLayout | Android | [@itometeam](https://twitter.com/itometeam)  | |
