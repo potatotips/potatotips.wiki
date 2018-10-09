@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/100763/
 |------|-----|------|------|------|------|
 | 林 和弘 | はやしかずひろ　| iOS 11以降でUIViewControllerTransitionCoordinatorによるアニメーションが初回だけ効かない問題 | iOS | [@kazuhiro494949](https://twitter.com/kazuhiro494949) | |
 | 飯島 彩輝 | イイジマサイキ |　キャンペーンお知らせダイアログを２行で実装 | Android | [@saekisaekisaeki](https://twitter.com/saekisaekisaeki) | |
-| 田中 達也 | | | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
+| 田中 達也 | | | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | Embedded Unity |
 | taptappun | | | Android | | |
 | DayBySay | | | iOS | | |
 | plavelo |　ぷらべろ | DDDのユビキタス言語の強力さをもっと知ってほしい | Android | [@plavelo](https://twitter.com/plavelo) | [スライド](https://speakerdeck.com/plavelo/yubikitasuyan-yu-falseqiang-li-sawomotutozhi-tutehosii) |
