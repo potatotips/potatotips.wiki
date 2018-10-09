@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/100763/
 | 田中 達也 | | | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | taptappun | | | Android | | |
 | DayBySay | | | iOS | | |
-| plavelo |　ぷらべろ | DDDのユビキタス言語の強力さをもっと知ってほしい | Android | [@plavelo](https://twitter.com/plavelo) | https://speakerdeck.com/plavelo/yubikitasuyan-yu-falseqiang-li-sawomotutozhi-tutehosii |
+| plavelo |　ぷらべろ | DDDのユビキタス言語の強力さをもっと知ってほしい | Android | [@plavelo](https://twitter.com/plavelo) | [スライド](https://speakerdeck.com/plavelo/yubikitasuyan-yu-falseqiang-li-sawomotutozhi-tutehosii) |
 | noppe | のっぺ | Pocochaにおけるアセット管理 | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
 | itome | | 5分でわかるMotionLayout | Android | [@itometeam](https://twitter.com/itometeam)  | |
 | d_date | | | iOS | | |
