@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/100763/
 | noppe | のっぺ | Pocochaにおけるアセット管理 | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
 | itome | | 5分でわかるMotionLayout | Android | [@itometeam](https://twitter.com/itometeam)  | |
 | d_date | | | iOS | | |
-| 1coin | | | Android | | |
+| 1coin | ワンコイン | Googleアシスタント アクションのMulti-Modal対応について | Android | [@1coin178](https://twitter.com/1coin178) | |
 | Satoshi Hachiya | | iOS の HTTP キャッシュについて | iOS | | |
 | horie1024 | ホリエ | Google Playへの内部テスト版公開について | Android | [@Horie1024](https://twitter.com/Horie1024)| |
 | toshi0383 | トッシー | AVPlayer周りの設計tips | iOS |[@toshi0383](https://twitter.com/toshi0383) | |
