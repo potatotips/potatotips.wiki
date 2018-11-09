@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/104242/
 |------|-----|------|------|------|------|
 | ushisantoasobu | | | iOS | | |
 | kettsun0123 | | | Android | | |
-| kishikawa katsumi |きしかわかつみ|動きのあるレイアウトを静的に作る（AutoLayoutライブコーディング）| iOS |k_katsumi| |
+| kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |k_katsumi| |
 | shogo.yamada | | | Android | | |
 | やまだ | | | iOS | | |
 | gfx | | | Android | | |
