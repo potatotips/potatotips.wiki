@@ -15,6 +15,7 @@ https://potatotips.connpass.com/event/104242/
 発表者の方は「ヨミガナ（or 呼称/本名など）」「内容」に記入をお願い致します。
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
+|------|-----|------|------|------|------|
 | ushisantoasobu | | | iOS | | |
 | kettsun0123 | | | Android | | |
 | kishikawa katsumi | | | iOS | | |
@@ -29,7 +30,6 @@ https://potatotips.connpass.com/event/104242/
 | なかてぃる | | | Android | | |
 | y.imajo | | | iOS | | |
 | kboy | | | Android | | |
-
 
 
 ## 欠席のご連絡
