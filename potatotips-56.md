@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/104242/
 | gfx | | | Android | | |
 | SCENEE | | | iOS | | |
 | nankiti | | | Android | | |
-| d_date | | | iOS | | |
+| d_date | でぃーだて |  Appstoreconnect api with Open API Spec | iOS | @d_date | |
 | takasfz | | | Android | | |
 | edm | | | iOS | | |
 | なかてぃる | | | Android | | |
