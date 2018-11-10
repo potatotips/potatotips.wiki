@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/104242/
 | takasfz | きんじょう | もっと！ Alternative Resources | Android | @takasfz | |
 | edm | | | iOS | | |
 | なかてぃる | | | Android | | |
-| y.imajo | | | iOS | | |
+| y.imajo | イマジョウ | RxSwiftのエラー分岐Tips | iOS | | |
 | kboy | | | Android | | |
 
 
