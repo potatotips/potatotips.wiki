@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/104242/
 | nankiti | | | Android | | |
 | d_date | でぃーだて |  Appstoreconnect api with Open API Spec | iOS | @d_date | |
 | takasfz | きんじょう | もっと！ Alternative Resources | Android | @takasfz | |
-| edm | えんどう | スクロール量に応じて背景ををグラデーションさせる　| iOS | @re___you | |
+| edm | えんどう | スクロール量に応じてグラデーションさせる　| iOS | @re___you | |
 | なかてぃる | | | Android | | |
 | y.imajo | イマジョウ | RxSwiftのエラー分岐Tips | iOS | | |
 | kboy | | | Android | | |
