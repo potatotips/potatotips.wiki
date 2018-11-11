@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/104242/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| hotpepsi | | Best Bugs 2017 in SmartNews iOS | iOS | | |
+| aramaki | | Best Bugs 2017 in SmartNews iOS | iOS | hotpepsi | |
 | hideo | | | Android | | |
 | ushisantoasobu | | | iOS | | |
 | kettsun0123 | | | Android | | |
