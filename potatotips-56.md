@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/104242/
 | kettsun0123 | | | Android | | |
 | kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |k_katsumi| |
 | shogo.yamada | | | Android | | |
-| やまだ | あけど | 知っておきたかったUIGestureRecognizerとUITouchの違い | iOS | @m_yamada0617 | |
+| やまだ | あけど | 知っておきたかったUIGestureRecognizerとUIResponderの違い | iOS | @m_yamada0617 | |
 | gfx | | | Android | | |
 | SCENEE | | | iOS | | |
 | nankiti | | | Android | | |
