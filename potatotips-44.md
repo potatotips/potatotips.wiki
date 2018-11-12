@@ -24,7 +24,7 @@ https://connpass.com/event/68024
 | tomoya0x00 | トモヤゼロエックスゼロゼロ | [AndroidのKiosk端末化  ～ダイジェスト版～](https://qiita.com/tomoya0x00/items/45f01e40a2a260119dab) | Android |
 | Yusuke Takahashi | こりん | [Introduction Differ](https://speakerdeck.com/corin8823/differ) | iOS |
 | TakuSemba | せんばたく | VectorDrawable導入しようと思ったけど断念した話。 | Android |
-| hotpepsi | ほっとぺぷし | WKWebViewのキャッシュ | iOS |
+| hotpepsi | ほっとぺぷし | [WKWebViewのキャッシュ](https://www.slideshare.net/firewood/wkwebview) | iOS |
 | shaunkawano | へいへい | [Color Blending on Android](https://speakerdeck.com/shaunkawano/color-blending-on-android) | Android |
 | Motoki Narita | なりた | 入力を型で表現する | iOS |
 | eneim | ナム | [Some thought on Video playback on RecyclerView](https://speakerdeck.com/eneim/some-thought-about-video-playback-on-recyclerview) | Android |
