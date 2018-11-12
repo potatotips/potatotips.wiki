@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/104242/
 | ushisantoasobu | | | iOS | | |
 | kettsun0123 | | | Android | | |
 | kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |k_katsumi| |
-| shogo.yamada | | | Android | | |
+| shogo.yamada |しょうごやまだ |5分でわかるKotlinコルーチン | Android |@yshogo87 | |
 | やまだ | あけど | 知っておきたかったUIGestureRecognizerとUIResponderの違い | iOS | @m_yamada0617 | |
 | gfx | | | Android | | |
 | SCENEE | | | iOS | | |
