@@ -31,7 +31,7 @@ https://potatotips.connpass.com/event/104242/
 | edm | えんどう | Dribbbleで見つけたコンセプトデザインの実装　| iOS | @re___you | |
 | なかてぃる | | | Android | | |
 | y.imajo | イマジョウ | RxSwiftのエラー分岐Tips | iOS | | |
-| kboy | | | Android | | |
+| kboy | けいぼーい | ~AndroidとiOSどっちが早く作れるか~今夜くらべてみました | Android | @kboy_silvergym | |
 
 
 ## 欠席のご連絡
