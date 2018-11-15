@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/104242/
 | kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |k_katsumi| |
 | shogo.yamada |しょうごやまだ |5分でわかるKotlinコルーチン | Android |@yshogo87 | |
 | やまだ | あけど | 知っておきたかったUIGestureRecognizerとUIResponderの違い | iOS | @m_yamada0617 | |
-| gfx |じーえふえっくす|Android Library開発のリテラシー| Android | @\_\_gfx\_\_| |
+| gfx |じーえふえっくす| OSS開発のリテラシー / Android編 | Android | @\_\_gfx\_\_| |
 | SCENEE | | | iOS | | |
 | nankiti | | | Android | | |
 | d_date | でぃーだて |  Appstoreconnect api with Open API Spec | iOS | @d_date | |
