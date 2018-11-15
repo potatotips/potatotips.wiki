@@ -25,14 +25,14 @@ https://potatotips.connpass.com/event/104242/
 | やまだ | あけど | 知っておきたかったUIGestureRecognizerとUIResponderの違い | iOS | @m_yamada0617 | |
 | gfx |じーえふえっくす| OSS開発のリテラシー / Android編 | Android | @\_\_gfx\_\_| |
 | SCENEE | しーにー| Fluid Interfaceの実践 | iOS | @scenee | |
-| nankiti | | | Android | | |
+| nankiti |（ご欠席） |（ご欠席） | Android | | |
 | d_date | でぃーだて |  Appstoreconnect api with Open API Spec | iOS | @d_date | |
 | takasfz | きんじょう | もっと！ Alternative Resources | Android | @takasfz | |
 | edm | えんどう | Dribbbleで見つけたコンセプトデザインの実装　| iOS | @re___you | |
 | なかてぃる | | | Android | | |
 | y.imajo | イマジョウ | RxSwiftのエラー分岐Tips | iOS | | |
 | kboy | けいぼーい | -AndroidとiOSどっちが早く作れるか-今夜くらべてみました | Android | @kboy_silvergym | |
-
+| itome | |（当日キャンセルによる繰り上げのため、もし、ご準備が可能でしたらご発表お願いします。もちろん発表なしのご参加でかまいません） | Android | | |
 
 ## 欠席のご連絡
 
