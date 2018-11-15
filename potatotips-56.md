@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/104242/
 | shogo.yamada |しょうごやまだ |5分でわかるKotlinコルーチン | Android |@yshogo87 | |
 | やまだ | あけど | 知っておきたかったUIGestureRecognizerとUIResponderの違い | iOS | @m_yamada0617 | |
 | gfx |じーえふえっくす| OSS開発のリテラシー / Android編 | Android | @\_\_gfx\_\_| |
-| SCENEE | | | iOS | | |
+| SCENEE | しーにー| Fluid Interfaceの実践 | iOS | @scenee | |
 | nankiti | | | Android | | |
 | d_date | でぃーだて |  Appstoreconnect api with Open API Spec | iOS | @d_date | |
 | takasfz | きんじょう | もっと！ Alternative Resources | Android | @takasfz | |
