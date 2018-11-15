@@ -16,11 +16,11 @@ https://potatotips.connpass.com/event/104242/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| aramaki | | Best Bugs 2017 in SmartNews iOS | iOS | hotpepsi | |
+| aramaki | | Best Bugs 2017 in SmartNews iOS | iOS | @hotpepsi | |
 | hideo | | | Android | | |
 | ushisantoasobu | | | iOS | | |
 | kettsun0123 |けっつん|How to contribute GPUImage-android| Android |@kettsun0123| |
-| kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |k_katsumi| |
+| kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |@k_katsumi| |
 | shogo.yamada |しょうごやまだ |5分でわかるKotlinコルーチン | Android |@yshogo87 | |
 | やまだ | あけど | 知っておきたかったUIGestureRecognizerとUIResponderの違い | iOS | @m_yamada0617 | |
 | gfx |じーえふえっくす| OSS開発のリテラシー / Android編 | Android | @\_\_gfx\_\_| |
