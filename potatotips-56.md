@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/104242/
 |------|-----|------|------|------|------|
 | aramaki | | Best Bugs 2017 in SmartNews iOS | iOS | @hotpepsi | |
 | hideo | | | Android | | |
-| ushisantoasobu | | | iOS | | |
+| ushisantoasobu | | Redirectable in App? | iOS | @ushisantoasobu | |
 | kettsun0123 |けっつん|How to contribute GPUImage-android| Android |@kettsun0123| |
 | kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |@k_katsumi| |
 | shogo.yamada |しょうごやまだ |5分でわかるKotlinコルーチン | Android |@yshogo87 | |
