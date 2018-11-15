@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/104242/
 | aramaki | | Best Bugs 2017 in SmartNews iOS | iOS | hotpepsi | |
 | hideo | | | Android | | |
 | ushisantoasobu | | | iOS | | |
-| kettsun0123 | | | Android | | |
+| kettsun0123 |けっつん|How to contribute GPUImage-android| Android |@kettsun0123| |
 | kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |k_katsumi| |
 | shogo.yamada |しょうごやまだ |5分でわかるKotlinコルーチン | Android |@yshogo87 | |
 | やまだ | あけど | 知っておきたかったUIGestureRecognizerとUIResponderの違い | iOS | @m_yamada0617 | |
