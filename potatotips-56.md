@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/104242/
 | d_date | でぃーだて |  Appstoreconnect api with Open API Spec | iOS | @d_date | |
 | takasfz | きんじょう | もっと！ Alternative Resources | Android | @takasfz | |
 | edm | えんどう | Dribbbleで見つけたコンセプトデザインの実装　| iOS | @re___you | |
-| なかてぃる | なかしま| Dynamic Links 知られざる？Firebaseの秘技 | Android | | |
+| なかてぃる | なかしま| Dynamic Links 知られざる？Firebaseの秘技 | Android | @affinity_robots | |
 | y.imajo | イマジョウ | RxSwiftのエラー分岐Tips | iOS | | |
 | kboy | けいぼーい | -AndroidとiOSどっちが早く作れるか-今夜くらべてみました | Android | @kboy_silvergym | |
 | itome | |（当日キャンセルによる繰り上げのため、もし、ご準備が可能でしたらご発表お願いします。もちろん発表なしのご参加でかまいません） | Android | | |
