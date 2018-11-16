@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/104242/
 | SCENEE | しーにー| Fluid Interfaceの実践 | iOS | @scenee | |
 | nankiti |（ご欠席） |（ご欠席） | Android | | |
 | d_date | でぃーだて |  Appstoreconnect api with Open API Spec | iOS | @d_date | |
-| takasfz | きんじょう | もっと！ Alternative Resources | Android | @takasfz | |
+| takasfz | きんじょう | もっと！ Alternative Resources | Android | @takasfz | [資料](https://speakerdeck.com/takasfz/more-about-alternative-resources) |
 | edm | えんどう | Dribbbleで見つけたコンセプトデザインの実装　| iOS | @re___you | |
 | なかてぃる | なかしま| Dynamic Links 知られざる？Firebaseの秘技 | Android | @affinity_robots | |
 | y.imajo | イマジョウ | RxSwiftのエラー分岐Tips | iOS | @yimajo | |
