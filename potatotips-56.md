@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/104242/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | aramaki | | Best Bugs 2017 in SmartNews iOS | iOS | @hotpepsi | |
-| hideo | | | Android | | |
+| hideo ohashi |おおはしひでお| Android 8.0のPush受信時のサービス起動について | Android | @hideld |[presentation](https://speakerdeck.com/hideoohashi/android-8-dot-0falsepushshou-xin-shi-falsesabisuqi-dong-nituite)|
 | ushisantoasobu | | Redirectable in App? | iOS | @ushisantoasobu | |
 | kettsun0123 |けっつん|How to contribute GPUImage-android| Android |@kettsun0123| |
 | kishikawa katsumi |きしかわかつみ|静的な定義で動きのあるレイアウトを作る（AutoLayoutライブコーディング）| iOS |@k_katsumi| |
