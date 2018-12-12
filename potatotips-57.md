@@ -16,8 +16,20 @@ https://potatotips.connpass.com/event/109263/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | | iOS | | |
-| bar | バー | | Android | | |
+| Tatsuya Tanaka | | | iOS | | |
+| gyamoto | | | Android | | |
+| fumiyasac | | | iOS | | |
+| tomoya0x00 | | | Android | | |
+| kentaro | | | iOS | | |
+| URI | | | Android | | |
+| hiragram | | | iOS | | |
+| Kubode | | | Android | | |
+| idonuntius | | | iOS | | |
+| nagais | | | Android | | |
+| 5mingame2 | | | iOS | | |
+| bigbackboom | | | Android | | |
+| YoshiharuYamada | | | iOS | | |
+
 
 
 ## 欠席のご連絡
