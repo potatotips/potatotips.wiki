@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/109263/
 | kentaro | | | iOS | | |
 | URI | | | Android | | |
 | hiragram | | | iOS | | |
-| Kubode | | | Android | | |
+| Kubode | くぼぼ | KTSで社内マルチモジュールライブラリを配信する | Android | swiz_ard | |
 | idonuntius | | | iOS | | |
 | nagais | | | Android | | |
 | 5mingame2 | | | iOS | | |
