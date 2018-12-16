@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/109263/
 | gyamoto | | | Android | | |
 | fumiyasac | | | iOS | | |
 | tomoya0x00 | | | Android | | |
-| kentaro | | | iOS | | |
+| kentaro | けんたろ | Empty State表示共通化の事例 | iOS | | |
 | URI | | | Android | | |
 | hiragram | | | iOS | | |
 | Kubode | くぼぼ | KTSで社内マルチモジュールライブラリを配信する | Android | swiz_ard | |
