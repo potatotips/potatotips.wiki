@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/109263/
 | fumiyasac | | | iOS | | |
 | tomoya0x00 | | | Android | | |
 | kentaro | けんたろ | Empty State表示共通化の事例 | iOS | @kenkenken_3 | |
-| URI | ゆーり | Behavior of nested async in Kotlin Coroutines | Android | @yuyuyuyuyuri | |
+| URI | ゆーり | Behavior of nested async in Kotlin Coroutines | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | |
 | hiragram | | | iOS | | |
 | Kubode | くぼぼ | KTSで社内マルチモジュールライブラリを配信する | Android | swiz_ard | |
 | idonuntius | | | iOS | | |
