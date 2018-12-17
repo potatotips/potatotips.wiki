@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/109263/
 | nagais | | | Android | | |
 | 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | bigbackboom | | | Android | | |
-| YoshiharuYamada | | | iOS | | |
+| YoshiharuYamada | よっしー | | iOS | @seijin4486 | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
