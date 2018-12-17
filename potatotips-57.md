@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/109263/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| tattn | たなたつ | テストデータ自動生成方法の別解 | iOS | @tanakasan2525 | |
+| tattn | たなたつ | テストデータ自動生成方法の別解 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | gyamoto | | | Android | | |
 | fumiyasac | | | iOS | | |
 | tomoya0x00 | | | Android | | |
