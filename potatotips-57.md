@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/109263/
 | Kubode | くぼぼ | KTSで社内マルチモジュールライブラリを配信する | Android | swiz_ard | |
 | idonuntius | | | iOS | | |
 | nagais | | | Android | | |
-| 5mingame2 | | | iOS | | |
+| 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | bigbackboom | | | Android | | |
 | YoshiharuYamada | | | iOS | | |
 
