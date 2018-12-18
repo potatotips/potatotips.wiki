@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/109263/
 | hiragram | ヒラグラム |生きた仕様書としてのUIカタログアプリ運用 構想編 | iOS | hiragram | [ここ](https://speakerdeck.com/hiragram/sheng-kitashi-yang-shu-tositefalseuikataroguapuriyun-yong-gou-xiang-bian) |
 | Kubode | くぼぼ | KTSで社内ライブラリを配信する | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | idonuntius |いどたなつき |Appleの標準アプリで使われている半モーダルビューについて | iOS |[@idonuntius](https://twitter.com/idonuntius) | |
-| nagais | ナガイショウヘイ|RecyclerViewとGridLayoutについて学んだ話 | Android | | |
+| nagais | ナガイショウヘイ|RecyclerViewとGridLayoutManagerについて学んだ話 | Android | | |
 | 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | bigbackboom |ビッグバックブーム |Android開発でmitmproxyを使った話 | Android | | https://speakerdeck.com/bigbackboom/androidkai-fa-demitmproxywoshi-tutahua|
 | YoshiharuYamada | よっしー | | iOS | [@seijin4486](https://twitter.com/seijin4486) | |
