@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/109263/
 | tomoya0x00 | （ご欠席） |（ご欠席） | Android | | |
 | kentaro | けんたろ | Empty State表示共通化の事例 | iOS | [@kenkenken_3](https://twitter.com/kenkenken_3) | https://speakerdeck.com/kentarotaguchi/case-of-empty-state-commonization |
 | URI | ゆーり | Behavior of nested async in Kotlin Coroutines | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | |
-| hiragram | ヒラグラム |生きた仕様書としてのUIカタログアプリ運用 構想編 | iOS | hiragram | |
+| hiragram | ヒラグラム |生きた仕様書としてのUIカタログアプリ運用 構想編 | iOS | hiragram | [ここ](https://speakerdeck.com/hiragram/sheng-kitashi-yang-shu-tositefalseuikataroguapuriyun-yong-gou-xiang-bian) |
 | Kubode | くぼぼ | KTSで社内ライブラリを配信する | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | idonuntius |いどたなつき |Appleの標準アプリで使われている半モーダルビューについて | iOS |[@idonuntius](https://twitter.com/idonuntius) | |
 | nagais | ナガイショウヘイ|RecyclerViewとGridLayoutについて学んだ話 | Android | | |
