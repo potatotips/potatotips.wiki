@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/109263/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | tattn | たなたつ | テストデータ自動生成方法の別解 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
-| gyamoto | | | Android | | |
+| gyamoto | ぎあもと | Firebaseで解決するAndroidの機種依存 | Android | [@farundorl](https://twitter.com/farundorl) | |
 | fumiyasac | | | iOS | | |
 | tomoya0x00 | | | Android | | |
 | kentaro | けんたろ | Empty State表示共通化の事例 | iOS | [@kenkenken_3](https://twitter.com/kenkenken_3) | https://speakerdeck.com/kentarotaguchi/case-of-empty-state-commonization |
