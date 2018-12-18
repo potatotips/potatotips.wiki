@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/109263/
 | Kubode | くぼぼ | KTSで社内ライブラリを配信する | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | idonuntius |いどたなつき |Appleの標準アプリで使われている半モーダルビューについて | iOS |[@idonuntius](https://twitter.com/idonuntius) | |
 | nagais | ナガイショウヘイ|RecyclerViewとGridLayoutManagerについて学んだ話 | Android | | |
-| 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
+| 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) |[資料](https://speakerdeck.com/5mingame2/jiu-falseiosapuriririsuaruaru) |
 | bigbackboom |ビッグバックブーム |Android開発でmitmproxyを使った話 | Android | |https://speakerdeck.com/bigbackboom/androidkai-fa-demitmproxywoshi-tutahua |
 | YoshiharuYamada | よっしー | 読んでよかった本をiOSエンジニアに紹介する | iOS | [@seijin4486](https://twitter.com/seijin4486) | |
 
