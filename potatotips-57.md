@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/109263/
 |------|-----|------|------|------|------|
 | tattn | たなたつ | テストデータ自動生成方法の別解 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | gyamoto | ぎあもと | Firebaseで解決するAndroidの機種依存 | Android | [@farundorl](https://twitter.com/farundorl) | |
-| fumiyasac | | | iOS | | |
+| fumiyasac | さかい |RxSwiftとMVVMパターンと仲良くなる次のステップ | iOS | [@fumiyasac](https://twitter.com/@fumiyasac)　| https://www.slideshare.net/fumiyasakai37/rxswiftmvvm-126152551 |
 | tomoya0x00 | （ご欠席） |（ご欠席） | Android | | |
 | kentaro | けんたろ | Empty State表示共通化の事例 | iOS | [@kenkenken_3](https://twitter.com/kenkenken_3) | https://speakerdeck.com/kentarotaguchi/case-of-empty-state-commonization |
 | URI | ゆーり | Behavior of nested async in Kotlin Coroutines | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | |
