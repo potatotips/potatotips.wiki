@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/109263/
 | kentaro | けんたろ | Empty State表示共通化の事例 | iOS | [@kenkenken_3](https://twitter.com/kenkenken_3) | https://speakerdeck.com/kentarotaguchi/case-of-empty-state-commonization |
 | URI | ゆーり | Behavior of nested async in Kotlin Coroutines | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | |
 | hiragram | ヒラグラム |生きた仕様書としてのUIカタログアプリ運用 構想編 | iOS | hiragram | |
-| Kubode | くぼぼ | KTSで社内マルチモジュールライブラリを配信する | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
+| Kubode | くぼぼ | KTSで社内ライブラリを配信する | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | idonuntius |いどたなつき |Appleの標準アプリで使われている半モーダルビューについて | iOS |[@idonuntius](https://twitter.com/idonuntius) | |
 | nagais | ナガイショウヘイ|RecyclerViewとGridLayoutについて学んだ話 | Android | | |
 | 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
