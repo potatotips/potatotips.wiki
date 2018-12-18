@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/109263/
 | nagais | ナガイショウヘイ|RecyclerViewとGridLayoutManagerについて学んだ話 | Android | | |
 | 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) |[資料](https://speakerdeck.com/5mingame2/jiu-falseiosapuriririsuaruaru) |
 | bigbackboom |ビッグバックブーム |Android開発でmitmproxyを使った話 | Android | |https://speakerdeck.com/bigbackboom/androidkai-fa-demitmproxywoshi-tutahua |
-| YoshiharuYamada | よっしー | 読んでよかった本をiOSエンジニアに紹介する | iOS | [@seijin4486](https://twitter.com/seijin4486) | |
+| YoshiharuYamada | よっしー | 読んでよかった本をiOSエンジニアに紹介する | iOS | [@seijin4486](https://twitter.com/seijin4486) | https://www.slideshare.net/ssuser9c171c/ios-126203864 |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
