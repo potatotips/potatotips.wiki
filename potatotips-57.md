@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/109263/
 | URI | ゆーり | Behavior of nested async in Kotlin Coroutines | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | |
 | hiragram | ヒラグラム |生きた仕様書としてのUIカタログアプリ運用 構想編 | iOS | hiragram | |
 | Kubode | くぼぼ | KTSで社内マルチモジュールライブラリを配信する | Android | swiz_ard | |
-| idonuntius |いどたなつき |iOSの標準アプリで使われている半モーダルビューについて | iOS |[@idonuntius](https://twitter.com/idonuntius) | |
+| idonuntius |いどたなつき |Appleの標準アプリで使われている半モーダルビューについて | iOS |[@idonuntius](https://twitter.com/idonuntius) | |
 | nagais | ナガイショウヘイ|RecyclerViewとGridLayoutについて学んだ話 | Android | | |
 | 5mingame2 |ニシヤマノブユキ | 久々のiOSリリースあるある | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | bigbackboom |ビッグバックブーム |Android開発でmitmproxyを使った話 | Android | | |
