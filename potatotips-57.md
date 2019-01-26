@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/109263/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| tattn | たなたつ | テストデータ自動生成方法の別解 | iOS | [@hakut000](https://twitter.com/hakut000) | https://speakerdeck.com/tattn/tesutodetafalsezi-dong-sheng-cheng-fang-fa-falsebie-jie |
+| tattn | たなたつ | テストデータ自動生成方法の別解 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | https://speakerdeck.com/tattn/tesutodetafalsezi-dong-sheng-cheng-fang-fa-falsebie-jie |
 | gyamoto | ぎあもと | Firebaseで解決するAndroidの機種依存 | Android | [@farundorl](https://twitter.com/farundorl) | https://speakerdeck.com/gya/firebase-solve-android-device-difference |
 | fumiyasac | さかい |RxSwiftとMVVMパターンと仲良くなる次のステップ | iOS | [@fumiyasac](https://twitter.com/@fumiyasac)　| https://www.slideshare.net/fumiyasakai37/rxswiftmvvm-126152551 |
 | tomoya0x00 | （ご欠席） |（ご欠席） | Android | | |
