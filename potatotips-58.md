@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/115158/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| Hakuto Suzuki | すずきはくと | 既存プロダクトにダークモードを実装した話 | Android | https://twitter.com/hakut000 | |
+| Hakuto Suzuki | すずきはくと | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
 |  |  |  |  |  | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
