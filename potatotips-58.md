@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/115158/
 | TachibanaKaoru | | | iOS | | |
 | Hakuto Suzuki | すずきはくと | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
 | fumiyasac | | | iOS | | |
-| konyavic | コニャビク | ５プラットフォームをサポートしているプッシュ通知SDKをFCMに移行した話 | Android | konyavic | |
+| konyavic | コニャビク | ５プラットフォームをサポートしているプッシュ通知SDKをFCMに移行した話 | Android | [@konyavic](https://twitter.com/konyavic) | |
 | coffeegyunyu | | | iOS | | |
 | ktn | | | Android | | |
 
