@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/115158/
 | Kubode | | | Android | | |
 | noppe | | | iOS | | |
 | HiroYUKI Seto | | | Android | | |
-| 5mingame2 | | | iOS | | |
+| 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | どくぴー | | | Android | | |
 | TachibanaKaoru | | | iOS | | |
 | Hakuto Suzuki | すずきはくと | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
