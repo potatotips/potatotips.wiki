@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/115158/
 |------|-----|------|------|------|------|
 | y.imajo | | | iOS | | |
 | moriiimo | | | Android | | |
-| RyoIzumi | | | iOS | | |
+| RyoIzumi | イズミ | アプリ内の絵文字をカスタム絵文字化した話 | iOS | [@izm256](https://twitter.com/izm256) | |
 | Kubode | | | Android | | |
 | noppe | | | iOS | | |
 | HiroYUKI Seto | | | Android | | |
