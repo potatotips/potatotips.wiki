@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/115158/
 | y.imajo | | | iOS | | |
 | moriiimo | | | Android | | |
 | RyoIzumi | イズミ | アプリ内の絵文字をカスタム絵文字化した話 | iOS | [@izm256](https://twitter.com/izm256) | |
-| Kubode |　くぼぼ　| Flankでテストを爆速にする | Android | [@swiz_ard](https://twitter.com/swiz_ard)　| |
+| Kubode | くぼぼ | Flankでテストを爆速にする | Android | [@swiz_ard](https://twitter.com/swiz_ard)　| |
 | noppe | | | iOS | | |
 | HiroYUKI Seto | | | Android | | |
 | 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
