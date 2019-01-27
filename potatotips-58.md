@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/115158/
 | 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | どくぴー | | | Android | | |
 | TachibanaKaoru | | | iOS | | |
-| Hakuto Suzuki | すずきはくと | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
+| Hakuto Suzuki | スズキハクト | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
 | fumiyasac | | | iOS | | |
 | konyavic | コニャビク | ５プラットフォームをサポートしているプッシュ通知SDKをFCMに移行した話 | Android | [@konyavic](https://twitter.com/konyavic) | |
 | coffeegyunyu | | | iOS | | |
