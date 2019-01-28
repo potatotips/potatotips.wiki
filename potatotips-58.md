@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/115158/
 | moriiimo | | | Android | | |
 | RyoIzumi | イズミ | アプリ内の絵文字をカスタム絵文字化した話 | iOS | [@izm256](https://twitter.com/izm256) | |
 | Kubode | くぼぼ | Flankでテストを爆速にする | Android | [@swiz_ard](https://twitter.com/swiz_ard)　| |
-| noppe | | | iOS | | |
+| noppe | のっぺ | SceneKitでふんわりした影を描画したい | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
 | HiroYUKI Seto | せと | MDCのBottomAppBarのShadowの実現方法 | Android | [@seto_hi](https://twitter.com/seto_hi) | |
 | 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | どくぴー | | | Android | | |
