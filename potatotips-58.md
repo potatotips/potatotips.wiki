@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/115158/
 | fumiyasac | サカイ | Hint of “Passcode Lock” Screen and Logic (with LocalAuthentication). | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 | konyavic | コニャビク | ５プラットフォームをサポートしているプッシュ通知SDKをFCMに移行した話 | Android | [@konyavic](https://twitter.com/konyavic) | |
 | coffeegyunyu | ひゅうが | つかおう！Storyboard | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/use-storyboard |
-| ktn | | | Android | | |
+| ktn | （ご欠席）|（ご欠席） | Android | | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
