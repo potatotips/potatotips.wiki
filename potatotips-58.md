@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/115158/
 | Kubode | くぼぼ | Flankでテストを爆速にする | Android | [@swiz_ard](https://twitter.com/swiz_ard)　| [Flankでテストを爆速にする](https://speakerdeck.com/kubode/make-your-ci-build-faster-using-flank) |
 | noppe | のっぺ | SceneKitでふんわりした影を描画したい | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | [資料](https://speakerdeck.com/noppefoxwolf/potatotips58) |
 | HiroYUKI Seto | せと | MDCのBottomAppBarのShadowの実現方法 | Android | [@seto_hi](https://twitter.com/seto_hi) | [MDCのBottomAppBarのShadowの実現方法](https://speakerdeck.com/seto_hi/mdcfalsebottomappbarfalseshadowfalseshi-xian-fang-fa) |
-| 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
+| 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | [資料](https://speakerdeck.com/5mingame2/ios12falsesukurintaimutozhong-liang-kunaru) |
 | e10dokup | どくぴー | いまさらWorkManager | Android | [@e10dokup](https://twitter.com/e10dokup) | [資料](https://speakerdeck.com/e10dokup/imasaraworkmanager) |
 | TachibanaKaoru | たちばなかおる| [UIViewPropertyAnimator and Easing](https://speakerdeck.com/toyship/uiviewpropertyanimator-and-easing)| iOS |[@TachibanaKaoru](https://twitter.com/TachibanaKaoru) | |
 | Hakuto Suzuki | スズキハクト | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
