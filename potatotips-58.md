@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/115158/
 | noppe | のっぺ | SceneKitでふんわりした影を描画したい | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
 | HiroYUKI Seto | せと | MDCのBottomAppBarのShadowの実現方法 | Android | [@seto_hi](https://twitter.com/seto_hi) | |
 | 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
-| どくぴー | | | Android | | |
+| e10dokup | どくぴー | いまさらWorkManager | Android | [@e10dokup](https://twitter.com/e10dokup) | |
 | TachibanaKaoru | | | iOS | | |
 | Hakuto Suzuki | スズキハクト | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
 | fumiyasac | | | iOS | | |
