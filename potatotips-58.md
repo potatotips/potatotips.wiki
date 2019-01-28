@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/115158/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | y.imajo | イマジョー | RxSwift - テストスケジューラの解像度について | iOS |[@yimajo](https://twitter.com/yimajo) | |
-| moriiimo | もりもと| 今からはじめるrobolectric | Android | [@moriiimo](https://twitter.com/moriiimo) | |
+| moriiimo | もりもと| 今からはじめるrobolectric | Android | [@moriiimo](https://twitter.com/moriiimo) | [資料](https://speakerdeck.com/moriiimo/unit-test-with-robolectric) |
 | RyoIzumi | イズミ | アプリ内の絵文字をカスタム絵文字化した話 | iOS | [@izm256](https://twitter.com/izm256) | |
 | Kubode | くぼぼ | Flankでテストを爆速にする | Android | [@swiz_ard](https://twitter.com/swiz_ard)　| |
 | noppe | のっぺ | SceneKitでふんわりした影を描画したい | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | [資料](https://speakerdeck.com/noppefoxwolf/potatotips58) |
