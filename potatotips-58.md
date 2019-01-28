@@ -27,6 +27,7 @@ https://potatotips.connpass.com/event/115158/
 | fumiyasac | サカイ | Hint of “Passcode Lock” Screen and Logic (with LocalAuthentication). | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 | konyavic | コニャビク | ５プラットフォームをサポートしているプッシュ通知SDKをFCMに移行した話 | Android | [@konyavic](https://twitter.com/konyavic) | |
 | coffeegyunyu | ひゅうが | つかおう！Storyboard | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/use-storyboard |
+| ochim | おち|Visionとモザイクで 遊んでみた | iOS | [@ochi_tw](https://twitter.com/ochi_tw) | [資料](https://speakerdeck.com/ochim/visiontomozaikude-you-ndemita)|
 | ktn | （ご欠席）|（ご欠席） | Android | | |
 
 
