@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/115158/
 | e10dokup | どくぴー | いまさらWorkManager | Android | [@e10dokup](https://twitter.com/e10dokup) | |
 | TachibanaKaoru | | | iOS | | |
 | Hakuto Suzuki | スズキハクト | 既存プロダクトにダークモードを実装した話 | Android | [@hakut000](https://twitter.com/hakut000) | |
-| fumiyasac | | | iOS | | |
+| fumiyasac | サカイ | Hint of “Passcode Lock” Screen and Logic (with LocalAuthentication). | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 | konyavic | コニャビク | ５プラットフォームをサポートしているプッシュ通知SDKをFCMに移行した話 | Android | [@konyavic](https://twitter.com/konyavic) | |
 | coffeegyunyu | ひゅうが | つかおう！Storyboard | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/use-storyboard |
 | ktn | | | Android | | |
