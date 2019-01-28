@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/115158/
 | moriiimo | もりもと| 今からはじめるrobolectric | Android | [@moriiimo](https://twitter.com/moriiimo) | |
 | RyoIzumi | イズミ | アプリ内の絵文字をカスタム絵文字化した話 | iOS | [@izm256](https://twitter.com/izm256) | |
 | Kubode | くぼぼ | Flankでテストを爆速にする | Android | [@swiz_ard](https://twitter.com/swiz_ard)　| |
-| noppe | のっぺ | SceneKitでふんわりした影を描画したい | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | |
+| noppe | のっぺ | SceneKitでふんわりした影を描画したい | iOS | [@noppefoxwolf](https://twitter.com/noppefoxwolf) | [資料](https://speakerdeck.com/noppefoxwolf/potatotips58) |
 | HiroYUKI Seto | せと | MDCのBottomAppBarのShadowの実現方法 | Android | [@seto_hi](https://twitter.com/seto_hi) | [MDCのBottomAppBarのShadowの実現方法](https://speakerdeck.com/seto_hi/mdcfalsebottomappbarfalseshadowfalseshi-xian-fang-fa) |
 | 5mingame2 | ニシヤマ | スクリーンタイムと仲良くなる | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | e10dokup | どくぴー | いまさらWorkManager | Android | [@e10dokup](https://twitter.com/e10dokup) | [資料](https://speakerdeck.com/e10dokup/imasaraworkmanager) |
