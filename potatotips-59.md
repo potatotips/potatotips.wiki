@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/119277/
 | Tatsuya Tanaka | | | iOS | | |
 | Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | @wakwak3125 | |
 | yazaki | | | iOS | | |
-| Kubode | くぼぼ | Navigation Componentを導入した話 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
+| Kubode | くぼぼ | Navigation Componentsを導入した話 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | [@yimajo](https://twitter.com/yimajo) | https://note.mu/yimajo/n/n89c1830b1b79 |
 | Kenichi Kambara | | | Android | | |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
