@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/119277/
 | kamui_project | かむい | ModelをLayerで分けてUnit Testの観点を明確にする | iOS | [@kamui_project](https://twitter.com/kamui_project?lang=ja) |  |
 | ichi-kato | | | Android | | |
 | Tatsuya Tanaka | | | iOS | | |
-| Ryo Sakaguchi | | | Android | | |
+| Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | @wakwak3125 | |
 | yazaki | | | iOS | | |
 | Kubode | | | Android | | |
 | y.imajo | | | iOS | | |
