@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/119277/
 | Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | @wakwak3125 | |
 | yazaki | | | iOS | | |
 | Kubode | | | Android | | |
-| y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | @yimajo | |
+| y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | [@yimajo](https://twitter.com/yimajo) | |
 | Kenichi Kambara | | | Android | | |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | itome | | | Android | | |
