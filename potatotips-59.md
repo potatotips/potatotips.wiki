@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/119277/
 | Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | itome | | | Android | | |
 | 417_72ki | しいななつき | 画面遷移が絡む値の受け渡しをRxSwiftで直列化してみた | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
-| ktn | | | Android | | |
+| ktn | たかこ | あらためてLiveData | Android | [@kotokoto_fire](https://twitter.com/kotokoto_fire) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
