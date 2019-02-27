@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/119277/
 | yazaki | | | iOS | | |
 | Kubode | くぼぼ | Navigation Componentsを導入した話 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | [@yimajo](https://twitter.com/yimajo) | https://note.mu/yimajo/n/n89c1830b1b79 |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ| | Android | AndroidアプリのUI/UX改善例その2| [@korodroid](https://twitter.com/korodroid) |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | itome | | | Android | | |
 | 417_72ki | しいななつき | 画面遷移が絡む値の受け渡しをRxSwiftで直列化してみた | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
