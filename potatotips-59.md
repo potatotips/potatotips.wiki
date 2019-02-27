@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/119277/
 | Kubode | | | Android | | |
 | y.imajo | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
-| Nishiyama Nobuyuki | | | iOS | | |
+| Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | itome | | | Android | | |
 | 417_72ki | | | iOS | | |
 | ktn | | | Android | | |
