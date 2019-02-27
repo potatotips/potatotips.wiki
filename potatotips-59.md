@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/119277/
 | ngtk | | | iOS | | |
 | mahiguch | | | Android | | |
 | kamui_project | かむい | ModelをLayerで分けてUnit Testの観点を明確にする | iOS | [@kamui_project](https://twitter.com/kamui_project?lang=ja) |  |
-| ichi-kato | | | Android | | |
+| ichi-kato | いっちー | 簡単にARアプリを作ってみよう | Android | | |
 | Tatsuya Tanaka | | | iOS | | |
 | Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | @wakwak3125 | |
 | yazaki | | | iOS | | |
