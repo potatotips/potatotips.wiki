@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/119277/
 |------|-----|------|------|------|------|
 | ngtk | | | iOS | | |
 | mahiguch | | | Android | | |
-| kamui_project | | | iOS | | |
+| kamui_project | かむい | ModelをLayerで分けてUnit Testの観点を明確にする | iOS | @kamui_project |  |
 | ichi-kato | | | Android | | |
 | Tatsuya Tanaka | | | iOS | | |
 | Ryo Sakaguchi | | | Android | | |
