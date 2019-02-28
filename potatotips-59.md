@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/119277/
 | y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | [@yimajo](https://twitter.com/yimajo) | https://note.mu/yimajo/n/n89c1830b1b79 |
 | Kenichi Kambara | カンバラ　ケンイチ| AndroidアプリのUI/UX改善例その2 | Android | [@korodroid](https://twitter.com/korodroid)| |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
-| itome | つかもとたけし | Androidの状態管理をするライブラリOwlの紹介 | Android | [@itometeam](https://twitter.com/itometeam)] | |
+| itome | つかもとたけし | Androidの状態管理をするライブラリOwlの紹介 | Android | [@itometeam](https://twitter.com/itometeam)] | https://speakerdeck.com/itome/introducing-owl |
 | 417_72ki | しいななつき | 画面遷移が絡む値の受け渡しをRxSwiftで直列化してみた | iOS | [@417_72ki](https://twitter.com/417_72ki) | https://speakerdeck.com/417_72ki/serialize-process-with-screen-transitions |
 | ktn | たかこ | あらためてLiveData | Android | [@kotokoto_fire](https://twitter.com/kotokoto_fire) | |
 
