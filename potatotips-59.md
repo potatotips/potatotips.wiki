@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/119277/
 | Kenichi Kambara | カンバラ　ケンイチ| AndroidアプリのUI/UX改善例その2 | Android | [@korodroid](https://twitter.com/korodroid)| |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | itome | つかもとたけし | Androidの状態管理をするライブラリOwlの紹介 | Android | [@itometeam(https://twitter.com/itometeam)] | |
-| 417_72ki | しいななつき | 画面遷移が絡む値の受け渡しをRxSwiftで直列化してみた | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
+| 417_72ki | しいななつき | 画面遷移が絡む値の受け渡しをRxSwiftで直列化してみた | iOS | [@417_72ki](https://twitter.com/417_72ki) | https://speakerdeck.com/417_72ki/serialize-process-with-screen-transitions |
 | ktn | たかこ | あらためてLiveData | Android | [@kotokoto_fire](https://twitter.com/kotokoto_fire) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
