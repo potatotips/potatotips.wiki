@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/119277/
 | ichi-kato | いっちー | 簡単にARアプリを作ってみよう | Android | | |
 | tattn | たなたつ | SwiftでVRMファイルを表示してみた話 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | @wakwak3125 | |
-| yazaki | | | iOS | | |
+| yazaki | やざき | RxSwiftに対応したバリデーションをGenericなProtocolで実装してみた | iOS | | 後日 |
 | Kubode | くぼぼ | AndroidX Navigationを導入した話 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | [@yimajo](https://twitter.com/yimajo) | https://note.mu/yimajo/n/n89c1830b1b79 |
 | Kenichi Kambara | カンバラ　ケンイチ| AndroidアプリのUI/UX改善例その2 | Android | [@korodroid](https://twitter.com/korodroid)| |
