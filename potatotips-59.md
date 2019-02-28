@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/119277/
 | tattn | たなたつ | SwiftでVRMファイルを表示してみた話 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | [発表資料](https://speakerdeck.com/tattn/swiftdevrmhuairuwobiao-shi-sitemitahua) |
 | Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | [@wakwak3125](https://twitter.com/wakwak3125)|https://speakerdeck.com/wakwak3125/viewpager2wotiyotutosawatutemiyou |
 | yazaki | やざき | RxSwiftに対応したバリデーションをGenericなProtocolで実装してみた | iOS | | https://speakerdeck.com/yutoyazaki/generic-validation-protocol-with-rxswift |
-| Kubode | くぼぼ | AndroidX Navigationを導入した話 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
+| Kubode | くぼぼ | AndroidX Navigationを導入した話 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | https://speakerdeck.com/kubode/introducing-androidx-navigation |
 | y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | [@yimajo](https://twitter.com/yimajo) | https://note.mu/yimajo/n/n89c1830b1b79 |
 | Kenichi Kambara | カンバラ　ケンイチ| AndroidアプリのUI/UX改善例その2 | Android | [@korodroid](https://twitter.com/korodroid)| |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | 教えて！Xcode | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
