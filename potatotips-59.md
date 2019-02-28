@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/119277/
 |------|-----|------|------|------|------|
 | ngtk | | | iOS | | |
 | mahiguch | | | Android | | |
-| kamui_project | かむい | ModelをLayerで分けてUnit Testの観点を明確にする | iOS | [@kamui_project](https://twitter.com/kamui_project?lang=ja) |  |
+| kamui_project | かむい | ModelをLayerで分けてUnit Testの観点を明確にする | iOS | [@kamui_project](https://twitter.com/kamui_project?lang=ja) | https://speakerdeck.com/tony1224/dividing-model-into-layers-and-implementing-unit-test |
 | ichi-kato | いっちー | 簡単にARアプリを作ってみよう | Android | | |
 | tattn | たなたつ | SwiftでVRMファイルを表示してみた話 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | @wakwak3125 | |
