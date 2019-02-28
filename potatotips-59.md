@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/119277/
 | kamui_project | かむい | ModelをLayerで分けてUnit Testの観点を明確にする | iOS | [@kamui_project](https://twitter.com/kamui_project?lang=ja) | https://speakerdeck.com/tony1224/dividing-model-into-layers-and-implementing-unit-test |
 | ichi-kato | いっちー | 簡単にARアプリを作ってみよう | Android | | |
 | tattn | たなたつ | SwiftでVRMファイルを表示してみた話 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
-| Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | @wakwak3125 |https://speakerdeck.com/wakwak3125/viewpager2wotiyotutosawatutemiyou |
+| Ryo Sakaguchi |わくわく | ViewPager2をちょっと触ってみよう | Android | [@wakwak3125](https://twitter.com/wakwak3125)|https://speakerdeck.com/wakwak3125/viewpager2wotiyotutosawatutemiyou |
 | yazaki | やざき | RxSwiftに対応したバリデーションをGenericなProtocolで実装してみた | iOS | | https://speakerdeck.com/yutoyazaki/generic-validation-protocol-with-rxswift |
 | Kubode | くぼぼ | AndroidX Navigationを導入した話 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | y.imajo | イマジョウ | 逆引きRxSwift: 編集画面のViewModel設計と実装 | iOS | [@yimajo](https://twitter.com/yimajo) | https://note.mu/yimajo/n/n89c1830b1b79 |
