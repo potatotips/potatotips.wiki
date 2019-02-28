@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/119277/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| ngtk | | | iOS | | |
+| Kento Nagata | ナガタ | Page Object Pattern with XCUITest | iOS | [@ngtknt](https://twitter.com/ngtknt) | |
 | mahiguch | | | Android | | |
 | kamui_project | かむい | ModelをLayerで分けてUnit Testの観点を明確にする | iOS | [@kamui_project](https://twitter.com/kamui_project?lang=ja) | https://speakerdeck.com/tony1224/dividing-model-into-layers-and-implementing-unit-test |
 | ichi-kato | いっちー | 簡単にARアプリを作ってみよう | Android | | |
