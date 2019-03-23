@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/123002/
 | Ryo Sakaguchi | | | Android | | |
 | fumiyasac | | | iOS | | |
 | Takao Sumitomo | | | Android | | |
-| coffeegyunyu | ひゅうが | つかおう！L2CAP | iOS | @coffeegyunyu | |
+| coffeegyunyu | ひゅうが | つかおう！L2CAP | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | example | サンプル | サンプルのLT | iOS | @example | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
