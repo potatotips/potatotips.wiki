@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/123002/
 | [Guest] Bitrise Android Engineer| | | Android | | |
 | SATO Shin | | | iOS | | |
 | mahiguch | | | Android | | |
-| uhooi | | | iOS | | |
+| uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
 | TakuSemba | | | Android | | |
 | ChristianDelbaere | | | iOS | | |
 | Ryo Sakaguchi | | | Android | | |
