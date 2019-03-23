@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/123002/
 | ZOZOテクノロジーズ Androidエンジニア | | | Android | | |
 | [Guest] Bitrise iOS Engineer | | | iOS | | |
 | [Guest] Bitrise Android Engineer| | | Android | | |
-| SATO Shin | | | iOS | | |
+| SATO Shin | さとう　しん | iOSでの歩数取得について | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | |
 | mahiguch | | | Android | | |
 | uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
 | TakuSemba | | | Android | | |
