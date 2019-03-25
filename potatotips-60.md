@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/123002/
 | ChristianDelbaere | | | iOS | | |
 | Ryo Sakaguchi | | | Android | | |
 | fumiyasac | | | iOS | | |
-| Takao Sumitomo | | | Android | | |
+| Takao Sumitomo | すみとも たかお | 僕は上スワイプでBottomSheetを出したかっただけなんだ | Android |　[@cattaka_net](https://twitter.com/cattaka_net) | |
 | coffeegyunyu | ひゅうが | つかおう！L2CAP | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | example | サンプル | サンプルのLT | iOS | @example | |
 
