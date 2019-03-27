@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/123002/
 | fumiyasac | サカイ | | iOS | | |
 | Takao Sumitomo | すみとも たかお | 僕は上スワイプでBottomSheetを出したかっただけなんだ | Android |　[@cattaka_net](https://twitter.com/cattaka_net) | |
 | coffeegyunyu | ひゅうが | つかおう！L2CAP | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
-| Kubode | くぼぼ |  | Android |  | |
+| Kubode | くぼぼ | マルチモジュール化のTips | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
