@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/123002/
 | Tamas Bitrise Android Engineer| トーマス | | Android | | |
 | sato-shin | さとう　しん | iOSで正しく歩数を取得する | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/getting-step-count-on-ios |
 | mahiguch | ひぐちまさひろ | Firestoreを使って純広告配信機能を作った話 | Android |[@mahiguch1](https://twitter.com/mahiguch1) | https://speakerdeck.com/mahiguch/firestorewoshi-tutechun-guang-gao-pei-xin-ji-neng-wozuo-tutahua |
-| uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
+| uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | https://speakerdeck.com/uhooi/azure-pipelines-ios-71db8225-a16a-477b-b8ac-4d4aa8a3ae3d | 
 | TakuSemba | せんばたく | protobuf in kotlin | Android | [@takusemba](https://twitter.com/takusemba) | |
 | ChristianDelbaere | | | iOS | | |
 | Ryo Sakaguchi | わくわく |WebView as  Fancy and effective  View| Android |[@wakwak3125](https://twitter.com/wakwak3125)| |
