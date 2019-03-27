@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/123002/
 | uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
 | TakuSemba | せんばたく | protobuf in kotlin | Android | [@takusemba](https://twitter.com/takusemba) | |
 | ChristianDelbaere | | | iOS | | |
-| Ryo Sakaguchi | わくわく | | Android | | |
+| Ryo Sakaguchi | わくわく |WebView as  Fancy and effective  View| Android |[@wakwak3125](https://twitter.com/wakwak3125)| |
 | fumiyasac | サカイ | | iOS | | |
 | Takao Sumitomo | すみとも たかお | 僕は上スワイプでBottomSheetを出したかっただけなんだ | Android |　[@cattaka_net](https://twitter.com/cattaka_net) | |
 | coffeegyunyu | ひゅうが | つかおう！L2CAP | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
