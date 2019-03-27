@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/123002/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| ZOZOテクノロジーズ iOSエンジニア | さかくら | 意外に面倒じゃなかったXcode Template | iOS | [@isloop](https://twitter.com/isloop) | TBD |
+| ZOZOテクノロジーズ iOSエンジニア | さかくら | 意外に面倒じゃなかったXcode Template（仮） | iOS | [@isloop](https://twitter.com/isloop) | TBD |
 | ZOZOテクノロジーズ Androidエンジニア | やまだ | アプリのパフォーマンス改善を数値化 | Android | | TBD |
 | [Guest] Bitrise iOS Engineer | | | iOS | | |
 | [Guest] Bitrise Android Engineer| | | Android | | |
