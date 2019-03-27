@@ -16,8 +16,8 @@ https://potatotips.connpass.com/event/123002/
 |------|-----|------|------|------|------|
 | ZOZOテクノロジーズ iOSエンジニア | さかくら | 意外に面倒じゃなかったXcode Template（仮） | iOS | [@isloop](https://twitter.com/isloop) | TBD |
 | ZOZOテクノロジーズ Androidエンジニア | やまだ | アプリのパフォーマンス改善を数値化 | Android | | https://speakerdeck.com/yymsdk/apurifalsepahuomansugai-shan-woshu-zhi-hua |
-| [Guest] Bitrise iOS Engineer | | | iOS | | |
-| [Guest] Bitrise Android Engineer| | | Android | | |
+| Viktor Bitrise iOS Engineer | ビクター | | iOS | | |
+| Tamas Bitrise Android Engineer| タマス | | Android | | |
 | sato-shin | さとう　しん | iOSで正しく歩数を取得する | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/getting-step-count-on-ios |
 | mahiguch | ひぐちまさひろ | Firestoreを使って純広告配信機能を作った話 | Android |[@mahiguch1](https://twitter.com/mahiguch1) | https://speakerdeck.com/mahiguch/firestorewoshi-tutechun-guang-gao-pei-xin-ji-neng-wozuo-tutahua |
 | uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
