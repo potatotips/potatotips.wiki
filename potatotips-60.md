@@ -19,15 +19,15 @@ https://potatotips.connpass.com/event/123002/
 | [Guest] Bitrise iOS Engineer | | | iOS | | |
 | [Guest] Bitrise Android Engineer| | | Android | | |
 | SATO Shin | さとう　しん | | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | |
-| mahiguch | | | Android | | |
+| mahiguch | ひぐちまさひろ | | Android | | |
 | uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
-| TakuSemba | | | Android | | |
+| TakuSemba | せんばたく | | Android | | |
 | ChristianDelbaere | | | iOS | | |
-| Ryo Sakaguchi | | | Android | | |
-| fumiyasac | | | iOS | | |
+| Ryo Sakaguchi | わくわく | | Android | | |
+| fumiyasac | サカイ | | iOS | | |
 | Takao Sumitomo | すみとも たかお | 僕は上スワイプでBottomSheetを出したかっただけなんだ | Android |　[@cattaka_net](https://twitter.com/cattaka_net) | |
 | coffeegyunyu | ひゅうが | つかおう！L2CAP | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
-| Kubode | |  | Android |  | |
+| Kubode | くぼぼ |  | Android |  | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
