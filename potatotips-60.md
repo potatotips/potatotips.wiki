@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/123002/
 | ZOZOテクノロジーズ Androidエンジニア | やまだ | アプリのパフォーマンス改善を数値化 | Android | | TBD |
 | [Guest] Bitrise iOS Engineer | | | iOS | | |
 | [Guest] Bitrise Android Engineer| | | Android | | |
-| sato-shin | さとう　しん | iOSでの歩数取得について | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/iosdefalsebu-shu-qu-de-nituite |
+| sato-shin | さとう　しん | iOSで正しく歩数を取得する | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/getting-step-count-on-ios |
 | mahiguch | ひぐちまさひろ | | Android | | |
 | uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
 | TakuSemba | せんばたく | protobuf in kotlin | Android | [@takusemba](https://twitter.com/takusemba) | |
