@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/123002/
 | ChristianDelbaere | | | iOS | | |
 | Ryo Sakaguchi | わくわく |WebView as  Fancy and effective  View| Android |[@wakwak3125](https://twitter.com/wakwak3125)|https://speakerdeck.com/wakwak3125/webview-as-fancy-and-effective-view |
 | fumiyasac | サカイ | iOSアプリで気になった動きや表現を上手にアレンジして活用してみる | iOS | [@fumiyasac](https://twitter.com/) | [資料はこちら](https://www.slideshare.net/fumiyasakai37/ios-138412435) |
-| Takao Sumitomo | すみとも たかお | 僕は上スワイプでBottomSheetを出したかっただけなんだ | Android |　[@cattaka_net](https://twitter.com/cattaka_net) | |
+| Takao Sumitomo | すみとも たかお | 僕は上スワイプでBottomSheetを出したかっただけなんだ | Android |　[@cattaka_net](https://twitter.com/cattaka_net) |　[Google Slide](https://docs.google.com/presentation/d/1PHc5DxdaOoB6uTZ1TI2EP3KagBMoqy6ZeoX7t92kf2U/edit#slide=id.p1) |
 | coffeegyunyu | ひゅうが | つかおう！L2CAP | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/use-l2cap-for-ios |
 | Kubode | くぼぼ | マルチモジュール化のTips | Android | [@swiz_ard](https://twitter.com/swiz_ard) | [Here](https://speakerdeck.com/kubode/the-tips-of-multi-module) |
 
