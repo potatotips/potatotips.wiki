@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/123002/
 | [Guest] Bitrise iOS Engineer | | | iOS | | |
 | [Guest] Bitrise Android Engineer| | | Android | | |
 | sato-shin | さとう　しん | iOSで正しく歩数を取得する | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/getting-step-count-on-ios |
-| mahiguch | ひぐちまさひろ | | Android | | |
+| mahiguch | ひぐちまさひろ | Firestoreを使って純広告配信機能を作った話 | Android |[@mahiguch1](https://twitter.com/mahiguch1) | |
 | uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
 | TakuSemba | せんばたく | protobuf in kotlin | Android | [@takusemba](https://twitter.com/takusemba) | |
 | ChristianDelbaere | | | iOS | | |
