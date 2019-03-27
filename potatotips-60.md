@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/123002/
 | SATO Shin | さとう　しん | | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | |
 | mahiguch | ひぐちまさひろ | | Android | | |
 | uhooi | ウホーイ | Azure PipelinesでiOSアプリをCI/CDしてみよう🚀 | iOS | [@the_uhooi](https://twitter.com/the_uhooi) | TBD | 
-| TakuSemba | せんばたく | wire in kotlin | Android | [@takusemba](https://twitter.com/takusemba) | |
+| TakuSemba | せんばたく | protobuf in kotlin | Android | [@takusemba](https://twitter.com/takusemba) | |
 | ChristianDelbaere | | | iOS | | |
 | Ryo Sakaguchi | わくわく | | Android | | |
 | fumiyasac | サカイ | | iOS | | |
