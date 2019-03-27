@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/123002/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | ZOZOテクノロジーズ iOSエンジニア | さかくら | 意外に面倒じゃなかったXcode Template（仮） | iOS | [@isloop](https://twitter.com/isloop) | TBD |
-| ZOZOテクノロジーズ Androidエンジニア | やまだ | アプリのパフォーマンス改善を数値化 | Android | | TBD |
+| ZOZOテクノロジーズ Androidエンジニア | やまだ | アプリのパフォーマンス改善を数値化 | Android | | https://speakerdeck.com/yymsdk/apurifalsepahuomansugai-shan-woshu-zhi-hua |
 | [Guest] Bitrise iOS Engineer | | | iOS | | |
 | [Guest] Bitrise Android Engineer| | | Android | | |
 | sato-shin | さとう　しん | iOSで正しく歩数を取得する | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/getting-step-count-on-ios |
