@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/127296/
 | 417_72ki | | | iOS | | |
 | Takao Sumitomo | | | Android | | |
 | amu | | | iOS | | |
-| Keita Kagurazaka | | | Android | | |
+| Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | @kkagurazaka | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | dais-sasa | | | Android | | |
 | kamui_project | | | iOS | | |
