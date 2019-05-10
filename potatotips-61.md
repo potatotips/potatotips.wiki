@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/127296/
 | dais-sasa | | | Android | | |
 | kamui_project | | | iOS | | |
 | umechan_hika | ウメチャン | Google Play Consoleの時間指定公開の使い方 | Android | @umechanhika | |
-| fromkk | | | iOS | | |
+| fromkk | かっくん | Add dark mode to your apps. | iOS | @fromkk | |
 | mahiguch | | | Android | | |
 | sato-shin | | | iOS | | |
 | shogo.yamada | | | Android | | |
