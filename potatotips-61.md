@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/127296/
 | kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | @kamui_project | |
 | umechan_hika | ウメチャン | Google Play Consoleの時間指定公開の使い方 | Android | @umechanhika | |
 | fromkk | かっくん | Add dark mode to your apps. | iOS | @fromkk | |
-| mahiguch | | | Android | | |
+| mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | sato-shin | さとうしん | Notification Content Extensionはどこまでできるのか？ | iOS | @sankakuButton | |
 | shogo.yamada | | | Android | | |
 | ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | | |
