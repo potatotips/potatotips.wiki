@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/127296/
 | wakwak3125 | | | Android | | |
 | 417_72ki | | | iOS | | |
 | Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | @cattaka_net | |
-| amu | | | iOS | | |
+| amu | たなか ゆうま | GoogleI/O 2019で直接確認した、FlutterでのiOS/AndroidのUI出し分け方法とUI検討指針 | iOS | [@yumatan8](https://twitter.com/yumatan8) | |
 | Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | @kkagurazaka | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | dais-sasa | | | Android | | |
