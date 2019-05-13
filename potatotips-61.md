@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/127296/
 | sato-shin | さとうしん | Notification Content Extensionはどこまでできるのか？ | iOS | @sankakuButton | |
 | shogo.yamada | しょうご やまだ | Android作った場合のコードとFlutterで作った場合のコードを比較してみる | Android | [@yshogo87](https://twitter.com/yshogo87) | |
 | ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | | |
-| Kenichi Kambara | かんばら　けんいち| Flutter 1.5 Features(Overview+Alpha) | Android | @korodroid | |
+| Kenichi Kambara | かんばら　けんいち| Flutter 1.5 Features(Overview+Alpha) | Android | [@korodroid](https://twitter.com/korodroid) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
