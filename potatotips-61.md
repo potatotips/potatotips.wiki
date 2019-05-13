@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/127296/
 | Kento Nagata | | | iOS | [@ngtknt](https://twitter.com/ngtknt) | |
 | wakwak3125 | | | Android | | |
 | 417_72ki | | | iOS | | |
-| Takao Sumitomo | | | Android | | |
+| Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | @cattaka_net | |
 | amu | | | iOS | | |
 | Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | @kkagurazaka | |
 | Nishiyama Nobuyuki | | | iOS | | |
