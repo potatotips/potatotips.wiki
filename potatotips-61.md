@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/127296/
 | fromkk | かっくん | Add dark mode to your apps. | iOS | @fromkk | |
 | mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | sato-shin | さとうしん | Notification Content Extensionはどこまでできるのか？ | iOS | @sankakuButton | |
-| shogo.yamada | | | Android | | |
+| shogo.yamada | しょうご やまだ | Androidアプリ開発においてFlutterは何ができて、何ができないのか | Android | [@yshogo87](https://twitter.com/yshogo87) | |
 | ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | | |
 | Kenichi Kambara | かんばら　けんいち| Flutter 1.5 Features(Overview+Alpha) | Android | @korodroid | |
 
