@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/127296/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| Kento Nagata | | | iOS | [@ngtknt](https://twitter.com/ngtknt) | |
+| Kento Nagata | Generating accessibility identifiers easily and consistently using Reflection API | | iOS | [@ngtknt](https://twitter.com/ngtknt) | |
 | wakwak3125 | | | Android | | |
 | 417_72ki | しいななつき | 環境変数をYAMLで管理する話 | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | @cattaka_net | |
