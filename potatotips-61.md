@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/127296/
 |------|-----|------|------|------|------|
 | Kento Nagata | | | iOS | [@ngtknt](https://twitter.com/ngtknt) | |
 | wakwak3125 | | | Android | | |
-| 417_72ki | | | iOS | | |
+| 417_72ki | しいななつき | 環境変数をYAMLで管理する話 | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | @cattaka_net | |
 | amu | たなか ゆうま | GoogleI/O 2019で直接確認した、FlutterでのiOS/AndroidのUI出し分け方法とUI検討指針 | iOS | [@yumatan8](https://twitter.com/yumatan8) | |
 | Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | @kkagurazaka | |
