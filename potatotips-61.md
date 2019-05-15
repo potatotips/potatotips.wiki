@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/127296/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Kento Nagata |  | Generating accessibility identifiers easily and consistently using Reflection API | iOS | [@ngtknt](https://twitter.com/ngtknt) | |
-| wakwak3125 | わくわく | Clip, Elevation, ViewOutlineProvider | Android |[@wakwak3125](https://twitter.com/wakwak3125) | |
+| wakwak3125 | わくわく | Clip, Elevation, ViewOutlineProvider | Android |[@wakwak3125](https://twitter.com/wakwak3125) | https://speakerdeck.com/wakwak3125/clip-elevation-and-viewoutlineprovider |
 | 417_72ki | しいななつき | 環境変数をYAMLで管理する話 | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | @cattaka_net | |
 | amu | あむ | GoogleI/O 2019で直接確認した、FlutterでのiOS/AndroidのUI出し分け方法とUI検討指針 | iOS | [@yumatan8](https://twitter.com/yumatan8) | |
