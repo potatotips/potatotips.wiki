@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/127296/
 | fromkk | かっくん | Add dark mode to your apps. | iOS | [@fromkk](https://twitter.com/fromkk) | https://speakerdeck.com/fromkk/add-dark-mode-to-your-apps |
 | mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | sato-shin | さとうしん | Notification Content app extensionにいろんなViewをのっけてみる | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/using-various-views-on-notification-content-app-extension |
-| shogo.yamada | しょうご やまだ | Androidの開発とFlutterの開発を比較してみる | Android | [@yshogo87](https://twitter.com/yshogo87) | |
+| shogo.yamada | しょうご やまだ | Androidの開発とFlutterの開発を比較してみる | Android | [@yshogo87](https://twitter.com/yshogo87) | https://speakerdeck.com/yshogo/potetochips-number-61 |
 | ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | @yyanma1 | https://speakerdeck.com/ymanya/swiftdemoapollo-iosdekuai-shi-nigraphql |
 | Kenichi Kambara | かんばら　けんいち| Flutter 1.5 Features(Overview+Alpha) | Android | [@korodroid](https://twitter.com/korodroid) | |
 
