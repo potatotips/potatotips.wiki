@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/127296/
 | kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | [@kamui_project](https://twitter.com/kamui_project) | https://speakerdeck.com/tony1224/potatotips-201905 |
 | umechan_hika | うめちゃん | Google Play Consoleの時間指定公開のハマりポイント | Android | @umechanhika | https://speakerdeck.com/umechanhika/google-play-consolefalseshi-jian-zhi-ding-gong-kai-falsehamarihointo |
 | fromkk | かっくん | Add dark mode to your apps. | iOS | [@fromkk](https://twitter.com/fromkk) | https://speakerdeck.com/fromkk/add-dark-mode-to-your-apps |
-| mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
+| mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | https://speakerdeck.com/mahiguch/recommend-widgetwozuo-tutahua |
 | sato-shin | さとうしん | Notification Content app extensionにいろんなViewをのっけてみる | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/using-various-views-on-notification-content-app-extension |
 | shogo.yamada | しょうご やまだ | Androidの開発とFlutterの開発を比較してみる | Android | [@yshogo87](https://twitter.com/yshogo87) | https://speakerdeck.com/yshogo/potetochips-number-61 |
 | ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | @yyanma1 | https://speakerdeck.com/ymanya/swiftdemoapollo-iosdekuai-shi-nigraphql |
