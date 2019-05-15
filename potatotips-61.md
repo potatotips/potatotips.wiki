@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/127296/
 | 417_72ki | しいななつき | 環境変数をYAMLで管理する話 | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | @cattaka_net | |
 | amu | あむ | GoogleI/O 2019で直接確認した、FlutterでのiOS/AndroidのUI出し分け方法とUI検討指針 | iOS | [@yumatan8](https://twitter.com/yumatan8) | |
-| Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | @kkagurazaka | |
+| Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | [@kkagurazaka](https://twitter.com/kkagurazaka) | [URL](https://speakerdeck.com/kkagurazaka/wai-bu-sdkfalseviewnimasukuchu-li-wosurufang-fa-tomin) |
 | Nishiyama Nobuyuki | | | iOS | | |
 | dais-sasa |ささき だいすけ| アニメーション実装の新しい選択肢 MotionLayoutが中々便利で期待できそう | Android | [@DaisSasa](https://twitter.com/DaisSasa) | |
 | kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | @kamui_project | |
