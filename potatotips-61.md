@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/127296/
 | Nishiyama Nobuyuki | | | iOS | | |
 | dais-sasa |ささき だいすけ| アニメーション実装の新しい選択肢 MotionLayoutが中々便利で期待できそう | Android | [@DaisSasa](https://twitter.com/DaisSasa) | |
 | kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | @kamui_project | |
-| umechan_hika | ウメチャン | Google Play Consoleの時間指定公開の使い方 | Android | @umechanhika | |
+| umechan_hika | ウメチャン | Google Play Consoleの時間指定公開のハマりポイント | Android | @umechanhika | |
 | fromkk | かっくん | Add dark mode to your apps. | iOS | @fromkk | |
 | mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | sato-shin | さとうしん | Notification Content app extensionにいろんなViewをのっけてみる | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/using-various-views-on-notification-content-app-extension |
