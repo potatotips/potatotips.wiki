@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/127296/
 | mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | sato-shin | さとうしん | Notification Content app extensionにいろんなViewをのっけてみる | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/using-various-views-on-notification-content-app-extension |
 | shogo.yamada | しょうご やまだ | Androidの開発とFlutterの開発を比較してみる | Android | [@yshogo87](https://twitter.com/yshogo87) | |
-| ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | @yyanma1 | |
+| ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | @yyanma1 | https://speakerdeck.com/ymanya/swiftdemoapollo-iosdekuai-shi-nigraphql |
 | Kenichi Kambara | かんばら　けんいち| Flutter 1.5 Features(Overview+Alpha) | Android | [@korodroid](https://twitter.com/korodroid) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
