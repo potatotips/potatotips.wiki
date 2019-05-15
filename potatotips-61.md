@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/127296/
 | Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | [@cattaka_net](https://twitter.com/cattaka_net) | https://www.slideshare.net/TakaoSumitomo/cameraxmlkit |
 | amu | あむ | GoogleI/O 2019で直接確認した、FlutterでのAndroid/iOSのUI出し分け方法とUI検討指針 | iOS | [@yumatan8](https://twitter.com/yumatan8) | https://speakerdeck.com/yumatan/google-io-2019 |
 | Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | [@kkagurazaka](https://twitter.com/kkagurazaka) | [URL](https://speakerdeck.com/kkagurazaka/wai-bu-sdkfalseviewnimasukuchu-li-wosurufang-fa-tomin) |
-| Nishiyama Nobuyuki | ニシヤマノブユキ | タッチジェスチャーとたたかう | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
+| Nishiyama Nobuyuki | ニシヤマノブユキ | タッチジェスチャーとたたかう | iOS | [@5mingame2](https://twitter.com/5mingame2) | [資料](https://speakerdeck.com/5mingame2/tatutiziesutiyatotatakau)|
 | dais-sasa |ささき だいすけ| アニメーション実装の新しい選択肢 MotionLayoutが中々便利で期待できそう | Android | [@DaisSasa](https://twitter.com/DaisSasa) | https://speakerdeck.com/daissasa/motionlayout-is-useful-and-can-be-expected |
 | kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | [@kamui_project](https://twitter.com/kamui_project) | https://speakerdeck.com/tony1224/potatotips-201905 |
 | umechan_hika | うめちゃん | Google Play Consoleの時間指定公開のハマりポイント | Android | @umechanhika | https://speakerdeck.com/umechanhika/google-play-consolefalseshi-jian-zhi-ding-gong-kai-falsehamarihointo |
