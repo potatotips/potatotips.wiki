@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/127296/
 | umechan_hika | ウメチャン | Google Play Consoleの時間指定公開の使い方 | Android | @umechanhika | |
 | fromkk | かっくん | Add dark mode to your apps. | iOS | @fromkk | |
 | mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
-| sato-shin | さとうしん | Notification Content Extensionはどこまでできるのか？ | iOS | @sankakuButton | |
+| sato-shin | さとうしん | Notification Content app extensionにいろんなViewをのっけてみる | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/using-various-views-on-notification-content-app-extension |
 | shogo.yamada | しょうご やまだ | Androidの開発とFlutterの開発を比較してみる | Android | [@yshogo87](https://twitter.com/yshogo87) | |
 | ymanya | まんや | Swiftでもapollo-iosで快適にGraphQL | iOS | | |
 | Kenichi Kambara | かんばら　けんいち| Flutter 1.5 Features(Overview+Alpha) | Android | [@korodroid](https://twitter.com/korodroid) | |
