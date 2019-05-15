@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/127296/
 | Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | [@kkagurazaka](https://twitter.com/kkagurazaka) | [URL](https://speakerdeck.com/kkagurazaka/wai-bu-sdkfalseviewnimasukuchu-li-wosurufang-fa-tomin) |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | タッチジェスチャーとたたかう | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | dais-sasa |ささき だいすけ| アニメーション実装の新しい選択肢 MotionLayoutが中々便利で期待できそう | Android | [@DaisSasa](https://twitter.com/DaisSasa) | https://speakerdeck.com/daissasa/motionlayout-is-useful-and-can-be-expected |
-| kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | @kamui_project | https://speakerdeck.com/tony1224/potatotips-201905 |
+| kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | [@kamui_project](https://twitter.com/kamui_project) | https://speakerdeck.com/tony1224/potatotips-201905 |
 | umechan_hika | うめちゃん | Google Play Consoleの時間指定公開のハマりポイント | Android | @umechanhika | https://speakerdeck.com/umechanhika/google-play-consolefalseshi-jian-zhi-ding-gong-kai-falsehamarihointo |
 | fromkk | かっくん | Add dark mode to your apps. | iOS | [@fromkk](https://twitter.com/fromkk) | https://speakerdeck.com/fromkk/add-dark-mode-to-your-apps |
 | mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
