@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/127296/
 | Kento Nagata |  | Generating accessibility identifiers easily and consistently using Reflection API | iOS | [@ngtknt](https://twitter.com/ngtknt) | https://speakerdeck.com/ngtk/generating-accessibility-identifiers-easily-and-consistently-using-reflection-api |
 | wakwak3125 | わくわく | Clip, Elevation, ViewOutlineProvider | Android |[@wakwak3125](https://twitter.com/wakwak3125) | https://speakerdeck.com/wakwak3125/clip-elevation-and-viewoutlineprovider |
 | 417_72ki | しいななつき | 環境変数をYAMLで管理する話 | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
-| Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | @cattaka_net | https://www.slideshare.net/TakaoSumitomo/cameraxmlkit |
+| Takao Sumitomo | すみとも たかお | CameraXとMLKitの関係や如何に | Android | [@cattaka_net](https://twitter.com/cattaka_net) | https://www.slideshare.net/TakaoSumitomo/cameraxmlkit |
 | amu | あむ | GoogleI/O 2019で直接確認した、FlutterでのAndroid/iOSのUI出し分け方法とUI検討指針 | iOS | [@yumatan8](https://twitter.com/yumatan8) | https://speakerdeck.com/yumatan/google-io-2019 |
 | Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | [@kkagurazaka](https://twitter.com/kkagurazaka) | [URL](https://speakerdeck.com/kkagurazaka/wai-bu-sdkfalseviewnimasukuchu-li-wosurufang-fa-tomin) |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | タッチジェスチャーとたたかう | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
