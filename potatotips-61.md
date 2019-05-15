@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/127296/
 | amu | あむ | GoogleI/O 2019で直接確認した、FlutterでのiOS/AndroidのUI出し分け方法とUI検討指針 | iOS | [@yumatan8](https://twitter.com/yumatan8) | |
 | Keita Kagurazaka | カグラザカ | 外部SDKのViewにマスク処理をする方法と罠 | Android | @kkagurazaka | |
 | Nishiyama Nobuyuki | | | iOS | | |
-| dais-sasa |ささき だいすけ| アニメーションの新しい選択肢 MotionLayoutが色々と面白い | Android | @DaisSasa | |
+| dais-sasa |ささき だいすけ| アニメーション実装の新しい選択肢 MotionLayoutが中々便利で期待できそう | Android | [@DaisSasa](https://twitter.com/DaisSasa) | |
 | kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | @kamui_project | |
 | umechan_hika | ウメチャン | Google Play Consoleの時間指定公開の使い方 | Android | @umechanhika | |
 | fromkk | かっくん | Add dark mode to your apps. | iOS | @fromkk | |
