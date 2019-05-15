@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/127296/
 | dais-sasa |ささき だいすけ| アニメーション実装の新しい選択肢 MotionLayoutが中々便利で期待できそう | Android | [@DaisSasa](https://twitter.com/DaisSasa) | https://speakerdeck.com/daissasa/motionlayout-is-useful-and-can-be-expected |
 | kamui_project | かむい | XcodeGenのバージョン指定問題を解決した話 | iOS | @kamui_project | |
 | umechan_hika | うめちゃん | Google Play Consoleの時間指定公開のハマりポイント | Android | @umechanhika | |
-| fromkk | かっくん | Add dark mode to your apps. | iOS | @fromkk | |
+| fromkk | かっくん | Add dark mode to your apps. | iOS | [@fromkk](https://twitter.com/fromkk) | https://speakerdeck.com/fromkk/add-dark-mode-to-your-apps |
 | mahiguch | ひぐち まさひろ | Recommend Widgetを作った話 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | sato-shin | さとうしん | Notification Content app extensionにいろんなViewをのっけてみる | iOS | [@sankakuButton](https://twitter.com/sankakuButton) | https://speakerdeck.com/satoshin/using-various-views-on-notification-content-app-extension |
 | shogo.yamada | しょうご やまだ | Androidの開発とFlutterの開発を比較してみる | Android | [@yshogo87](https://twitter.com/yshogo87) | |
