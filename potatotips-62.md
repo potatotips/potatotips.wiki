@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/129207/
 | どくぴー | | | Android | | |
 | y.imajo | | | iOS | | |
 | Ryo Sakaguchi | | | Android | | |
-| imaizume | | | iOS | | |
+| imaizume | いまいずみ | | iOS | [@imaizume](https://twitter.com/imaizume) | |
 | mahiguch | | | Android | | |
 | 佐藤剛士 | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
