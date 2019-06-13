@@ -14,6 +14,8 @@ https://potatotips.connpass.com/event/129207/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
+| kamui_project | | | iOS | | |
+| hayatan_ | | | Android | | |
 | 417_72ki | | | iOS | | |
 | うめちゃん | | | Android | | |
 | Nishiyama Nobuyuki | | | iOS | | |
