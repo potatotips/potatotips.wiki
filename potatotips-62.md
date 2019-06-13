@@ -14,8 +14,22 @@ https://potatotips.connpass.com/event/129207/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
+| 417_72ki | | | iOS | | |
+| うめちゃん | | | Android | | |
+| Nishiyama Nobuyuki | | | iOS | | |
+| どくぴー | | | Android | | |
+| y.imajo | | | iOS | | |
+| Ryo Sakaguchi | | | Android | | |
+| imaizume | | | iOS | | |
+| mahiguch | | | Android | | |
+| 佐藤剛士 | | | iOS | | |
+| Kenichi Kambara | | | Android | | |
+| kazuhiro4949 | | | iOS | | |
+| Kubode | | | Android | | |
+| かしはら | | | iOS | | |
+| Shota Ara | | | Android | | |
+
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
