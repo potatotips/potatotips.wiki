@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/129207/
 | kamui_project | かむい | WWDC19 cherry-pick Xcode11 beta | iOS | [@kamui_project](https://twitter.com/kamui_project) | |
 | hayatan_ | | | Android | | |
 | 417_72ki | | | iOS | | |
-| うめちゃん | | | Android | | |
+| うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | @umechanhika | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | どくぴー | | | Android | | |
 | y.imajo | | | iOS | | |
