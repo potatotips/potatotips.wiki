@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/129207/
 | kazuhiro4949 | | | iOS | | |
 | Kubode | | | Android | | |
 | かしはら | | | iOS | | |
-| Shota Ara | | | Android | | |
+| Shota Ara | あら | | Android |[@aosa4054](https://twitter.com/aosa4054) | |
 
 
 
