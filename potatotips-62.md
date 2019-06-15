@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/129207/
 | y.imajo | | | iOS | | |
 | Ryo Sakaguchi | | | Android | | |
 | imaizume | いまいずみ | | iOS | [@imaizume](https://twitter.com/imaizume) | |
-| mahiguch | ひぐち | gRPCを使ったメディアアプリのプロトタイプ作成 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
+| mahiguch | ひぐち | gRPCを使ったメディアサービス実装 | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | 佐藤剛士 | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
 | kazuhiro4949 | | | iOS | | |
