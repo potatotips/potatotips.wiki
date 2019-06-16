@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/129207/
 | hayatan_ | | | Android | | |
 | 417_72ki | | | iOS | | |
 | うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | @umechanhika | |
-| Nishiyama Nobuyuki | | | iOS | | |
+| Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | どくぴー | | | Android | | |
 | y.imajo | | | iOS | | |
 | Ryo Sakaguchi | | | Android | | |
