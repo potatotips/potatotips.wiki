@@ -28,7 +28,7 @@ https://potatotips.connpass.com/event/129207/
 | Kenichi Kambara | | | Android | | |
 | kazuhiro4949 | | | iOS | | |
 | Kubode | | | Android | | |
-| かしはら | | | iOS | | |
+| カシハラ | カシハラ | App Store Connect API overview | iOS | [@kashihararara](https://twitter.com/kashihararara) | |
 | Shota Ara | あら | | Android |[@aosa4054](https://twitter.com/aosa4054) | |
 
 
