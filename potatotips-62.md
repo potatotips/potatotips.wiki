@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/129207/
 |------|-----|------|------|------|------|
 | kamui_project | かむい | WWDC19 cherry-pick Xcode11 beta | iOS | [@kamui_project](https://twitter.com/kamui_project) | |
 | hayatan_ | | | Android | | |
-| 417_72ki | | | iOS | | |
+| 417_72ki | しいななつき | ダックタイピングでUserDefaultsをモック化した話(ダイジェスト版) | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | @umechanhika | |
 | Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | どくぴー | | | Android | | |
