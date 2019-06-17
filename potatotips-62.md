@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/129207/
 | imaizume | いまいずみ | | iOS | [@imaizume](https://twitter.com/imaizume) | |
 | mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | Sato Takeshi | さとうたけし | App Store Labで聞いたダウンロードを増やすアプリマーケティング| iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi)| |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | かんばらけんいち| Flutter for web (Demo+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | kazuhiro4949 | | | iOS | | |
 | Kubode | | | Android | | |
 | カシハラ | カシハラ | App Store Connect API overview | iOS | [@kashihararara](https://twitter.com/kashihararara) | |
