@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/129207/
 | Ryo Sakaguchi | | | Android | | |
 | imaizume | いまいずみ | | iOS | [@imaizume](https://twitter.com/imaizume) | |
 | mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
-| 佐藤剛士 | | | iOS | | |
+| 佐藤剛士 |さとうたけし | App Store Labで聞いたダウンロードを増やすアプリマーケティング| iOS | @hatakenokakashi| |
 | Kenichi Kambara | | | Android | | |
 | kazuhiro4949 | | | iOS | | |
 | Kubode | | | Android | | |
