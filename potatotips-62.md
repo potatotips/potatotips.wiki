@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/129207/
 | うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | @umechanhika | |
 | Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | どくぴー | | | Android | | |
-| y.imajo | イマジョウ | 自作して分かるRxSwiftとCombine偽フレームワーク | iOS | [@yimajo](https://twitter.com/yimajo) | |
+| y.imajo | イマジョウ | 「自作して分かるRxSwiftと偽Combine」的なのをiOSDCで発表したいという話 | iOS | [@yimajo](https://twitter.com/yimajo) | [iOSDC2019に出した30分版のプロポーザル](https://fortee.jp/iosdc-japan-2019/proposal/a4e78fe8-6adb-4a92-a232-256ac0fa7976) |
 | Ryo Sakaguchi | | | Android | | |
 | imaizume | いまいずみ | | iOS | [@imaizume](https://twitter.com/imaizume) | |
 | mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
