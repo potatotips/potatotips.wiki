@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/129207/
 | Sato Takeshi | さとうたけし | App Store Labで聞いたダウンロードを増やすアプリマーケティング| iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi)| |
 | Kenichi Kambara | かんばらけんいち| Flutter for web (Demo+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | kazuhiro4949 | かずひろ | ARKitによる平面検出のUX | iOS | [@kazuhiro494949](https://twitter.com/kazuhiro494949) | |
-| Kubode | | | Android | | |
+| Kubode | くぼで | Multi-module+Navigation | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | カシハラ | カシハラ | App Store Connect API overview | iOS | [@kashihararara](https://twitter.com/kashihararara) | |
 | Shota Ara | あら | | Android |[@aosa4054](https://twitter.com/aosa4054) | |
 
