@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/129207/
 | Ryo Sakaguchi | | | Android | | |
 | imaizume | いまいずみ | Firebase Remote Configの運用で知ったこと・知っておくと良いこと | iOS | [@imaizume](https://twitter.com/imaizume) | [時間になったら公開します](https://speakerdeck.com/imaizume/things-i-learned-from-operation-of-firebase-remote-config) |
 | mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
-| Sato Takeshi | さとうたけし | App Store Labで聞いたダウンロードを増やすアプリマーケティング| iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi)| |
+| Sato Takeshi | さとうたけし | WWDCのDesign Labが最高だった| iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi)| |
 | Kenichi Kambara | かんばらけんいち| Flutter for web (Demo+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | kazuhiro4949 | かずひろ | ARKitによる平面検出のUX | iOS | [@kazuhiro494949](https://twitter.com/kazuhiro494949) | |
 | Kubode | くぼで | Multi-module+Navigation | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
