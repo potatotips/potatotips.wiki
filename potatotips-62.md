@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/129207/
 | どくぴー | | | Android | | |
 | y.imajo | イマジョウ | 「自作して分かるRxSwiftと偽Combine」的なのをiOSDCで発表したいという話 | iOS | [@yimajo](https://twitter.com/yimajo) | [iOSDC2019に出した30分版のプロポーザル](https://fortee.jp/iosdc-japan-2019/proposal/a4e78fe8-6adb-4a92-a232-256ac0fa7976) |
 | Ryo Sakaguchi | | | Android | | |
-| imaizume | いまいずみ | Firebase Remote Configの運用で知ったこと・知っておくと良いこと | iOS | [@imaizume](https://twitter.com/imaizume) | |
+| imaizume | いまいずみ | Firebase Remote Configの運用で知ったこと・知っておくと良いこと | iOS | [@imaizume](https://twitter.com/imaizume) | [時間になったら公開します](https://speakerdeck.com/imaizume/things-i-learned-from-operation-of-firebase-remote-config) |
 | mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
 | Sato Takeshi | さとうたけし | App Store Labで聞いたダウンロードを増やすアプリマーケティング| iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi)| |
 | Kenichi Kambara | かんばらけんいち| Flutter for web (Demo+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
