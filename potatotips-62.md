@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/129207/
 | うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | @umechanhika | |
 | Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
 | e10dokup | どくぴー | よしなに頑張る画像ロードの話 | Android | [@e10dokup](https://twitter.com/e10dokup) | |
-| y.imajo | イマジョウ | 「自作して分かるRxSwiftと偽Combine」的なのをiOSDCで発表したいという話 | iOS | [@yimajo](https://twitter.com/yimajo) | [iOSDC2019に出した30分版のプロポーザル](https://fortee.jp/iosdc-japan-2019/proposal/a4e78fe8-6adb-4a92-a232-256ac0fa7976) |
+| y.imajo | イマジョウ | 自作して分かるRxSwiftと偽Combine | iOS | [@yimajo](https://twitter.com/yimajo) | |
 | Ryo Sakaguchi | わくわく	| Test multiple APKs  with Robolectric| Android | [@wakwak3125](https://twitter.com/wakwak3125) |[Test multiple APKs  with Robolectric](https://speakerdeck.com/wakwak3125/test-multiple-apks-with-robolectric)|
 | imaizume | いまいずみ | Firebase Remote Configの運用で知ったこと・知っておくと良いこと | iOS | [@imaizume](https://twitter.com/imaizume) | [時間になったら公開します](https://speakerdeck.com/imaizume/things-i-learned-from-operation-of-firebase-remote-config) |
 | mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
