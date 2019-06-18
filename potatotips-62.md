@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/129207/
 |------|-----|------|------|------|------|
 | kamui_project | かむい | WWDC19 cherry-pick Xcode11 beta | iOS | [@kamui_project](https://twitter.com/kamui_project) | |
 | hayatan | はやたん | iOSの開発しかしてなかったけど今さらAndroidさわり始めて思ったこと | Android | @hayatan_ | |
-| 417_72ki | しいななつき | ダックタイピングでUserDefaultsをモック化した話(ダイジェスト版) | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
+| 417_72ki | しいななつき | ダックタイピングでUserDefaultsをモック化した話(ダイジェスト版) | iOS | [@417_72ki](https://twitter.com/417_72ki) | [スライド](https://speakerdeck.com/417_72ki/mockable-userdefaults-with-duck-typing)、[ライブラリ](https://github.com/417-72KI/MockUserDefaults) |
 | うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | [@umechanhika](https://twitter.com/umechanhika) | [Firebase MLKit AutoML Vision Edge](https://speakerdeck.com/umechanhika/firebase-mlkit-automl-vision-edgewohong-tutemita) |
 | Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | [資料](https://speakerdeck.com/5mingame2/ke-jin-chu-li-totatakau)|
 | e10dokup | どくぴー | よしなに頑張る画像ロードの話 | Android | [@e10dokup](https://twitter.com/e10dokup) | |
