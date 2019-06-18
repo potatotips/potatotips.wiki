@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/129207/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | kamui_project | かむい | WWDC19 cherry-pick Xcode11 beta | iOS | [@kamui_project](https://twitter.com/kamui_project) | |
-| hayatan_ | | | Android | | |
+| hayatan_ | はやたん | iOSの開発しかしてなかったけど今さらAndroidさわり始めた話 | Android | | |
 | 417_72ki | しいななつき | ダックタイピングでUserDefaultsをモック化した話(ダイジェスト版) | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | @umechanhika | |
 | Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
