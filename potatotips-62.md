@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/129207/
 | hayatan | はやたん | iOSの開発しかしてなかったけど今さらAndroidさわり始めて思ったこと | Android | @hayatan_ | |
 | 417_72ki | しいななつき | ダックタイピングでUserDefaultsをモック化した話(ダイジェスト版) | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | うめちゃん | うめちゃん | Firebase MLKit AutoML Vision Edge | Android | [@umechanhika](https://twitter.com/umechanhika) | [Firebase MLKit AutoML Vision Edge](https://speakerdeck.com/umechanhika/firebase-mlkit-automl-vision-edgewohong-tutemita) |
-| Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | |
+| Nishiyama Nobuyuki | ニシヤマ | 課金処理とのたたかい | iOS | [@5mingame2](https://twitter.com/5mingame2) | [資料](https://speakerdeck.com/5mingame2/ke-jin-chu-li-totatakau)|
 | e10dokup | どくぴー | よしなに頑張る画像ロードの話 | Android | [@e10dokup](https://twitter.com/e10dokup) | |
 | y.imajo | イマジョウ | 自作して分かるRxSwiftと偽Combine | iOS | [@yimajo](https://twitter.com/yimajo) | |
 | Ryo Sakaguchi | わくわく	| Test multiple APKs  with Robolectric| Android | [@wakwak3125](https://twitter.com/wakwak3125) |[Test multiple APKs  with Robolectric](https://speakerdeck.com/wakwak3125/test-multiple-apks-with-robolectric)|
