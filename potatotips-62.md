@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/129207/
 | y.imajo | イマジョウ | 自作して分かるRxSwiftと偽Combine | iOS | [@yimajo](https://twitter.com/yimajo) | |
 | Ryo Sakaguchi | わくわく	| Test multiple APKs  with Robolectric| Android | [@wakwak3125](https://twitter.com/wakwak3125) |[Test multiple APKs  with Robolectric](https://speakerdeck.com/wakwak3125/test-multiple-apks-with-robolectric)|
 | imaizume | いまいずみ | Firebase Remote Configの運用で知ったこと・知っておくと良いこと | iOS | [@imaizume](https://twitter.com/imaizume) | [時間になったら公開します](https://speakerdeck.com/imaizume/things-i-learned-from-operation-of-firebase-remote-config) |
-| mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | |
+| mahiguch | ひぐち | gRPCを使ったメディアサービス | Android | [@mahiguch1](https://twitter.com/mahiguch1) | [gRPCを使ったメディアサービス](https://speakerdeck.com/mahiguch/grpcwoshi-tutamedeiasabisu)|
 | Sato Takeshi | さとうたけし | WWDCのDesign Labが最高だった| iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi)| [WWDCのDesign Labが 最高だった](https://speakerdeck.com/satotakeshi/wwdcfalsedesign-labgazui-gao-datuta)|
 | Kenichi Kambara | かんばらけんいち| Flutter for web (Demo+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | kazuhiro4949 | かずひろ | ARKitによる平面検出のUX | iOS | [@kazuhiro494949](https://twitter.com/kazuhiro494949) | [ARにおける平面検出のUX](https://speakerdeck.com/kazuhiro4949/arniokeruping-mian-jian-chu-falseux-patatotips-62) |
