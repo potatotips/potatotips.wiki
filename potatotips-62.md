@@ -29,7 +29,7 @@ https://potatotips.connpass.com/event/129207/
 | kazuhiro4949 | かずひろ | ARKitによる平面検出のUX | iOS | [@kazuhiro494949](https://twitter.com/kazuhiro494949) | |
 | Kubode | くぼで | Multi-module+Navigation | Android | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | カシハラ | カシハラ | iOSデバイス管理を App Store Connect API でいい感じにする話 | iOS | [@kashihararara](https://twitter.com/kashihararara) | |
-| Shota Ara | あら | 実践Picture in Picture | Android |[@aosa4054](https://twitter.com/aosa4054) | |
+| Shota Ara | あら | 実践Picture in Picture | Android |[@aosa4054](https://twitter.com/aosa4054) |[実用 Picture in Picture](https://speakerdeck.com/aosa4054/shi-yong-picture-in-picture) |
 
 
 
