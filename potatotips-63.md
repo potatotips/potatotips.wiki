@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/134616/
 | ryo_kosuge | | | iOS | | |
 | uhooi | | | iOS | | |
 | Sa-ryong Kang | | | Android | | |
-| coffeegyunyu | | | iOS | | |
+| coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Flutter 1.7 Features (Overview+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fumiyasac | | | iOS | | |
