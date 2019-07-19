@@ -22,7 +22,8 @@ https://potatotips.connpass.com/event/134616/
 | Sa-ryong Kang | | | Android | | |
 | coffeegyunyu | | | iOS | | |
 | Nishiyama Nobuyuki | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ| Flutter 1.7 Features
+(Overview+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fumiyasac | | | iOS | | |
 
 
