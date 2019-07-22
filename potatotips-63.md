@@ -19,8 +19,8 @@ https://potatotips.connpass.com/event/134616/
 | farmanlab | ふぁーまんらぼ | 課金ユーザを増やすためのIAB課金Tips | Android | [@farmamlab](https://twitter.com/farmanlab) | |
 | ryo_kosuge | | | iOS | | |
 | uhooi | | | iOS | | |
-| Sa-ryong Kang | | | Android | | |
-| coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
+| Sa-ryong Kang | | Why Jetpack Compose? | Android | | |
+| coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Flutter 1.7 Features (Overview+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fumiyasac | | | iOS | | |
