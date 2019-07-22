@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/134616/
 |------|-----|------|------|------|------|
 | SCENEE | | | iOS | | |
 | TachibanaKaoru | | | iOS | | |
-| farmanlab | | | Android | | |
+| farmanlab | ふぁーまんらぼ | 課金ユーザを増やすためのIAB課金Tips | Android | [@farmamlab](https://twitter.com/farmanlab) | |
 | ryo_kosuge | | | iOS | | |
 | uhooi | | | iOS | | |
 | Sa-ryong Kang | | | Android | | |
