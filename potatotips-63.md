@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/134616/
 | SCENEE | | | iOS | | |
 | TachibanaKaoru | | | iOS | | |
 | farmanlab | ふぁーまんらぼ | 課金ユーザを増やすためのIAB課金Tips | Android | [@farmamlab](https://twitter.com/farmanlab) | |
-| ryo_kosuge | | | iOS | | |
+| ryo_kosuge | コスゲ | 6年ほど育ったプロジェクトを刷新した話 | iOS | [@ryo_kosuge](https://twitter.com/ryo_kosuge) | |
 | uhooi | | | iOS | | |
 | Sa-ryong Kang | カン | Why Jetpack Compose? | Android | [@justfaceit_kr](https://twitter.com/justfaceit_kr) | |
 | coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
