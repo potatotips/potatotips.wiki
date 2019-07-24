@@ -14,6 +14,8 @@ https://potatotips.connpass.com/event/134616/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
+| mao | | Class in Swift | iOS | | | |
+| keno | | Accessibility | iOS | | | |
 | SCENEE | シーニー | Playing Sheet presentation style in iOS 13 | iOS | [@scenee](https://twitter.com/scenee) | |
 | TachibanaKaoru | たちばなかおる | アルファチャンネルつきビデオのはなし | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) | |
 | farmanlab | ふぁーまんらぼ | 課金ユーザを増やすためのIAB課金Tips | Android | [@farmamlab](https://twitter.com/farmanlab) | |
