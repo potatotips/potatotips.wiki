@@ -19,12 +19,12 @@ https://potatotips.connpass.com/event/134616/
 | farmanlab | ふぁーまんらぼ | 課金ユーザを増やすためのIAB課金Tips | Android | [@farmamlab](https://twitter.com/farmanlab) | |
 | ryo_kosuge | コスゲ | 6年ほど育ったプロジェクトを刷新した話 | iOS | [@ryo_kosuge](https://twitter.com/ryo_kosuge) | |
 | uhooi | |　（ご欠席） | iOS | | |
-| Sa-ryong Kang | 　（ご欠席） || Canceled | Android | | |
+| Sa-ryong Kang | | 　（ご欠席）| Android | | | |
+| Kenichi Kambara | カンバラ　ケンイチ| Flutter 1.7 Features (Overview+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | Nishiyama Nobuyuki | | | iOS | | |
-| Kenichi Kambara | カンバラ　ケンイチ| Flutter 1.7 Features (Overview+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
-| fumiyasac | | | iOS | | |
 | Hakuto Suzuki | スズキ ハクト | メリットしかないSettings Panels | Android | [@hakut000](https://twitter.com/hakut000)
+| fumiyasac | | | iOS | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
