@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/134616/
 | Sa-ryong Kang | | 　（ご欠席）| Android | | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Flutter 1.7 Features (Overview+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | [資料](https://speakerdeck.com/coe/change-storyboard-to-swift) |
-| Nishiyama Nobuyuki | ニシヤマノブユキ | OpenGLを試すなら | iOS |[@5mingame2](https://twitter.com/5mingamae2) |  |
+| Nishiyama Nobuyuki | ニシヤマノブユキ | OpenGLを試すなら | iOS |[@5mingame2](https://twitter.com/5mingamae2) | [資料](https://speakerdeck.com/5mingame2/openglwoshi-sunara) |
 | Hakuto Suzuki | スズキ ハクト | メリットしかないSettings Panels | Android | [@hakut000](https://twitter.com/hakut000) | |
 | TachibanaKaoru | たちばなかおる | HEVC Video with Alpha Channel | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) | [HEVC Video with Alpha Channel](https://speakerdeck.com/toyship/hevc-video-with-alpha-channel)|
 
