@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/134616/
 | mao | | Class in Swift | iOS | | | |
 | keno | | Accessibility | iOS | | | |
 | SCENEE | シーニー | Playing Sheet presentation style in iOS 13 | iOS | [@scenee](https://twitter.com/scenee) | |
-| TachibanaKaoru | たちばなかおる | アルファチャンネルつきビデオのはなし | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) | |
+| fumiyasac | サカイ | アプリ開発におけるテキスト装飾のアイデア集 | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 | farmanlab | ふぁーまんらぼ | 課金ユーザを増やすためのIAB課金Tips | Android | [@farmamlab](https://twitter.com/farmanlab) | |
 | ryo_kosuge | コスゲ | 6年ほど育ったプロジェクトを刷新した話 | iOS | [@ryo_kosuge](https://twitter.com/ryo_kosuge) | |
 | uhooi | |　（ご欠席） | iOS | | |
@@ -26,8 +26,8 @@ https://potatotips.connpass.com/event/134616/
 | coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | OpenGLを試すなら | iOS |[@5mingame2](https://twitter.com/5mingamae2) |  |
 | Hakuto Suzuki | スズキ ハクト | メリットしかないSettings Panels | Android | [@hakut000](https://twitter.com/hakut000)
-| fumiyasac | サカイ | アプリ開発におけるテキスト装飾のアイデア集 | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
-
+| TachibanaKaoru | たちばなかおる | アルファチャンネルつきビデオのはなし | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) | |
+|  |  |  |  |  |  |
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
 - ヨミガナは主に司会進行の際の読み上げに利用するものです（アカウントだけだと読み方がわからないことがあるため）
