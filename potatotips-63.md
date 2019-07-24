@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/134616/
 | coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | OpenGLを試すなら | iOS |[@5mingame2](https://twitter.com/5mingamae2) |  |
 | Hakuto Suzuki | スズキ ハクト | メリットしかないSettings Panels | Android | [@hakut000](https://twitter.com/hakut000)
-| fumiyasac | | | iOS | | |
+| fumiyasac | サカイ | アプリ開発におけるテキスト装飾のアイデア集 | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
