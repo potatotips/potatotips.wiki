@@ -25,9 +25,9 @@ https://potatotips.connpass.com/event/134616/
 | Kenichi Kambara | カンバラ　ケンイチ| Flutter 1.7 Features (Overview+α) | Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu | ひゅうが | Storyboard派がコードで書くとこうなる | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | Nishiyama Nobuyuki | ニシヤマノブユキ | OpenGLを試すなら | iOS |[@5mingame2](https://twitter.com/5mingamae2) |  |
-| Hakuto Suzuki | スズキ ハクト | メリットしかないSettings Panels | Android | [@hakut000](https://twitter.com/hakut000)
+| Hakuto Suzuki | スズキ ハクト | メリットしかないSettings Panels | Android | [@hakut000](https://twitter.com/hakut000) | |
 | TachibanaKaoru | たちばなかおる | アルファチャンネルつきビデオのはなし | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) | |
-|  |  |  |  |  |  |
+
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
 - ヨミガナは主に司会進行の際の読み上げに利用するものです（アカウントだけだと読み方がわからないことがあるため）
