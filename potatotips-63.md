@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/134616/
 | keno | | Accessibility | iOS | | |
 | SCENEE | シーニー | Playing Sheet presentation style in iOS 13 | iOS | [@scenee](https://twitter.com/scenee) | |
 | fumiyasac | サカイ | アプリ開発におけるテキスト装飾のアイデア集 | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
-| farmanlab | ふぁーまんらぼ | 課金ユーザを増やすためのIAB課金Tips | Android | [@farmamlab](https://twitter.com/farmanlab) | |
+| farmanlab | ふぁーまんらぼ | 課金の退会を防ぐために取り組んだこと | Android | [@farmamlab](https://twitter.com/farmanlab) | |
 | ryo_kosuge | コスゲ | 6年ほど育ったプロジェクトを刷新した話 | iOS | [@ryo_kosuge](https://twitter.com/ryo_kosuge) | [Speaker Deck](https://speakerdeck.com/ryokosuge/renewed-ios-project-that-grew-up-for-about-6-years) |
 | uhooi | |　（ご欠席） | iOS | | |
 | Sa-ryong Kang | | 　（ご欠席）| Android | | | |
