@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/139008/
 | yuta24 | | | iOS | | |
 | tummy | | | Android | | |
 | Akkey | | | iOS | | |
-| konyavic | | | Android | | |
+| konyavic | こにゃびく | FlutterでPlatform依存のPluginを作る | Android(iOS, Flutter) | @konyavic | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
