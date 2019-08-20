@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/139008/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| coffeegyunyu | | | iOS | | |
+| coffeegyunyu | ひゅうが | Object指向でFatViewControllerをなくす | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) |  |
 | rmakiyama | | | Android | | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
