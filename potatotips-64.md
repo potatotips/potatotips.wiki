@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/139008/
 | rmakiyama | | | Android | | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
-| yanamura | | | iOS | | |
+| yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
 | dais-sasa | | | Android | | |
 | Tatsuya Tanaka | | | iOS | | |
 | ふぉれ$Cooking Engineer | | | Android | | |
