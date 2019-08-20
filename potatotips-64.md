@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/139008/
 | yuuxeno | | | iOS | | |
 | CaptainPag | | | Android | | |
 | yuta24 | | | iOS | | |
-| tummy | | | Android | | |
+| tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | |
 | Akkey | | | iOS | | |
 | konyavic | こにゃびく | FlutterでPlatform依存のPluginを作る | Android(iOS, Flutter) | @konyavic | |
 
