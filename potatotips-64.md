@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/139008/
 | Kenichi Kambara | | | Android | | |
 | yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
 | dais-sasa | | | Android | | |
-| Tatsuya Tanaka | | | iOS | | |
+| たなたつ | たなたつ | iPhoneでFeliCaを読み取ってみた | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | ふぉれ$Cooking Engineer | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | |
 | yuuxeno | | | iOS | | |
 | CaptainPag | | | Android | | |
