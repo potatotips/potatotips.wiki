@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/139008/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | coffeegyunyu | ひゅうが | Object指向でFatViewControllerをなくす | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) |  |
-| rmakiyama | | | Android | | |
+| rmakiyama | まきやま | 文字数制限へのアプローチ for Android | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
 | yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
