@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/139008/
 | coffeegyunyu | ひゅうが | Object指向でFatViewControllerをなくす | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) |  |
 | rmakiyama | まきやま | 文字数制限へのアプローチ for Android | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | Nishiyama Nobuyuki | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | かんばら　| Event Recap from DroidconKE 2019　| Android | [@korodroid](https://twitter.com/korodroid)　| |
 | yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
 | dais-sasa | | | Android | | |
 | たなたつ | たなたつ | iPhoneでFeliCaを読み取ってみた | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
