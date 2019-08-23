@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/139008/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| coffeegyunyu | ひゅうが | Object指向でFatViewControllerをなくす | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) |  |
+| coffeegyunyu | ひゅうが | Object指向でFatViewControllerをなくす | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) |  |
 | rmakiyama | まきやま | 文字数制限へのアプローチ for Android | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | Nishiyama Nobuyuki | | | iOS | | |
 | Kenichi Kambara | かんばら　| Event Recap from DroidconKE 2019　| Android | [@korodroid](https://twitter.com/korodroid)　| |
@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/139008/
 | CaptainPag | | | Android | | |
 | yuta24 | | | iOS | | |
 | tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | |
-| Akkey | | | iOS | | |
+| Akkey | あっきー | macOS アプリを2年ぶりにメンテしたら原型がなくなった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | |
 | konyavic | こにゃびく | FlutterでPlatform依存のPluginを作る | Android(iOS, Flutter) | @konyavic | |
 
 
