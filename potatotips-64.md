@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/139008/
 | dais-sasa | | | Android | | |
 | たなたつ | たなたつ | iPhoneでFeliCaを読み取ってみた | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | ふぉれ$Cooking Engineer | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | |
-| yuuxeno | | | iOS | | |
+| yuuxeno | みなみ | DIKitで人間がクラス間の依存関係解決するのを終わらせる | iOS | [@yuuxeno](https://twitter.com/yuuxeno) | |
 | CaptainPag | | | Android | | |
 | yuta24 | | | iOS | | |
 | tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | |
