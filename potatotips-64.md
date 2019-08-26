@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/139008/
 | yuta24 | | | iOS | | |
 | tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | |
 | Akkey | あっきー | macOS アプリを2年ぶりにメンテしたら原型がなくなった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | |
-| konyavic | こにゃびく | FlutterでPlatform依存のPluginを作る | Android(iOS, Flutter) | @konyavic | |
+| konyavic | こにゃびく | Flutter Pluginを作る | Android(iOS, Flutter) | @konyavic | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
