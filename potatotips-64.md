@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/139008/
 | ふぉれ$Cooking Engineer | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | |
 | yuuxeno | みなみ | DIKitで人間がクラス間の依存関係解決するのを終わらせる | iOS | [@yuuxeno](https://twitter.com/yuuxeno) | |
 | CaptainPag | | | Android | | |
-| yuta24 | | | iOS | [@yuta24](https://twitter.com/yuta24) | |
+| yuta24 | たわた | SwagGenのススメ | iOS | [@yuta24](https://twitter.com/yuta24) | |
 | tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | |
 | Akkey | あっきー | macOS アプリを2年ぶりにメンテしたら原型がなくなった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | |
 | konyavic | こにゃびく | Flutter Pluginを作る | Android(iOS, Flutter) | @konyavic | |
