@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/139008/
 | Nishiyama Nobuyuki | | | iOS | | |
 | Kenichi Kambara | かんばら　| Event Recap from DroidconKE 2019　| Android | [@korodroid](https://twitter.com/korodroid)　| |
 | yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
-| dais-sasa | | | Android | | |
+| dais-sasa | ささき | TruthとAssertJを比較してみた | Android | [@DaisSasa](https://twitter.com/DaisSasa) | https://speakerdeck.com/daissasa/try-to-compared-truth-and-asserj |
 | たなたつ | たなたつ | iPhoneでFeliCaを読み取ってみた | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | ふぉれ$Cooking Engineer | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | |
 | yuuxeno | みなみ | DIKitで人間がクラス間の依存関係解決するのを終わらせる | iOS | [@yuuxeno](https://twitter.com/yuuxeno) | |
