@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/139008/
 | yuuxeno | みなみ | DIKitで人間がクラス間の依存関係解決するのを終わらせる | iOS | [@yuuxeno](https://twitter.com/yuuxeno) | |
 | CaptainPag | | | Android | | |
 | yuta24 | たわた | SwagGenのススメ | iOS | [@yuta24](https://twitter.com/yuta24) | |
-| tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | |
+| tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | https://speakerdeck.com/bird_tummy/made-graphql-log-easier-to-read-on-chucker |
 | Akkey | あっきー | macOS アプリを2年ぶりにメンテしたら原型がなくなった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | |
 | konyavic | こにゃびく | Flutter Pluginを作る | Android(iOS, Flutter) | @konyavic | |
 
