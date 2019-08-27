@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/139008/
 | rmakiyama | まきやま | テキスト入力制御へのアプローチ for Android | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | [speaker deck](https://speakerdeck.com/rmakiyama/tekisutoru-li-zhi-yu-hefalseapuroti-for-android)　|
 | Nishiyama Nobuyuki | にしやま のぶゆき |コントロールセンターとたたかう | iOS |[@5mingame2](https://twitter.com/5mingame2) |[資料](https://speakerdeck.com/5mingame2/kontororusentatotatakau) |
 | Kenichi Kambara | かんばら　| Event Recap from DroidconKE 2019　| Android | [@korodroid](https://twitter.com/korodroid)　| |
-| yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
+| yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | [資料](https://speakerdeck.com/yanamura/conditional-contents-in-swiftui) |
 | Dais-33 | ささき | TruthとAssertJを比較してみた | Android | [@DaisSasa](https://twitter.com/DaisSasa) | [Speaker Deck](https://speakerdeck.com/daissasa/try-to-compared-truth-and-asserj) |
 | たなたつ | たなたつ | iPhoneでFeliCaを読み取ってみた | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | [Speaker Deck](https://speakerdeck.com/tattn/iphonedefelicawodu-miqu-tutemita) |
 | ふぉれ | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | [Speaker Deck](https://speakerdeck.com/d_forest/common-mistakes-when-using-android-architecture-components) |
