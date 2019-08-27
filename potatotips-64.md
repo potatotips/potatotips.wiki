@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/139008/
 | CaptainPag | | | Android | | |
 | yuta24 | たわた | SwagGenのススメ | iOS | [@yuta24](https://twitter.com/yuta24) | |
 | tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | https://speakerdeck.com/bird_tummy/made-graphql-log-easier-to-read-on-chucker |
-| Akkey | あっきー | macOS アプリを2年ぶりにメンテしたら原型がなくなった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | |
+| Akkey | あっきー | macOS アプリを2年ぶりにメンテしたら原型がなくなった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | [資料](https://speakerdeck.com/akkeylab/a-story-about-maintaining-the-app-for-the-first-time-in-two-years) |
 | konyavic | こにゃびく | Flutter Pluginを作る | Android(iOS, Flutter) | @konyavic | https://speakerdeck.com/konyavic/create-flutter-plugins |
 
 
