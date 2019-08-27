@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/139008/
 | Dais-33 | ささき | TruthとAssertJを比較してみた | Android | [@DaisSasa](https://twitter.com/DaisSasa) | [Speaker Deck](https://speakerdeck.com/daissasa/try-to-compared-truth-and-asserj) |
 | たなたつ | たなたつ | iPhoneでFeliCaを読み取ってみた | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | [Speaker Deck](https://speakerdeck.com/tattn/iphonedefelicawodu-miqu-tutemita) |
 | ふぉれ | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | [Speaker Deck](https://speakerdeck.com/d_forest/common-mistakes-when-using-android-architecture-components) |
-| yuuxeno | みなみ | DIKitで人間がクラス間の依存関係解決するのを終わらせる | iOS | [@yuuxeno](https://twitter.com/yuuxeno) | |
+| yuuxeno | みなみ | DIKitで人間がクラス間の依存関係解決するのを終わらせる | iOS | [@yuuxeno](https://twitter.com/yuuxeno) | [Speaker Deck](https://speakerdeck.com/yuuxeno/dikitderen-jian-gakurasujian-falseyi-cun-guan-xi-jie-jue-surufalsewozhong-waraseru) |
 | CaptainPag | | | Android | | |
 | yuta24 | たわた | SwagGenのススメ | iOS | [@yuta24](https://twitter.com/yuta24) | |
 | tummy | たみー | Chucker で GraphQL の通信ログを見やすくした | Android |  [@bird_tummy](https://twitter.com/bird_tummy) | https://speakerdeck.com/bird_tummy/made-graphql-log-easier-to-read-on-chucker |
