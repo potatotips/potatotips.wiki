@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/139008/
 | yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
 | dais-sasa | ささき | TruthとAssertJを比較してみた | Android | [@DaisSasa](https://twitter.com/DaisSasa) | https://speakerdeck.com/daissasa/try-to-compared-truth-and-asserj |
 | たなたつ | たなたつ | iPhoneでFeliCaを読み取ってみた | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
-| ふぉれ$Cooking Engineer | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | |
+| ふぉれ | ふぉれ | AACで犯しがちな間違い | Android | [@d_forest](https://twitter.com/d_forest) | [Speaker Deck](https://speakerdeck.com/d_forest/common-mistakes-when-using-android-architecture-components) |
 | yuuxeno | みなみ | DIKitで人間がクラス間の依存関係解決するのを終わらせる | iOS | [@yuuxeno](https://twitter.com/yuuxeno) | |
 | CaptainPag | | | Android | | |
 | yuta24 | たわた | SwagGenのススメ | iOS | [@yuta24](https://twitter.com/yuta24) | |
