@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/139008/
 |------|-----|------|------|------|------|
 | coffeegyunyu | ひゅうが | Object指向でFatViewControllerをなくす | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/what-is-object |
 | rmakiyama | まきやま | テキスト入力制御へのアプローチ for Android | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
-| Nishiyama Nobuyuki | にしやま のぶゆき |コントロールセンターとたたかう | iOS |[@5mingame2](https://twitter.com/5mingame2) | |
+| Nishiyama Nobuyuki | にしやま のぶゆき |コントロールセンターとたたかう | iOS |[@5mingame2](https://twitter.com/5mingame2) |[資料](https://speakerdeck.com/5mingame2/kontororusentatotatakau) |
 | Kenichi Kambara | かんばら　| Event Recap from DroidconKE 2019　| Android | [@korodroid](https://twitter.com/korodroid)　| |
 | yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
 | Dais-33 | ささき | TruthとAssertJを比較してみた | Android | [@DaisSasa](https://twitter.com/DaisSasa) | https://speakerdeck.com/daissasa/try-to-compared-truth-and-asserj |
