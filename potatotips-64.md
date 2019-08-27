@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/139008/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | coffeegyunyu | ひゅうが | Object指向でFatViewControllerをなくす | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/what-is-object |
-| rmakiyama | まきやま | テキスト入力制御へのアプローチ for Android | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
+| rmakiyama | まきやま | テキスト入力制御へのアプローチ for Android | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | [speaker deck](https://speakerdeck.com/rmakiyama/tekisutoru-li-zhi-yu-hefalseapuroti-for-android)　|
 | Nishiyama Nobuyuki | にしやま のぶゆき |コントロールセンターとたたかう | iOS |[@5mingame2](https://twitter.com/5mingame2) |[資料](https://speakerdeck.com/5mingame2/kontororusentatotatakau) |
 | Kenichi Kambara | かんばら　| Event Recap from DroidconKE 2019　| Android | [@korodroid](https://twitter.com/korodroid)　| |
 | yanamura | やなむら | Conditional Content in SwiftUI | iOS | [@yanamura_](https://twitter.com/yanamura_) | |
