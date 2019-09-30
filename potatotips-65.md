@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/145538/
 |------|-----|------|------|------|------|
 | 養命酒 | ようめいしゅ | TargetSdkVersion29で BottomNavigationが点滅する件 | Android | @1013Youmeee| https://speakerdeck.com/youmitsu/targetsdkversion29de-bottomnavigationgadian-mie-surujian |
 | bar | やまだ | やまだのLT | Android |  | |
-
+| たなたつ | たなたつ | ダークモード対応で注意すべきこと | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
 - ヨミガナは主に司会進行の際の読み上げに利用するものです（アカウントだけだと読み方がわからないことがあるため）
