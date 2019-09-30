@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/145538/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
+| 養命酒 | ようめいしゅ | TargetSdkVersion29で BottomNavigationが点滅する件 | Android | @1013Youmeee| https://speakerdeck.com/youmitsu/targetsdkversion29de-bottomnavigationgadian-mie-surujian |
 | bar | やまだ | やまだのLT | Android |  | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
