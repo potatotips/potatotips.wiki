@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/145538/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | たなたつ | たなたつ | ダークモード対応で注意すべきこと | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
-| Kazumasa Kumamoto | | | Android | | |
+| Kazumasa Kumamoto | 5分でわかる Kotlin Contract | | Android |[@kumamo_tone](https://twitter.com/kumamo_tone) | |
 | coffeegyunyu | ひゅうが | fatalError("init(coder:) has not been implemented") | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/fatalerror-init-coder-has-not-been-implemented |
 | horie1024 | ほりえ | GitHub Actionsを用いたDeployGateアプリ配布の自動化 | Android | [@Horie1024](https://twitter.com/Horie1024) | |
 | ryo_kosuge | | | iOS | | |
