@@ -14,11 +14,13 @@ https://potatotips.connpass.com/event/145538/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| 養命酒 | ようめいしゅ | TargetSdkVersion29で BottomNavigationが点滅する件 | Android | @1013Youmeee| https://speakerdeck.com/youmitsu/targetsdkversion29de-bottomnavigationgadian-mie-surujian |
-| bar | やまだ | やまだのLT | Android |  | |
 | たなたつ | たなたつ | ダークモード対応で注意すべきこと | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
-| くれいん | くれいん | CombineでAPIクライアントを作る | iOS | [@hcrane14](https://twitter.com/hcrane14) | https://www.slideshare.net/HiromuTsuruta/combineapi |
+| Kazumasa Kumamoto | | | Android | | |
 | coffeegyunyu | ひゅうが | fatalError("init(coder:) has not been implemented") | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/fatalerror-init-coder-has-not-been-implemented |
+| horie1024 | | | Android | | |
+| ryo_kosuge | | | iOS | | |
+| くれいん | くれいん | CombineでAPIクライアントを作る | iOS | [@hcrane14](https://twitter.com/hcrane14) | https://www.slideshare.net/HiromuTsuruta/combineapi |
+| 養命酒 | ようめいしゅ | TargetSdkVersion29で BottomNavigationが点滅する件 | Android | @1013Youmeee| https://speakerdeck.com/youmitsu/targetsdkversion29de-bottomnavigationgadian-mie-surujian |
 | teakun | たけだ | 特定のViewControllerを表示するときだけTabBarを隠したい | iOS | [@0__1_tea](https://twitter.com/0__1_tea) | |
 
 
