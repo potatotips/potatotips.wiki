@@ -19,6 +19,8 @@ https://potatotips.connpass.com/event/145538/
 | たなたつ | たなたつ | ダークモード対応で注意すべきこと | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | くれいん | くれいん | CombineでAPIクライアントを作る | iOS | [@hcrane14](https://twitter.com/hcrane14) | https://www.slideshare.net/HiromuTsuruta/combineapi |
 | coffeegyunyu | ひゅうが | fatalError("init(coder:) has not been implemented") | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/fatalerror-init-coder-has-not-been-implemented |
+| teakun | たけだ | 特定のViewControllerを表示するときだけTabBarを隠したい | iOS | [@0__1_tea](https://twitter.com/0__1_tea) | |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
