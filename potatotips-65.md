@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/145538/
 | horie1024 | ほりえ | GitHub Actionsを用いたDeployGateアプリ配布の自動化 | Android | [@Horie1024](https://twitter.com/Horie1024) | https://speakerdeck.com/horie1024/automating-app-distribution-with-deploygate-using-the-github-actions |
 | ryo_kosuge | コスゲ | 広告実装、こうすると幸せだよ | iOS | [@ryo_kosuge](https://twitter.com/ryo_kosuge) | |
 | くれいん | くれいん | CombineでAPIクライアントを作る | iOS | [@hcrane14](https://twitter.com/hcrane14) | https://www.slideshare.net/HiromuTsuruta/combineapi |
-| 養命酒 | ようめいしゅ | TargetSdkVersion29で BottomNavigationが点滅する件 | Android | @1013Youmeee| https://speakerdeck.com/youmitsu/targetsdkversion29de-bottomnavigationgadian-mie-surujian |
+| 養命酒 | ようめいしゅ | TargetSdkVersion29で BottomNavigationが点滅する件 | Android | [@1013Youmeee](https://twitter.com/1013Youmeee)| https://speakerdeck.com/youmitsu/targetsdkversion29de-bottomnavigationgadian-mie-surujian |
 | teakun | たけだ | 特定のViewControllerを表示するときだけTabBarを隠したい | iOS | [@0__1_tea](https://twitter.com/0__1_tea) | |
 
 
