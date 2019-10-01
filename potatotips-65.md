@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/145538/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | たなたつ | たなたつ | ダークモード対応で注意すべきこと | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
-| Kazumasa Kumamoto | くまもと | 5分でわかる Kotlin Contracts| Android |[@kumamo_tone](https://twitter.com/kumamo_tone) |  |
+| Kazumasa Kumamoto | くまもと | 5分でわかる Kotlin Contracts| Android |[@kumamo_tone](https://twitter.com/kumamo_tone) | https://speakerdeck.com/kumamotone/5fen-dewakaru-kotlin-contracts |
 | coffeegyunyu | ひゅうが | fatalError("init(coder:) has not been implemented") | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | https://speakerdeck.com/coe/fatalerror-init-coder-has-not-been-implemented |
 | horie1024 | ほりえ | GitHub Actionsを用いたDeployGateアプリ配布の自動化 | Android | [@Horie1024](https://twitter.com/Horie1024) | [Speaker Deck](https://speakerdeck.com/horie1024/automating-app-distribution-with-deploygate-using-the-github-actions-597b6f98-e455-40b7-8149-6ae8846022a9) |
 | ryo_kosuge | コスゲ | 広告実装、こうすると幸せだよ | iOS | [@ryo_kosuge](https://twitter.com/ryo_kosuge) | |
