@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/149806/
 | lai2580 | ライ | ビルド自動化と高速化について | Android | | |
 | SCENEE | シーニー | SwiftライブラリのObjC互換に関する落とし穴 | iOS | @scenee | |
 | numatch | | | Android | | |
-| d_date | | | iOS | | |
+| d_date | ディーダテ | All About the Dark Mode | iOS | @d_date | |
 | rmakiyama | | | Android | | |
 | corin8823 | | | iOS | | |
 | mukky620 | | | Android | | |
