@@ -16,6 +16,19 @@ https://potatotips.connpass.com/event/149806/
 |------|-----|------|------|------|------|
 | lai2580 | ライ | ビルド自動化と高速化について | Android | | |
 | SCENEE | シーニー | SwiftライブラリのObjC互換に関する落とし穴 | iOS | @scenee | |
+| numatch | | | Android | | |
+| d_date | | | iOS | | |
+| rmakiyama | | | Android | | |
+| corin8823 | | | iOS | | |
+| mukky620 | | | Android | | |
+| r_plus | | | iOS | | |
+| hkusu | | | Android | | |
+| fumiyasac | | | iOS | | |
+| k-tomoyasu | | | Android | | |
+| ezura | | | iOS | | |
+| Kurun | | | Android | | |
+| Kazumasa Kumamoto | | | iOS | | |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
