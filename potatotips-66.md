@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/149806/
 | hkusu | | | Android | | |
 | fumiyasac | | | iOS | | |
 | k-tomoyasu | | | Android | | |
-| ezura | | | iOS | | |
+| ezura | エヅラ | Share sheet で一体何をシェアしようとしているんだ | iOS | @eduraaa | |
 | Kurun | | | Android | | |
 | Kazumasa Kumamoto | | | iOS | | |
 
