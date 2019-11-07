@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/149806/
 | fumiyasac | | | iOS | | |
 | k-tomoyasu | | | Android | | |
 | ezura | エヅラ | Share sheet で一体何をシェアしようとしているんだ | iOS | @eduraaa | |
-| Kurun | | | Android | | |
+| Kurun | くるん | in-app updates on Android ～ 実装と導入時にハマるポイントについて ～ | Android | @kurun_pan | |
 | Kazumasa Kumamoto | | | iOS | | |
 
 
