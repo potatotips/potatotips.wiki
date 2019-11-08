@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/149806/
 | SCENEE | シーニー | SwiftライブラリのObjC互換に関する落とし穴 | iOS | @scenee | |
 | numatch |開沼 達也|Flutterにおけるクロスプラットフォーム入門tips| Android |@numatch2552 | |
 | d_date | ディーダテ | All About the Dark Mode | iOS | @d_date | |
-| rmakiyama | | | Android | | |
+| rmakiyama | まきやま | Handle WindowInsets with Insetter | Android | | |
 | corin8823 | | | iOS | | |
 | mukky620 | | | Android | | |
 | r_plus | | | iOS | | |
