@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/149806/
 | d_date | ディーダテ | All About the Dark Mode | iOS | @d_date | |
 | rmakiyama | まきやま | Edge-to-edge with Insetter | Android | | |
 | corin8823 | | | iOS | | |
-| mukky620 | | | Android | | |
+| mukky620 | むっきー | Firebase A/B TestingにAnalyticsのAudiencesを使う際のtips | Android | @mukky620 | |
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
 | hkusu | | | Android | | |
 | fumiyasac | | | iOS | | |
