@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/149806/
 | rmakiyama | まきやま | Handle WindowInsets with Insetter | Android | | |
 | corin8823 | | | iOS | | |
 | mukky620 | | | Android | | |
-| r_plus | アール | Advanced guard of DeallocationChecker | iOS | | |
+| r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
 | hkusu | | | Android | | |
 | fumiyasac | | | iOS | | |
 | k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | |
