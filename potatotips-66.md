@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/149806/
 | fumiyasac | | | iOS | | |
 | k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | |
 | ezura | エヅラ | Mastering share sheet preview | iOS | @eduraaa | |
-| Kurun | くるん | in-app updates on Android ～ 導入時の実装例とハマるポイントについて ～ | Android | @kurun_pan | |
+| Kurun | くるん | in-app updates on Android ～ Overview & Fitfalls ～ | Android | @kurun_pan | |
 | Kazumasa Kumamoto | | | iOS | | |
 
 
