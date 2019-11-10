@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/149806/
 | numatch |開沼 達也|Flutterにおけるクロスプラットフォーム入門tips| Android |@numatch2552 | |
 | d_date | ディーダテ | All About the Dark Mode | iOS | @d_date | |
 | rmakiyama | まきやま | Edge-to-edge with Insetter | Android | | |
-| corin8823 | | | iOS | | |
+| corin8823 | こりん| | iOS | @corin8823 | |
 | mukky620 | むっきー | Firebase A/B TestingにAnalyticsのAudiencesを使う際のtips | Android | @mukky620 | |
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
 | hkusu | くす | How to test Coroutines in ViewModel | Android | @hkusu_ | |
