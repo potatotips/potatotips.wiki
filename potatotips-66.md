@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/149806/
 | corin8823 | | | iOS | | |
 | mukky620 | むっきー | Firebase A/B TestingにAnalyticsのAudiencesを使う際のtips | Android | @mukky620 | |
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
-| hkusu | | | Android | | |
+| hkusu | くす | How to test Coroutines in ViewModel | Android | @hkusu_ | |
 | fumiyasac | | | iOS | | |
 | k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | |
 | ezura | エヅラ | Mastering share sheet preview | iOS | @eduraaa | |
