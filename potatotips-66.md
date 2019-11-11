@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/149806/
 | SCENEE | シーニー | SwiftライブラリのObjC対応における落とし穴と回避策 | iOS | @scenee | |
 | numatch |開沼 達也|Android エンジニアが Flutterに入門して驚いたこと3点| Android(Flutter) |@numatch2552 | |
 | d_date | ディーダテ | All About the Dark Mode | iOS | @d_date | |
-| rmakiyama | まきやま | Edge-to-edge with Insetter | Android | | |
+| rmakiyama | まきやま | Edge-to-edge with Insetter | Android | @_rmakiyama | |
 | corin8823 | こりん| Bad practice for tax hike handling | iOS | @corin8823 | |
 | mukky620 | むっきー | Firebase A/B Testing Targeting Tips | Android | @mukky620 | |
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
