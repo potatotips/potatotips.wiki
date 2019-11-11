@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/149806/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| lai2580 | ライ | ビルド自動化と高速化について | Android | | |
+| lai2580 | ライ | プラットフォームにおけるビルド 〜ビルドの仕組みとその改善について〜 | Android | | |
 | SCENEE | シーニー | SwiftライブラリのObjC対応における落とし穴と回避策 | iOS | @scenee | |
 | numatch |開沼 達也|Android エンジニアが Flutterに入門して驚いたこと3点| Android(Flutter) |@numatch2552 | |
 | d_date | ディーダテ | All About the Dark Mode | iOS | @d_date | |
