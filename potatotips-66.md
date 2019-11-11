@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/149806/
 | numatch |開沼 達也|Android エンジニアが Flutterに入門して驚いたこと3点| Android(Flutter) |@numatch2552 | |
 | d_date | ディーダテ | All About the Dark Mode | iOS | @d_date | |
 | rmakiyama | まきやま | Edge-to-edge with Insetter | Android | | |
-| corin8823 | こりん| | iOS | @corin8823 | |
+| corin8823 | こりん| Bad practice for tax hike handling | iOS | @corin8823 | |
 | mukky620 | むっきー | Firebase A/B Testing Targeting Tips | Android | @mukky620 | |
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
 | hkusu | くす | How to test Coroutines in ViewModel | Android | @hkusu_ | |
