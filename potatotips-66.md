@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/149806/
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
 | hkusu | くす | How to test Coroutines in ViewModel | Android | @hkusu_ | |
 | fumiyasac | さかい | 試して感覚を掴んでみるUICollectionViewCompositionalLayout & Combine | iOS | @fumiyasac | |
-| k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | |
+| k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | https://speakerdeck.com/fusuma/kotlin-multiplatform-projectdeshe-nei-yong-apikuraiantowozuo-ru |
 | ezura | エヅラ | Mastering share sheet preview | iOS | @eduraaa | |
 | Kurun | くるん | in-app updates on Android ～ Overview & Fitfalls ～ | Android | @kurun_pan | https://speakerdeck.com/kurunpan/in-app-updates-on-android-overview-and-fitfalls |
 | Kazumasa Kumamoto | くまもと | SwiftUI の @State, @ObservedObject, @EnvironentObject | iOS | @kumamo_tone | |
