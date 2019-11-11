@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/149806/
 | k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | |
 | ezura | エヅラ | Mastering share sheet preview | iOS | @eduraaa | |
 | Kurun | くるん | in-app updates on Android ～ Overview & Fitfalls ～ | Android | @kurun_pan | |
-| h_crane | くれいん | iOS13とフォントのお話 | iOS | @hcrane | |
+| h_crane | くれいん | iOS13とフォントのお話 | iOS | @hcrane14 | |
 | Kazumasa Kumamoto | | | iOS | | |
 
 
