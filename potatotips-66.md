@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/149806/
 | d_date | ディーダテ | （ご欠席）All About the Dark Mode | iOS | @d_date | |
 | rmakiyama | まきやま | Edge-to-edge with Insetter | Android | @_rmakiyama | |
 | corin8823 | こりん| Bad practice for tax hike handling | iOS | @corin8823 | |
-| mukky620 | むっきー | Firebase A/B Testing Targeting Tips | Android | @mukky620 | |
+| mukky620 | むっきー | Firebase A/B Testing Targeting Tips | Android | @mukky620 |　https://speakerdeck.com/mukky620/b-testing-targeting-tips |
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
 | hkusu | くす | How to test Coroutines in ViewModel | Android | @hkusu_ | |
 | fumiyasac | さかい | 試して感覚を掴んでみるUICollectionViewCompositionalLayout & Combine | iOS | @fumiyasac | |
