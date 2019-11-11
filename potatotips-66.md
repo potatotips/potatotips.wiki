@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/149806/
 | k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | |
 | ezura | エヅラ | Mastering share sheet preview | iOS | @eduraaa | |
 | Kurun | くるん | in-app updates on Android ～ Overview & Fitfalls ～ | Android | @kurun_pan | https://speakerdeck.com/kurunpan/in-app-updates-on-android-overview-and-fitfalls |
-| Kazumasa Kumamoto | SwiftUI の @State, @ObservedObject, @EnvironentObject |　 | iOS | @kumamo_tone | |
+| Kazumasa Kumamoto | くまもと | SwiftUI の @State, @ObservedObject, @EnvironentObject | iOS | @kumamo_tone | |
 | h_crane | くれいん | iOS13とフォントのお話 | iOS | @hcrane14 | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
