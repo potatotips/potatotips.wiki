@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/149806/
 | mukky620 | むっきー | Firebase A/B Testing Targeting Tips | Android | @mukky620 | |
 | r_plus | アール | Advanced guard of DeallocationChecker | iOS | @r_plus | |
 | hkusu | くす | How to test Coroutines in ViewModel | Android | @hkusu_ | |
-| fumiyasac | | | iOS | | |
+| fumiyasac | さかい | 試して感覚を掴んでみるUICollectionViewCompositionalLayout & Combine | iOS | @fumiyasac | |
 | k-tomoyasu | トモヤス | 社内ライブラリをKotlin Multiplatform Projectで作る | Android | @fusuma0325 | |
 | ezura | エヅラ | Mastering share sheet preview | iOS | @eduraaa | |
 | Kurun | くるん | in-app updates on Android ～ Overview & Fitfalls ～ | Android | @kurun_pan | |
