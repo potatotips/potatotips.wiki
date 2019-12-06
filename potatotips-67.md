@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/152899/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Masamichi Ueta | Masamichi Ueta | | iOS | | |
-| KeithYokoma |  KeithYokoma | | Android |  | |
+| KeithYokoma |  きーすよこま | Make the objects serializable with kotlinx.serialization | Android | https://twitter.com/keithyokoma | TBA |
 | Takeshi Sato |  Takeshi Sato | | iOS |  | |
 | juju |  juju | | Android |  | |
 
