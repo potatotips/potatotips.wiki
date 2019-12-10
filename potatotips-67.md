@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/152899/
 | JASON | | | Android | | |
 | teruto_yamasaki | | | iOS | | |
 | nakasho | | | Android | | |
-| 417_72ki | シイナナツキ | Playgroundを使いこなそう | iOS | @417_72ki | TBD |
+| 417_72ki | シイナナツキ | Playgroundを使いこなそう | iOS | [@417_72ki](https://twitter.com/417_72ki) | TBD |
 | akatsuki174 | | | Android | | |
 | Li-Hsuan Chen | | | iOS | | |
 | sobaya-0141 | | | Android | | |
