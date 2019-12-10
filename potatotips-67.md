@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/152899/
 | AkihisaSengoku | | | iOS | | |
 | Nichika Yoshida | | | Android | | |
 | FumiyaYamanaka | | | iOS | | |
-| futabooo | | | Android | | |
+| futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| TBA |
 | Yuichi Kobayashi | | | iOS | | |
 | JASON | | | Android | | |
 | teruto_yamasaki | | | iOS | | |
