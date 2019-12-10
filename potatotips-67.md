@@ -18,6 +18,18 @@ https://potatotips.connpass.com/event/152899/
 | KeithYokoma | ヨコマク | Make the objects serializable with kotlinx.serialization | Android | https://twitter.com/keithyokoma | TBA |
 | Takeshi Sato |  Takeshi Sato | | iOS |  | |
 | juju |  juju | | Android |  | |
+| AkihisaSengoku | | | iOS | | |
+| Nichika Yoshida | | | Android | | |
+| FumiyaYamanaka | | | iOS | | |
+| futabooo | | | Android | | |
+| Yuichi Kobayashi | | | iOS | | |
+| JASON | | | Android | | |
+| teruto_yamasaki | | | iOS | | |
+| nakasho | | | Android | | |
+| 417_72ki | | | iOS | | |
+| akatsuki174 | | | Android | | |
+| Li-Hsuan Chen | | | iOS | | |
+| sobaya-0141 | | | Android | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
