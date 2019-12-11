@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/152899/
 | Nichika Yoshida | | | Android | | |
 | FumiyaYamanaka | | | iOS | | |
 | futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| TBA |
-| Yuichi Kobayashi | | | iOS | | |
+| Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | TBA |
 | JASON | | | Android | | |
 | teruto_yamasaki | | | iOS | | |
 | nakasho | | | Android | | |
