@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/152899/
 | teruto_yamasaki | | | iOS | | |
 | nakasho | | | Android | | |
 | 417_72ki | シイナナツキ | Playgroundを使いこなそう | iOS | [@417_72ki](https://twitter.com/417_72ki) | TBA |
-| akatsuki174 | | | Android | | |
+| akatsuki174 | あかつき | Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信 | Android | [@akatsuki174](https://twitter.com/akatsuki174) | TBA |
 | Li-Hsuan Chen | | | iOS | | |
 | sobaya-0141 | そばや | 僕もアプリもダイエット | Android | [@sobaya15](https://twitter.com/sobaya15) | [僕もアプリもダイエット](https://docs.google.com/presentation/d/1iYM2MB8pe9TbAYb4n8cjaFGEhhmyY3EHUOPThIjanDk/edit#slide=id.gc6f73a04f_0_0) |
 
