@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/152899/
 | Takeshi Sato |  サトウ タケシ | | iOS |  | |
 | juju |  juju | | Android |  | |
 | AkihisaSengoku | | | iOS | | |
-| Nichika Yoshida | | | Android | | |
+| Nichika Yoshida | ニチカ| R8入門 | Android | [@nichi_yd](https://twitter.com/nichi_yd) |[R8入門](https://docs.google.com/presentation/d/1jwiVPmyyz1thh8MmVQuzCwpyoZhrgJn5oTozw9kgNqM/edit?usp=sharing) |
 | FumiyaYamanaka | | | iOS | | |
 | futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| TBA |
 | Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | TBA |
