@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/152899/
 | teruto_yamasaki | | | iOS | | |
 | nakasho | なかしょ | ゲーム用BaaSのAzure PlayFabを使ってみよう | Android | @nakasho_dev | TBA |
 | 417_72ki | シイナナツキ | Playgroundを使いこなそう | iOS | [@417_72ki](https://twitter.com/417_72ki) | TBA |
-| akatsuki174 | あかつき | Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信 | Android | [@akatsuki174](https://twitter.com/akatsuki174) | TBA |
+| akatsuki174 | あかつき | Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信 | Android | [@akatsuki174](https://twitter.com/akatsuki174) | [Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信](https://speakerdeck.com/akatsuki174/firebase-app-distribution-x-bitrise-x-fastlane-tejian-dan-ahuripei-xin) |
 | Li-Hsuan Chen | | | iOS | | |
 | sobaya-0141 | そばや | 僕もアプリもダイエット | Android | [@sobaya15](https://twitter.com/sobaya15) | [僕もアプリもダイエット](https://docs.google.com/presentation/d/1iYM2MB8pe9TbAYb4n8cjaFGEhhmyY3EHUOPThIjanDk/edit#slide=id.gc6f73a04f_0_0) |
 
