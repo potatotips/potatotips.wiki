@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/152899/
 |------|-----|------|------|------|------|
 | Masamichi Ueta | ウエタ マサミチ | カンファレンスアプリをSwiftUIで作った | iOS | [@masamichiueta](https://twitter.com/masamichiueta) | |
 | KeithYokoma | ヨコマク | Make the objects serializable with kotlinx.serialization | Android | [@keithyokoma](https://twitter.com/keithyokoma) | TBA |
-| Takeshi Sato |  サトウ タケシ | | iOS |  | |
+| Takeshi Sato |  サトウ タケシ | GeometryReaderでSwiftUIのViewをキャプチャする | iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi) | |
 | juju |  juju | | Android |  | |
 | AkihisaSengoku | | | iOS | | |
 | Nichika Yoshida | ニチカ| R8入門 | Android | [@nichi_yd](https://twitter.com/nichi_yd) |[R8入門](https://docs.google.com/presentation/d/1jwiVPmyyz1thh8MmVQuzCwpyoZhrgJn5oTozw9kgNqM/edit?usp=sharing) |
