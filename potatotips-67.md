@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/152899/
 | Takeshi Sato |  サトウ タケシ | GeometryReaderでSwiftUIのViewをキャプチャする | iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi) | |
 | AkihisaSengoku | センゴク アキヒサ | Integrating Function Builder | iOS | [@akihisasen](https://twitter.com/akihisasen) | TBA |
 | Nichika Yoshida | ニチカ| R8入門 | Android | [@nichi_yd](https://twitter.com/nichi_yd) |[R8入門](https://docs.google.com/presentation/d/1jwiVPmyyz1thh8MmVQuzCwpyoZhrgJn5oTozw9kgNqM/edit?usp=sharing) |
-| FumiyaYamanaka | （ご欠席） | | iOS | | |
+| FumiyaYamanaka |  | （ご欠席）| iOS | | |
 | futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| TBA |
 | Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | TBA |
 | JASON | | | Android | | |
@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/152899/
 | nakasho | なかしょ | ゲーム用BaaSのAzure PlayFabを使ってみよう | Android | @nakasho_dev | TBA |
 | 417_72ki | シイナナツキ | Playgroundを使いこなそう | iOS | [@417_72ki](https://twitter.com/417_72ki) | TBA |
 | akatsuki174 | あかつき | Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信 | Android | [@akatsuki174](https://twitter.com/akatsuki174) | [Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信](https://speakerdeck.com/akatsuki174/firebase-app-distribution-x-bitrise-x-fastlane-tejian-dan-ahuripei-xin) |
-| Li-Hsuan Chen | （ご欠席） | | iOS | | |
+| Li-Hsuan Chen | |  （ご欠席）| iOS | | |
 | sobaya-0141 | そばや | 僕もアプリもダイエット | Android | [@sobaya15](https://twitter.com/sobaya15) | [僕もアプリもダイエット](https://docs.google.com/presentation/d/1iYM2MB8pe9TbAYb4n8cjaFGEhhmyY3EHUOPThIjanDk/edit#slide=id.gc6f73a04f_0_0)
 | 【繰り上がり】Akkey | あっきー | SwiftUI 導入で LLVM のドキュメント読む羽目になった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | [SwiftUI 導入で LLVM のドキュメント読む羽目になった話](https://qiita.com/AkkeyLab/items/a698545f2423b9b1dec9) |(https://docs.google.com/presentation/d/1iYM2MB8pe9TbAYb4n8cjaFGEhhmyY3EHUOPThIjanDk/edit#slide=id.gc6f73a04f_0_0) |
 | 【繰り上がり】zwtin |  | （繰り上がりのためもし間に合えばでご発表お願いします） | iOS | | |
