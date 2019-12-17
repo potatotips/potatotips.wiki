@@ -30,7 +30,7 @@ https://potatotips.connpass.com/event/152899/
 | Li-Hsuan Chen | |  （ご欠席）| iOS | | |
 | sobaya-0141 | そばや | 僕もアプリもダイエット | Android | [@sobaya15](https://twitter.com/sobaya15) | [僕もアプリもダイエット](https://docs.google.com/presentation/d/1iYM2MB8pe9TbAYb4n8cjaFGEhhmyY3EHUOPThIjanDk/edit#slide=id.gc6f73a04f_0_0)
 | 【繰り上がり】Akkey | あっきー | SwiftUI 導入で LLVM のドキュメント読む羽目になった話 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | [SwiftUI 導入で LLVM のドキュメント読む羽目になった話](https://qiita.com/AkkeyLab/items/a698545f2423b9b1dec9) |(https://docs.google.com/presentation/d/1iYM2MB8pe9TbAYb4n8cjaFGEhhmyY3EHUOPThIjanDk/edit#slide=id.gc6f73a04f_0_0) |
-| 【繰り上がり】zwtin |  | （繰り上がりのためもし間に合えばでご発表お願いします） | iOS | | |
+| 【繰り上がり】zwtin | ざわちん | 画面をUITableViewで作るリスクとその対応 | iOS |[@zwtin01](https://twitter.com/zwtin01)| TBA |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
