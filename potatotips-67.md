@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/152899/
 | Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | TBA |
 | JASON | | | Android | | |
 | teruto_yamasaki | | | iOS | | |
-| nakasho | なかしょ | ゲーム用BaaSのAzure PlayFabを使ってみよう | Android | @nakasho_dev | TBA |
+| nakasho | なかしょ | ゲーム用BaaSのAzure PlayFabを使ってみよう | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | [ゲーム用BaaSのAzure PlayFabを使ってみよう](https://www.slideshare.net/shinyanakajima37/baasazure-playfab) |
 | 417_72ki | シイナナツキ | Playgroundを使いこなそう | iOS | [@417_72ki](https://twitter.com/417_72ki) | TBA |
 | akatsuki174 | あかつき | Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信 | Android | [@akatsuki174](https://twitter.com/akatsuki174) | [Firebase App Distribution x Bitrise x fastlane で簡単アプリ配信](https://speakerdeck.com/akatsuki174/firebase-app-distribution-x-bitrise-x-fastlane-tejian-dan-ahuripei-xin) |
 | Li-Hsuan Chen | |  （ご欠席）| iOS | | |
