@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/152899/
 | FumiyaYamanaka |  | （ご欠席）| iOS | | |
 | futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| [Android Jetpack Navigation Deep Links Tips](https://speakerdeck.com/futaboooo/android-jetpack-navigation-deep-links-tips) |
 | Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | TBA |
-| JASON | | | Android | | |
+| Suyama | すやま | Navigation Componentの画面遷移のつまづき | Android | | https://speakerdeck.com/jason13f/navigation-componentfalsehua-mian-qian-yi-falsetumaduki |
 | teruto_yamasaki | | | iOS | | |
 | nakasho | なかしょ | ゲーム用BaaSのAzure PlayFabを使ってみよう | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | [ゲーム用BaaSのAzure PlayFabを使ってみよう](https://www.slideshare.net/shinyanakajima37/baasazure-playfab) |
 | 417_72ki | シイナナツキ | Playgroundを使いこなそう | iOS | [@417_72ki](https://twitter.com/417_72ki) | TBA |
