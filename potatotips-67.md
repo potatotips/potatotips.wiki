@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/152899/
 | AkihisaSengoku | センゴク アキヒサ | Integrating Function Builder | iOS | [@akihisasen](https://twitter.com/akihisasen) | TBA |
 | Nichika Yoshida | ニチカ| R8入門 | Android | [@nichi_yd](https://twitter.com/nichi_yd) |[R8入門](https://docs.google.com/presentation/d/1jwiVPmyyz1thh8MmVQuzCwpyoZhrgJn5oTozw9kgNqM/edit?usp=sharing) |
 | FumiyaYamanaka |  | （ご欠席）| iOS | | |
-| futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| TBA |
+| futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| [Android Jetpack Navigation Deep Links Tips](https://speakerdeck.com/futaboooo/android-jetpack-navigation-deep-links-tips) |
 | Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | TBA |
 | JASON | | | Android | | |
 | teruto_yamasaki | | | iOS | | |
