@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/152899/
 | Masamichi Ueta | ウエタ マサミチ | カンファレンスアプリをSwiftUIで作った | iOS | [@masamichiueta](https://twitter.com/masamichiueta) | https://speakerdeck.com/masamichi/kanhuarensuapuriwoswiftuidezuo-tuta|
 | KeithYokoma | ヨコマク | Make the objects serializable with kotlinx.serialization | Android | [@keithyokoma](https://twitter.com/keithyokoma) | https://speakerdeck.com/keithyokoma/make-the-objects-serializable-with-kotlinx-dot-serialization |
 | Takeshi Sato |  サトウ タケシ | GeometryReaderでSwiftUIのViewをキャプチャする | iOS | [@hatakenokakashi](https://twitter.com/hatakenokakashi) | [GeometryReaderでSwiftUIのViewをキャプチャする](https://speakerdeck.com/satotakeshi/geometryreaderdeswiftuifalseviewwokiyaputiyasuru)|
-| AkihisaSengoku | センゴク アキヒサ | Integrating Function Builder | iOS | [@akihisasen](https://twitter.com/akihisasen) | TBA |
+| AkihisaSengoku | センゴク アキヒサ | Integrating Function Builder | iOS | [@akihisasen](https://twitter.com/akihisasen) | https://speakerdeck.com/akihisasengoku/introducing-function-builder?slide=7 |
 | Nichika Yoshida | ニチカ| R8入門 | Android | [@nichi_yd](https://twitter.com/nichi_yd) |[R8入門](https://docs.google.com/presentation/d/1jwiVPmyyz1thh8MmVQuzCwpyoZhrgJn5oTozw9kgNqM/edit?usp=sharing) |
 | FumiyaYamanaka |  | （ご欠席）| iOS | | |
 | futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| [Android Jetpack Navigation Deep Links Tips](https://speakerdeck.com/futaboooo/android-jetpack-navigation-deep-links-tips) |
