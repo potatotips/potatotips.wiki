@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/152899/
 | Nichika Yoshida | ニチカ| R8入門 | Android | [@nichi_yd](https://twitter.com/nichi_yd) |[R8入門](https://docs.google.com/presentation/d/1jwiVPmyyz1thh8MmVQuzCwpyoZhrgJn5oTozw9kgNqM/edit?usp=sharing) |
 | FumiyaYamanaka |  | （ご欠席）| iOS | | |
 | futabooo | フタブー | Android Jetpack Navigation Deep Links Tips  | Android | [@futabooo](https://twitter.com/futabooo)| [Android Jetpack Navigation Deep Links Tips](https://speakerdeck.com/futaboooo/android-jetpack-navigation-deep-links-tips) |
-| Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | TBA |
+| Yuichi Kobayashi | コバヤシ ユウイチ | UICollectionView CompositionalLayoutできれいなGrid Layoutをつくる | iOS | [@imk2o](https://twitter.com/imk2o) | https://speakerdeck.com/imk2o/uicollectionviewcompositionallayoutdekireinagrid-layoutwotukuru |
 | Suyama | すやま | Navigation Componentの画面遷移のつまづき | Android | | https://speakerdeck.com/jason13f/navigation-componentfalsehua-mian-qian-yi-falsetumaduki |
 | teruto_yamasaki | | | iOS | | |
 | nakasho | なかしょ | ゲーム用BaaSのAzure PlayFabを使ってみよう | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | [ゲーム用BaaSのAzure PlayFabを使ってみよう](https://www.slideshare.net/shinyanakajima37/baasazure-playfab) |
