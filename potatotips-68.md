@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/160125/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| yanamura | ヤナムラ | Swift製command line toolをインストールするベストな方法は | iOS |  | | |
+| yanamura | ヤナムラ | Swift製command line toolをインストールするベストな方法は | iOS | [@yanamura_](https://twitter.com/yanamura_) | | |
 | 主催者枠2 | | | | Android | | |
 | Akkey | あっきー | SwiftUI のみで開発したアプリをリリースした話 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SwiftUI 実践 tips 集](https://qiita.com/AkkeyLab/items/1a1cf1409807b42b4938) | |
 | JASON | | | | Android | | |
