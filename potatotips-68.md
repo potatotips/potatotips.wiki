@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/160125/
 | funzin | フンジン | SandBoxTester tips | iOS | [@_funzin](https://twitter.com/_funzin)| |
 | Nichika Yoshida | | | | Android | | |
 | Tamappe | | | | iOS | | |
-| Kurun | | | | Android | | |
+| Kurun | くるん | Flutter MethodChannelの正しい使い方 for Android | Android | [@kurun_pan](https://twitter.com/kurun_pan) | |
 | Yusuke Kuroiwa | | | | iOS | | |
 | Kenichi Kambara |かんばらけんいち| ML Complete Features (Flutter)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | Toshihiro OYA | | | | iOS | | |
