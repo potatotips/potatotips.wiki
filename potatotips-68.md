@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/160125/
 | Tamappe | | | | iOS | | |
 | Kurun | | | | Android | | |
 | Yusuke Kuroiwa | | | | iOS | | |
-| Kenichi Kambara | | | | Android | | |
+| Kenichi Kambara | かんばら　けんいち| ML Complete Features (Flutter)| | Android | [@korodroid](https://twitter.com/korodroid) | |
 | Toshihiro OYA | | | | iOS | | |
 | うめちゃん | | | | Android | | |
 
