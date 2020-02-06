@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/160125/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| 主催者枠1 | | | | iOS | | |
+| yanamura | ヤナムラ | Swift製command line toolをインストールするベストな方法は | iOS |  | | |
 | 主催者枠2 | | | | Android | | |
 | Akkey | | | | iOS | | |
 | JASON | | | | Android | | |
