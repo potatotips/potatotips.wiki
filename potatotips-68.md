@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/160125/
 |------|-----|------|------|------|------|
 | yanamura | ヤナムラ | Swift製command line toolをインストールするベストな方法は | iOS |  | | |
 | 主催者枠2 | | | | Android | | |
-| Akkey | | | | iOS | | |
+| Akkey | あっきー | SwiftUI のみで開発したアプリをリリースした話 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | | |
 | JASON | | | | Android | | |
 | Ryo Tsuzukihashi | | | | iOS | | |
 | MutsumiSatou | | | | Android | | |
