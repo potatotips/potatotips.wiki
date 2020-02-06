@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/160125/
 | Suyama | すやま | Navigation Componentのデータ受け渡しのつまづき | Android | [@JasonAndroidDev](https://twitter.com/JasonAndroidDev) | | |
 | Ryo Tsuzukihashi | | | | iOS | | |
 | MutsumiSatou | | | | Android | | |
-| funzin | | | | iOS | | |
+| funzin | フンジン | SandBoxTester tips | iOS | [@_funzin](https://twitter.com/_funzin)| |
 | Nichika Yoshida | | | | Android | | |
 | Tamappe | | | | iOS | | |
 | Kurun | | | | Android | | |
