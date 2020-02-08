@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/160125/
 | Suyama | すやま | Navigation Componentのデータ受け渡しのつまづき | Android | [@JasonAndroidDev](https://twitter.com/JasonAndroidDev) | | |
 | Ryo Tsuzukihashi | つづきはし りょう| SwiftUIで作りながら学ぶアニメーション インジケーター編 | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | | |
 | MutsumiSatou | | | | Android | | |
-| funzin | フンジン | SandBoxTester tips | iOS | [@_funzin](https://twitter.com/_funzin)| |
+| funzin | フンジン | SandBox Tester Tips | iOS | [@_funzin](https://twitter.com/_funzin)| |
 | Nichika Yoshida | | | | Android | | |
 | Tamappe | | | | iOS | | |
 | Kurun | くるん | FlutterMethodChannel について正しく理解する | Android | [@kurun_pan](https://twitter.com/kurun_pan) | |
