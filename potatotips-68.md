@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/160125/
 | Ryo Tsuzukihashi | つづきはし りょう| SwiftUIで作りながら学ぶアニメーション インジケーター編 | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | | |
 | MutsumiSatou | | | | Android | | |
 | funzin | フンジン | SandBox Tester Tips | iOS | [@_funzin](https://twitter.com/_funzin)| |
-| Nichika Yoshida | | | | Android | | |
+| Nichika Yoshida |にっちー|ViewBindingで安全簡単にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)| | |
 | Tamappe | | | | iOS | | |
 | Kurun | くるん | FlutterMethodChannel について正しく理解する | Android | [@kurun_pan](https://twitter.com/kurun_pan) | |
 | Yusuke Kuroiwa | | | | iOS | | |
