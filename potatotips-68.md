@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/160125/
 | Nichika Yoshida |にっちー|ViewBindingで安全簡単にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)| | |
 | Tamappe | たまっぺ |そのAlertController 回転ロックできないってよ |iOS | [@tamapppe](https://twitter.com/tamapppe) | | |
 | Kurun | くるん | Flutter (Dart) と Platform (Android/iOS)- 相互呼び出しのMethodChannelについて - | Android | [@kurun_pan](https://twitter.com/kurun_pan) | |
-| Yusuke Kuroiwa | | | | iOS | | |
+| Yusuke Kuroiwa | きんちゃん。 | 未知の世界 App Transfer (App 譲渡) | iOS | [@wakinchan](https://twitter.com/wakinchan) | | |
 | Kenichi Kambara |かんばらけんいち| ML Complete Features (Flutter)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | Toshihiro OYA | | | | iOS | | |
 | umechanhika | うめちゃん | Badging for Tabs and Bottom Navigation | Android | [@umechanhika](https://twitter.com/umechanhika) | | |
