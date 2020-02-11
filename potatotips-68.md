@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/160125/
 | MutsumiSatou | | | | Android | | |
 | funzin | フンジン | SandBox Tester Tips | iOS | [@_funzin](https://twitter.com/_funzin)| |
 | Nichika Yoshida |にっちー|ViewBindingで安全簡単にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)| | |
-| Tamappe | たまッペ |そのAlertController 回転ロックできないってよ |iOS | [@tamapppe](https://twitter.com/tamapppe) | | |
+| Tamappe | たまっぺ |そのAlertController 回転ロックできないってよ |iOS | [@tamapppe](https://twitter.com/tamapppe) | | |
 | Kurun | くるん | FlutterMethodChannel について正しく理解する | Android | [@kurun_pan](https://twitter.com/kurun_pan) | |
 | Yusuke Kuroiwa | | | | iOS | | |
 | Kenichi Kambara |かんばらけんいち| ML Complete Features (Flutter)| Android | [@korodroid](https://twitter.com/korodroid) | |
