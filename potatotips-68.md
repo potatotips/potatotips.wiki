@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/160125/
 | Yusuke Kuroiwa | | | | iOS | | |
 | Kenichi Kambara |かんばらけんいち| ML Complete Features (Flutter)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | Toshihiro OYA | | | | iOS | | |
-| umechanhika | うめちゃん | What's New Material Components for Android 1.1.0? | Android | [@umechanhika](https://twitter.com/umechanhika) | | |
+| umechanhika | うめちゃん | Badging for Tabs and Bottom Navigation | Android | [@umechanhika](https://twitter.com/umechanhika) | | |
 
 
 
