@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/160125/
 | Kurun | くるん | Flutter (Dart) と Platform (Android/iOS)- 相互呼び出しのMethodChannelについて - | Android | [@kurun_pan](https://twitter.com/kurun_pan) | |
 | wakinchan | きんちゃん。 | 未知の世界 App Transfer (App 譲渡) | iOS | [@wakinchan](https://twitter.com/wakinchan) | | |
 | Kenichi Kambara |かんばらけんいち| ML Complete Features (Flutter)| Android | [@korodroid](https://twitter.com/korodroid) | |
-| Toshihiro OYA | | | | iOS | | |
+| Toshihiro OYA | | （ご欠席） | | iOS | | |
 | umechanhika | うめちゃん | Badging for Tabs and Bottom Navigation | Android | [@umechanhika](https://twitter.com/umechanhika) | | |
 
 
