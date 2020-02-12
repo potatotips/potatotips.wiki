@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/160125/
 | Ryo Tsuzukihashi | つづきはし りょう| SwiftUIで作りながら学ぶアニメーション インジケーター編 | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | | |
 | MutsumiSatou | むっつ | 複雑になった画面をリファクタした話 | Android | [@muttsu_623](http://twitter.com/muttsu_623/) | |  |
 | funzin | フンジン | SandBox Tester Tips | iOS | [@_funzin](https://twitter.com/_funzin)| https://speakerdeck.com/funzin/sandbox-tester-tips |
-| Nichika Yoshida |にっちー|ViewBindingで安全簡単にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)| | |
+| Nichika Yoshida |にっちー|ViewBindingで手軽にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)|https://speakerdeck.com/nichiyoshi/viewbindingdeshou-qing-niviewcao-zuo | |
 | Tamappe | たまっぺ |そのAlertController 回転ロックできないってよ |iOS | [@tamapppe](https://twitter.com/tamapppe) | | |
 | Kurun | くるん | Flutter (Dart) と Platform (Android/iOS)- 相互呼び出しのMethodChannelについて - | Android | [@kurun_pan](https://twitter.com/kurun_pan) | |
 | wakinchan | きんちゃん。 | 未知の世界 App Transfer (App 譲渡) | iOS | [@wakinchan](https://twitter.com/wakinchan) | | |
