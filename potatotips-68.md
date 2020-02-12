@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/160125/
 | Akkey | あっきー | SwiftUI のみで開発したアプリをリリースした話 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SwiftUI 実践 tips 集](https://qiita.com/AkkeyLab/items/1a1cf1409807b42b4938) | |
 | Suyama | すやま | Navigation Componentのデータ受け渡しのつまづき | Android | [@JasonAndroidDev](https://twitter.com/JasonAndroidDev) | https://speakerdeck.com/jason13f/navigation-componentfalsedetashou-kedu-sifalsetumaduki | |
 | Ryo Tsuzukihashi | つづきはし りょう| SwiftUIで作りながら学ぶアニメーション インジケーター編 | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | | |
-| MutsumiSatou | むっつ | 複雑になった画面をリファクタした話 | Android | [@muttsu_623](http://twitter.com/muttsu_623/) | |  |
+| MutsumiSatou | むっつ | 複雑になった画面をリファクタした話 | Android | [@muttsu_623](http://twitter.com/muttsu_623/) | | [複雑な画面をリファクタした話](https://speakerdeck.com/muttsu_623/fu-za-nahua-mian-worihuakutasitahua) |
 | funzin | フンジン | SandBox Tester Tips | iOS | [@_funzin](https://twitter.com/_funzin)| https://speakerdeck.com/funzin/sandbox-tester-tips |
 | Nichika Yoshida |にっちー|ViewBindingで手軽にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)|https://speakerdeck.com/nichiyoshi/viewbindingdeshou-qing-niviewcao-zuo | |
 | Tamappe | たまっぺ |そのAlertController 回転ロックできないってよ |iOS | [@tamapppe](https://twitter.com/tamapppe) |https://speakerdeck.com/tamappe/sofalsealertcontroller-hui-zhuan-rotukudekinaituteyo | |
