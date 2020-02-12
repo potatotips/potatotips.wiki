@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/160125/
 | Akkey | あっきー | SwiftUI のみで開発したアプリをリリースした話 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SwiftUI 実践 tips 集](https://qiita.com/AkkeyLab/items/1a1cf1409807b42b4938) | |
 | Suyama | すやま | Navigation Componentのデータ受け渡しのつまづき | Android | [@JasonAndroidDev](https://twitter.com/JasonAndroidDev) | | |
 | Ryo Tsuzukihashi | つづきはし りょう| SwiftUIで作りながら学ぶアニメーション インジケーター編 | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | | |
-| MutsumiSatou | | | | Android | | |
+| MutsumiSatou | むっつ | 複雑になった画面をリファクタした話 | Android | [@muttsu_623](http://twitter.com/muttsu_623/) | |  |
 | funzin | フンジン | SandBox Tester Tips | iOS | [@_funzin](https://twitter.com/_funzin)| |
 | Nichika Yoshida |にっちー|ViewBindingで安全簡単にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)| | |
 | Tamappe | たまっぺ |そのAlertController 回転ロックできないってよ |iOS | [@tamapppe](https://twitter.com/tamapppe) | | |
