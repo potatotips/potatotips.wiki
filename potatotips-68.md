@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/160125/
 | Nichika Yoshida |にっちー|ViewBindingで手軽にView操作|Android|[@nichi_yd](https://twitter.com/nichi_yd)|https://speakerdeck.com/nichiyoshi/viewbindingdeshou-qing-niviewcao-zuo | |
 | Tamappe | たまっぺ |そのAlertController 回転ロックできないってよ |iOS | [@tamapppe](https://twitter.com/tamapppe) | | |
 | Kurun | くるん | Flutter (Dart) と Platform (Android/iOS)- 相互呼び出しのMethodChannelについて - | Android | [@kurun_pan](https://twitter.com/kurun_pan) | [資料](https://speakerdeck.com/kurunpan/ios-xiang-hu-hu-bichu-sifalsemethodchannelnituite) |
-| wakinchan | きんちゃん。 | 未知の世界 App Transfer (App 譲渡) | iOS | [@wakinchan](https://twitter.com/wakinchan) | | |
+| wakinchan | きんちゃん。 | 未知の世界 App Transfer (App 譲渡) | iOS | [@wakinchan](https://twitter.com/wakinchan) | https://speakerdeck.com/wakinchan/wei-zhi-falseshi-jie-app-transfer-at-potatotips-number-68 | |
 | Kenichi Kambara |かんばらけんいち| ML Complete Features (Flutter)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | Toshihiro OYA | | （ご欠席） | | iOS | | |
 | umechanhika | うめちゃん | Badging for Tabs and Bottom Navigation | Android | [@umechanhika](https://twitter.com/umechanhika) | [Badging for Tabs and Bottom Navigation](https://speakerdeck.com/umechanhika/badging-for-tabs-and-bottom-navigation) | |
