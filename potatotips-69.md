@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/171532/
 | Timers_inc | | | Android | | |
 | フレディ | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
-| fromkk | | | iOS | | |
+| fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
 | Shota Ara | | | Android | | |
 | codelynx | | | iOS | | |
 | rmakiyama | | | Android | | |
