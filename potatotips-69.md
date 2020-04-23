@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/171532/
 | kishikawa katsumi | | | iOS | | |
 | Timers_inc | | | Android | | |
 | フレディ | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fromkk | | | iOS | | |
 | Shota Ara | | | Android | | |
 | codelynx | | | iOS | | |
