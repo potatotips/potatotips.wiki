@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/171532/
 | akatsuki174 | | | Android | | |
 | kishikawa katsumi | | | iOS | | |
 | Timers_inc | | | Android | | |
-| フレディ | | | iOS | | |
+| freddi | フレディ | For Developing URL Routing of SwiftUI App (SwiftUI時代のURLルーティングを考察する) | iOS | [\_\_\_freddi\_\_\_](https://twitter.com/___freddi___) | |
 | Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
 | Shota Ara | | | Android | | |
