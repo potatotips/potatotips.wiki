@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/171532/
 | fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
 | Shota Ara | | | Android | | |
 | codelynx | | | iOS | | |
-| rmakiyama | | | Android | | |
+| rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | Ryo Tsuzukihashi | | | iOS | | |
 | syarihu | | | Android | | |
 | TachibanaKaoru | | | iOS | | |
