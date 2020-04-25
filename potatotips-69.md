@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/171532/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| akatsuki174 | | | Android | | |
+| akatsuki174 |アカツキ |写真のフォルダ選択に対応した話 | Android |[akatsuki174](https://twitter.com/akatsuki174) | |
 | kishikawa katsumi | | | iOS | | |
 | Timers_inc | | | Android | | |
 | freddi | フレディ | For Developing URL Routing of SwiftUI App (SwiftUI時代のURLルーティングを考察する) | iOS | [\_\_\_freddi\_\_\_](https://twitter.com/___freddi___) | |
