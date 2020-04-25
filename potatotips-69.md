@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/171532/
 | Shota Ara | | | Android | | |
 | codelynx | | | iOS | | |
 | rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
-| Ryo Tsuzukihashi | | | iOS | | |
+| Ryo Tsuzukihashi | つづき | SwiftUIでNeumorphism!!! | iOS | [tsuzuki817](https://twitter.com/tsuzuki817) | |
 | syarihu | | | Android | | |
 | TachibanaKaoru | | | iOS | | |
 
