@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/171532/
 | freddi | フレディ | For Developing URL Routing of SwiftUI App (SwiftUI時代のURLルーティングを考察する) | iOS | [\_\_\_freddi\_\_\_](https://twitter.com/___freddi___) | |
 | Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
-| Shota Ara | あら | RecyclerViewでもLiveDataでDataBindingがしたい！ | Android | [aosa4054](https://twitter.com/aosa4054) | |
+| Shota Ara | あら | Tips on Databinding in RecyclerView | Android | [aosa4054](https://twitter.com/aosa4054) | |
 | codelynx | | | iOS | | |
 | rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | Ryo Tsuzukihashi | つづき | SwiftUIでNeumorphism!!! | iOS | [tsuzuki817](https://twitter.com/tsuzuki817) | |
