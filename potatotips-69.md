@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/171532/
 | akatsuki174 |アカツキ |写真のフォルダ選択に対応した話 | Android |[akatsuki174](https://twitter.com/akatsuki174) |[スライド](https://speakerdeck.com/akatsuki174/xie-zhen-dong-hua-falsehuorudaxuan-ze-nidui-ying-sitahua) |
 | kishikawa katsumi |きしかわかつみ|Virtual Web Cameraを作ってみよう| iOS | [k_katsumi](https://twitter.com/k_katsumi)| |
 | tsutou | つとう | ML Kit （Auto ML Vison Edge）で写真から家族を検出する | Android | [tsutoutakehara](https://twitter.com/tsutou) | |
-| freddi | フレディ | For Developing URL Routing of SwiftUI App (SwiftUI時代のURLルーティングを考察する) | iOS | [\_\_\_freddi\_\_\_](https://twitter.com/___freddi___) | |
+| freddi | フレディ | For Developing URL Routing of SwiftUI App (SwiftUI時代のURLルーティングを考察する) | iOS | [\_\_\_freddi\_\_\_](https://twitter.com/___freddi___) | [Slide](https://speakerdeck.com/freddi/for-developing-url-routing-of-swiftui-app) |
 | Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
 | Shota Ara | あら | Tips on Databinding in RecyclerView | Android | [aosa4054](https://twitter.com/aosa4054) | |
