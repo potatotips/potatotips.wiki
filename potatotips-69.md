@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/171532/
 | fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
 | Shota Ara | あら | Tips on Databinding in RecyclerView | Android | [aosa4054](https://twitter.com/aosa4054) | |
 | codelynx | | | iOS | | |
-| rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
+| rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) |[スライド](https://speakerdeck.com/rmakiyama/contextthemewrapperdethemewoyorixian-ku)|
 | Ryo Tsuzukihashi | つづき | SwiftUIでNeumorphism!!! | iOS | [tsuzuki817](https://twitter.com/tsuzuki817) | |
 | syarihu | しゃりふ | Wi-Fi Suggestion API | Android | [syarihu](https://twitter.com/syarihu) | |
 | TachibanaKaoru | たちばなかおる | Custom Gesture Recognizer の世界 | iOS | [TachibanaKaoru](https://twitter.com/TachibanaKaoru)  | |
