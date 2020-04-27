@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/171532/
 | rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | Ryo Tsuzukihashi | つづき | SwiftUIでNeumorphism!!! | iOS | [tsuzuki817](https://twitter.com/tsuzuki817) | |
 | syarihu | | | Android | | |
-| TachibanaKaoru | | | iOS | | |
+| TachibanaKaoru | たちばなかおる | Custom Gesture Recognizer の世界 | iOS | [TachibanaKaoru](https://twitter.com/TachibanaKaoru)  | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
