@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/171532/
 |------|-----|------|------|------|------|
 | akatsuki174 |アカツキ |写真のフォルダ選択に対応した話 | Android |[akatsuki174](https://twitter.com/akatsuki174) | |
 | kishikawa katsumi | | | iOS | | |
-| Timers_inc | | | Android | | |
+| tsutou | つとう | ML Kit （Auto ML Vison Edge）で写真から家族を検出する | Android | [tsutoutakehara](https://twitter.com/tsutou) | |
 | freddi | フレディ | For Developing URL Routing of SwiftUI App (SwiftUI時代のURLルーティングを考察する) | iOS | [\_\_\_freddi\_\_\_](https://twitter.com/___freddi___) | |
 | Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
