@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/171532/
 | codelynx | | | iOS | | |
 | rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | Ryo Tsuzukihashi | つづき | SwiftUIでNeumorphism!!! | iOS | [tsuzuki817](https://twitter.com/tsuzuki817) | |
-| syarihu | | | Android | | |
+| syarihu | しゃりふ | Wi-Fi Suggestion API | Android | [syarihu](https://twitter.com/syarihu) | |
 | TachibanaKaoru | たちばなかおる | Custom Gesture Recognizer の世界 | iOS | [TachibanaKaoru](https://twitter.com/TachibanaKaoru)  | |
 
 
