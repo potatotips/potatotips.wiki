@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/171532/
 | codelynx | こーどりんくす | e-Conte board 開発話 | iOS | | [speakerdeck](https://speakerdeck.com/codelynx/e-conte-board-dev-story) |
 | rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) |[スライド](https://speakerdeck.com/rmakiyama/contextthemewrapperdethemewoyorixian-ku)|
 | Ryo Tsuzukihashi | つづき | SwiftUIでNeumorphism!!! | iOS | [tsuzuki817](https://twitter.com/tsuzuki817) | |
-| syarihu | しゃりふ | Wi-Fi Suggestion API | Android | [syarihu](https://twitter.com/syarihu) | |
+| syarihu | しゃりふ | Wi-Fi Suggestion API | Android | [syarihu](https://twitter.com/syarihu) | [Slide](https://speakerdeck.com/syarihu/wi-fi-suggestion-api) |
 | TachibanaKaoru | たちばなかおる | Custom Gesture Recognizer の世界 | iOS | [TachibanaKaoru](https://twitter.com/TachibanaKaoru)  | |
 
 
