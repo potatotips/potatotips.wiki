@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/171532/
 | Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
 | fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
 | Shota Ara | あら | Tips on Databinding in RecyclerView | Android | [aosa4054](https://twitter.com/aosa4054) | |
-| codelynx | | | iOS | | |
+| codelynx | こーどりんくす | e-Conte board 開発話 | iOS | | [speakerdeck](https://speakerdeck.com/codelynx/e-conte-board-dev-story) |
 | rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) |[スライド](https://speakerdeck.com/rmakiyama/contextthemewrapperdethemewoyorixian-ku)|
 | Ryo Tsuzukihashi | つづき | SwiftUIでNeumorphism!!! | iOS | [tsuzuki817](https://twitter.com/tsuzuki817) | |
 | syarihu | しゃりふ | Wi-Fi Suggestion API | Android | [syarihu](https://twitter.com/syarihu) | |
