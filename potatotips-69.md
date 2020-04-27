@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/171532/
 | tsutou | つとう | ML Kit （Auto ML Vison Edge）で写真から家族を検出する | Android | [tsutoutakehara](https://twitter.com/tsutou) | |
 | freddi | フレディ | For Developing URL Routing of SwiftUI App (SwiftUI時代のURLルーティングを考察する) | iOS | [\_\_\_freddi\_\_\_](https://twitter.com/___freddi___) | [Slide](https://speakerdeck.com/freddi/for-developing-url-routing-of-swiftui-app) |
 | Kenichi Kambara | カンバラ　ケンイチ|Troubleshooting on Build & Release Flutter apps | Android | [@korodroid](https://twitter.com/korodroid) | |
-| fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | |
+| fromkk | かっくん | Touch Bar on Catalyst | iOS | [fromkk](https://twitter.com/fromkk) | https://speakerdeck.com/fromkk/touch-bar-on-catalyst-number-potatotip |
 | Shota Ara | あら | Tips on Databinding in RecyclerView | Android | [aosa4054](https://twitter.com/aosa4054) | |
 | codelynx | こーどりんくす | e-Conte board 開発話 | iOS | | [speakerdeck](https://speakerdeck.com/codelynx/e-conte-board-dev-story) |
 | rmakiyama | マキヤマ | ContextThemeWrapperでThemeをより賢く | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) |[スライド](https://speakerdeck.com/rmakiyama/contextthemewrapperdethemewoyorixian-ku)|
