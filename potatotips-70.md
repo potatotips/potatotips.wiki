@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/178565/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| フレディ | | | iOS | @___freddi___ | |
+| フレディ | | | iOS | [@___freddi___](https://twitter.com/___freddi___) | |
 | uecchi | | | Android | | |
 | TachibanaKaoru | | | iOS | | |
 | syarihu | | | Android | | |
