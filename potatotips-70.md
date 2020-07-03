@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/178565/
 |------|-----|------|------|------|------|
 | フレディ | | | iOS | [@\_\_\_freddi___](https://twitter.com/___freddi___) | |
 | uecchi | | | Android | | |
-| TachibanaKaoru | | | iOS | | |
+| TachibanaKaoru | たちばなかおる | ARKit4 | iOS | [@TachibanaKaoru](https://twitter.com/tachibanakaoru) | |
 | syarihu | | | Android | | |
 | Ryo Tsuzukihashi | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ　| Creating Flutter Animations with Rive | Android | [@korodroid](https://twitter.com/korodroid) | |
