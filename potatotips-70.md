@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/178565/
 | TachibanaKaoru | | | iOS | | |
 | syarihu | | | Android | | |
 | Ryo Tsuzukihashi | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ　| Creating Flutter Animation with Rive | Android | [@korodroid](https://twitter.com/korodroid) | |
 | shiz | | | iOS | | |
 | rmakiyama | | | Android | | |
 | koher | | | iOS | | |
