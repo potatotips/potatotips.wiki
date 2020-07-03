@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/178565/
 | Kenichi Kambara | カンバラ　ケンイチ　| Creating Flutter Animations with Rive | Android | [@korodroid](https://twitter.com/korodroid) | |
 | shiz | シズ | UICollectionView in iOS14 | iOS | [@stzn3](https://twitter.com/stzn3) | |
 | rmakiyama | | | Android | | |
-| koher | コヒー | | iOS | | |
+| koher | コヒー | | iOS | [@koher](https://twitter.com/koher) | |
 | Kazuki Watanabe | | | Android | | |
 | hikaru_satoh | | | iOS | | |
 | なかしょ | | | Android | | |
