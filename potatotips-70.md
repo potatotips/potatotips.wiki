@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/178565/
 | rmakiyama | | | Android | | |
 | koher | コヒー | | iOS | [@koher](https://twitter.com/koher) | |
 | Kazuki Watanabe | | | Android | | |
-| hikaru_satoh | | | iOS | | |
+| hikaru_satoh | サトウヒカル |　iOS WebRTC Tips | iOS | | |
 | なかしょ | | | Android | | |
 
 
