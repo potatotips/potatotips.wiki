@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/178565/
 | Ryo Tsuzukihashi | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ　| Creating Flutter Animations with Rive | Android | [@korodroid](https://twitter.com/korodroid) | |
 | shiz | シズ | UICollectionView in iOS14 | iOS | [@stzn3](https://twitter.com/stzn3) | |
-| rmakiyama | | | Android | | |
+| rmakiyama | マキヤマ | getChangePayload in DiffUtil | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | koher | コヒー | | iOS | [@koher](https://twitter.com/koher) | |
 | Kazuki Watanabe | | | Android | | |
 | hikaru_satoh | サトウヒカル |　iOS WebRTC Tips | iOS | | |
