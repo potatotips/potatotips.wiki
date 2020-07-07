@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/178565/
 | koher | コヒー | | iOS | [@koher](https://twitter.com/koher) | |
 | Kazuki Watanabe | | | Android | | |
 | hikaru_satoh | サトウヒカル |　iOS WebRTC Tips | iOS | | |
-| なかしょ | | | Android | | |
+| なかしょ | ナカショ | Adaptive Cardsを使ってみた | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
