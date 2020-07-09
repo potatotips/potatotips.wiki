@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/178565/
 | フレディ | | | iOS | [@\_\_\_freddi___](https://twitter.com/___freddi___) | |
 | uecchi | | | Android | | |
 | TachibanaKaoru | たちばなかおる | ARKit4 | iOS | [@TachibanaKaoru](https://twitter.com/tachibanakaoru) | |
-| syarihu | | | Android | | |
+| syarihu | シャリフ | license-list-pluginを使ってOSSライセンス画面を自動生成する | Android | [@syarihu](https://twitter.com/syarihu) | |
 | Ryo Tsuzukihashi | つづきはし りょう| Speech framework tips | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | |
 | Kenichi Kambara | カンバラ　ケンイチ　| Creating Flutter Animations with Rive | Android | [@korodroid](https://twitter.com/korodroid) | |
 | shiz | シズ | UICollectionView in iOS14 | iOS | [@stzn3](https://twitter.com/stzn3) | |
