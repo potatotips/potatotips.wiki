@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/178565/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| フレディ | | | iOS | [@\_\_\_freddi___](https://twitter.com/___freddi___) | |
+| フレディ | | XcodeGenへのContributeとそのメリット | iOS | [@\_\_\_freddi___](https://twitter.com/___freddi___) | |
 | uecchi | | | Android | | |
 | TachibanaKaoru | たちばなかおる | ARKit4 | iOS | [@TachibanaKaoru](https://twitter.com/tachibanakaoru) | |
 | syarihu | シャリフ | license-list-pluginを使ってOSSライセンス画面を自動生成する | Android | [@syarihu](https://twitter.com/syarihu) | |
