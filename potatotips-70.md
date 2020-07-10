@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/178565/
 | shiz | シズ | UICollectionView iOS14 | iOS | [@stzn3](https://twitter.com/stzn3) | |
 | rmakiyama | マキヤマ | getChangePayload in DiffUtil | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | koher | コヒー | Swift UIで勘違いした話 | iOS | [@koher](https://twitter.com/koher) | |
-| Kazuki Watanabe | なべ |Material Components for Android <br /> 1.2.0 and 1.3.0 | Android | [@NabeCott](https://twitter.com/NabeCott) | |
+| Kazuki Watanabe | なべ |Material Components for Android <br /> 1.2.0 and 1.3.0 | Android | [@NabeCott](https://twitter.com/NabeCott) | https://speakerdeck.com/numeroanddev/material-components-for-android-1-dot-2-0-and-1-dot-3-0 |
 | hikaru_satoh | サトウヒカル |　iOSアプリでWebRTC | iOS | [SatoHikaruDev](https://twitter.com/SatoHikaruDev) | |
 | なかしょ | ナカショ | Adaptive Cardsを使ってみた | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | |
 
