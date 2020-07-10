@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/178565/
 | syarihu | シャリフ | license-list-pluginを使ってOSSライセンス画面を自動生成する | Android | [@syarihu](https://twitter.com/syarihu) | |
 | Ryo Tsuzukihashi | つづきはし りょう| Speech framework tips | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | |
 | Kenichi Kambara | カンバラ　ケンイチ　| Creating Flutter Animations with Rive | Android | [@korodroid](https://twitter.com/korodroid) | |
-| shiz | シズ | UICollectionView in iOS14 | iOS | [@stzn3](https://twitter.com/stzn3) | |
+| shiz | シズ | UICollectionView iOS14 | iOS | [@stzn3](https://twitter.com/stzn3) | |
 | rmakiyama | マキヤマ | getChangePayload in DiffUtil | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
 | koher | コヒー | Swift UIで勘違いした話 | iOS | [@koher](https://twitter.com/koher) | |
 | Kazuki Watanabe | なべ |Material Components for Android <br /> 1.2.0 and 1.3.0 | Android | [@NabeCott](https://twitter.com/NabeCott) | |
