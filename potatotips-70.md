@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/178565/
 | フレディ | | XcodeGenへのContributeとそのメリット | iOS | [@\_\_\_freddi___](https://twitter.com/___freddi___) | |
 | uecchi | うえはらつよし | Jetpack Composeでテキストを装飾する話 | Android | [@uecchi](https://twitter.com/uecchi) | https://speakerdeck.com/tsuyosh/styling-text-with-jetpack-compose |
 | TachibanaKaoru | たちばなかおる | ARKit4 | iOS | [@TachibanaKaoru](https://twitter.com/tachibanakaoru) |[ARKit4](https://speakerdeck.com/toyship/arkit4) |
-| syarihu | シャリフ | license-list-pluginを使ってOSSライセンス画面を自動生成する | Android | [@syarihu](https://twitter.com/syarihu) | |
+| syarihu | シャリフ | license-list-pluginを使ってOSSライセンス画面を自動生成する | Android | [@syarihu](https://twitter.com/syarihu) | https://speakerdeck.com/syarihu/license-list-plugin |
 | Ryo Tsuzukihashi | つづきはし りょう| Speech framework tips | iOS | [@tsuzuki817](https://twitter.com/tsuzuki817) | |
 | Kenichi Kambara | カンバラ　ケンイチ　| Creating Flutter Animations with Rive | Android | [@korodroid](https://twitter.com/korodroid) | |
 | shiz | シズ | UICollectionView iOS14 | iOS | [@stzn3](https://twitter.com/stzn3) | https://speakerdeck.com/shiz/ios14-uicollectionview |
