@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/178565/
 | koher | コヒー | Swift UIで勘違いした話 | iOS | [@koher](https://twitter.com/koher) | |
 | Kazuki Watanabe | なべ |Material Components for Android <br /> 1.2.0 and 1.3.0 | Android | [@NabeCott](https://twitter.com/NabeCott) | https://speakerdeck.com/numeroanddev/material-components-for-android-1-dot-2-0-and-1-dot-3-0 |
 | hikaru_satoh | サトウヒカル |　iOSアプリでWebRTC | iOS | [SatoHikaruDev](https://twitter.com/SatoHikaruDev) | https://qiita.com/HIkaruSato/items/065d30b4562ba7696210 |
-| なかしょ | ナカショ | Adaptive Cardsを使ってみた | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | |
+| なかしょ | ナカショ | Adaptive Cardsを使ってみた | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | https://www.slideshare.net/shinyanakajima37/adaptive-cards-236784123/ |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
