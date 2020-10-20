@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/189012/
 | androhi |アンドロヒ| Android Studio 4.1で強化されたデバッグツール推しポイント！ | Android |[@androhi](https://twitter.com/androhi)| |
 | 417_72ki | | | iOS | | |
 | TomohiroSasaki | | | Android | | |
-| たなたつ | | | iOS | | |
+| たなたつ | たなたつ | iOS 14からの課金実装 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | Kenichi Kambara | カンバラ　ケンイチ| Flutterアプリ開発高速化Tips(コーディング編)| Android | [@korodroid](https://twitter.com/korodroid)| |
 | yukiarrr | | | iOS | | |
 | なかしょ | | | Android | | |
