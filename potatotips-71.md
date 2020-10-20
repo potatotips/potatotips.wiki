@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/189012/
 | （主催者枠が入るかも） | | | | | |
 | fumiyasac | さかい | UIKitやSwiftUIで表現や動きが特徴的なUI実装事例を考察する | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | くぅさかな | | | Android | | |
-| Tamappe | | | iOS | | |
+| Tamappe | たまっぺ | 商業雑誌に技術記事を寄稿した振り返り | iOS | [@tamapppe](https://twitter.com/tamapppe) | |
 | androhi |アンドロヒ| Android Studio 4.1で強化されたデバッグツール推しポイント！ | Android |[@androhi](https://twitter.com/androhi)| |
 | 417_72ki | | | iOS | | |
 | TomohiroSasaki | | | Android | | |
