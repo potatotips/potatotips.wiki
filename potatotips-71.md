@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/189012/
 | Tamappe | たまっぺ | 商業雑誌に技術記事を寄稿した振り返り | iOS | [@tamapppe](https://twitter.com/tamapppe) | |
 | androhi |アンドロヒ| Android Studio 4.1で強化されたデバッグツール推しポイント！ | Android |[@androhi](https://twitter.com/androhi)| |
 | 417_72ki | | | iOS | | |
-| TomohiroSasaki | | | Android | | |
+| SSK | エスエスケー | TwilioのVideoCapturerをカスタムした時に困った話 | Android | [@t_ssksan](https://twitter.com/t_ssksan) | |
 | たなたつ | たなたつ | iOS 14からの課金実装 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | Kenichi Kambara | カンバラ　ケンイチ| Flutterアプリ開発高速化Tips(コーディング編)| Android | [@korodroid](https://twitter.com/korodroid)| |
 | yukiarrr | | | iOS | | |
