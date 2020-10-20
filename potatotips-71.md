@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/189012/
 |------|-----|------|------|------|------|
 | （主催者枠が入るかも） | | | | | |
 | （主催者枠が入るかも） | | | | | |
-| fumiyasac | | | iOS | | |
+| fumiyasac | さかい | UIKitやSwiftUIで表現や動きが特徴的なUI実装事例を考察する | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | くぅさかな | | | Android | | |
 | Tamappe | | | iOS | | |
 | androhi | | | Android | | |
