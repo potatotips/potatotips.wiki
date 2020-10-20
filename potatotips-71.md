@@ -23,7 +23,8 @@ https://potatotips.connpass.com/event/189012/
 | 417_72ki | | | iOS | | |
 | TomohiroSasaki | | | Android | | |
 | たなたつ | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ| Flutterアプリ開発高速化Tips
+(コーディング編)| Android | [@korodroid](https://twitter.com/korodroid)| |
 | yukiarrr | | | iOS | | |
 | なかしょ | | | Android | | |
 | aboy | | | iOS | | |
