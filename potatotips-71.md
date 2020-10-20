@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/189012/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| （主催者枠が入るかも） | | | | | |
+| kotaro.kudo（主催者枠） | くどう | Flutter Add To ANDPAD App | Android | [@derakudo](https://twitter.com/derakudo) | |
 | （主催者枠が入るかも） | | | | | |
 | fumiyasac | さかい | UIKitやSwiftUIで表現や動きが特徴的なUI実装事例を考察する | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | くぅさかな | | | Android | | |
