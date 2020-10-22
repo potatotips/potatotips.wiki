@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/189012/
 | SSK | エスエスケー | TwilioのVideoCapturerをカスタムした時に困った話 | Android | [@t_ssksan](https://twitter.com/t_ssksan) | |
 | たなたつ | たなたつ | iOS 14からの課金実装 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
 | Kenichi Kambara | カンバラ　ケンイチ| Flutterアプリ開発高速化Tips(コーディング編)| Android | [@korodroid](https://twitter.com/korodroid)| |
-| yukiarrr | | | iOS | | |
+| yukiarrr | あらいかわ | GitHub ActionsでiOSビルドするActionを作って得たノウハウ | iOS | [@yukiarrr](https://twitter.com/yukiarrr) | |
 | なかしょ | なかしょ | WhiteSource Bolt for GitHubでShift LeftなAndroid開発を | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | |
 | aboy | | | iOS | | |
 
