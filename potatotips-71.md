@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/189012/
 | kotaro.kudo（主催者枠） | くどう | Flutter Add To ANDPAD App | Android | [@derakudo](https://twitter.com/derakudo) | |
 | （主催者枠が入るかも） | | | | | |
 | fumiyasac | さかい | UIKitやSwiftUIで表現や動きが特徴的なUI実装事例を考察する | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
-| くぅさかな | | | Android | | |
+| kuu | kuu | Gradle Plugin for Dependency Management | Android | [@fumiya_kume](https://twitter.com/fumiya_kume) | |
 | Tamappe | たまっぺ | 商業雑誌に技術記事を寄稿した振り返り | iOS | [@tamapppe](https://twitter.com/tamapppe) | |
 | androhi |アンドロヒ| Android Studio 4.1推しポイント！ | Android |[@androhi](https://twitter.com/androhi)| |
 | 417_72ki | | | iOS | | |
