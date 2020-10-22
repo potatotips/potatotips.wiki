@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/189012/
 | fumiyasac | さかい | UIKitやSwiftUIで表現や動きが特徴的なUI実装事例を考察する | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | kuu | kuu | Gradle Plugin for Dependency Management | Android | [@fumiya_kume](https://twitter.com/fumiya_kume) | |
 | Tamappe | たまっぺ | 商業雑誌に技術記事を寄稿した振り返り | iOS | [@tamapppe](https://twitter.com/tamapppe) | |
-| androhi |アンドロヒ| Android Studio 4.1推しポイント！ | Android |[@androhi](https://twitter.com/androhi)| |
+| androhi |アンドロヒ| Android Studio 4.1推しポイント！ | Android |[@androhi](https://twitter.com/androhi)| https://speakerdeck.com/androhi/android-studio-4-dot-1tui-sipointo |
 | 417_72ki | | | iOS | | |
 | SSK | エスエスケー | TwilioのVideoCapturerをカスタムした時に困った話 | Android | [@t_ssksan](https://twitter.com/t_ssksan) | |
 | たなたつ | たなたつ | iOS 14からの課金実装 | iOS | [@tanakasan2525](https://twitter.com/tanakasan2525) | |
