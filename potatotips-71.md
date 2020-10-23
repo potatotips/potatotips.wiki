@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/189012/
 | Kenichi Kambara | カンバラ　ケンイチ| Flutterアプリ開発高速化Tips(コーディング編)| Android | [@korodroid](https://twitter.com/korodroid)| |
 | yukiarrr | あらいかわ | GitHub ActionsでiOSビルドするActionを作って得たノウハウ | iOS | [@yukiarrr](https://twitter.com/yukiarrr) | |
 | なかしょ | なかしょ | WhiteSource Bolt for GitHubでShift LeftなAndroid開発を | Android | [@nakasho_dev](https://twitter.com/nakasho_dev) | |
-| aboy | | | iOS | | |
+| aboy | あぼわい | Mixpanelのすゝめ | iOS | [@suxisuxido](https://twitter.com/suxisuxido) | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
