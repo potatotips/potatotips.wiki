@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/189012/
 | daisuke0131（主催者枠） | daisuke0131 | ライブラリを作って5年たったので振り返る | iOS | [@daisuke0131](https://twitter.com/daisuke0131) | |
 | kotaro.kudo（主催者枠） | くどう | Flutter Add To ANDPAD App | Android | [@derakudo](https://twitter.com/derakudo) | [speaker deck](https://speakerdeck.com/kudou/flutter-add-to-andpad-app) |
 | fumiyasac | さかい | UIKitやSwiftUIで表現や動きが特徴的なUI実装事例を考察する | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [資料URL](https://www.slideshare.net/fumiyasakai37/uikitswiftuiui) |
-| kuu | kuu | Gradle Plugin for Multi Module | Android | [@fumiya_kume](https://twitter.com/fumiya_kume) | https://bit.ly/3knFnMi |
+| kuu | kuu | Gradle Plugin for Multi Module | Android | [@fumiya_kume](https://twitter.com/fumiya_kume) | [slide](https://speakerdeck.com/fumiyakume/gradle-plugin-for-multi-module) |
 | Tamappe | たまっぺ | 商業雑誌に技術記事を寄稿した振り返り | iOS | [@tamapppe](https://twitter.com/tamapppe) | [speaker deck](https://speakerdeck.com/tamappe/shang-ye-za-zhi-niji-shu-ji-shi-woji-gao-sitazhen-rifan-ri) |
 | androhi |アンドロヒ| Android Studio 4.1推しポイント！ | Android |[@androhi](https://twitter.com/androhi)| [speaker deck](https://speakerdeck.com/androhi/android-studio-4-dot-1tui-sipointo) |
 | 417_72ki | (ご欠席） |(ご欠席） | iOS | | |
