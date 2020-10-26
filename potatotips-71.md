@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/189012/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| daisuke0131（主催者枠） | daisuke0131 | ライブラリを作って5年たったので振り返る | iOS | [@daisuke0131](https://twitter.com/daisuke0131) | |
+| daisuke0131（主催者枠） | daisuke0131 | ライブラリを作って5年たったので振り返る | iOS | [@daisuke0131](https://twitter.com/daisuke0131) |[slide share](https://www.slideshare.net/daisukeyamashita180/5-238974882) |
 | kotaro.kudo（主催者枠） | くどう | Flutter Add To ANDPAD App | Android | [@derakudo](https://twitter.com/derakudo) | [speaker deck](https://speakerdeck.com/kudou/flutter-add-to-andpad-app) |
 | fumiyasac | さかい | UIKitやSwiftUIで表現や動きが特徴的なUI実装事例を考察する | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [資料URL](https://www.slideshare.net/fumiyasakai37/uikitswiftuiui) |
 | kuu | kuu | Gradle Plugin for Multi Module | Android | [@fumiya_kume](https://twitter.com/fumiya_kume) | [slide](https://speakerdeck.com/fumiyakume/gradle-plugin-for-multi-module) |
