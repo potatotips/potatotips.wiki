@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/194575/
 | sample | サンプル | これはサンプルです | iOS | @sample | https://speakerdeck.com/tokorom/sample |
 | aboy | | | iOS | | |
 | tommykw | | | Android | | |
-| かしはら | | | iOS | | |
+| かしはら | かしはら | iOS 14 からの Universal Links の仕様 | iOS | @kashihararara | これからつくります... |
 | kazaman | | | Android | | |
 | AkkeyiOS | | | iOS | | |
 | fumiyasac | | | Android | | |
