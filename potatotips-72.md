@@ -14,6 +14,7 @@ https://potatotips.connpass.com/event/194575/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
+| sample | サンプル | これはサンプルです | iOS | @sample | https://speakerdeck.com/tokorom/sample |
 | aboy | | | iOS | | |
 | tommykw | | | Android | | |
 | かしはら | | | iOS | | |
