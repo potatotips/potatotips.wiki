@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/194575/
 | かしはら | かしはら | iOS 14 からの Universal Links の仕様 | iOS | @kashihararara | これからつくります... |
 | kazaman | | | Android | | |
 | AkkeyiOS | | | iOS | | |
-| fumiyasac | | | Android | | |
+| fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発とその後 | Android | @fumiyasac | 準備出来次第共有致します |
 | ぼぶ | | | iOS | | |
 | MutsumiSatou | | | Android | | |
 | 佐藤タケシ | | | iOS | | |
