@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/194575/
 | aboy | あぼ | 未定 | iOS | @suxisuxido | 準備出来次第 |
 | tommykw | | | Android | | |
 | かしはら | かしはら | iOS 14 からの Universal Links の仕様 | iOS | @kashihararara | これからつくります... |
-| kazaman | | | Android | | |
+| kazaman | かざまん | Nativeコードからの値をStateFlowで受け取ってみた | Android | [@kazamandev](https://twitter.com/kazamandev) | 作成中です |
 | Akkey | あっきー | airbnb/HorizonCalendar 攻略術 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | 準備中 |
 | fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発とその後 | Android | @fumiyasac | 準備出来次第共有致します |
 | ぼぶ | | | iOS | | |
