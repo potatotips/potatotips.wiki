@@ -20,9 +20,9 @@ https://potatotips.connpass.com/event/194575/
 | kazaman | かざまん | Nativeコードからの値をStateFlowで受け取ってみた | Android | [@kazamandev](https://twitter.com/kazamandev) | 作成中です |
 | Akkey | あっきー | airbnb/HorizonCalendar 攻略術 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/how-to-use-horizoncalendar) |
 | fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発とその後 | Android | @fumiyasac | 準備出来次第共有致します |
-| ぼぶ | | | iOS | | |
+| ぼぶ | ぼぶ | 【iOS】TwilioのCameraSource に任意のフレームを使用するすゝめ | iOS | | |
 | muttsu_623 | むっつ | [Flutter] 今MVCでアプリを作成中です。 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | 作成中です |
-| 佐藤タケシ | | | iOS | | |
+| 佐藤タケシ | | | iOS |[BOBG1018Vi](https://twitter.com/BOBG1018Vi)| 作成中です！|
 | Kubode | | | Android | | |
 
 
