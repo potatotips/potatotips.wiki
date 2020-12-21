@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/194575/
 | Akkey | あっきー | airbnb/HorizonCalendar 攻略術 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | 準備中 |
 | fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発とその後 | Android | @fumiyasac | 準備出来次第共有致します |
 | ぼぶ | | | iOS | | |
-| muttsu_623 | むっつ | FlutterのアプリをMVCで作成する。 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | 決まり次第追記します |
+| muttsu_623 | むっつ | [Flutter] 今MVCでアプリを作成中です。 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | 作成中です |
 | 佐藤タケシ | | | iOS | | |
 | Kubode | | | Android | | |
 
