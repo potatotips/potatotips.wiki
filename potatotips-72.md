@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/194575/
 | ぼぶ | ぼぶ | 【iOS】TwilioのCameraSource に任意のフレームを使用するすゝめ | iOS |[@BOBG1018Vi](https://twitter.com/BOBG1018Vi)|作成中です！ |
 | muttsu_623 | むっつ | [Flutter] 今MVCでアプリを作成中です。 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | 作成中です |
 | 佐藤タケシ | | | iOS |||
-| Kubode | | | Android | | |
+| Kubode | くぼで | Cancellationの罠 | Android |　[@swiz_ard](https://twitter.com/swiz_ard) | WIP |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
