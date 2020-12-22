@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/194575/
 | かしはら | かしはら | iOS 14 からの Universal Links の仕様 | iOS | [@kashihararara](https://twitter.com/kashihararara) | [SpeakerDeck](https://speakerdeck.com/shotakashihara/ios-14-karafalse-universal-links) |
 | kazaman | かざまん | Nativeコードからの値をStateFlowで受け取ってみた | Android | [@kazamandev](https://twitter.com/kazamandev) | 作成中です |
 | Akkey | あっきー | airbnb/HorizonCalendar 攻略術 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/how-to-use-horizoncalendar) |
-| fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発とその後 | Android | @fumiyasac | 準備出来次第共有致します |
+| fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発の補足と振り返り | Android | [@fumiyasac](https://twitter.com/fumiyasac) | [slideshare](https://www2.slideshare.net/fumiyasakai37/android-240434551) |
 | ぼぶ | ぼぶ | 【iOS】TwilioのCameraSource に任意のフレームを使用するすゝめ | iOS |[@BOBG1018Vi](https://twitter.com/BOBG1018Vi)|[SpeakerDeck](https://speakerdeck.com/aratayokoyama/twiliofalsecamerasource-niren-yi-falsehuremuwoshi-yong-surusu-me)|
 | muttsu_623 | むっつ | 【Flutter】StateNotifier, Riverpodを利用し、MVCでアプリを作っている話 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | [SpeakerDeck](https://speakerdeck.com/muttsu_623/flutter-statenotifier-riverpodwoli-yong-si-mvcdeapuriwozuo-tuteiruhua) |
 | 佐藤タケシ |さとう | SwiftUIで作る開閉式メニュー| iOS |[@hatakenokakashi](https://twitter.com/hatakenokakashi)|作成中です|
