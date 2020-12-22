@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/194575/
 | fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発の補足と振り返り | Android | [@fumiyasac](https://twitter.com/fumiyasac) | [slideshare](https://www2.slideshare.net/fumiyasakai37/android-240434551) |
 | ぼぶ | ぼぶ | 【iOS】TwilioのCameraSource に任意のフレームを使用するすゝめ | iOS |[@BOBG1018Vi](https://twitter.com/BOBG1018Vi)|[SpeakerDeck](https://speakerdeck.com/aratayokoyama/twiliofalsecamerasource-niren-yi-falsehuremuwoshi-yong-surusu-me)|
 | muttsu_623 | むっつ | 【Flutter】StateNotifier, Riverpodを利用し、MVCでアプリを作っている話 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | [SpeakerDeck](https://speakerdeck.com/muttsu_623/flutter-statenotifier-riverpodwoli-yong-si-mvcdeapuriwozuo-tuteiruhua) |
-| 佐藤タケシ |さとう | SwiftUIで作る開閉式メニュー| iOS |[@hatakenokakashi](https://twitter.com/hatakenokakashi)|作成中です|
+| 佐藤タケシ |さとう | SwiftUIで作る開閉式メニュー| iOS |[@hatakenokakashi](https://twitter.com/hatakenokakashi)|[Speaker Deck](https://speakerdeck.com/satotakeshi/swiftuidezuo-rukai-bi-shi-meniyu)|
 | Kubode | くぼで | Cancellationの罠 | Android |　[@swiz_ard](https://twitter.com/swiz_ard) | WIP |
 
 
