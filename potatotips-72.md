@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/194575/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| aboy | あぼ | 未定 | iOS | @suxisuxido | 準備出来次第 |
+| aboy | あぼ | Travis CI から Bitrise への移行話 | iOS | @suxisuxido | 準備出来次第 |
 | tommykw | | | Android | | |
 | かしはら | かしはら | iOS 14 からの Universal Links の仕様 | iOS | [@kashihararara](https://twitter.com/kashihararara) | これからつくります... |
 | kazaman | かざまん | Nativeコードからの値をStateFlowで受け取ってみた | Android | [@kazamandev](https://twitter.com/kazamandev) | 作成中です |
