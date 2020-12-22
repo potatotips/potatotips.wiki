@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/194575/
 | Akkey | あっきー | airbnb/HorizonCalendar 攻略術 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/how-to-use-horizoncalendar) |
 | fumiyasac | さかい | 少しずつキャッチアップしていくAndroidアプリ開発とその後 | Android | @fumiyasac | 準備出来次第共有致します |
 | ぼぶ | ぼぶ | 【iOS】TwilioのCameraSource に任意のフレームを使用するすゝめ | iOS |[@BOBG1018Vi](https://twitter.com/BOBG1018Vi)|作成中です！ |
-| muttsu_623 | むっつ | [Flutter] 今MVCでアプリを作成中です。 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | [SpeakerDeck](https://speakerdeck.com/muttsu_623/flutter-statenotifier-riverpodwoli-yong-si-mvcdeapuriwozuo-tuteiruhua) |
+| muttsu_623 | むっつ | 【Flutter】StateNotifier, Riverpodを利用し、 MVCでアプリを作っている話 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | [SpeakerDeck](https://speakerdeck.com/muttsu_623/flutter-statenotifier-riverpodwoli-yong-si-mvcdeapuriwozuo-tuteiruhua) |
 | 佐藤タケシ |さとう | SwiftUIで作る開閉式メニュー| iOS |[@hatakenokakashi](https://twitter.com/hatakenokakashi)|作成中です|
 | Kubode | くぼで | Cancellationの罠 | Android |　[@swiz_ard](https://twitter.com/swiz_ard) | WIP |
 
