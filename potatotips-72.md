@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/194575/
 | ぼぶ | ぼぶ | 【iOS】TwilioのCameraSource に任意のフレームを使用するすゝめ | iOS |[@BOBG1018Vi](https://twitter.com/BOBG1018Vi)|[SpeakerDeck](https://speakerdeck.com/aratayokoyama/twiliofalsecamerasource-niren-yi-falsehuremuwoshi-yong-surusu-me)|
 | muttsu_623 | むっつ | 【Flutter】StateNotifier, Riverpodを利用し、MVCでアプリを作っている話 | Android | [@muttsu_623](https://twitter.com/muttsu_623) | [SpeakerDeck](https://speakerdeck.com/muttsu_623/flutter-statenotifier-riverpodwoli-yong-si-mvcdeapuriwozuo-tuteiruhua) |
 | 佐藤タケシ |さとう | SwiftUIで作る開閉式メニュー| iOS |[@hatakenokakashi](https://twitter.com/hatakenokakashi)|[Speaker Deck](https://speakerdeck.com/satotakeshi/swiftuidezuo-rukai-bi-shi-meniyu)|
-| Kubode | くぼで | Cancellationの罠 | Android |　[@swiz_ard](https://twitter.com/swiz_ard) | WIP |
+| Kubode | くぼで | Cancellationの罠 | Android |　[@swiz_ard](https://twitter.com/swiz_ard) | [Speaker Deck](https://speakerdeck.com/kubode/the-pitfalls-of-cancellation) |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
