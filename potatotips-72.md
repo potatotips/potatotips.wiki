@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/194575/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | aboy | あぼ | Travis CI から Bitrise への移行話 | iOS | @suxisuxido | 準備出来次第 |
-| tommykw | | | Android | | |
+| tommykw | とみた | Kotlin Compiler Plugin のワークフローを知る | Android | [@tommykw](https://twitter.com/tommykw)| [SpeakerDeck](https://speakerdeck.com/tommykw/kotlin-compiler-plugin-falsewakuhurowozhi-ru)|
 | かしはら | かしはら | iOS 14 からの Universal Links の仕様 | iOS | [@kashihararara](https://twitter.com/kashihararara) | [SpeakerDeck](https://speakerdeck.com/shotakashihara/ios-14-karafalse-universal-links) |
 | kazaman | かざまん | Nativeコードからの値をStateFlowで受け取ってみた | Android | [@kazamandev](https://twitter.com/kazamandev) | 作成中です |
 | Akkey | あっきー | airbnb/HorizonCalendar 攻略術 | iOS | [@AkkeyLab](https://twitter.com/akkeylab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/how-to-use-horizoncalendar) |
