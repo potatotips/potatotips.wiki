@@ -16,13 +16,13 @@ https://potatotips.connpass.com/event/202810/
 |------|-----|------|------|------|------|
 | Yuichi Kobayashi  | XXX | XXX | iOS | @example | |
 | fumiyasac | XXX | XXX | Android | @example | |
-|   | u5-03  | XXX | iOS | @example | |
-|  | subroh_0508  | XXX | Android | @example | |
-|   | mpg-manami-ichikawa | XXX | iOS | @example | |
-|  | sobaya-0141  | XXX | Android | @example | |
-|   | トミ爺  | XXX | iOS | @example | |
-|  | Nichika Yoshida  | XXX | Android | @example | |
-|   | Ryuhei_Tanaka  | XXX | iOS | @example | |
+|  u5-03  | XXX | XXX | iOS | @example | |
+|  subroh_0508 | XXX | XXX | Android | @example | |
+|  mpg-manami-ichikawa | XXX |XXX | iOS | @example | |
+|  sobaya-0141 | XXX | XXX | Android | @example | |
+|  トミ爺  | XXX | XXX | iOS | @example | |
+|  Nichika Yoshida | XXX | XXX | Android | @example | |
+|  Ryuhei_Tanaka  | XXX | XXX | iOS | @example | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
