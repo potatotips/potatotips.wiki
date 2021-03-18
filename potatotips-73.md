@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/202810/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| Yuichi Kobayashi  | XXX | XXX | iOS | @example | |
+| Yuichi Kobayashi | コバヤシ ユウイチ | TBD | iOS | @imk2o | |
 | fumiyasac | XXX | XXX | Android | @example | |
 |  u5-03  | XXX | XXX | iOS | @example | |
 |  subroh_0508 | XXX | XXX | Android | @example | |
