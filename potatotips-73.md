@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/202810/
 |  subroh_0508 | XXX | XXX | Android | @example | |
 |  トミ爺  | XXX | XXX | iOS | @example | |
 |  mpg-manami-ichikawa | XXX |XXX | iOS | @example | |
-|  sobaya-0141 | XXX | XXX | Android | @example | |
+|  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | https://speakerdeck.com/spbaya0141/retrofit-and-flow| |
 |  Ryuhei_Tanaka  | XXX | XXX | iOS | @example | |
 |  Nichika Yoshida | XXX | XXX | Android | @example | |
 |  rockname  | XXX | XXX | iOS | @example | |
