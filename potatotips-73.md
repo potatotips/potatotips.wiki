@@ -15,15 +15,15 @@ https://potatotips.connpass.com/event/202810/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Yuichi Kobayashi | コバヤシ ユウイチ | TBD | iOS | @imk2o | |
-| fumiyasac | XXX | XXX | Android | @example | |
-|  u5-03  | XXX | XXX | iOS | @example | |
-|  subroh_0508 | XXX | XXX | Android | @example | |
-|  トミ爺  | XXX | XXX | iOS | @example | |
-|  mpg-manami-ichikawa | XXX |XXX | iOS | @example | |
+| fumiyasac | XXX | XXX | Android | | |
+|  u5-03  | XXX | XXX | iOS |  | |
+|  subroh_0508 | XXX | XXX | Android |  | |
+|  トミ爺  | XXX | XXX | iOS | | |
+|  mpg-manami-ichikawa | XXX |XXX | iOS | | |
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | https://speakerdeck.com/spbaya0141/retrofit-and-flow| |
-|  Ryuhei_Tanaka  | XXX | XXX | iOS | @example | |
-|  Nichika Yoshida | XXX | XXX | Android | @example | |
-|  rockname  | XXX | XXX | iOS | @example | |
+|  Ryuhei_Tanaka  | XXX | XXX | iOS | | |
+|  Nichika Yoshida | XXX | XXX | Android | | |
+|  rockname  | XXX | XXX | iOS | | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
