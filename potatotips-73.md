@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/202810/
 |  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | |
 |  トミ爺  | XXX | XXX | iOS | | |
 |  mpg-manami-ichikawa | XXX |XXX | iOS | | |
-|  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | https://speakerdeck.com/spbaya0141/retrofit-and-flow| |
+|  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | [@sobaya15](https://twitter.com/sobaya15) | https://speakerdeck.com/spbaya0141/retrofit-and-flow |
 |  Ryuhei_Tanaka  | XXX | XXX | iOS | | |
 |  Nichika Yoshida | XXX | XXX | Android | | |
 |  rockname  | XXX | XXX | iOS | | |
