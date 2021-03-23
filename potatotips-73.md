@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/202810/
 | Yuichi Kobayashi | コバヤシ ユウイチ | TBD | iOS | @imk2o | |
 | fumiyasac | XXX | XXX | Android | | |
 |  u5-03  | XXX | XXX | iOS |  | |
-|  subroh_0508 | XXX | XXX | Android |  | |
+|  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | |
 |  トミ爺  | XXX | XXX | iOS | | |
 |  mpg-manami-ichikawa | XXX |XXX | iOS | | |
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | https://speakerdeck.com/spbaya0141/retrofit-and-flow| |
