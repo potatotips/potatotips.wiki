@@ -17,14 +17,15 @@ https://potatotips.connpass.com/event/202810/
 |------|----------------|----------|---------|------|------|
 | Yuichi Kobayashi | コバヤシ ユウイチ | TBD | iOS | @imk2o | |
 | fumiyasac | XXX | XXX | Android | | |
-|  u5-03  | XXX | XXX | iOS |  | |
+|  rockname  | XXX | XXX | iOS | | |
 |  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | |
 |  トミ爺  | XXX | XXX | iOS | | |
 |  mpg-manami-ichikawa | XXX |XXX | iOS | | |
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | [@sobaya15](https://twitter.com/sobaya15) | https://speakerdeck.com/spbaya0141/retrofit-and-flow |
 |  Ryuhei_Tanaka  | XXX | XXX | iOS | | |
 |  Nichika Yoshida | XXX | XXX | Android | | |
-|  rockname  | XXX | XXX | iOS | | |
+|  u5-03  | XXX | XXX | iOS |  | |
+
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
