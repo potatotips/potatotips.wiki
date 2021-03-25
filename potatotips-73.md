@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/202810/
 |------|----------------|----------|---------|------|------|
 | Yuichi Kobayashi | コバヤシ ユウイチ | TBD | iOS | @imk2o | |
 | fumiyasac | XXX | XXX | Android | | |
-|  rockname  | XXX | XXX | iOS | | |
+|  rockname  | ロクネム | iOSアプリでLine Heightを 設定するときに注意したいこと | iOS | [@_rockname](https://twitter.com/_rockname) | |
 |  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | |
 |  トミ爺  | XXX | XXX | iOS | | |
 |  mpg-manami-ichikawa | XXX |XXX | iOS | | |
