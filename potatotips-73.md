@@ -12,7 +12,7 @@ https://potatotips.connpass.com/event/202810/
 
 ## 発表者一覧（敬称略）
 
-| 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
+| 発表者 |  ヨミガナ（or 呼称/本名など）  | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|----------------|----------|---------|------|------|
 | Yuichi Kobayashi | コバヤシ ユウイチ | TBD | iOS | @imk2o | |
 | fumiyasac | XXX | XXX | Android | | |
