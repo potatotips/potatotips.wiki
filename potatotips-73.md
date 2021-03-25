@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/202810/
 |  トミ爺  | XXX | XXX | iOS | | |
 |  mpg-manami-ichikawa | XXX |XXX | iOS | | |
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | [@sobaya15](https://twitter.com/sobaya15) | https://speakerdeck.com/spbaya0141/retrofit-and-flow |
-|  Ryuhei_Tanaka  | タナカ リュウヘイ | PromiseKitのすすめ | iOS | | |
+|  Ryuhei_Tanaka  | タナカ リュウヘイ | PromiseKitのすすめ | iOS | [@ryhtnke](https://twitter.com/ryhtnke) | |
 |  Nichika Yoshida | XXX | XXX | Android | | |
 |  u5-03  | XXX | XXX | iOS |  | |
 
