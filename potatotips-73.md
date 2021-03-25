@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/202810/
 上から順に発表いただきます。
 | 発表者 |  ヨミガナ（or 呼称/本名など）  | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|----------------|----------|---------|------|------|
-| Yuichi Kobayashi | コバヤシ ユウイチ | TBD | iOS | @imk2o | |
+| Yuichi Kobayashi | コバヤシ ユウイチ | RxSwiftからCombineへの移行準備とSwiftUIへの道標 | iOS | [@imk2o](https://twitter.com/imk2o) | |
 | fumiyasac | XXX | XXX | Android | | |
 |  rockname  | ロクネム | iOSアプリでLine Heightを 設定するときに注意したいこと | iOS | [@_rockname](https://twitter.com/_rockname) | |
 |  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | |
