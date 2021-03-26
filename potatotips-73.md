@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/202810/
 |  mpg-manami-ichikawa | イチカワ  | Mockoloを使おう！ | iOS | [@ichi61111](https://twitter.com/ichi61111) | [Speaker Deck](https://speakerdeck.com/ichikawa888/mocolowoshi-tutemiyou-f13dcf92-4b90-483c-93fb-58dc33f0160a)|
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | [@sobaya15](https://twitter.com/sobaya15) | [Speaker Deck](https://speakerdeck.com/spbaya0141/retrofit-and-flow) |
 |  Ryuhei_Tanaka  | タナカ リュウヘイ | PromiseKitのすすめ | iOS | [@ryhtnke](https://twitter.com/ryhtnke) | |
-|  Nichika Yoshida | ヨシダ ニチカ | Androidバイトコード実行環境の歴史をサクッと振り返る | Android | [@nichiyoshi](https://twitter.com/nichi_yd) | [Speaker Deck](https://speakerdeck.com/nichiyoshi/androidbaitokodoshi-xing-huan-jing-falseli-shi-wosakututozhen-rifan-ru) |
+|  Nichika Yoshida | にち | Androidバイトコード実行環境の歴史をサクッと振り返る | Android | [@nichiyoshi](https://twitter.com/nichi_yd) | [Speaker Deck](https://speakerdeck.com/nichiyoshi/androidbaitokodoshi-xing-huan-jing-falseli-shi-wosakututozhen-rifan-ru) |
 |  u5-03  | ゆーご | 開発作業やテストの時にMockでケースごとのUIチェックやテストを書きやすくする | iOS | [@u5_03](https://twitter.com/u5_03) |[SpeakerDeck](https://speakerdeck.com/u503/potatotips-73)  [DemoApp](https://github.com/u5-03/DebugApp) |
 
 
