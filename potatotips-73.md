@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/202810/
 | Yuichi Kobayashi | コバヤシ ユウイチ | RxSwiftからCombineへの移行準備とSwiftUIへの道標 | iOS | [@imk2o](https://twitter.com/imk2o) | [Speaker Deck](https://speakerdeck.com/imk2o/rxswiftkaracombinehefalseyi-xing-zhun-bei-toswiftuihefalsedao-biao) |
 | fumiyasac | サカイ | 最近の業務やAndroid関連のインプットと振り返り | Android | [@fumiyasac](https://twitter.com/fumiyasac) | [SlideShare](https://www.slideshare.net/fumiyasakai37/android-245108194) |
 |  rockname  | ロクネム | iOSアプリでLine Heightを 設定するときに注意したいこと | iOS | [@_rockname](https://twitter.com/_rockname) |  |
-|  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | |
+|  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | [Speaker Deck](https://speakerdeck.com/subroh0508/statusbarwodekirudakejian-jie-nikasutamaizusuru)|
 |  トミ爺  | とみじー| 85歳トミ爺、IOS開発に単語登録を使う | iOS |@TomzyApp |[Google Drive](https://drive.google.com/file/d/1WEOxXilG6ZeLwlSPMlKSFzPHJHzti6Pd/view?usp=sharing) |
 |  mpg-manami-ichikawa | イチカワ  | Mockoloを使おう！ | iOS | [@ichi61111](https://twitter.com/ichi61111) | [Speaker Deck](https://speakerdeck.com/ichikawa888/mocolowoshi-tutemiyou-f13dcf92-4b90-483c-93fb-58dc33f0160a)|
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | [@sobaya15](https://twitter.com/sobaya15) | [Speaker Deck](https://speakerdeck.com/spbaya0141/retrofit-and-flow) |
