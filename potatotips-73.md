@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/202810/
 | fumiyasac | サカイ | 最近の業務やAndroid関連のインプットと振り返り | Android | [@fumiyasac](https://twitter.com/fumiyasac) | |
 |  rockname  | ロクネム | iOSアプリでLine Heightを 設定するときに注意したいこと | iOS | [@_rockname](https://twitter.com/_rockname) | |
 |  Subroh Nishikori | にしこりさぶろ〜 | StatusBarをできるだけ簡潔にカスタマイズする | Android | [@subroh_0508](https://twitter.com/subroh_0508) | |
-|  トミ爺  | とみじー| 85歳トミ爺、IOS開発に単語登録を使う | iOS |@TomzyApp |https://drive.google.com/file/d/1WEOxXilG6ZeLwlSPMlKSFzPHJHzti6Pd/view?usp=sharing |
+|  トミ爺  | とみじー| 85歳トミ爺、IOS開発に単語登録を使う | iOS |@TomzyApp |[Google Drive](https://drive.google.com/file/d/1WEOxXilG6ZeLwlSPMlKSFzPHJHzti6Pd/view?usp=sharing) |
 |  mpg-manami-ichikawa | XXX |XXX | iOS | | |
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | [@sobaya15](https://twitter.com/sobaya15) | https://speakerdeck.com/spbaya0141/retrofit-and-flow |
 |  Ryuhei_Tanaka  | タナカ リュウヘイ | PromiseKitのすすめ | iOS | [@ryhtnke](https://twitter.com/ryhtnke) | |
