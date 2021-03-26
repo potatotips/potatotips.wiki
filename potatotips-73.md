@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/202810/
 |  sobaya-0141 | そば屋 | FlowでApi連携したら自社に攻撃してた話しとその後 | Android | [@sobaya15](https://twitter.com/sobaya15) | [Speaker Deck](https://speakerdeck.com/spbaya0141/retrofit-and-flow) |
 |  Ryuhei_Tanaka  | タナカ リュウヘイ | PromiseKitのすすめ | iOS | [@ryhtnke](https://twitter.com/ryhtnke) | |
 |  Nichika Yoshida | ヨシダ ニチカ | Androidバイトコード実行環境の歴史をサクッと振り返る | Android | [@nichiyoshi](https://twitter.com/nichi_yd) | [Speaker Deck](https://speakerdeck.com/nichiyoshi/androidbaitokodoshi-xing-huan-jing-falseli-shi-wosakututozhen-rifan-ru) |
-|  u5-03  | XXX | XXX | iOS | [u5_03](https://twitter.com/u5_03) | 開発作業やテストの時にMockでケースごとのUIチェックやテストを書きやすくする|
+|  u5-03  | ゆーご | XXX | iOS | [u5_03](https://twitter.com/u5_03) | 開発作業やテストの時にMockでケースごとのUIチェックやテストを書きやすくする|
 
 
 
