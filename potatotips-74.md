@@ -1,6 +1,6 @@
 ## イベントページ
 
-https://connpass.com/event/214754/edit/
+https://connpass.com/event/214754/
 
 ## 主催、開催日時、会場など
 
