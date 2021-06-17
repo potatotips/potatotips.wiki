@@ -15,7 +15,7 @@ https://connpass.com/event/214754/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | zoothezoo | | | Android | | |
-| tokorom | トコロ | （仮）SharePlayのMediaのほう | iOS | @tokorom | |
+| tokorom | トコロ | （仮）SharePlayのMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
 | rockname | | | Android | | |
 | TachibanaKaoru | | | iOS | | |
 | Nichika Yoshida | | | Android | | |
