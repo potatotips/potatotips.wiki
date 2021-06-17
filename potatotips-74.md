@@ -17,7 +17,7 @@ https://connpass.com/event/214754/
 | zoothezoo | | | Android | | |
 | tokorom | トコロ | （仮）Group Activities（SharePlay）のMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
 | rockname | | | Android | | |
-| TachibanaKaoru | | （仮）Group Activitiesのカスタムのほう | iOS | | |
+| TachibanaKaoru | タチバナカオル | （仮）Group Activitiesのカスタムのほう | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
 | Nichika Yoshida | | | Android | | |
 | shiz | シズ | (仮)Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
 | Kenichi Kambara | | | Android | | |
