@@ -15,13 +15,13 @@ https://connpass.com/event/214754/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | zoothezoo | | | Android | | |
-| tokorom | トコロ | （仮）SharePlayのMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
+| tokorom | トコロ | （仮）Group Activities（SharePlay）のMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
 | rockname | | | Android | | |
-| TachibanaKaoru | | | iOS | | |
+| TachibanaKaoru | | （仮）Group Activitiesのカスタムのほう | iOS | | |
 | Nichika Yoshida | | | Android | | |
 | shiz | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
-
+| y.imajo | | | iOS | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
