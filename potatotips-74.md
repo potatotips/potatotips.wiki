@@ -21,7 +21,7 @@ https://connpass.com/event/214754/
 | Nichika Yoshida | | | Android | | |
 | shiz | シズ | (仮)Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
 | Kenichi Kambara | | | Android | | |
-| y.imajo | | | iOS | | |
+| y.imajo | イマジョー | TCA v0.19.0からのSwitchStore/CaseLetが良い | iOS | [@yimajo](https://twitter.com/yimajo) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
