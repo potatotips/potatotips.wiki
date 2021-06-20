@@ -20,7 +20,7 @@ https://connpass.com/event/214754/
 | TachibanaKaoru | タチバナカオル | （仮）Group Activitiesのカスタムのほう | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
 | Nichika Yoshida | | | Android | | |
 | shiz | シズ | (仮)Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ| FlutterFlow Live Demo #3 | Android | [@korodroid](https://twitter.com/korodroid) | |
 | y.imajo | イマジョー | TCA v0.19.0からのSwitchStore/CaseLetが良い | iOS | [@yimajo](https://twitter.com/yimajo) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
