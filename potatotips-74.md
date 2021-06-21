@@ -22,6 +22,7 @@ https://connpass.com/event/214754/
 | shiz | シズ | (仮)Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
 | Kenichi Kambara | カンバラ　ケンイチ| FlutterFlow Live Demo #3 | Android | [@korodroid](https://twitter.com/korodroid) | |
 | y.imajo | イマジョー | TCA v0.19.0からのSwitchStore/CaseLetが良い | iOS | [@yimajo](https://twitter.com/yimajo) | |
+| Suita Fujino | | (仮)LLDBを活用したデザインチェック | iOS | [@Scior](https://twitter.com/scior) |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
