@@ -16,7 +16,7 @@ https://connpass.com/event/214754/
 |------|-----|------|------|------|------|
 | zoothezoo | | | Android | | |
 | tokorom | トコロ | （仮）Group Activities（SharePlay）のMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
-| rockname | | | Android | | |
+| rockname | ロクネム | AndroidアプリでLine Heightを 設定するときに注意したいこと | Android | [@_rockname](https://twitter.com/_rockname) | |
 | TachibanaKaoru | タチバナカオル | （仮）Group Activitiesのカスタムのほう | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
 | Nichika Yoshida | ニチカ| AndroidのOSアップデートをより早く届けるために -Project MainlineとAndroid12-| Android | [@nichi_yd](https://twitter.com/nichi_yd) |  |
 | shiz | シズ | (仮)Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
