@@ -18,7 +18,7 @@ https://connpass.com/event/214754/
 | tokorom | トコロ | （仮）Group Activities（SharePlay）のMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
 | rockname | | | Android | | |
 | TachibanaKaoru | タチバナカオル | （仮）Group Activitiesのカスタムのほう | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
-| Nichika Yoshida | ニチカ| AndroidのOSアップデートをより早く届けるために~Project MainlineとAndroid12~| Android | [@nichi_yd](https://twitter.com/nichi_yd) | |
+| Nichika Yoshida | ニチカ| AndroidのOSアップデートをより早く届けるために -Project MainlineとAndroid12-| Android | [@nichi_yd](https://twitter.com/nichi_yd) |  |
 | shiz | シズ | (仮)Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
 | Kenichi Kambara | カンバラ　ケンイチ| FlutterFlow Live Demo #3 | Android | [@korodroid](https://twitter.com/korodroid) | |
 | y.imajo | イマジョー | TCA v0.19.0からのSwitchStore/CaseLetが良い | iOS | [@yimajo](https://twitter.com/yimajo) | |
