@@ -15,7 +15,7 @@ https://connpass.com/event/214754/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | kubode | クボデ | 秩序のあるKotlinの拡張 | Android (スポンサー) | [@swiz_ard](https://twitter.com/swiz_ard) | |
-| zoothezoo | | | Android | | |
+| zoothezoo | ズーザズー | 【FCM】Androidの通知設定でハマった話| Android |[@zoothezoo_pro](https://twitter.com/zoothezoo_pro) | |
 | tokorom | トコロ | （仮）Group Activities（SharePlay）のMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
 | rockname | ロクネム | AndroidアプリでLine Heightを 設定するときに注意したいこと | Android | [@_rockname](https://twitter.com/_rockname) | |
 | TachibanaKaoru | タチバナカオル | Custom Group Activities | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
