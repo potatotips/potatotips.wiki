@@ -18,7 +18,7 @@ https://connpass.com/event/214754/
 | zoothezoo | | | Android | | |
 | tokorom | トコロ | （仮）Group Activities（SharePlay）のMediaのほう | iOS | [@tokorom](https://twitter.com/tokorom) | |
 | rockname | ロクネム | AndroidアプリでLine Heightを 設定するときに注意したいこと | Android | [@_rockname](https://twitter.com/_rockname) | |
-| TachibanaKaoru | タチバナカオル | （仮）Group Activitiesのカスタムのほう | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
+| TachibanaKaoru | タチバナカオル | Custom Group Activities | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
 | Nichika Yoshida | ニチカ| AndroidのOSアップデートをより早く届けるために -Project MainlineとAndroid12-| Android | [@nichi_yd](https://twitter.com/nichi_yd) |  |
 | shiz | シズ | Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
 | Kenichi Kambara | カンバラ　ケンイチ| 5 Useful Tips on FlutterFlow | Android | [@korodroid](https://twitter.com/korodroid) | |
