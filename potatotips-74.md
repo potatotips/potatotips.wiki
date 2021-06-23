@@ -16,7 +16,7 @@ https://connpass.com/event/214754/
 |------|-----|------|------|------|------|
 | kubode | クボデ | 秩序のあるKotlinの拡張 | Android (スポンサー) | [@swiz_ard](https://twitter.com/swiz_ard) | |
 | zoothezoo | ズーザズー | 【FCM】Androidの通知設定でハマった話| Android |[@zoothezoo_pro](https://twitter.com/zoothezoo_pro) | |
-| tokorom | トコロ | 5分でSharePlay入門 | iOS | [@tokorom](https://twitter.com/tokorom) | |
+| tokorom | トコロ | 5分でSharePlay入門 | iOS | [@tokorom](https://twitter.com/tokorom) | https://speakerdeck.com/tokorom/5fen-deshareplayru-men |
 | rockname | ロクネム | AndroidアプリでLine Heightを 設定するときに注意したいこと | Android | [@_rockname](https://twitter.com/_rockname) | |
 | TachibanaKaoru | タチバナカオル | Custom Group Activities | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
 | Nichika Yoshida | ニチカ| AndroidのOSアップデートをより早く届けるために -Project MainlineとAndroid12-| Android | [@nichi_yd](https://twitter.com/nichi_yd) | [SpeakerDeck](https://speakerdeck.com/nichiyoshi/androidfalseosatupudetowoyorizao-kujie-kerutameni-project-mainlinetoandroid12) |
