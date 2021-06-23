@@ -24,7 +24,7 @@ https://connpass.com/event/214754/
 | Kenichi Kambara | カンバラ　ケンイチ| 5 Useful Tips on FlutterFlow | Android | [@korodroid](https://twitter.com/korodroid) | |
 | y.imajo | イマジョー | TCA v0.19.0からのSwitchStore/CaseLetが良い -さらばすべての IfLetStore による画面表示切り替え- | iOS | [@yimajo](https://twitter.com/yimajo) | |
 | rmakiyama | マキヤマ | Jetpack ComposeのCanvans入門 | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
-| Suita Fujino | | (仮)LLDBを活用したデザインチェック | iOS | [@Scior](https://twitter.com/scior) |
+| Suita Fujino | フジノ | LLDBを活用したデザインチェック | iOS | [@Scior](https://twitter.com/scior) |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
