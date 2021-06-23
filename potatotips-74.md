@@ -20,7 +20,7 @@ https://connpass.com/event/214754/
 | rockname | ロクネム | AndroidアプリでLine Heightを 設定するときに注意したいこと | Android | [@_rockname](https://twitter.com/_rockname) | |
 | TachibanaKaoru | タチバナカオル | Custom Group Activities | iOS | [@Tachibanakaoru](https://twitter.com/tachibanakaoru) | |
 | Nichika Yoshida | ニチカ| AndroidのOSアップデートをより早く届けるために -Project MainlineとAndroid12-| Android | [@nichi_yd](https://twitter.com/nichi_yd) | [SpeakerDeck](https://speakerdeck.com/nichiyoshi/androidfalseosatupudetowoyorizao-kujie-kerutameni-project-mainlinetoandroid12) |
-| shiz | シズ | Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | |
+| shiz | シズ | Swift Concurrency第一歩 | iOS | [@shiz](https://twitter.com/stzn3) | https://speakerdeck.com/shiz/the-first-step-of-swift-concurrency |
 | Kenichi Kambara | カンバラ　ケンイチ| 5 Useful Tips on FlutterFlow | Android | [@korodroid](https://twitter.com/korodroid) | |
 | y.imajo | イマジョー | TCA v0.19.0からのSwitchStore/CaseLetが良い -さらばすべての IfLetStore による画面表示切り替え- | iOS | [@yimajo](https://twitter.com/yimajo) | |
 | rmakiyama | マキヤマ | Jetpack ComposeのCanvans入門 | Android | [@_rmakiyama](https://twitter.com/_rmakiyama) | |
