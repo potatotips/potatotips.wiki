@@ -23,6 +23,7 @@ https://connpass.com/event/218185/
 | h5masa | | | Android | | |
 | | | | iOS | | |
 | sakebook | | | Android | [@sakebook](https://twitter.com/sakebook) | |
+| | | | iOS | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
