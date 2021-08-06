@@ -21,7 +21,7 @@ https://connpass.com/event/218185/
 | horie1024 | | | Android | [@Horie1024](https://twitter.com/Horie1024) | |
 | edm | | | iOS | [@re___you](https://twitter.com/re___you) | |
 | h5masa | | | Android | | |
-| | | | iOS | | |
+| tokorom | | | iOS | | [@tokorom](https://twitter.com/tokorom) |
 | sakebook | | | Android | [@sakebook](https://twitter.com/sakebook) | |
 | | | | iOS | | |
 
