@@ -17,7 +17,7 @@ https://connpass.com/event/218185/
 | Kenichi Kambara | | | Android | [@korodroid](https://twitter.com/korodroid) | | 
 | rockname | | | iOS | [@_rockname](https://twitter.com/_rockname) | |
 | androhi | | | Android | [@androhi](https://twitter.com/androhi) | |
-| Akkey | | | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
+| Akkey | あっきー | Swiftで実現する副業成功術 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
 | horie1024 | | | Android | [@Horie1024](https://twitter.com/Horie1024) | |
 | edm | | | iOS | [@re___you](https://twitter.com/re___you) | |
 | h5masa | | | Android | | |
