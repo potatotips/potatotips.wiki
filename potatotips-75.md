@@ -15,7 +15,7 @@ https://connpass.com/event/218185/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Kenichi Kambara | | | Android | [@korodroid](https://twitter.com/korodroid) | | 
-| rockname | | | iOS | [@_rockname](https://twitter.com/_rockname) | |
+| rockname | ロクネム| オンデバイスで学習可能になったCreate MLで画像分類器を作ってみた💪 | iOS | [@_rockname](https://twitter.com/_rockname) | |
 | androhi | | | Android | [@androhi](https://twitter.com/androhi) | |
 | Akkey | あっきー | Swiftで実現する副業成功術 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/working-style-using-swift) |
 | horie1024 |ほりえ | ktlintカスタムルールの公開と再利用 | Android | [@Horie1024](https://twitter.com/Horie1024) | |
