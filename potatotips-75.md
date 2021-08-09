@@ -22,7 +22,7 @@ https://connpass.com/event/218185/
 | edm | | | iOS | [@re___you](https://twitter.com/re___you) | |
 | h5masa | | | Android | | |
 | tokorom | | | iOS |[@tokorom](https://twitter.com/tokorom) | |
-| sakebook | | | Android | [@sakebook](https://twitter.com/sakebook) | |
+| sakebook | サケブック | ScreenshotをPCから手軽に扱えるようにしたい | Android | [@sakebook](https://twitter.com/sakebook) | |
 | 宇佐見 公輔 | | | iOS | [@usami26](usamik26) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
