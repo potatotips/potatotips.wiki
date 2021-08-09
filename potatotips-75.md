@@ -23,7 +23,7 @@ https://connpass.com/event/218185/
 | h5masa | | | Android | | |
 | tokorom | | | iOS |[@tokorom](https://twitter.com/tokorom) | |
 | sakebook | サケブック | ScreenshotをPCから手軽に扱えるようにしたい | Android | [@sakebook](https://twitter.com/sakebook) | |
-| 宇佐見 公輔 | | | iOS | [@usami26](usamik26) | |
+| 宇佐見 公輔 | ウサミ コウスケ | UIレンダリングの仕組みを知る | iOS | [@usamik26](https://twitter.com/usamik26) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
