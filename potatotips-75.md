@@ -20,7 +20,7 @@ https://connpass.com/event/218185/
 | Akkey | あっきー | Swiftで実現する副業成功術 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/working-style-using-swift) |
 | horie1024 |ほりえ | ktlintカスタムルールのパッケージ化と再利用 | Android | [@Horie1024](https://twitter.com/Horie1024) | |
 | edm | | | iOS | [@re___you](https://twitter.com/re___you) | |
-| h5masa |マサ |Jetpack Composeで始めるAnimation | Android | | |
+| h5masa |マサ |Jetpack Composeで始めるAnimation | Android |[@h5mtakada](https://twitter.com/h5mtakada) | |
 | tokorom | | | iOS |[@tokorom](https://twitter.com/tokorom) | |
 | sakebook | サケブック | ScreenshotをPCから手軽に扱えるようにしたい | Android | [@sakebook](https://twitter.com/sakebook) | |
 | 宇佐見 公輔 | ウサミ コウスケ | UIレンダリングの仕組みを知る | iOS | [@usamik26](https://twitter.com/usamik26) | |
