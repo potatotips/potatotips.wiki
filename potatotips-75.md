@@ -16,7 +16,7 @@ https://connpass.com/event/218185/
 |------|-----|------|------|------|------|
 | Kenichi Kambara | | | Android | [@korodroid](https://twitter.com/korodroid) | | 
 | rockname | ロクネム| オンデバイスで学習可能になったCreate MLで画像分類器を作ってみた💪 | iOS | [@_rockname](https://twitter.com/_rockname) | |
-| androhi | | | Android | [@androhi](https://twitter.com/androhi) | |
+| androhi |あんどろひ |ConcatAdapterを深掘る | Android | [@androhi](https://twitter.com/androhi) | |
 | Akkey | あっきー | Swiftで実現する副業成功術 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/working-style-using-swift) |
 | horie1024 |ほりえ | ktlintカスタムルールのパッケージ化と再利用 | Android | [@Horie1024](https://twitter.com/Horie1024) | |
 | edm | | | iOS | [@re___you](https://twitter.com/re___you) | |
