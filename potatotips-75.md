@@ -21,7 +21,7 @@ https://connpass.com/event/218185/
 | horie1024 |ほりえ | ktlintカスタムルールのパッケージ化と再利用 | Android | [@Horie1024](https://twitter.com/Horie1024) | [SpeakerDeck](https://speakerdeck.com/horie1024/package-and-reuse-ktlint-custom-rules) |
 | edm | | | iOS | [@re___you](https://twitter.com/re___you) | |
 | h5masa |マサ |Jetpack Composeで始めるAnimation | Android |[@h5mtakada](https://twitter.com/h5mtakada) | |
-| tokorom |トコロ | SharePlayについての続き| iOS |[@tokorom](https://twitter.com/tokorom) | |
+| tokorom |トコロ | （仮）SharePlayについての続き| iOS |[@tokorom](https://twitter.com/tokorom) | |
 | sakebook | サケブック | ScreenshotをPCから手軽に扱えるようにしたい | Android | [@sakebook](https://twitter.com/sakebook) | |
 | 宇佐見 公輔 | ウサミ コウスケ | UIレンダリングの仕組みを知る | iOS | [@usamik26](https://twitter.com/usamik26) | |
 
