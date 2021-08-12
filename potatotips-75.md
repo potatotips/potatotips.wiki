@@ -20,7 +20,7 @@ https://connpass.com/event/218185/
 | Akkey | あっきー | Swiftで実現する副業成功術 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/working-style-using-swift) |
 | horie1024 |ほりえ | ktlintカスタムルールのパッケージ化と再利用 | Android | [@Horie1024](https://twitter.com/Horie1024) | [SpeakerDeck](https://speakerdeck.com/horie1024/package-and-reuse-ktlint-custom-rules) |
 | edm | えんどう | UIViewで光の三原色の混ざり合いを表現したい | iOS | [@re___you](https://twitter.com/re___you) | |
-| h5masa |マサ |Jetpack Composeで始めるAnimation | Android |[@h5mtakada](https://twitter.com/h5mtakada) | |
+| h5masa |マサ |Jetpack Composeで始めるAnimation | Android |[@h5mtakada](https://twitter.com/h5mtakada) |[SpeakerDeck](https://speakerdeck.com/masatoshitakada/beginner-of-jetpack-compose-animation) |
 | tokorom |トコロ | 続・5分でSharePlay入門| iOS |[@tokorom](https://twitter.com/tokorom) | Beta版の画面を含むため資料のアップロードはしない予定です |
 | sakebook | サケブック | ScreenshotをPCから手軽に扱えるようにしたい | Android | [@sakebook](https://twitter.com/sakebook) | [SlideShare](https://www.slideshare.net/sakebook/screenshotpc) |
 | 宇佐見 公輔 | ウサミ コウスケ | UIレンダリングの仕組みを知る | iOS | [@usamik26](https://twitter.com/usamik26) | [SpeakerDeck](https://speakerdeck.com/usamik26/render-loop) |
