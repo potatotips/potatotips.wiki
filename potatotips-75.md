@@ -19,7 +19,7 @@ https://connpass.com/event/218185/
 | androhi |あんどろひ |ConcatAdapterを深掘る | Android | [@androhi](https://twitter.com/androhi) | |
 | Akkey | あっきー | Swiftで実現する副業成功術 | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/working-style-using-swift) |
 | horie1024 |ほりえ | ktlintカスタムルールのパッケージ化と再利用 | Android | [@Horie1024](https://twitter.com/Horie1024) | [SpeakerDeck](https://speakerdeck.com/horie1024/package-and-reuse-ktlint-custom-rules) |
-| edm | | | iOS | [@re___you](https://twitter.com/re___you) | |
+| edm | えんどう | UIViewで光の三原色の混ざり合いを表現したい | iOS | [@re___you](https://twitter.com/re___you) | |
 | h5masa |マサ |Jetpack Composeで始めるAnimation | Android |[@h5mtakada](https://twitter.com/h5mtakada) | |
 | tokorom |トコロ | （仮）SharePlayについての続き| iOS |[@tokorom](https://twitter.com/tokorom) | Beta版の画面を含むため資料のアップロードはしない予定です |
 | sakebook | サケブック | ScreenshotをPCから手軽に扱えるようにしたい | Android | [@sakebook](https://twitter.com/sakebook) | |
