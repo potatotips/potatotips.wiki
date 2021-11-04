@@ -14,8 +14,6 @@ https://connpass.com/event/224395/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー| LTタイトル1 | Android | Twitterアカウントがあれば | 資料URLがあれば | 
-| bar | バー| LTタイトル2 | iOS | | |
 | ushisantoasobu | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
 | fumiyasac | | | iOS | | |
