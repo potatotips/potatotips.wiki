@@ -16,6 +16,16 @@ https://connpass.com/event/224395/
 |------|-----|------|------|------|------|
 | foo | フー| LTタイトル1 | Android | Twitterアカウントがあれば | 資料URLがあれば | 
 | bar | バー| LTタイトル2 | iOS | | |
+| ushisantoasobu | | | iOS | | |
+| Kenichi Kambara | | | Android | | |
+| fumiyasac | | | iOS | | |
+| hkusu | | | Android | | |
+| rockname | | | iOS | | |
+| ikesyo | | | Android | | |
+| Hayami | | | iOS | | |
+| Shota Ara | | | Android | | |
+| oka_yuuji | | | iOS | | |
+| idonuntius | | | Android | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
