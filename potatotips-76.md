@@ -20,7 +20,7 @@ https://connpass.com/event/224395/
 | hkusu | | | Android | | |
 | rockname | | | iOS | | |
 | ikesyo | | | Android | | |
-| Hayami | | | iOS | | |
+| Hayami | ハヤミ シュウヘイ | 国内 App Srore における フレームワークの統計調査 2020年度版 |  iOS | |  https://github.com/hyshu/AppStoreStats|
 | Shota Ara | | | Android | | |
 | oka_yuuji | | | iOS | | |
 | idonuntius | | | Android | | |
