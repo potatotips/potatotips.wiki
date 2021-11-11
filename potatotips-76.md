@@ -15,7 +15,7 @@ https://connpass.com/event/224395/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | ushisantoasobu | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ| Adding App Widget with Flutter | Android | [@korodroid](https://twitter.com/korodroid)| |
 | fumiyasac | | | iOS | | |
 | hkusu | | | Android | | |
 | rockname | | | iOS | | |
