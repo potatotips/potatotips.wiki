@@ -16,7 +16,7 @@ https://connpass.com/event/224395/
 |------|-----|------|------|------|------|
 | ushisantoasobu | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Adding App Widget with Flutter | Android | [@korodroid](https://twitter.com/korodroid)| |
-| fumiyasac | | | iOS | | |
+| fumiyasac | サカイ | 既存プロジェクトで使っていたDIをお引っ越し＆DIYすることになった | iOS |[@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | hkusu | | | Android | | |
 | rockname | | | iOS | | |
 | uhooi | ウホーイ | Fragmentのinflateを自動で行う | Android | [@the_uhooi](https://twitter.com/the_uhooi) | TBD |
