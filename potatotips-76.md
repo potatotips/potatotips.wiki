@@ -19,7 +19,7 @@ https://connpass.com/event/224395/
 | fumiyasac | | | iOS | | |
 | hkusu | | | Android | | |
 | rockname | | | iOS | | |
-| ikesyo | | | Android | | |
+| uhooi | ウホーイ | Fragmentのinflateを自動で行う | Android | [@the_uhooi](https://twitter.com/the_uhooi) | TBD |
 | Hayami | ハヤミ シュウヘイ | 国内 App Store における フレームワークの統計調査 2020年度版 | iOS | | [GitHub](https://github.com/hyshu/AppStoreStats/tree/master/Japan/2020) |
 | Shota Ara | | | Android | | |
 | oka_yuuji | オカ　ユウジ | iOS15からSwiftUIで使えるAsyncImage | iOS | [@oka_yuuji](https://twitter.com/oka_yuuji) | |
