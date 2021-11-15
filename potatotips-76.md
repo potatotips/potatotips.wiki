@@ -19,11 +19,11 @@ https://connpass.com/event/224395/
 | fumiyasac | サカイ | 既存プロジェクトで使っていたDIをお引っ越し＆DIYすることになった | iOS |[@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | hkusu | | | Android | | |
 | rockname | | | iOS | | |
-| uhooi | ウホーイ | Fragmentのinflateを自動で行う | Android | [@the_uhooi](https://twitter.com/the_uhooi) | TBD |
-| Hayami | ハヤミ シュウヘイ | 国内 App Store における フレームワークの統計調査 2020年度版 | iOS | | [GitHub](https://github.com/hyshu/AppStoreStats/tree/master/Japan/2020) |
 | Shota Ara | | | Android | | |
-| oka_yuuji | オカ　ユウジ | iOS15からSwiftUIで使えるAsyncImage | iOS | [@oka_yuuji](https://twitter.com/oka_yuuji) | |
+| Hayami | ハヤミ シュウヘイ | 国内 App Store における フレームワークの統計調査 2020年度版 | iOS | | [GitHub](https://github.com/hyshu/AppStoreStats/tree/master/Japan/2020) |
 | idonuntius | | | Android | | |
+| oka_yuuji | オカ　ユウジ | iOS15からSwiftUIで使えるAsyncImage | iOS | [@oka_yuuji](https://twitter.com/oka_yuuji) | |
+| uhooi | ウホーイ | Fragmentのinflateを自動で行う | Android | [@the_uhooi](https://twitter.com/the_uhooi) | TBD |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
