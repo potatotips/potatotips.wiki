@@ -14,7 +14,7 @@ https://connpass.com/event/224395/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| ushisantoasobu | | | iOS | | |
+| ushisantoasobu | うしさんとあそぶ | ANDPAD iOS開発の生態系と課題 - 最近はじめたマルチモジュール化の話　| iOS | [@ushisantoasobu](https://twitter.com/ushisantoasobu) | |
 | Kenichi Kambara | カンバラ　ケンイチ| Adding App Widget with Flutter | Android | [@korodroid](https://twitter.com/korodroid)| |
 | fumiyasac | サカイ | 既存プロジェクトで使っていたDIをお引っ越し＆DIYすることになった | iOS |[@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | hkusu | | | Android | | |
