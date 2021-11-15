@@ -19,7 +19,7 @@ https://connpass.com/event/224395/
 | fumiyasac | サカイ | 既存プロジェクトで使っていたDIをお引っ越し＆DIYすることになった | iOS |[@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | hkusu | | | Android | | |
 | rockname | | | iOS | | |
-| Shota Ara | | | Android | | |
+| Shota Ara | アラ | LazyVirticalGridに学ぶ非スクローラブルなグリッドの作り方 | Android | | |
 | Hayami | ハヤミ シュウヘイ | 国内 App Store における フレームワークの統計調査 2020年度版 | iOS | | [GitHub](https://github.com/hyshu/AppStoreStats/tree/master/Japan/2020) |
 | idonuntius | | | Android | | |
 | oka_yuuji | オカ　ユウジ | iOS15からSwiftUIで使えるAsyncImage | iOS | [@oka_yuuji](https://twitter.com/oka_yuuji) | |
