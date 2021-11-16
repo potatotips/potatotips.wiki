@@ -21,7 +21,7 @@ https://connpass.com/event/224395/
 | rockname | ロクネム | モバイルアプリのリストUIにおける最適なState表示について | iOS | [@_rockname](https://twitter.com/_rockname) | |
 | Shota Ara | アラ | LazyVirticalGridに学ぶ非スクローラブルなグリッドの作り方 | Android | | |
 | Hayami | ハヤミ シュウヘイ | 国内 App Store における フレームワークの統計調査 2020年度版 | iOS | | [GitHub](https://github.com/hyshu/AppStoreStats/tree/master/Japan/2020) |
-| idonuntius | いどぬん | FlutterでGoogleMapを触ってみた | Android | [@idonuntius](https://twitter.com/idonuntius) | TBD |
+| idonuntius | いどぬん | FlutterでGoogle Mapsを触ってみた | Android | [@idonuntius](https://twitter.com/idonuntius) | TBD |
 | oka_yuuji | オカ　ユウジ | iOS15からSwiftUIで使えるAsyncImage | iOS | [@oka_yuuji](https://twitter.com/oka_yuuji) | |
 | uhooi | ウホーイ | Fragmentのinflateを自動で行う | Android | [@the_uhooi](https://twitter.com/the_uhooi) | TBD |
 
