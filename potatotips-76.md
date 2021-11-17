@@ -17,7 +17,7 @@ https://connpass.com/event/224395/
 | ushisantoasobu | うしさんとあそぶ | ANDPAD iOS開発の生態系と課題 - 最近はじめたマルチモジュール化の話　| iOS | [@ushisantoasobu](https://twitter.com/ushisantoasobu) | |
 | Kenichi Kambara | カンバラ　ケンイチ| Adding App Widget with Flutter | Android | [@korodroid](https://twitter.com/korodroid)| |
 | fumiyasac | サカイ | 既存プロジェクトで使っていたDIをお引っ越し＆DIYすることになった | iOS |[@fumiyasac](https://twitter.com/fumiyasac) | WIP |
-| hkusu | クス | GitHub Actions でユニットテストの結果をレポートする | Android | [@hkusu_](https://twitter.com/hkusu_) | |
+| hkusu | クス | GitHub Actions でユニットテストの結果をレポートする | Android | [@hkusu_](https://twitter.com/hkusu_) | [Speaker Deck](https://speakerdeck.com/hkusu/github-actions-deyunitutotesutofalsejie-guo-worepotosuru) |
 | rockname | ロクネム | モバイルアプリのリストUIにおける理想的なState表示について | iOS | [@_rockname](https://twitter.com/_rockname) | |
 | Shota Ara | アラ | LazyVerticalGridに学ぶ非スクローラブルなグリッドの作り方 | Android | | |
 | Hayami | ハヤミ シュウヘイ | 国内 App Store における フレームワークの統計調査 2020年度版 | iOS | | [GitHub](https://github.com/hyshu/AppStoreStats/tree/master/Japan/2020) |
