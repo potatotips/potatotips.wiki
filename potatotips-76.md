@@ -18,7 +18,7 @@ https://connpass.com/event/224395/
 | Kenichi Kambara | カンバラ　ケンイチ| Adding App Widget with Flutter | Android | [@korodroid](https://twitter.com/korodroid)| |
 | fumiyasac | サカイ | 既存プロジェクトで使っていたDIをお引っ越し＆DIYすることになった | iOS |[@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | hkusu | クス | GitHub Actions でユニットテストの結果をレポートする | Android | [@hkusu_](https://twitter.com/hkusu_) | [Speaker Deck](https://speakerdeck.com/hkusu/github-actions-deyunitutotesutofalsejie-guo-worepotosuru) |
-| rockname | ロクネム | モバイルアプリのリストUIにおける理想的なState表示について | iOS | [@_rockname](https://twitter.com/_rockname) | |
+| rockname | ロクネム | モバイルアプリのリストUIにおける理想的なState表示について | iOS | [@_rockname](https://twitter.com/_rockname) | [Speaker Deck](https://speakerdeck.com/rockname/the-ideal-state-display-in-a-mobile-app-list-ui) |
 | Shota Ara | アラ | LazyVerticalGridに学ぶ非スクローラブルなグリッドの作り方 | Android | | [Speaker Deck](https://speakerdeck.com/aosa4054/lazyverticalgridnixue-bu-fei-sukuroraburunaguritudofalsezuo-rifang) |
 | Hayami | ハヤミ シュウヘイ | 国内 App Store における フレームワークの統計調査 2020年度版 | iOS | | [GitHub](https://github.com/hyshu/AppStoreStats/tree/master/Japan/2020) |
 | idonuntius | いどぬん | FlutterでGoogle Mapsを触ってみた | Android | [@idonuntius](https://twitter.com/idonuntius) | [Speaker Deck](https://speakerdeck.com/ikustan/flutterdegoogle-mapswohong-tutemita-potatotips-number-82) |
