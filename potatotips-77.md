@@ -14,7 +14,7 @@ https://connpass.com/event/236238/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
+| Sample | サンプルです | サンプルのLT | Sample | @example | |
 | AkkeyiOS | | | iOS | | |
 | felix925 | | | Android | | |
 | 宇佐見 公輔 | | | iOS | | |
