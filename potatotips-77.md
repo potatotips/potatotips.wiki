@@ -15,7 +15,7 @@ https://connpass.com/event/236238/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Sample | サンプルです | サンプルのLT | Sample | @example | |
-| AkkeyiOS | | | iOS | | |
+| akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
 | felix925 | | | Android | | |
 | 宇佐見 公輔 | | | iOS | | |
 | taiji_onigashima | | | Android | | |
