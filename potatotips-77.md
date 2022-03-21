@@ -17,7 +17,7 @@ https://connpass.com/event/236238/
 | Sample | サンプルです | サンプルのLT | Sample | @example | |
 | akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
 | felix925 | | | Android | | |
-| 宇佐見 公輔 | | | iOS | | |
+| 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
 | taiji_onigashima | | | Android | | |
 | ikesyo | | | iOS | | |
 | rockname | | | Android | | |
