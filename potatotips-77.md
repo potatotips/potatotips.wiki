@@ -15,7 +15,7 @@ https://connpass.com/event/236238/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Sample | サンプルです | サンプルのLT | Sample | @example | |
-| akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
+| akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/potatotips-77) |
 | felix925 | | | Android | | |
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
 | taiji_onigashima | | | Android | | |
