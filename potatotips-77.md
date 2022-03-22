@@ -16,7 +16,7 @@ https://connpass.com/event/236238/
 |------|-----|------|------|------|------|
 | daisuke0131 | daisuke0131 | FSM | iOS | @daisuke0131 | |
 | akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/potatotips-77) |
-| felix925 | | | Android | | |
+| felix925 | ふぇり | Paging2から3に移行する際のポイント | Android | [@Fel1Tech](https://twitter.com/Fel1Tech) | |
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
 | taiji_onigashima |おおにしたいじ | 仮　Androidエンジニア少ない!何で！ | Android | @yasushi_cohi ||
 | ikesyo | イケショー | | iOS | @ikesyo | |
