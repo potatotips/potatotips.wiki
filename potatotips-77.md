@@ -19,7 +19,7 @@ https://connpass.com/event/236238/
 | felix925 | | | Android | | |
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
 | taiji_onigashima |おおにしたいじ | 仮　Androidエンジニア少ない!何で！ | Android | @yasushi_cohi ||
-| ikesyo | | | iOS | | |
+| ikesyo | イケショー | | iOS | @ikesyo | |
 | rockname | | | Android | | |
 | redryerye | | | iOS | | |
 | canno | すがの | Sealed Interface 試してみる | Android | | |
