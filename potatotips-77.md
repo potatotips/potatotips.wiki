@@ -18,7 +18,7 @@ https://connpass.com/event/236238/
 | akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/potatotips-77) |
 | felix925 | | | Android | | |
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
-| taiji_onigashima |おおにしたいじ | | Android |仮　Androidエンジニア少ない！何で！| @yasushi_cohi|
+| taiji_onigashima |おおにしたいじ | 仮　Androidエンジニア少ない!何で！ | Android | @yasushi_cohi ||
 | ikesyo | | | iOS | | |
 | rockname | | | Android | | |
 | redryerye | | | iOS | | |
