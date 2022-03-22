@@ -22,7 +22,7 @@ https://connpass.com/event/236238/
 | ikesyo | | | iOS | | |
 | rockname | | | Android | | |
 | redryerye | | | iOS | | |
-| canno | | | Android | | |
+| canno | すがの | Sealed Interface 試してみる | Android | | |
 | ションロー | | | iOS | | |
 
 
