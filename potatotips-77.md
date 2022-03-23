@@ -21,7 +21,7 @@ https://connpass.com/event/236238/
 | taiji_onigashima |おおにしたいじ | 仮　Androidエンジニア少ない!何で！ | Android | @yasushi_cohi ||
 | ikesyo | イケショー | RenovateによるiOSライブラリーの自動更新 | iOS | @ikesyo | |
 | rockname | | | Android | | |
-| redryerye | | | iOS | [@redryerye](https://twitter.com/redryerye) | |
+| redryerye | れっどらいらい | 最適なiOSのGraphQLクライアントを求めて | iOS | [@redryerye](https://twitter.com/redryerye) | |
 | canno | すがの | Sealed Interface 試してみる | Android | | |
 | ションロー | | | iOS | | |
 
