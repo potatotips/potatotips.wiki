@@ -21,7 +21,7 @@ https://connpass.com/event/236238/
 | taiji_onigashima |おおにしたいじ | 仮　Androidエンジニア少ない!何で！ | Android | @yasushi_cohi ||
 | ikesyo | イケショー | | iOS | @ikesyo | |
 | rockname | | | Android | | |
-| redryerye | | | iOS | | |
+| redryerye | | | iOS | [@redryerye](https://twitter.com/redryerye) | |
 | canno | すがの | Sealed Interface 試してみる | Android | | |
 | ションロー | | | iOS | | |
 
