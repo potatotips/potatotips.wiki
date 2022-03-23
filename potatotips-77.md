@@ -19,7 +19,7 @@ https://connpass.com/event/236238/
 | felix925 | ふぇり | Paging2から3に移行する際のポイント | Android | [@Fel1Tech](https://twitter.com/Fel1Tech) | |
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
 | taiji_onigashima |おおにしたいじ | 仮　Androidエンジニア少ない!何で！ | Android | @yasushi_cohi ||
-| ikesyo | イケショー | | iOS | @ikesyo | |
+| ikesyo | イケショー | RenovateによるiOSライブラリーの自動更新 | iOS | @ikesyo | |
 | rockname | | | Android | | |
 | redryerye | | | iOS | [@redryerye](https://twitter.com/redryerye) | |
 | canno | すがの | Sealed Interface 試してみる | Android | | |
