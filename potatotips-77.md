@@ -18,7 +18,7 @@ https://connpass.com/event/236238/
 | akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/potatotips-77) |
 | felix925 | ふぇり | Paging2から3に移行する際のポイント | Android | [@Fel1Tech](https://twitter.com/Fel1Tech) | |
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
-| taiji_onigashima |おおにし | Androidエンジニア少ない!何で！ | Android | [@yasushi_cohi](https://twitter.com/yasushi_cohi) |[SoeakerDeck](https://speakerdeck.com/conigashima/androidenzinia-shao-nai-nande-2022-03-24-potatotips-onishi)|
+| taiji_onigashima |おおにし | Androidエンジニア少ない？どうしたらいい！ | Android | [@yasushi_cohi](https://twitter.com/yasushi_cohi) |[SoeakerDeck](https://speakerdeck.com/conigashima/androidenzinia-shao-nai-nande-2022-03-24-potatotips-onishi)|
 | ikesyo | イケショー | RenovateによるiOSライブラリーの自動更新 | iOS | [@ikesyo](https://twitter.com/ikesyo) | [SpeakerDeck](https://speakerdeck.com/ikesyo/renovateniyoruiosraiburarifalsezi-dong-geng-xin) |
 | rockname | ロクネム | Androidのアーキテクチャガイドから学ぶ、UIの状態管理手法 | Android | [@rockname](https://twitter.com/_rockname) | [Zenn](https://zenn.dev/rockname/articles/75d716e83f81e1) |
 | redryerye | れっどらいらい | 最適なiOSのGraphQLクライアントを求めて | iOS | [@redryerye](https://twitter.com/redryerye) | |
