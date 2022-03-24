@@ -14,7 +14,7 @@ https://connpass.com/event/236238/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| daisuke0131 | daisuke0131 | FSMを試してみた。 | iOS | [@daisuke0131](https://twitter.com/daisuke0131) | |
+| daisuke0131 | daisuke0131 | FSMを試してみた。 | iOS | [@daisuke0131](https://twitter.com/daisuke0131) | [Slideshare](https://www.slideshare.net/daisukeyamashita180/potatotips77pdf) |
 | akkey | あっきー | Language & Region | iOS | [@AkkeyLab](https://twitter.com/AkkeyLab) | [SpeakerDeck](https://speakerdeck.com/akkeylab/potatotips-77) |
 | felix925 | ふぇり | Paging2から3に移行する際のポイント | Android | [@Fel1Tech](https://twitter.com/Fel1Tech) | |
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | [SpeakerDeck](https://speakerdeck.com/usamik26/swiftpm-buildtool-plugins) |
