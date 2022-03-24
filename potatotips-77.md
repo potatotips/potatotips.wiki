@@ -23,7 +23,7 @@ https://connpass.com/event/236238/
 | rockname | | | Android | | |
 | redryerye | れっどらいらい | 最適なiOSのGraphQLクライアントを求めて | iOS | [@redryerye](https://twitter.com/redryerye) | |
 | canno | すがの | Sealed Interface 試してみる | Android | | |
-| ションロー | | | iOS | | |
+| ションロー | ションロー | Lokaliseを使った翻訳フローの改善 | iOS | [@tionlow](https://twitter.com/tion_low) | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
