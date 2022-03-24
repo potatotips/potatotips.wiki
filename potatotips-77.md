@@ -20,7 +20,7 @@ https://connpass.com/event/236238/
 | 宇佐見 公輔 | ウサミ コウスケ | SwiftPMのプラグイン機能を活用する | iOS | [@usamik26](https://twitter.com/usamik26) | |
 | taiji_onigashima |おおにし | Androidエンジニア少ない!何で！ | Android | @yasushi_cohi(https://twitter.com/yasushi_cohi) ||
 | ikesyo | イケショー | RenovateによるiOSライブラリーの自動更新 | iOS | @ikesyo | |
-| rockname | | | Android | | |
+| rockname | ロクネム | Androidのアーキテクチャガイドから学ぶ、UIの状態管理手法 | Android | [@rockname](https://twitter.com/_rockname) | https://zenn.dev/rockname/articles/75d716e83f81e1 |
 | redryerye | れっどらいらい | 最適なiOSのGraphQLクライアントを求めて | iOS | [@redryerye](https://twitter.com/redryerye) | |
 | canno | すがの | Sealed Interface 試してみる | Android | | |
 | ションロー | ションロー | Lokaliseを使った翻訳フローの改善 | iOS | [@tionlow](https://twitter.com/tion_low) | |
