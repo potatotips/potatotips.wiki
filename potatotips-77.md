@@ -21,7 +21,7 @@ https://connpass.com/event/236238/
 | taiji_onigashima |おおにし | Androidエンジニア少ない？どうしたらいい！ | Android | [@yasushi_cohi](https://twitter.com/yasushi_cohi) |[SoeakerDeck](https://speakerdeck.com/conigashima/androidenzinia-shao-nai-nande-2022-03-24-potatotips-onishi)|
 | ikesyo | イケショー | RenovateによるiOSライブラリーの自動更新 | iOS | [@ikesyo](https://twitter.com/ikesyo) | [SpeakerDeck](https://speakerdeck.com/ikesyo/renovateniyoruiosraiburarifalsezi-dong-geng-xin) |
 | rockname | ロクネム | Androidのアーキテクチャガイドから学ぶ、UIの状態管理手法 | Android | [@rockname](https://twitter.com/_rockname) | [Zenn](https://zenn.dev/rockname/articles/75d716e83f81e1) |
-| redryerye | れっどらいらい | 最適なiOSのGraphQLクライアントを求めて | iOS | [@redryerye](https://twitter.com/redryerye) | |
+| redryerye | れっどらいらい | 最適なiOSのGraphQLクライアントを求めて | iOS | [@redryerye](https://twitter.com/redryerye) | [SpeakerDeck](https://speakerdeck.com/redryerye/finding-alternatives-for-graphql-client-for-ios) |
 | canno | すがの | Sealed Interface 試してみる | Android | | |
 | ションロー | ションロー | Lokaliseを使った翻訳フローの改善 | iOS | [@tionlow](https://twitter.com/tion_low) | |
 
