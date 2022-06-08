@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/248347/
 | bar | やまだ | やまだのLT | Android |  | |
 | Kenichi Kambara | | | iOS |
 | Kazuki Watanabe | | | Android |
-| あおやま | | | iOS |
+| あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama)
 | akkie76 | | | Android |
 | Tachibana Kaoru | | | iOS |
 | napplecomputer | | | Android |
