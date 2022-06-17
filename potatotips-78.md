@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/248347/
 | あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama)
 | akkie76 | | | Android |
 | Tachibana Kaoru | | | iOS |
-| napplecomputer | | | Android |
+| napplecomputer | なっぷるこんぴゅーたー | targetSdkVersionを上げないNotification runtime permission対応 | Android | [@napplecomputer](https://twitter.com/napplecomputer)
 | tzxdtc10 | | | iOS |
 | n-seki | | | Android |
 | tokizo |  |  | iOS |
