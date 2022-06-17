@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/248347/
 | napplecomputer | | | Android |
 | tzxdtc10 | | | iOS |
 | n-seki | | | Android |
-|  |  |  | iOS |
+| tokizo |  |  | iOS |
 | taiji_onigashima | おおにし | JetPackComposeは宣言型プログラミングパラダイムって実はよくわかってないんですが使ってもいいんですよね | Android | [@yasushi/cohi](https://twitter.com/yasushi_cohi)|
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
