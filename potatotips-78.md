@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/248347/
 | napplecomputer | なっぷるこんぴゅーたー | targetSdkVersionを上げないNotification runtime permission対応 | Android | [@napplecomputer](https://twitter.com/napplecomputer)
 | tzxdtc10 | | | iOS |
 | n-seki | | | Android |
-| tokizo | トキゾー |  | iOS | [@tokizuoh](https://twitter.com/tokizuoh) |
+| tokizo | ときぞー |  | iOS | [@tokizuoh](https://twitter.com/tokizuoh) |
 | taiji_onigashima | おおにし | JetPackComposeは宣言型プログラミングパラダイムって実はよくわかってないんですが使ってもいいんですよね | Android | [@yasushi/cohi](https://twitter.com/yasushi_cohi)|
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
