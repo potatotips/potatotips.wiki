@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/248347/
 | Kenichi Kambara | かんばら　けんいち| Adding App Widget with Flutter - Part 2 (iOS)| iOS | [@korodroid](https://twitter.com/korodroid) | |
 | Kazuki Watanabe | | | Android |
 | あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama)
-| akkie76 | | | Android |
+| akkie76 | さとうあきひこ | Android Architecture を明文化して新規開発に臨んだ話 | Android |
 | Tachibana Kaoru | | | iOS |
 | napplecomputer | なっぷるこんぴゅーたー | targetSdkVersionを上げないNotification runtime permission対応 | Android | [@napplecomputer](https://twitter.com/napplecomputer)
 | tzxdtc10 | | | iOS |
