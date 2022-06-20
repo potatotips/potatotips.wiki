@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/248347/
 | Tachibana Kaoru | | | iOS |
 | napplecomputer | なっぷるこんぴゅーたー | targetSdkVersionを上げないNotification runtime permission対応 | Android | [@napplecomputer](https://twitter.com/napplecomputer)
 | tzxdtc10 | | | iOS |
-| n-seki | | | Android |
+| n-seki | うわせき | Health Connectに触れてみよう | Android | [@n_seki_](https://twitter.com/n_seki_)
 | tokizo | ときぞー |  | iOS | [@tokizuoh](https://twitter.com/tokizuoh) |
 | taiji_onigashima | おおにし | JetPackComposeは宣言型プログラミングパラダイムって実はよくわかってないんですが使ってもいいんですよね | Android | [@yasushi/cohi](https://twitter.com/yasushi_cohi)|
 
