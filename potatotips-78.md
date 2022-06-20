@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/248347/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Kenichi Kambara | かんばら　けんいち| Adding App Widget with Flutter - Part 2 (iOS)| iOS | [@korodroid](https://twitter.com/korodroid) | |
-| Kazuki Watanabe | | | Android |
+| なべ | Kazuki Watanabe | Baseline Profilesでアプリのパフォーマンスを向上させる | Android |[@NabeCott](https://twitter.com/NabeCott)　|  |
 | あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama)
 | akkie76 | さとうあきひこ | Android Architecture を明文化して新規開発に臨んだ話 | Android |
 | Tachibana Kaoru | | | iOS |
