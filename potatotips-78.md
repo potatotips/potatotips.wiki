@@ -18,8 +18,7 @@ https://potatotips.connpass.com/event/248347/
 | なべ | Kazuki Watanabe | Baseline Profilesでアプリのパフォーマンスを向上させる | Android |[@NabeCott](https://twitter.com/NabeCott)　|  |
 | あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama)
 | akkie76 | さとうあきひこ | Android Architecture を明文化して新規開発に臨んだ話 | Android |
-| Tachibana Kaoru | たちばなかおる | GeoLocationAnchor
-and MKTileOverlay | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru)
+| Tachibana Kaoru | たちばなかおる | GeoLocationAnchor and MKTileOverlay | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru)
 | napplecomputer | なっぷるこんぴゅーたー | targetSdkVersionを上げないNotification runtime permission対応 | Android | [@napplecomputer](https://twitter.com/napplecomputer)
 | tzxdtc10 | | | iOS |
 | n-seki | うわせき | Health Connectに触れてみよう | Android | [@n_seki_](https://twitter.com/n_seki_)
