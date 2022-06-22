@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/248347/
 |------|-----|------|------|------|------|
 | Kenichi Kambara | かんばら　けんいち| Adding App Widget with Flutter - Part 2 (iOS)| iOS | [@korodroid](https://twitter.com/korodroid) | |
 | なべ | Kazuki Watanabe | Baseline Profilesでアプリのパフォーマンスを向上させる | Android |[@NabeCott](https://twitter.com/NabeCott)　| [SpeakerDeck](https://speakerdeck.com/numeroanddev/improve-app-performance-with-baseline-profiles) |
-| あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama)
+| あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama) | [note](https://note.com/reality_eng/n/n8f56bfde5d58)
 | akkie76 | さとう | Android Architecture を明文化して新規開発に臨んだ話 | Android || [SpeakerDeck](https://speakerdeck.com/akihiyo76/akitekutiyawoming-wen-hua-sitekai-fa-nilin-ntahua) | 
 | Tachibana Kaoru | たちばなかおる | GeoLocationAnchor and MKTileOverlay | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) |[SpeakerDeck](https://speakerdeck.com/toyship/geolocationanchor-and-mktileoverlay) |
 | napplecomputer | なっぷるこんぴゅーたー | targetSdkVersionを上げないNotification runtime permission対応 | Android | [@napplecomputer](https://twitter.com/napplecomputer)
