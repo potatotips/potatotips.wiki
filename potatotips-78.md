@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/248347/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Kenichi Kambara | かんばら　けんいち| Adding App Widget with Flutter - Part 2 (iOS)| iOS | [@korodroid](https://twitter.com/korodroid) | |
-| なべ | Kazuki Watanabe | Baseline Profilesでアプリのパフォーマンスを向上させる | Android |[@NabeCott](https://twitter.com/NabeCott)　|  |
+| なべ | Kazuki Watanabe | Baseline Profilesでアプリのパフォーマンスを向上させる | Android |[@NabeCott](https://twitter.com/NabeCott)　| [SpeakerDeck](https://speakerdeck.com/numeroanddev/improve-app-performance-with-baseline-profiles) |
 | あおやま | あおやま | REALITYの文言の日本語と翻訳文の長さを比べてみた | iOS | [@lt_aoyama](https://twitter.com/lt_aoyama)
 | akkie76 | さとう | Android Architecture を明文化して新規開発に臨んだ話 | Android || [SpeakerDeck](https://speakerdeck.com/akihiyo76/akitekutiyawoming-wen-hua-sitekai-fa-nilin-ntahua) | 
 | Tachibana Kaoru | たちばなかおる | GeoLocationAnchor and MKTileOverlay | iOS | [@TachibanaKaoru](https://twitter.com/TachibanaKaoru) |[SpeakerDeck](https://speakerdeck.com/toyship/geolocationanchor-and-mktileoverlay) |
