@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/248347/
 | tzxdtc10 | | | iOS |
 | n-seki | うわせき | Health Connectに触れてみよう | Android | [@n_seki_](https://twitter.com/n_seki_)
 | tokizo | ときぞー | 累積和で配列の処理効率を改善しよう | iOS | [@tokizuoh](https://twitter.com/tokizuoh) |[SpeakerDeck](https://speakerdeck.com/tokizuoh/lei-ji-he-depei-lie-falsechu-li-xiao-lu-wogai-shan-siyou) |
-| taiji_onigashima | おおにし | JetPackComposeは宣言型プログラミングパラダイムって実はよくわかってないんですが使ってもいいんですよね | Android | [@yasushi.cohi](https://twitter.com/yasushi_cohi)|
+| taiji_onigashima | おおにし | JetPackComposeは宣言型プログラミングパラダイムって実はよくわかってないんですが使ってもいいんですよね | Android | [@yasushi.cohi](https://twitter.com/yasushi_cohi)| [SpeakerDeck](https://speakerdeck.com/conigashima/jetpackcomposehaxuan-yan-xing-puroguraminguparadaimututeshi-hayokuwakatutenaindesuga-bie-nishi-tutemoiindesuyone)
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
