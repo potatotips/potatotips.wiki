@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/page_id/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | sample | サンプルです | ぼくのLT | iOS | @example | |
-| 宇佐見 公輔 | | | iOS | | |
+| 宇佐見 公輔 | うさみ こうすけ | Apple Pencilのホバー機能を試す | iOS | @usamik26 | |
 | sobaya-0141 | | | Android | | |
 | fumiyasac | | | iOS | | |
 | Kuu / Sushi | | | Android | | |
