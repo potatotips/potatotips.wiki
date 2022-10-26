@@ -16,6 +16,16 @@ https://potatotips.connpass.com/event/page_id/
 |------|-----|------|------|------|------|
 | foo | フー | ぼくのLT | iOS | @example | |
 | bar | やまだ | やまだのLT | Android |  | |
+| 宇佐見 公輔 | | | iOS | | |
+| sobaya-0141 | | | Android | | |
+| fumiyasac | | | iOS | | |
+| Kuu / Sushi | | | Android | | |
+| itok | | | iOS | | |
+| akkie76 | | | Android | | |
+| かむい | | | iOS | | |
+| Kazuki Watanabe | | | Android | | |
+| ikesyo | | | iOS | | |
+| yurihondo | | | Android | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
