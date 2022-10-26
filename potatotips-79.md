@@ -14,8 +14,7 @@ https://potatotips.connpass.com/event/page_id/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
+| sample | サンプルです | ぼくのLT | iOS | @example | |
 | 宇佐見 公輔 | | | iOS | | |
 | sobaya-0141 | | | Android | | |
 | fumiyasac | | | iOS | | |
