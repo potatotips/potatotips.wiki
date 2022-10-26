@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/page_id/
 | sobaya-0141 | | | Android | | |
 | fumiyasac | | | iOS | | |
 | Kuu / Sushi | | | Android | | |
-| itok | | | iOS | | |
+| itok | いとーけー | Live Activityを触ってみた（仮） | iOS | @itokjp | |
 | akkie76 | | | Android | | |
 | かむい | | | iOS | | |
 | Kazuki Watanabe | | | Android | | |
