@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/page_id/
 | itok | いとーけー | Live Activityを触ってみた（仮） | iOS | @itokjp | |
 | akkie76 | | | Android | | |
 | かむい | | | iOS | | |
-| Kazuki Watanabe | | | Android | | |
+| Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) |  |
 | ikesyo | | | iOS | | |
 | yurihondo | ユーリ | Composeでシステムオーバーレイ | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | TBD |
 
