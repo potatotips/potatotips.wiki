@@ -16,11 +16,11 @@ https://potatotips.connpass.com/event/page_id/
 |------|-----|------|------|------|------|
 | sample | サンプルです | ぼくのLT | iOS | @example | |
 | 宇佐見 公輔 | うさみ こうすけ | Apple Pencilのホバー機能を試す | iOS | [@usamik26](https://twitter.com/usamik26) | |
-| sobaya-0141 | そば屋 | LazyVerticalGridでパフォーマンスが出なくて泣いた話 | Android | [@sobaya15](https://twitter.com/sobaya15) | |
+| akkie76 | あっきー | アーキテクチャを明文化してみた話 | Android | [@akkiee76](https://twitter.com/akkiee76)  | |
 | fumiyasac |　さかい　| How to convert from RxDataSource to DiffableDataSource | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 | Kuu / Sushi | | | Android | | |
 | itok | いとーけー | Live Activityを触ってみた（仮） | iOS | @itokjp | |
-| akkie76 | あっきー | アーキテクチャを明文化してみた話 | Android | | [@akkiee76](https://twitter.com/akkiee76) |
+| sobaya-0141 | そば屋 | LazyVerticalGridでパフォーマンスが出なくて泣いた話 | Android | [@sobaya15](https://twitter.com/sobaya15) | |
 | かむい | | | iOS | | |
 | Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) |  |
 | ikesyo | | | iOS | | |
