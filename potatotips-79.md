@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/page_id/
 | fumiyasac |　さかい　| How to convert from RxDataSource to DiffableDataSource | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 | Kuu / Sushi | | | Android | | |
 | itok | いとーけー | Live Activityを触ってみた（仮） | iOS | @itokjp | |
-| akkie76 | | | Android | | |
+| akkie76 | あっきー | アーキテクチャを明文化してみた話 | Android | | [@akkiee76](https://twitter.com/akkiee76) |
 | かむい | | | iOS | | |
 | Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) |  |
 | ikesyo | | | iOS | | |
