@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/page_id/
 | sobaya-0141 | そば屋 | LazyVerticalGridでパフォーマンスが出なくて泣いた話 | Android | [@sobaya15](https://twitter.com/sobaya15) | |
 | かむい | | | iOS | | |
 | Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) |  |
-| ikesyo | | | iOS | | |
+| ikesyo | いけしょー | | iOS | | |
 | yurihondo | ユーリ | Composeでシステムオーバーレイ | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | TBD |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
