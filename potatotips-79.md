@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/261215/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| 宇佐見 公輔 | うさみ こうすけ | Apple Pencilのホバー機能を試す | iOS | [@usamik26](https://twitter.com/usamik26) | |
+| 宇佐見 公輔 | うさみ こうすけ | Apple Pencilのホバー機能を試す | iOS | [@usamik26](https://twitter.com/usamik26) | [Speaker Deck](https://speakerdeck.com/usamik26/pencil-hover) |
 | akkie76 | あっきー | アーキテクチャを明文化してみた話 | Android | [@akkiee76](https://twitter.com/akkiee76)  | [Speaker Deck](https://speakerdeck.com/akkie76/apuriakitekutiyawoming-wen-hua-sitimunokai-fa-xiao-lu-woatupu-b27ca0e3-a1ee-4df6-ad6e-cfd54be2f41d) |
 | fumiyasac |　さかい　| How to convert from RxDataSource to DiffableDataSource | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [Slideshare](https://www.slideshare.net/fumiyasakai37/rxdatasourcensdiffabledatasourcetips)　|
 | Kuu / Sushi | くぅ | スマートホーム with Android 2022 | Android | [@fumiya_kume](https://twitter.com/fumiya_kume) | [PowerPoint](https://1drv.ms/p/s!Ak6TaViHRpCPgZBT7RfDiHYdzfOXaQ) |
