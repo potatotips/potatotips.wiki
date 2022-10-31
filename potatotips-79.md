@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/261215/
 | かむい | | | iOS | | |
 | Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) | [Speaker Deck](https://speakerdeck.com/numeroanddev/improve-talkback-in-jetpack-compose) |
 | ikesyo | いけしょー | XcodeのDevelopment Assets探訪 | iOS | [@ikesyo](https://twitter.com/ikesyo) | |
-| yurihondo | ユーリ | Composeでシステムオーバーレイ | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | TBD |
+| yurihondo | ユーリ | Composeでシステムオーバーレイ | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | [Speaker Deck](https://speakerdeck.com/uri/system-overlay-in-compose) |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
