@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/261215/
 | sobaya-0141 | そば屋 | LazyVerticalGridでパフォーマンスが出なくて泣いた話 | Android | [@sobaya15](https://twitter.com/sobaya15) | |
 | かむい | かむい | DI整備でneedleを使った話 | iOS | [@kamui_project](https://twitter.com/kamui_project) | [Speaker Deck](https://speakerdeck.com/tony1224/needlewoshi-tutadizheng-bei-noohua) |
 | Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) | [Speaker Deck](https://speakerdeck.com/numeroanddev/improve-talkback-in-jetpack-compose) |
-| ikesyo | いけしょー | XcodeのDevelopment Assets探訪 | iOS | [@ikesyo](https://twitter.com/ikesyo) | |
+| ikesyo | いけしょー | XcodeのDevelopment Assets探訪 | iOS | [@ikesyo](https://twitter.com/ikesyo) | [Speaker Deck](https://speakerdeck.com/ikesyo/xcodenodevelopment-assetstan-fang) |
 | yurihondo | ユーリ | Composeでシステムオーバーレイ | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | [Speaker Deck](https://speakerdeck.com/uri/system-overlay-in-compose) |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
