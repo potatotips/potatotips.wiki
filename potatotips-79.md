@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/261215/
 | itok | いとーけー | Live Activityをさわってみた | iOS | [@itokjp](https://twitter.com/itokjp) | [Docswell](https://www.docswell.com/s/itok/Z1LRRZ-2022-10-31-170402) |
 | sobaya-0141 | そば屋 | LazyVerticalGridでパフォーマンスが出なくて泣いた話 | Android | [@sobaya15](https://twitter.com/sobaya15) | |
 | かむい | | | iOS | | |
-| Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) |  |
+| Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) | [Speaker Deck](https://speakerdeck.com/numeroanddev/improve-talkback-in-jetpack-compose) |
 | ikesyo | いけしょー | XcodeのDevelopment Assets探訪 | iOS | [@ikesyo](https://twitter.com/ikesyo) | |
 | yurihondo | ユーリ | Composeでシステムオーバーレイ | Android | [@yuyuyuyuyuri](https://twitter.com/yuyuyuyuyuri) | TBD |
 
