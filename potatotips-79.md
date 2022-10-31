@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/261215/
 | akkie76 | あっきー | アーキテクチャを明文化してみた話 | Android | [@akkiee76](https://twitter.com/akkiee76)  | [Speaker Deck](https://speakerdeck.com/akkie76/apuriakitekutiyawoming-wen-hua-sitimunokai-fa-xiao-lu-woatupu-b27ca0e3-a1ee-4df6-ad6e-cfd54be2f41d) |
 | fumiyasac |　さかい　| How to convert from RxDataSource to DiffableDataSource | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | |
 | Kuu / Sushi | | | Android | | |
-| itok | いとーけー | Live Activityを触ってみた | iOS | [@itokjp](https://twitter.com/itokjp) | |
+| itok | いとーけー | Live Activityを触ってみた | iOS | [@itokjp](https://twitter.com/itokjp) | [Docswell](https://www.docswell.com/s/itok/Z1LRRZ-2022-10-31-170402) |
 | sobaya-0141 | そば屋 | LazyVerticalGridでパフォーマンスが出なくて泣いた話 | Android | [@sobaya15](https://twitter.com/sobaya15) | |
 | かむい | | | iOS | | |
 | Nabe | なべ | Jetpack ComposeのTalkback対応 | Android | [@NabeCott](https://twitter.com/NabeCott) |  |
