@@ -16,6 +16,7 @@ https://potatotips.connpass.com/event/267635/
 |------|-----|------|------|------|------|
 | foo | フー | ぼくのLT | iOS | @example | |
 | bar | やまだ | やまだのLT | Android |  | |
+| napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializableとかがつらい話 | Android |  | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
