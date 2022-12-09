@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/267635/
 | Go Takagi | TBD | TBD | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
 | Akkey | TBD | TBD | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
 | hiragram | TBD | TBD | iOS | [@hiragram](https://twitter.com/hiragram) | |
-| みかみ/403 | TBD | TBD | Android | [@mono33__](https://twitter.com/mono33__) | |
+| みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | |
 | ぎぎにゃん | TBD | TBD | iOS | [@giginet](https://twitter.com/giginet) | |
 | napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializable/getParcelableがつらい話 | Android |  | |
 | 417_72ki | TBD | TBD | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
