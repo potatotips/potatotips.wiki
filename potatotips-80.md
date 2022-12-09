@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/267635/
 | r_plus | TBD | TBD | iOS | | |
 | akkie76 | TBD | TBD | Android | [@akkiee76](https://twitter.com/akkiee76) | |
 | Hiroki Kato (cockscomb) | TBD | TBD | iOS | [@cockscomb](https://twitter.com/cockscomb) | |
-| tomorrowkey | TBD | TBD | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
+| tomorrowkey | あすかぎ | WebViewをいい感じにする話 | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 | Go Takagi | TBD | TBD | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
 | Akkey | TBD | TBD | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
 | hiragram | TBD | TBD | iOS | [@hiragram](https://twitter.com/hiragram) | |
