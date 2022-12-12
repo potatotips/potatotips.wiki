@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/267635/
 | akkie76 | TBD | TBD | Android | [@akkiee76](https://twitter.com/akkiee76) | |
 | Hiroki Kato (cockscomb) | TBD | TBD | iOS | [@cockscomb](https://twitter.com/cockscomb) | |
 | tomorrowkey | あすかぎ | WebViewをいい感じにする話 | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
-| Go Takagi | TBD | TBD | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
+| Go Takagi | しますとらいぷ | リーダーアプリに外部課金リンクを設置する | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
 | Akkey | あっきー | KMMで国税庁公式APIを使ってみた！ | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
 | hiragram | TBD | TBD | iOS | [@hiragram](https://twitter.com/hiragram) | |
 | みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | |
