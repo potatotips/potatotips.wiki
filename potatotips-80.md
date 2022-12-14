@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/267635/
 | napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializable/getParcelableがつらい話 | Android |  | |
 | 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | furusin_oriver | TBD | TBD | Android | [@furusin_oriver](https://twitter.com/furusin_oriver) | |
-| h_crane | TBD | TBD | iOS | [@hcrane14](https://twitter.com/hcrane14) | |
+| h_crane | くれいん | TBD | iOS | [@hcrane14](https://twitter.com/hcrane14) | |
 | TBD | TBD | TBD | Android | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
