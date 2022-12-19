@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/267635/
 | 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | furusin_oriver | TBD | TBD | Android | [@furusin_oriver](https://twitter.com/furusin_oriver) | |
 | h_crane | くれいん | 自販機で1000円を使い切りたいんじゃ！ | iOS | [@hcrane14](https://twitter.com/hcrane14) | |
-| hkusu | TBD | TBD | Android | [@hkusu_](https://twitter.com/hkusu_) | |
+| hkusu | くす | Tauri Mobile について（仮） | Android | [@hkusu_](https://twitter.com/hkusu_) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
