@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/267635/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | r_plus | TBD | TBD | iOS | | |
-| akkie76 | TBD | TBD | Android | [@akkiee76](https://twitter.com/akkiee76) | |
+| akkie76 | さとうあきひこ | Crashlytics と Android の連携でトラブルシューティングを効率化する | Android | [@akkiee76](https://twitter.com/akkiee76) | |
 | Hiroki Kato (cockscomb) | TBD | TBD | iOS | [@cockscomb](https://twitter.com/cockscomb) | |
 | tomorrowkey | あすかぎ | 複雑なステート管理をらくにするステートマシンを使ったアプローチ | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 | Go Takagi | しますとらいぷ | リーダーアプリに外部課金リンクを設置する | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
