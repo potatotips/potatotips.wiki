@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/267635/
 | Hiroki Kato (cockscomb) | TBD | TBD | iOS | [@cockscomb](https://twitter.com/cockscomb) | |
 | tomorrowkey | あすかぎ | WebViewをいい感じにする話 | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 | Go Takagi | しますとらいぷ | リーダーアプリに外部課金リンクを設置する | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
-| Akkey | あっきー | KMMで国税庁公式APIを使ってみた！ | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | |
+| Akkey | あっきー | KMMで国税庁公式APIを使ってみた！ | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | [Speaker Deck](https://speakerdeck.com/akkeylab/use-kmm-to-call-the-api-of-the-national-tax-agency) |
 | hiragram | TBD | TBD | iOS | [@hiragram](https://twitter.com/hiragram) | |
 | みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | |
 | ぎぎにゃん | TBD | TBD | iOS | [@giginet](https://twitter.com/giginet) | |
