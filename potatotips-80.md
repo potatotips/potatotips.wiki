@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/267635/
 | Go Takagi | しますとらいぷ | リーダーアプリに外部課金リンクを設置する | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
 | Akkey | あっきー | KMMで国税庁公式APIを使ってみた！ | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | [Speaker Deck](https://speakerdeck.com/akkeylab/use-kmm-to-call-the-api-of-the-national-tax-agency) |
 | hiragram | TBD | TBD | iOS | [@hiragram](https://twitter.com/hiragram) | |
-| みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | |
+| みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | [Speaker Deck](https://speakerdeck.com/monaapk/circuit) |
 | giginet | ギギネット | ポケモンで学ぶiOS 16弾丸ツアー | iOS | [@giginet](https://twitter.com/giginet) | |
 | napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializable/getParcelableがつらい話 | Android | [@napplecomputer](https://twitter.com/napplecomputer)  | |
 | 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
