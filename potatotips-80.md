@@ -26,7 +26,7 @@ https://potatotips.connpass.com/event/267635/
 | napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializable/getParcelableがつらい話 | Android | [@napplecomputer](https://twitter.com/napplecomputer)  | [Speaker Deck](https://speakerdeck.com/napplecomputer/compilesdkversion33degetserializablegetparcelablegaturaihua) |
 | 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
 | furusin_oriver | ふるしん | Google Play In-App Review API 改めて調べてみた | Android | [@furusin_oriver](https://twitter.com/furusin_oriver) | |
-| h_crane | くれいん | R2-D2をiPhoneで動かす | iOS | [@hcrane14](https://twitter.com/hcrane14) | |
+| h_crane | くれいん | R2-D2をiOSで動かす | iOS | [@hcrane14](https://twitter.com/hcrane14) | |
 | hkusu | くす | Tauri Mobile について（仮） | Android | [@hkusu_](https://twitter.com/hkusu_) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
