@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/267635/
 | みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | [Speaker Deck](https://speakerdeck.com/monaapk/circuit) |
 | giginet | ギギネット | ポケモンで学ぶiOS 16弾丸ツアー | iOS | [@giginet](https://twitter.com/giginet) | |
 | napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializable/getParcelableがつらい話 | Android | [@napplecomputer](https://twitter.com/napplecomputer)  | [Speaker Deck](https://speakerdeck.com/napplecomputer/compilesdkversion33degetserializablegetparcelablegaturaihua) |
-| 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | |
+| 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | [Speaker Deck](https://speakerdeck.com/417_72ki/refactor-with-using-available-and-deprecated) |
 | furusin_oriver | ふるしん | Google Play In-App Review API 改めて調べてみた | Android | [@furusin_oriver](https://twitter.com/furusin_oriver) | |
 | h_crane | くれいん | R2-D2をiOSで動かす | iOS | [@hcrane14](https://twitter.com/hcrane14) | [Speaker Deck](https://speakerdeck.com/hcrane/r2-d2woiosdedong-kasu)|
 | hkusu | くす | Tauri Mobile について（仮） | Android | [@hkusu_](https://twitter.com/hkusu_) | |
