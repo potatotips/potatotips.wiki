@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/267635/
 | Akkey | あっきー | KMMで国税庁公式APIを使ってみた！ | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | [Speaker Deck](https://speakerdeck.com/akkeylab/use-kmm-to-call-the-api-of-the-national-tax-agency) |
 | hiragram | --- | （こちらの発表はキャンセルとなりました（運営代筆）） | iOS | [@hiragram](https://twitter.com/hiragram) | --- |
 | みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | [Speaker Deck](https://speakerdeck.com/monaapk/circuit) |
-| giginet | ギギネット | ポケモンで学ぶiOS 16弾丸ツアー | iOS | [@giginet](https://twitter.com/giginet) | |
+| giginet | ギギネット | ポケモンで学ぶiOS 16弾丸ツアー | iOS | [@giginet](https://twitter.com/giginet) | [Speaker Deck](https://speakerdeck.com/giginet/pokemondexue-buios-16dan-wan-tua) |
 | napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializable/getParcelableがつらい話 | Android | [@napplecomputer](https://twitter.com/napplecomputer)  | [Speaker Deck](https://speakerdeck.com/napplecomputer/compilesdkversion33degetserializablegetparcelablegaturaihua) |
 | 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | [Speaker Deck](https://speakerdeck.com/417_72ki/refactor-with-using-available-and-deprecated) |
 | furusin_oriver | ふるしん | Google Play In-App Review API 改めて調べてみた | Android | [@furusin_oriver](https://twitter.com/furusin_oriver) | |
