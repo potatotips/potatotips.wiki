@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/267635/
 |------|-----|------|------|------|------|
 | r_plus | こまば | Image optimization for mobile on CDN | iOS | [@r_plus](https://twitter.com/r_plus) | |
 | akkie76 | さとうあきひこ | Crashlytics と Android の連携でトラブルシューティングを効率化する | Android | [@akkiee76](https://twitter.com/akkiee76) | [Speaker Deck](https://t.co/GGL9psHrEr) |
-| Hiroki Kato (cockscomb) | かとうひろき (すこんぶ) | ショートカット.appでjq | iOS | [@cockscomb](https://twitter.com/cockscomb) | |
+| Hiroki Kato (cockscomb) | かとうひろき (すこんぶ) | ショートカット.appでjq | iOS | [@cockscomb](https://twitter.com/cockscomb) | [Speaker Deck](https://speakerdeck.com/cockscomb/jq-at-the-shortcuts) |
 | tomorrowkey | あすかぎ | 複雑なステート管理をらくにするステートマシンを使ったアプローチ | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | [Speaker Deck](https://speakerdeck.com/tomorrowkey/fu-za-nasutetoguan-li-worakunisurusutetomasinwoshi-tutaahuroti) |
 | Go Takagi | しますとらいぷ | リーダーアプリに外部課金リンクを設置する | iOS | [@shimastriper](https://twitter.com/shimastriper) | [Speaker Deck](https://speakerdeck.com/shimastripe/externallink) |
 | Akkey | あっきー | KMMで国税庁公式APIを使ってみた！ | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | [Speaker Deck](https://speakerdeck.com/akkeylab/use-kmm-to-call-the-api-of-the-national-tax-agency) |
