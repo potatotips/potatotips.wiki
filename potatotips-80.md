@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/267635/
 | tomorrowkey | あすかぎ | 複雑なステート管理をらくにするステートマシンを使ったアプローチ | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 | Go Takagi | しますとらいぷ | リーダーアプリに外部課金リンクを設置する | iOS | [@shimastriper](https://twitter.com/shimastriper) | |
 | Akkey | あっきー | KMMで国税庁公式APIを使ってみた！ | Android | [@AkkeyLab](https://twitter.com/AkkeyLab) | [Speaker Deck](https://speakerdeck.com/akkeylab/use-kmm-to-call-the-api-of-the-national-tax-agency) |
-| hiragram | TBD | TBD | iOS | [@hiragram](https://twitter.com/hiragram) | |
+| hiragram | --- | （こちらの発表はキャンセルとなりました（運営代筆）） | iOS | [@hiragram](https://twitter.com/hiragram) | --- |
 | みかみ/403 | みかみ | Circuit を触ろう！ | Android | [@mono33__](https://twitter.com/mono33__) | [Speaker Deck](https://speakerdeck.com/monaapk/circuit) |
 | giginet | ギギネット | ポケモンで学ぶiOS 16弾丸ツアー | iOS | [@giginet](https://twitter.com/giginet) | |
 | napplecomputer | なっぷるこんぴゅーたー | compileSdkVersion33でgetSerializable/getParcelableがつらい話 | Android | [@napplecomputer](https://twitter.com/napplecomputer)  | |
