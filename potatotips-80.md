@@ -27,7 +27,7 @@ https://potatotips.connpass.com/event/267635/
 | 417_72ki | しいななつき | `available`と`deprecated`を使って大規模なリファクタリングや将来のリファクタリングに備える | iOS | [@417_72ki](https://twitter.com/417_72ki) | [Speaker Deck](https://speakerdeck.com/417_72ki/refactor-with-using-available-and-deprecated) |
 | furusin_oriver | ふるしん | Google Play In-App Review API 改めて調べてみた | Android | [@furusin_oriver](https://twitter.com/furusin_oriver) | |
 | h_crane | くれいん | R2-D2をiOSで動かす | iOS | [@hcrane14](https://twitter.com/hcrane14) | [Speaker Deck](https://speakerdeck.com/hcrane/r2-d2woiosdedong-kasu)|
-| hkusu | くす | Tauri Mobile について（仮） | Android | [@hkusu_](https://twitter.com/hkusu_) | |
+| hkusu | くす | Tauri Mobile について（仮） | Android | [@hkusu_](https://twitter.com/hkusu_) | [Speaker Deck](https://speakerdeck.com/hkusu/tauri-mobile-desheng-cheng-sareru-android-nokodowojian-temiru) |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
