@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/272353/
 | Atsuya Sato | | | iOS | | |
 | yasuhiroki | | | Android | | |
 | hiragram | | | iOS | | |
-| treastrain / Tanaka Ryoga | | | iOS | | |
+| treastrain| たなかりょうが | クロージャを用いた非同期パターンを AsyncStream に変換してみた | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
