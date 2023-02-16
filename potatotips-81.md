@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/272353/
 |------|-----|------|------|------|------|
 | Sample | サンプル | サンプルなので後から消します | Android | @tokorom | https://speakerdeck.com/tokorom/5fen-deshareplayru-men |
 | あおい | | | iOS | | |
-| akkie76 | | | Android | | |
+| akkie76 | あっきー | 大規模AndroidアプリのDIをKoinからHiltへ移行する  | Android | [@akkiee76](https://twitter.com/akkiee76) | |
 | ぎぎにゃん | | | iOS | | |
 | sugiy | | | iOS | | |
 | AZUMA | | | Android | | |
