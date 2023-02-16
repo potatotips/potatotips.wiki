@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/272353/
 | sugiy | | | iOS | | |
 | AZUMA | | | Android | | |
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|公開準備中|
-| yasuhiroki | | | Android | | |
+| yasuhiroki | やすひろき | | Android | | |
 | hiragram | | | iOS | | |
 | treastrain| たなかりょうが | クロージャを用いた非同期パターンを AsyncStream に変換してみた | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
 
