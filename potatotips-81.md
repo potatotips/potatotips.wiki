@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/272353/
 | akkie76 | あっきー | 大規模AndroidアプリのDIをKoinからHiltへ移行する  | Android | [@akkiee76](https://twitter.com/akkiee76) | |
 | ぎぎにゃん | | | iOS | | |
 | sugiy | | | iOS | | |
-| AZUMA | | | Android | | |
+| AZUMA | あづま | マルチモジュールアプリでJacoco Reportを一つにまとめる方法(仮)　| Android | [@t179a](https://twitter.com/t179a) | 公開準備中　|
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|公開準備中|
 | yasuhiroki | やすひろき | | Android | | |
 | hiragram | | | iOS | | |
