@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/272353/
 | sugiy | すぎー(杉山優悟) | AirPods接続時のAudioの挙動 | iOS | [@u5_03](https://twitter.com/u5_03) | 公開準備中 |
 | AZUMA | あづま | マルチモジュールアプリでJacoco Reportを一つにまとめる方法(仮)　| Android | [@t179a](https://twitter.com/t179a) | 公開準備中　|
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|公開準備中|
-| yasuhiroki | やすひろき | | Android | | |
+| yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | |
 | hiragram | | | iOS | | |
 | treastrain| たなかりょうが | クロージャを用いた非同期パターンを AsyncStream に変換してみた | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
 
