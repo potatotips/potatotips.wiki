@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/272353/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Sample | サンプル | サンプルなので後から消します | Android | @tokorom | https://speakerdeck.com/tokorom/5fen-deshareplayru-men |
-| あおい | | | iOS | | |
+|　　Aoi Okawa | あおい | ロック画面Widgetをサクッと実装してみた話 | iOS | [@aomathwift](https://twitter.com/aomathwift) | 公開準備中　|
 | akkie76 | あっきー | 大規模AndroidアプリのDIをKoinからHiltへ移行する  | Android | [@akkiee76](https://twitter.com/akkiee76) | |
 | ぎぎにゃん | | | iOS | | |
 | sugiy | すぎー(杉山優悟) | AirPods接続時のAudioの挙動 | iOS | [@u5_03](https://twitter.com/u5_03) | 公開準備中 |
