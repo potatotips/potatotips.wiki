@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/272353/
 | AZUMA | あづま | マルチモジュールアプリでJacoco Reportを一つにまとめる方法(仮)　| Android | [@t179a](https://twitter.com/t179a) | 公開準備中　|
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|公開準備中|
 | yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | |
-| hiragram | | | iOS | | |
+| hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | |
 | treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
 
 
