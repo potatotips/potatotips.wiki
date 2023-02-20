@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/272353/
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|公開準備中|
 | yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | |
 | hiragram | | | iOS | | |
-| treastrain| たなかりょうが | クロージャを用いた非同期パターンを AsyncStream に変換してみた | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
+| treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
