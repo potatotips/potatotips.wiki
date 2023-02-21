@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/272353/
 | AZUMA | あづま | マルチモジュールアプリでJacocoのReportを一つにまとめる方法　| Android | [@t179a](https://twitter.com/t179a) | [Speaker Deck](https://speakerdeck.com/t179a/marutimoziyuruapuridejacoconoreportwomatomerufang-fa)　|
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|公開準備中|
 | yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | |
-| hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | |
+| hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | https://speakerdeck.com/hiragram/iosapuriwoan-quan-nirokaraizusuru |
 | treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
 | keithyokoma | きーすよこま | KotlinでEitherしたい | Android | [@keithyokoma](https://twitter.com/keithyokoma) | 公開準備中 |
 
