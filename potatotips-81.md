@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/272353/
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|[Speaker Deck](https://speakerdeck.com/natmark/potatotips81-store-page-apperance-with-deployment-target-updated)|
 | yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | https://yasuhiroki.github.io/potatotips81/ |
 | hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | https://speakerdeck.com/hiragram/iosapuriwoan-quan-nirokaraizusuru |
-| treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
+| treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | https://zenn.dev/treastrain/articles/555d4a2fc1b40b |
 | keithyokoma | きーすよこま | KotlinでEitherしたい | Android | [@keithyokoma](https://twitter.com/keithyokoma) | https://speakerdeck.com/keithyokoma/either-in-kotlin |
 
 
