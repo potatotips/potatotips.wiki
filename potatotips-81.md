@@ -25,7 +25,7 @@ https://potatotips.connpass.com/event/272353/
 | hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | https://speakerdeck.com/hiragram/iosapuriwoan-quan-nirokaraizusuru |
 | treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | https://zenn.dev/treastrain/articles/555d4a2fc1b40b |
 | keithyokoma | きーすよこま | KotlinでEitherしたい | Android | [@keithyokoma](https://twitter.com/keithyokoma) | https://speakerdeck.com/keithyokoma/either-in-kotlin |
-
+| uhooi | ウホーイ | AndroidアプリエンジニアがSwiftを読むときのギモン | Android | [@the_uhooi](https://twitter.com/the_uhooi) | https://speakerdeck.com/uhooi/swift-question |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
