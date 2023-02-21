@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/272353/
 | akkie76（オンライン） | あっきー | 大規模AndroidアプリのDIをKoinからHiltへ移行するTIPS  | Android | [@akkiee76](https://twitter.com/akkiee76) | [Speaker Deck](https://speakerdeck.com/akkie76/da-gui-mo-androidapurinodiwokoinkarahiltheyi-xing-surutips) |
 | ぎぎにゃん | ギギニャン | 新しいビルドツールScipioのご紹介 | iOS | | https://speakerdeck.com/giginet/scipio-the-novel-build-tools |
 | sugiy | すぎー(杉山優悟) | AirPods接続時のAudioの挙動 | iOS | [@u5_03](https://twitter.com/u5_03) | 公開準備中 |
-| AZUMA | あづま | マルチモジュールアプリでJacoco Reportを一つにまとめる方法(仮)　| Android | [@t179a](https://twitter.com/t179a) | 公開準備中　|
+| AZUMA | あづま | マルチモジュールアプリでJacocoのReportを一つにまとめる方法　| Android | [@t179a](https://twitter.com/t179a) | [Speaker Deck](https://speakerdeck.com/t179a/marutimoziyuruapuridejacoconoreportwomatomerufang-fa)　|
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|公開準備中|
 | yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | |
 | hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | |
