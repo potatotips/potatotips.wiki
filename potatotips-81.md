@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/272353/
 |------|-----|------|------|------|------|
 | Sample | サンプル | サンプルなので後から消します | Android | @tokorom | https://speakerdeck.com/tokorom/5fen-deshareplayru-men |
 |　　Aoi Okawa | あおい | ロック画面Widgetをサクッと実装してみた話 | iOS | [@aomathwift](https://twitter.com/aomathwift) | 公開準備中　|
-| akkie76 | あっきー | 大規模AndroidアプリのDIをKoinからHiltへ移行する  | Android | [@akkiee76](https://twitter.com/akkiee76) | |
+| akkie76（オンライン） | あっきー | 大規模AndroidアプリのDIをKoinからHiltへ移行する  | Android | [@akkiee76](https://twitter.com/akkiee76) | https://speakerdeck.com/akkie76/da-gui-mo-androidapurinodiwokoinkarahiltheyi-xing-surutips |
 | ぎぎにゃん | ギギニャン | 新しいビルドツールScipioのご紹介 | iOS | | https://speakerdeck.com/giginet/scipio-the-novel-build-tools |
 | sugiy | すぎー(杉山優悟) | AirPods接続時のAudioの挙動 | iOS | [@u5_03](https://twitter.com/u5_03) | 公開準備中 |
 | AZUMA | あづま | マルチモジュールアプリでJacoco Reportを一つにまとめる方法(仮)　| Android | [@t179a](https://twitter.com/t179a) | 公開準備中　|
