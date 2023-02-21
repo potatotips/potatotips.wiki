@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/272353/
 | sugiy | すぎー(杉山優悟) | AirPods接続時のAudioの挙動 | iOS | [@u5_03](https://twitter.com/u5_03) | 公開準備中 |
 | AZUMA | あづま | マルチモジュールアプリでJacocoのReportを一つにまとめる方法　| Android | [@t179a](https://twitter.com/t179a) | [Speaker Deck](https://speakerdeck.com/t179a/marutimoziyuruapuridejacoconoreportwomatomerufang-fa)　|
 | Atsuya Sato |あつや|最低サポートOSバージョンをあげた時のストア表示について| iOS |[@n_atmark](https://twitter.com/n_atmark)|[Speaker Deck](https://speakerdeck.com/natmark/potatotips81-store-page-apperance-with-deployment-target-updated)|
-| yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | |
+| yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | https://github.com/yasuhiroki/potatotips81 |
 | hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | https://speakerdeck.com/hiragram/iosapuriwoan-quan-nirokaraizusuru |
 | treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
 | keithyokoma | きーすよこま | KotlinでEitherしたい | Android | [@keithyokoma](https://twitter.com/keithyokoma) | https://speakerdeck.com/keithyokoma/either-in-kotlin |
