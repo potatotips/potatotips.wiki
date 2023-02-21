@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/272353/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Sample | サンプル | サンプルなので後から消します | Android | @tokorom | https://speakerdeck.com/tokorom/5fen-deshareplayru-men |
-|　　Aoi Okawa | あおい | ロック画面Widgetをサクッと実装してみた話 | iOS | [@aomathwift](https://twitter.com/aomathwift) | https://speakerdeck.com/aomathwift/lock-screen-widget-tips　|
+| Aoi Okawa | あおい | ロック画面Widgetをサクッと実装してみた話 | iOS | [@aomathwift](https://twitter.com/aomathwift) | https://speakerdeck.com/aomathwift/lock-screen-widget-tips|
 | akkie76（オンライン） | あっきー | 大規模AndroidアプリのDIをKoinからHiltへ移行するTIPS  | Android | [@akkiee76](https://twitter.com/akkiee76) | [Speaker Deck](https://speakerdeck.com/akkie76/da-gui-mo-androidapurinodiwokoinkarahiltheyi-xing-surutips) |
 | ぎぎにゃん | ギギニャン | 新しいビルドツールScipioのご紹介 | iOS | | https://speakerdeck.com/giginet/scipio-the-novel-build-tools |
 | sugiy | すぎー(杉山優悟) | AirPods接続時のAudioの挙動 | iOS | [@u5_03](https://twitter.com/u5_03) | 公開準備中 |
