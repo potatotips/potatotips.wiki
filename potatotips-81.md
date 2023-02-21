@@ -24,6 +24,7 @@ https://potatotips.connpass.com/event/272353/
 | yasuhiroki | やすひろき | Firebase Remote Config を管理したい | Android | [@duck_yasuhiroki](https://twitter.com/duck_yasuhiroki) | |
 | hiragram | ヒラグラム | 安全にローカライズする | iOS | [@hiragram](https://twitter.com/hiragram) | |
 | treastrain| たなかりょうが | 存在型（existential types）に「`any`」を付けていないときに コンパイルエラーにする | iOS | [@treastrain](https://twitter.com/treastrain) | 公開準備中 |
+| keithyokoma | きーすよこま | KotlinでEitherしたい | Android | [@keithyokoma](https://twitter.com/keithyokoma) | 公開準備中 |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
