@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/283461/
 | fumiyasac | | | iOS | | |
 | horitamon | | | Android | | |
 | かむい | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | かんばら　けんいち| Wear OS Latest Topic & Improving Wear OS App Usability| Android | [@korodroid](https://twitter.com/korodroid)| |
 | sugiy | | | iOS | | |
 | oydku | | | Android | | |
 | yorifuji | | | iOS | | |
