@@ -14,15 +14,13 @@ https://potatotips.connpass.com/event/283461/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-|akkie76 | あっきー | KMMとCompose Multiplatformでクロスプラットフォーム開発を始めよう | Android | [@akkiee76](https://twitter.com/akkiee76) | 作成中 |
 | fumiyasac | | | iOS | | |
-| horitamon | | | Android | | |
+|akkie76 | あっきー | KMMとCompose Multiplatformでクロスプラットフォーム開発を始めよう | Android | [@akkiee76](https://twitter.com/akkiee76) | 作成中 |
 | かむい | | | iOS | | |
 | Kenichi Kambara | かんばら　けんいち| Wear OS Latest Topic & Improving Wear OS App Usability| Android | [@korodroid](https://twitter.com/korodroid)| |
 | sugiy | | | iOS | | |
 | oydku | | | Android | | |
 | yorifuji | | | iOS | | |
-| akkie76 | | | Android | | |
 | 417_72ki | | | iOS | | |
 | kamikami | | | iOS | | |
 
