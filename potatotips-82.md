@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/283461/
 | Kenichi Kambara | かんばら　けんいち| Wear OS Latest Topic & Improving Wear OS App Usability| Android | [@korodroid](https://twitter.com/korodroid)| |
 | sugiy | | | iOS | | |
 | oydku | | | Android | | |
-| yorifuji | | | iOS | | |
+| yorifuji | よりふじ | iOSアプリ開発でGitHub Actionsのself-hosted runnerを使う | iOS | [@yorifuji](https://twitter.com/yorifuji) | TBD |
 | 417_72ki | | | iOS | | |
 | kamikami | | | iOS | | |
 
