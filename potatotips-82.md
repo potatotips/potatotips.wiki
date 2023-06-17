@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/283461/
 | oydku | | | Android | | |
 | yorifuji | よりふじ | iOSアプリ開発でGitHub Actionsのself-hosted runnerを使う | iOS | [@yorifuji](https://twitter.com/yorifuji) | TBD |
 | 417_72ki | | | iOS | | |
-| kamikami | | | iOS | | |
+| kamikami | かみみ | Swift OpenAPI Generator 入門 | iOS | [@kamimi](https://twitter.com/kamimi_01) | TBD |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
