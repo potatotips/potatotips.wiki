@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/283461/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| fumiyasac | | | iOS | | |
+| fumiyasac | ふみや |  Quickを利用したUnitTestにおける細かなTips | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [SpeakerDeck](https://speakerdeck.com/fumiyasac0921/quickwoli-yong-sitaunittestniokeruxi-kanatips) |
 |akkie76 | あっきー | KMMとCompose Multiplatformでクロスプラットフォーム開発を始めよう | Android | [@akkiee76](https://twitter.com/akkiee76) | 作成中 |
 | かむい | | | iOS | | |
 | Kenichi Kambara | かんばら　けんいち| Wear OS Latest Topic & Improving Wear OS App Usability| Android | [@korodroid](https://twitter.com/korodroid)| |
