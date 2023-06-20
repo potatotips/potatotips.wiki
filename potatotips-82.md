@@ -24,6 +24,7 @@ https://potatotips.connpass.com/event/283461/
 | horitamon | ほりたもん | Actを使ってGithub Actionsの動作を確認する | Android |  [@horitamon](https://twitter.com/horitamon) | TBD |
 | ~~417_72ki~~ | | 業務都合によりキャンセル | iOS | | |
 | kamikami | かみみ | Swift OpenAPI Generator 入門 | iOS | [@kamimi](https://twitter.com/kamimi_01) | TBD |
+| yasi_kawamoto | かわもと | LIPSでのJetpack Composeアニメーション実装事例 | Android | [@yasi_kawamoto](https://twitter.com/yasi_kawamoto) | TBD |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
