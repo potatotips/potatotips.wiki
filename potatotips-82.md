@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/283461/
 | yorifuji | よりふじ | iOSアプリ開発でGitHub Actionsのself-hosted runnerを使う | iOS | [@yorifuji](https://twitter.com/yorifuji) | https://speakerdeck.com/yorifuji/iosapurikai-fa-degithub-actionsnoself-hosted-runnerwoshi-u |
 | horitamon | ほりたもん | Actを使ってGithub Actionsの動作を確認する | Android |  [@horitamon](https://twitter.com/horitamon) | TBD |
 | ~~417_72ki~~ | | 業務都合によりキャンセル | iOS | | |
-| kamikami | かみみ | Swift OpenAPI Generator 入門 | iOS | [@kamimi](https://twitter.com/kamimi_01) | TBD |
+| kamikami | かみみ | Swift OpenAPI Generator 入門 | iOS | [@kamimi](https://twitter.com/kamimi_01) | [SpeakerDeck](https://speakerdeck.com/kamimi/the-guide-of-swift-openapi-generator-for-beginners) |
 | yasi_kawamoto | かわもと | LIPSでのJetpack Composeアニメーション実装事例 | Android | [@yasi_kawamoto](https://twitter.com/yasi_kawamoto) | TBD |
 
 
