@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/283461/
 | sugiy | すぎー | XcodeのSwiftファイルのデフォルトのヘッダーコメントを変更する | iOS | [@u5_03](https://twitter.com/u5_03) | [Blog](https://ulog.sugiy.com/xcode-header-macro-setting/) |
 | oydku | おかだ| Material designのWindow size classについて| Android | [@oydku](https://twitter.com/oydku) |https://speakerdeck.com/oyuk/material-designnowindow-size-classesnituite|
 | yorifuji | よりふじ | iOSアプリ開発でGitHub Actionsのself-hosted runnerを使う | iOS | [@yorifuji](https://twitter.com/yorifuji) | https://speakerdeck.com/yorifuji/iosapurikai-fa-degithub-actionsnoself-hosted-runnerwoshi-u |
-| horitamon | ほりたもん | Actを使ってGithub Actionsの動作を確認する | Android |  [@horitamon](https://twitter.com/horitamon) | TBD |
+| horitamon | ほりたもん | Actを使ってGithub Actionsの動作を確認する | Android |  [@horitamon](https://twitter.com/horitamon) | [speakerdeck](https://speakerdeck.com/horitamon/actdegithub-actionsnodong-zuo-que-ren-wosuru) |
 | ~~417_72ki~~ | | 業務都合によりキャンセル | iOS | | |
 | kamikami | かみみ | Swift OpenAPI Generator 入門 | iOS | [@kamimi](https://twitter.com/kamimi_01) | [SpeakerDeck](https://speakerdeck.com/kamimi/the-guide-of-swift-openapi-generator-for-beginners) |
 | yasi_kawamoto | かわもと | LIPSでのJetpack Composeアニメーション実装事例 | Android | [@yasi_kawamoto](https://twitter.com/yasi_kawamoto) | TBD |
