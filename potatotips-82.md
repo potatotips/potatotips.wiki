@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/283461/
 | oydku | おかだ| Material designのWindow size classについて| Android | [@oydku](https://twitter.com/oydku) |https://speakerdeck.com/oyuk/material-designnowindow-size-classesnituite|
 | yorifuji | よりふじ | iOSアプリ開発でGitHub Actionsのself-hosted runnerを使う | iOS | [@yorifuji](https://twitter.com/yorifuji) | TBD |
 | horitamon | ほりたもん | Actを使ってGithub Actionsの動作を確認する | Android |  [@horitamon](https://twitter.com/horitamon) | TBD |
-| 417_72ki | | | iOS | | |
+| ~~417_72ki~~ | | 業務都合によりキャンセル | iOS | | |
 | kamikami | かみみ | Swift OpenAPI Generator 入門 | iOS | [@kamimi](https://twitter.com/kamimi_01) | TBD |
 
 
