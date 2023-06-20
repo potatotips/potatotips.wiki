@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/283461/
 | かむい | | | iOS | | |
 | Kenichi Kambara | かんばら　けんいち| Wear OS Latest Topic & Improving Wear OS App Usability| Android | [@korodroid](https://twitter.com/korodroid)| |
 | sugiy | | | iOS | | |
-| oydku | | | Android | | |
+| oydku | おかだ| Material designのWindow size classesについて| Android | [@oydku](https://twitter.com/oydku) | https://speakerdeck.com/oyuk/material-designnowindow-size-classesnituite|
 | yorifuji | よりふじ | iOSアプリ開発でGitHub Actionsのself-hosted runnerを使う | iOS | [@yorifuji](https://twitter.com/yorifuji) | TBD |
 | 417_72ki | | | iOS | | |
 | kamikami | かみみ | Swift OpenAPI Generator 入門 | iOS | [@kamimi](https://twitter.com/kamimi_01) | TBD |
