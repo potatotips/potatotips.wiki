@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/283461/
 |akkie76 | あっきー | KMMとCompose Multiplatformでクロスプラットフォーム開発を始めよう | Android | [@akkiee76](https://twitter.com/akkiee76) | 作成中 |
 | かむい | かむい | String Catalog | iOS | [@kamui_project](https://twitter.com/kamui_project) | [SpeakerDeck](https://speakerdeck.com/tony1224/string-catalog) |
 | Kenichi Kambara | かんばら　けんいち| Wear OS Latest Topic & Improving Wear OS App Usability| Android | [@korodroid](https://twitter.com/korodroid)| |
-| sugiy | | | iOS | | |
+| sugiy | すぎー | XcodeのSwiftファイルのデフォルトのヘッダーコメントを変更する | iOS | [@u5_03](https://twitter.com/u5_03) | [Blog](https://ulog.sugiy.com/xcode-header-macro-setting/) |
 | oydku | おかだ| Material designのWindow size classについて| Android | [@oydku](https://twitter.com/oydku) |https://speakerdeck.com/oyuk/material-designnowindow-size-classesnituite|
 | yorifuji | よりふじ | iOSアプリ開発でGitHub Actionsのself-hosted runnerを使う | iOS | [@yorifuji](https://twitter.com/yorifuji) | TBD |
 | horitamon | ほりたもん | Actを使ってGithub Actionsの動作を確認する | Android |  [@horitamon](https://twitter.com/horitamon) | TBD |
