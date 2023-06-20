@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/283461/
 |------|-----|------|------|------|------|
 | fumiyasac | ふみや |  Quickを利用したUnitTestにおける細かなTips | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [SpeakerDeck](https://speakerdeck.com/fumiyasac0921/quickwoli-yong-sitaunittestniokeruxi-kanatips) |
 |akkie76 | あっきー | KMMとCompose Multiplatformでクロスプラットフォーム開発を始めよう | Android | [@akkiee76](https://twitter.com/akkiee76) | 作成中 |
-| かむい | | | iOS | | |
+| かむい | かむい | String Catalog | iOS | [@kamui_project](https://twitter.com/kamui_project) | 作成中 |
 | Kenichi Kambara | かんばら　けんいち| Wear OS Latest Topic & Improving Wear OS App Usability| Android | [@korodroid](https://twitter.com/korodroid)| |
 | sugiy | | | iOS | | |
 | oydku | おかだ| Material designのWindow size classについて| Android | [@oydku](https://twitter.com/oydku) |https://speakerdeck.com/oyuk/material-designnowindow-size-classesnituite|
