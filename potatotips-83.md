@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/287244/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
+| imk2o | コバヤシ ユウイチ | Concurrency in JavaScriptCore | iOS | [@imk2o](https://twitter.com/imk2o) | 準備中 |
 | bar | やまだ | やまだのLT | Android |  | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
