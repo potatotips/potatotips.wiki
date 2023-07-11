@@ -17,6 +17,7 @@ https://potatotips.connpass.com/event/287244/
 | imk2o | コバヤシ ユウイチ | Concurrency in JavaScriptCore | iOS | [@imk2o](https://twitter.com/imk2o) | 準備中 |
 | bar | やまだ | やまだのLT | Android |  | |
 | kentoshim | シマ | Cocoapodsの導入を回避する | iOS || 準備中 |
+| tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | 準備中 |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
