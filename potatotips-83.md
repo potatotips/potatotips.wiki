@@ -19,8 +19,8 @@ https://potatotips.connpass.com/event/287244/
 | tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | 準備中 |
 | ikeshoo | イケショー | TBD | Android || 準備中 |
 | Yoshitaka | | | iOS | | |
-| akkie76 | | | Android | | |
 | mercury6444 | | | iOS | | |
+| akkie76 | | | Android | | |
 | Takuzen | | | iOS | | |
 | kako_351 | | | Android | | |
 | sugiy | | | iOS | | |
