@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/287244/
 | kentoshim | シマ | Cocoapodsの導入を回避する | iOS || 準備中 |
 | tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | 準備中 |
 | ikeshoo | イケショー | TBD | Android || 準備中 |
-| Yoshitaka | | | iOS | | |
+| Yoshitaka | ヨシタカ | 画面遷移のアーキテクチャー検討について | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | 準備中 |
 | mercury6444 | | | iOS | | |
 | akkie76 | | | Android | | |
 | Takuzen | | | iOS | | |
