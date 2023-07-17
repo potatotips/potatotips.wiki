@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/287244/
 | ikeshoo | イケショー | TBD | Android || 準備中 |
 | Yoshitaka | ヨシタカ | 画面遷移のアーキテクチャー検討について | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | 準備中 |
 | mercury6444 | | | iOS | | |
-| akkie76 | | | Android | | |
+| akkie76 | アッキー | paging3とcompose-paging3で実現するエンドレススクロール | Android | | 準備中 |
 | Takuzen | | | iOS | | |
 | kako_351 | | | Android | | |
 | sugiy | | | iOS | | |
