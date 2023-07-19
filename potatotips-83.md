@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/287244/
 | mercury6444 | | | iOS | | |
 | akkie76 | アッキー | paging3とcompose-paging3で実現するエンドレススクロールデザイン | Android | [@akkiee76](https://twitter.com/akkiee76) | 準備中 |
 | Takuzen | | | iOS | | |
-| kako_351 | | | Android | | |
+| kako_351 | カコ | CircleCIでFlakyなテストを再実行する | Android | [@kako_351](https://twitter.com/kako_351) | 準備中 |
 | sugiy | | | iOS | | |
 
 
