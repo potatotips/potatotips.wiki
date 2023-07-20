@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/287244/
 | ikeshoo | イケショー | detektを使用して循環的複雑度を計測する | Android || 準備中 |
 | Yoshitaka | ヨシタカ | 画面遷移のアーキテクチャー検討について | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | 準備中 |
 | mercury6444 | | | iOS | | |
-| akkie76 | アッキー | paging3とcompose-paging3で実現するエンドレススクロールデザイン | Android | [@akkiee76](https://twitter.com/akkiee76) | 準備中 |
+| akkie76 | アッキー | Jetpack ComposeとPaging3で実現する Endless Grid Design | Android | [@akkiee76](https://twitter.com/akkiee76) | 準備中 |
 | Takuzen | | | iOS | | |
 | kako_351 | カコ | CircleCIでFlakyなテストを再実行する | Android | [@kako_351](https://twitter.com/kako_351) | 準備中 |
 | sugiy | | | iOS | | |
