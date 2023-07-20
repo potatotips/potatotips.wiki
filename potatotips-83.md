@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/287244/
 | kentoshim | シマ | Cocoapodsの導入を回避する | iOS || 準備中 |
 | tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | 準備中 |
 | feb19 | ノブ | WWDC・iOSDC・DroidKaigi の動画でパーティチャットしよう | iOS | | |
-| ikeshoo | イケショー | TBD | Android || 準備中 |
+| ikeshoo | イケショー | detektを使用して循環的複雑度を計測する | Android || 準備中 |
 | Yoshitaka | ヨシタカ | 画面遷移のアーキテクチャー検討について | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | 準備中 |
 | mercury6444 | | | iOS | | |
 | akkie76 | アッキー | paging3とcompose-paging3で実現するエンドレススクロールデザイン | Android | [@akkiee76](https://twitter.com/akkiee76) | 準備中 |
