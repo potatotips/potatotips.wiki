@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/287244/
 | akkie76 | アッキー | Jetpack ComposeとPaging3で実現する Endless Grid Design | Android | [@akkiee76](https://twitter.com/akkiee76) | 準備中 |
 | mercury6444 | | | iOS | | |
 | kako_351 | カコ | CircleCIでFlakyなテストを再実行する | Android | [@kako_351](https://twitter.com/kako_351) | 準備中 |
-| sugiy | | | iOS | | |
+| sugiy | すぎー | XcodeでもVSCodeのショートカットを使いたいんじゃー！ | iOS | [u5_03](https://twitter.com/u5_03) | [スライド](https://www.slideshare.net/yugosugiyama/potatotips83iosandroidtipssugiypdf)/[ブログ](https://ulog.sugiy.com/xcode-custom-shortcut/) |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
