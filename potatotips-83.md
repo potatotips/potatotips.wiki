@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/287244/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| imk2o | コバヤシ ユウイチ | Concurrency in JavaScriptCore | iOS | [@imk2o](https://twitter.com/imk2o) | 準備中 |
+| imk2o | コバヤシ ユウイチ | Concurrency in JavaScriptCore | iOS | [@imk2o](https://twitter.com/imk2o) | [スライド](https://speakerdeck.com/imk2o/concurrency-in-javascriptcore-dot-framework) |
 | kentoshim | シマ | Swift Package Manager binaryTargetのtips | iOS || 準備中 |
 | tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | 準備中 |
 | feb19 | ノブ | WWDC・iOSDC・DroidKaigi をパーティチャットしよう | iOS | [@feb19](https://twitter.com/feb19) | [スライド](https://speakerdeck.com/feb19/wwdc-ya-iosdc-droid-kaigi-nodong-hua-teuotutihateisiyou) |
