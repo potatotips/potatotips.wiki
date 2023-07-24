@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/287244/
 |------|-----|------|------|------|------|
 | imk2o | コバヤシ ユウイチ | Concurrency in JavaScriptCore | iOS | [@imk2o](https://twitter.com/imk2o) | [スライド](https://speakerdeck.com/imk2o/concurrency-in-javascriptcore-dot-framework) |
 | kentoshim | シマ | Swift Package Manager binaryTargetのtips | iOS || 準備中 |
-| tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | 準備中 |
+| tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | [スライド](https://speakerdeck.com/tahia910/matomowoshi-tutemita) |
 | feb19 | ノブ | WWDC・iOSDC・DroidKaigi をパーティチャットしよう | iOS | [@feb19](https://twitter.com/feb19) | [スライド](https://speakerdeck.com/feb19/wwdc-ya-iosdc-droid-kaigi-nodong-hua-teuotutihateisiyou) |
 | ikeshoo | イケショー | detektを使用して循環的複雑度を計測する | Android || 準備中 |
 | Yoshitaka | ヨシタカ | 画面遷移のアーキテクチャー検討について | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | 準備中 |
