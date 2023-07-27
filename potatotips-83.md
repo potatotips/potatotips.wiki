@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/287244/
 | kentoshim | シマ | Swift Package Manager binaryTargetのtips | iOS || 準備中 |
 | tahia910 | ティフェン | Matomoを使ってみた | Android | [@tahia910](https://twitter.com/tahia910) | [スライド](https://speakerdeck.com/tahia910/matomowoshi-tutemita) |
 | feb19 | ノブ | WWDC・iOSDC・DroidKaigi をパーティチャットしよう | iOS | [@feb19](https://twitter.com/feb19) | [スライド](https://speakerdeck.com/feb19/wwdc-ya-iosdc-droid-kaigi-nodong-hua-teuotutihateisiyou) |
-| ikeshoo | イケショー | detektを使用して循環的複雑度を計測する | Android || 準備中 |
+| ikeshoo | イケショー | detektを使用して循環的複雑度を計測する | Android || [スライド](https://speakerdeck.com/showw2/detektwoshi-yong-sitexun-huan-de-fu-za-du-woji-ce-suru) |
 | Yoshitaka | ヨシタカ | 画面遷移のアーキテクチャー検討について | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | [スライド](https://www.docswell.com/s/4109190/KQ8XME-2023-07-25-100851) |
 | akkie76 | アッキー | Jetpack ComposeとPaging3で実現する Endless Grid Design | Android | [@akkiee76](https://twitter.com/akkiee76) | 準備中 |
 | sugiy | すぎー | XcodeでもVSCodeのショートカットを使いたいんじゃー！ | iOS | [u5_03](https://twitter.com/u5_03) | [スライド](https://www.slideshare.net/yugosugiyama/potatotips83iosandroidtipssugiypdf)/[ブログ](https://ulog.sugiy.com/xcode-custom-shortcut/) |
