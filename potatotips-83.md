@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/287244/
 | Yoshitaka | ヨシタカ | 画面遷移のアーキテクチャー検討について | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | [スライド](https://www.docswell.com/s/4109190/KQ8XME-2023-07-25-100851) |
 | akkie76 | アッキー | Jetpack ComposeとPaging3で実現する Endless Grid Design | Android | [@akkiee76](https://twitter.com/akkiee76) | 準備中 |
 | sugiy | すぎー | XcodeでもVSCodeのショートカットを使いたいんじゃー！ | iOS | [u5_03](https://twitter.com/u5_03) | [スライド](https://www.slideshare.net/yugosugiyama/potatotips83iosandroidtipssugiypdf)/[ブログ](https://ulog.sugiy.com/xcode-custom-shortcut/) |
-| kako_351 | カコ | CircleCIでFlakyなテストを再実行する | Android | [@kako_351](https://twitter.com/kako_351) | 準備中 |
+| kako_351 | カコ | CircleCIでFlakyなテストを再実行する | Android | [@kako_351](https://twitter.com/kako_351) | [スライド](https://speakerdeck.com/kako351/circleciteflakynatesutowozai-shi-xing-suru-potatotips-number-83) |
 
 
 
