@@ -14,8 +14,14 @@ https://connpass.com/event/294378/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
+| fumiyasac | | | iOS | @fumiyasac | |
+| akkie76 | | | iOS | @akkie76 | |
+| y.imajo | | | iOS | @yimajo | |
+| Doggy | | | Android | @Kaito_Dogi | |
+| Kenichi Kambara | | | Android | @korodroid | |
+| Kuroneko-mayuge | | | Android | @ | |
+| nemo | | | Android | @nemo_855 | |
+| おもり | | | Android | @omooooori | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
