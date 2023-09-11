@@ -18,7 +18,7 @@ https://connpass.com/event/294378/
 | akkie76 | | | iOS | @akkie76 | |
 | y.imajo | | | iOS | @yimajo | |
 | Doggy | | | Android | @Kaito_Dogi | |
-| Kenichi Kambara | | | Android | @korodroid | |
+| Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Android | @korodroid | 準備中です。|
 | Kuroneko-mayuge | | | Android | @ | |
 | nemo | | | Android | @nemo_855 | |
 | おもり | | | Android | @omooooori | |
