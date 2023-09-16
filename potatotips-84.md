@@ -15,7 +15,7 @@ https://connpass.com/event/294378/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL |   
 |------|-----|------|------|------|------|
 | fumiyasac | | | iOS | @fumiyasac | |
-| akkie76 | | | iOS | @akkie76 | |
+| akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
 | y.imajo | | | iOS | @yimajo | |
 | Doggy | | | Android | @Kaito_Dogi | |
 | Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Android | @korodroid | 準備中です。|
