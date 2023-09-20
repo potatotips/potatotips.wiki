@@ -19,9 +19,9 @@ https://connpass.com/event/294378/
 | Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Flutter | @korodroid | 準備中です。|
 | nemo | | | Android | @nemo_855 | |
 | akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
-| Kuroneko-mayuge | | | Flutter | @ | |
 | おもり | | | Android | @omooooori | |
 | y.imajo | | | iOS | @yimajo | |
+| Kuroneko-mayuge | | | Flutter | @ | |
 | tomoki takahashi | | | iOS | @tomosan_dev | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
