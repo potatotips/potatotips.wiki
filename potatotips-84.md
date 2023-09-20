@@ -10,18 +10,19 @@ https://connpass.com/event/294378/
 
 [#potatotips](https://twitter.com/#potatotips)
 
-## 発表者一覧（敬称略）
+## 発表者一覧（発表順、敬称略）
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL |   
 |------|-----|------|------|------|------|
-| fumiyasac | | | iOS | @fumiyasac | |
-| akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
-| y.imajo | | | iOS | @yimajo | |
 | Doggy | | | Android | @Kaito_Dogi | |
-| Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Android | @korodroid | 準備中です。|
-| Kuroneko-mayuge | | | Android | @ | |
+| fumiyasac | | | iOS | @fumiyasac | |
+| Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Flutter | @korodroid | 準備中です。|
 | nemo | | | Android | @nemo_855 | |
+| akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
+| Kuroneko-mayuge | | | Flutter | @ | |
 | おもり | | | Android | @omooooori | |
+| y.imajo | | | iOS | @yimajo | |
+| tomoki takahashi | | | iOS | @tomosan_dev | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
