@@ -22,7 +22,7 @@ https://connpass.com/event/294378/
 | おもり | | | Android | @omooooori | |
 | y.imajo | | | iOS | @yimajo | |
 | Kuroneko-mayuge | | | Flutter | @ | |
-| tomoki takahashi | タカハシ トモキ | | iOS | @tomosan_dev | |
+| tomoki takahashi | タカハシ トモキ | SwiftUIのコンポーネント管理を考える　| iOS | @tomosan_dev | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
