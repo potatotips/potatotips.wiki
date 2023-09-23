@@ -20,7 +20,7 @@ https://connpass.com/event/294378/
 | nemo | | | Android | @nemo_855 | |
 | akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
 | おもり | | | Android | @omooooori | |
-| y.imajo | | | iOS | @yimajo | |
+| y.imajo |イマジョウ | 賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1 | iOS | @yimajo | [賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1](https://www.icloud.com/keynote/0a62rS1rUgadGaJ6_yEJZaMGg#potatotips%5F84%5Fscanner) |
 | Kuroneko-mayuge | | | Flutter | @ | |
 | tomoki takahashi | タカハシ トモキ | SwiftUIのコンポーネント管理を考える　| iOS | @tomosan_dev | |
 
