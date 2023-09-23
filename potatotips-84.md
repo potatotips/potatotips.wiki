@@ -21,7 +21,7 @@ https://connpass.com/event/294378/
 | akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
 | おもり | | | Android | @omooooori | |
 | y.imajo |イマジョウ | 賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1 | iOS | @yimajo | [賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1](https://www.icloud.com/keynote/0a62rS1rUgadGaJ6_yEJZaMGg#potatotips%5F84%5Fscanner) |
-| Kuroneko-mayuge | |今更Riverpod2.0について調べた内容を発表してみる | Flutter | @ | [今更Riverpod2.0について調べた内容を発表してみる](https://speakerdeck.com/ryo2929/jin-geng-riverpod2-dot-0nituitediao-betefa-biao-suru)|
+| Ryo Kuroki |クロキ|今更Riverpod2.0について調べた内容を発表してみる | Flutter | @ | [今更Riverpod2.0について調べた内容を発表してみる](https://speakerdeck.com/ryo2929/jin-geng-riverpod2-dot-0nituitediao-betefa-biao-suru)|
 | tomoki takahashi | タカハシ トモキ | SwiftUIのコンポーネント管理を考える　| iOS | @tomosan_dev | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
