@@ -14,7 +14,7 @@ https://connpass.com/event/294378/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL |   
 |------|-----|------|------|------|------|
-| Doggy | | | Android | @Kaito_Dogi | |
+| Doggy | どぎー | 準備中です🙏 | Android | @Kaito_Dogi | 準備中です🙏 |
 | fumiyasac | ふみや | DroidKaigi2023 iOS側コントリビューションの軌跡 | iOS | @fumiyasac | [Footprints about Contribution of DroidKaigi 2023](https://speakerdeck.com/fumiyasac0921/footprints-about-contribution-of-droidkaigi-2023) |
 | Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Flutter | @korodroid | 準備中です。|
 | nemo | | | Android | @nemo_855 | |
