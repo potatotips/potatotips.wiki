@@ -16,7 +16,7 @@ https://connpass.com/event/294378/
 |------|-----|------|------|------|------|
 | Doggy | どぎー | 準備中です🙏 | Android | @Kaito_Dogi | 準備中です🙏 |
 | fumiyasac | ふみや | DroidKaigi2023 iOS側コントリビューションの軌跡 | iOS | @fumiyasac | [Footprints about Contribution of DroidKaigi 2023](https://speakerdeck.com/fumiyasac0921/footprints-about-contribution-of-droidkaigi-2023) |
-| Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Flutter | @korodroid | 準備中です。|
+| Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Flutter | @korodroid | [スライド](https://speakerdeck.com/korodroid/potatotips-number-84-supporting-large-screen-on-flutter)|
 | nemo | | | Android | @nemo_855 | |
 | akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
 | おもり | | | Android | @omooooori | |
