@@ -17,7 +17,7 @@ https://connpass.com/event/294378/
 | Doggy | どぎー | Android でも Haptics 入門 | Android | @Kaito_Dogi | [Google Slide](https://docs.google.com/presentation/d/1xFawyf9sw70kkO9x-3vhW-UP8JhObnzyxRU-x7kT9y0/edit?usp=sharing) |
 | fumiyasac | ふみや | DroidKaigi2023 iOS側コントリビューションの軌跡 | iOS | @fumiyasac | [Footprints about Contribution of DroidKaigi 2023](https://speakerdeck.com/fumiyasac0921/footprints-about-contribution-of-droidkaigi-2023) |
 | Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Flutter | @korodroid | [スライド](https://speakerdeck.com/korodroid/potatotips-number-84-supporting-large-screen-on-flutter)|
-| nemo | | | Android | @nemo_855 | |
+| nemo | ねも | Compose Multiplatform for iOSで音声を再生しようぜ！！ | Android | @nemo_855 | [Compose Multiplatform for iOSで音声再生しようぜ！！](https://docs.google.com/presentation/d/1fmjAptxeuhCiCPeMWLAynxfEwd2bQYHjzPKb7rKBVl4/edit?usp=sharing) |
 | akkie76 | アッキー | Privacy Manifest 対応について（仮） | iOS | @akkie76 | |
 | おもり | | | Android | @omooooori | |
 | y.imajo |イマジョウ | 賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1 | iOS | @yimajo | [賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1](https://www.icloud.com/keynote/0a62rS1rUgadGaJ6_yEJZaMGg#potatotips%5F84%5Fscanner) |
