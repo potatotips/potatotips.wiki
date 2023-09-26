@@ -22,7 +22,7 @@ https://connpass.com/event/294378/
 | おもり | | | Android | @omooooori | |
 | y.imajo |イマジョウ | 賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1 | iOS | @yimajo | [賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1](https://www.icloud.com/keynote/0a62rS1rUgadGaJ6_yEJZaMGg#potatotips%5F84%5Fscanner) |
 | Ryo Kuroki |クロキ|今更Riverpod2.0について調べた内容を発表してみる | Flutter | @ | [今更Riverpod2.0について調べた内容を発表してみる](https://speakerdeck.com/ryo2929/jin-geng-riverpod2-dot-0nituitediao-betefa-biao-suru)|
-| Mika Ito | ミカ | 速習！iOS 17 Widgets 対応！　| iOS | @ | [速習！iOS 17 Widgets 対応](！https://docs.google.com/presentation/d/1MSG7CAbdef-RQ5f1tvwbbzpDTFyTHyhWoOMjZOuPxGQ/edit?usp=sharing) |
+| Mika Ito | ミカ | 速習！iOS 17 Widgets 対応！　| iOS | @ | [速習！iOS 17 Widgets 対応！](https://docs.google.com/presentation/d/1MSG7CAbdef-RQ5f1tvwbbzpDTFyTHyhWoOMjZOuPxGQ/edit?usp=sharing) |
 | tomoki takahashi | タカハシ トモキ | SwiftUI Components Management　| iOS | @tomosan_dev | [SwiftUI Components Management](https://speakerdeck.com/tomokitakahashi/swiftui-components-management) |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
