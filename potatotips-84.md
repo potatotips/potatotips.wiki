@@ -18,7 +18,7 @@ https://connpass.com/event/294378/
 | fumiyasac | ふみや | DroidKaigi2023 iOS側コントリビューションの軌跡 | iOS | @fumiyasac | [Footprints about Contribution of DroidKaigi 2023](https://speakerdeck.com/fumiyasac0921/footprints-about-contribution-of-droidkaigi-2023) |
 | Kenichi Kambara | カンバラ　ケンイチ　| Supporting Large Screen on Flutter | Flutter | @korodroid | [スライド](https://speakerdeck.com/korodroid/potatotips-number-84-supporting-large-screen-on-flutter)|
 | nemo | ねも | Compose Multiplatform for iOSで音声を再生しようぜ！！ | Android | @nemo_855 | [Compose Multiplatform for iOSで音声再生しようぜ！！](https://docs.google.com/presentation/d/1fmjAptxeuhCiCPeMWLAynxfEwd2bQYHjzPKb7rKBVl4/edit?usp=sharing) |
-| akkie76 | アッキー | プライバシー強化の最前線 2024年春以降の展望と対策 | iOS | [@akkie76](https://twitter.com/akkiee76) | 準備中 |
+| akkie76 | アッキー | プライバシー強化の最前線 2024年春以降の展望と対策 | iOS | [@akkie76](https://twitter.com/akkiee76) | [プライバシー強化の最前線 2024年春以降の展望と対策](https://speakerdeck.com/akkie76/puraibasiqiang-hua-nozui-qian-xian-2024nian-chun-yi-jiang-nozhan-wang-todui-ce) |
 | おもり | | | Android | @omooooori | |
 | y.imajo |イマジョウ | 賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1 | iOS | @yimajo | [賞味期限スキャナを支える The Composable Architecture 利用時 Tips その1](https://www.icloud.com/keynote/0a62rS1rUgadGaJ6_yEJZaMGg#potatotips%5F84%5Fscanner) |
 | Ryo Kuroki |クロキ|今更Riverpod2.0について調べた内容を発表してみる | Flutter | @ | [今更Riverpod2.0について調べた内容を発表してみる](https://speakerdeck.com/ryo2929/jin-geng-riverpod2-dot-0nituitediao-betefa-biao-suru)|
