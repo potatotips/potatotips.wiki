@@ -1,6 +1,6 @@
 ## イベントページ
 
-https://potatotips.connpass.com/event/page_id/
+https://potatotips.connpass.com/event/299247/
 
 ## 主催、開催日時、会場など
 
