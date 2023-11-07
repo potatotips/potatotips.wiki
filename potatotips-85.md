@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/299247/
 | akkie76 | | | Android | | |
 | entaku0818 | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
-| coffeegyunyu | | | iOS | | |
+| coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう！ | iOS | coffeegyunyu | |
 | gyamoto | | | Android | | |
 | ojun | | | iOS | | |
 
