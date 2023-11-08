@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/299247/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | scenee | | | iOS | | |
-| akkie76 | | | Android | | |
+| akkie76 | アッキー | rememberUpdatedStateをマスターする | Android | [@akkiee76](https://twitter.com/akkiee76) | 作成中 |
 | entaku0818 | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
 | coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう！ | iOS | coffeegyunyu | |
