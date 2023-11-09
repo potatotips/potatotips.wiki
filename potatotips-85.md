@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/299247/
 | scenee | | | iOS | | |
 | akkie76 | アッキー | rememberUpdatedStateをマスターする | Android | [@akkiee76](https://twitter.com/akkiee76) | 作成中 |
 | entaku0818 | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara |  カンバラ　ケンイチ| Deep Dive into RTL on Flutter Apps (Short ver.)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう！ | iOS | coffeegyunyu | |
 | gyamoto | | | Android | | |
 | ojun | | | iOS | | |
