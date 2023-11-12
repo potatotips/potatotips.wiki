@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/299247/
 | Kenichi Kambara |  カンバラ　ケンイチ| Deep Dive into RTL on Flutter Apps (Short ver.)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | gyamoto | | | Android | | |
-| ojun | オジュン | | iOS | [@ojun_9](https://twitter.com/ojun_9) | 作成中 |
+| ojun | おじゅん | | iOS | [@ojun_9](https://twitter.com/ojun_9) | 作成中 |
 
 
 
