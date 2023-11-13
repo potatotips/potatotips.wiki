@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/299247/
 | entaku0818 | | | iOS | | |
 | Kenichi Kambara |  カンバラ　ケンイチ| Deep Dive into RTL on Flutter Apps (Short ver.)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
-| gyamoto | | | Android | | |
+| gyamoto | ぎあもと | 実践 脱Modifier.composed | Android | [@farundorl](https://twitter.com/farundorl) | WIP |
 | ojun | おじゅん | | iOS | [@ojun_9](https://twitter.com/ojun_9) | 作成中 |
 
 
