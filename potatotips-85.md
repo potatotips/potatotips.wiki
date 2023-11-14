@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/299247/
 | entaku0818 | えんたく | TCAでiOS開発を学ぶ3つの利点 | iOS | [@entaku_0818](https://twitter.com/entaku_0818)  | |
 | Kenichi Kambara |  カンバラ　ケンイチ| Deep Dive into RTL on Flutter Apps (Short ver.)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) |[Speaker Deck](https://speakerdeck.com/coe/about-healthkit-nutrition) |
-| gyamoto | ぎあもと | 実践 脱Modifier.composed | Android | [@farundorl](https://twitter.com/farundorl) | WIP |
+| gyamoto | ぎあもと | 実践 脱Modifier.composed | Android | [@farundorl](https://twitter.com/farundorl) | [Speaker Deck](https://speakerdeck.com/gya/lets-modifier-dot-node) |
 | ojun | おじゅん | if式とSwitch式によるSwiftUIのプレビューエラー対策 | iOS | [@ojun_9](https://twitter.com/ojun_9) | 作成中 |
 | Kubode | くぼで | Compose Shadow Alternative | Android | [@swiz_ard](https://twitter.com/swiz_ard) | [Speaker Deck](https://speakerdeck.com/kubode/compose-shadow-alternative) |
 | ムッチョ | | | iOS |  | |
