@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/299247/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| scenee | シーニー | Meet CoreDevice and devicectl | iOS | [@scenee](https://twitter.com/scenee) | |
+| scenee | シーニー | Meet CoreDevice and devicectl | iOS | [@scenee](https://twitter.com/scenee) | [Speaker Deck](https://speakerdeck.com/scenee/potatotips-85-20231114) |
 | akkie76 | アッキー | rememberUpdatedState の使いどころを考える | Android | [@akkiee76](https://twitter.com/akkiee76) | [Speaker Deck](https://speakerdeck.com/akkie76/rememberupdatedstate-womasutasuru) |
 | entaku0818 | えんたく | TCAでiOS開発を学ぶ3つの利点 | iOS | [@entaku_0818](https://twitter.com/entaku_0818)  | |
 | Kenichi Kambara |  カンバラ　ケンイチ| Deep Dive into RTL on Flutter Apps (Short ver.)| Android | [@korodroid](https://twitter.com/korodroid) | |
