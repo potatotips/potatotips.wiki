@@ -21,8 +21,9 @@ https://potatotips.connpass.com/event/299247/
 | coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) | |
 | gyamoto | ぎあもと | 実践 脱Modifier.composed | Android | [@farundorl](https://twitter.com/farundorl) | WIP |
 | ojun | おじゅん | if式とSwitch式によるSwiftUIのプレビューエラー対策 | iOS | [@ojun_9](https://twitter.com/ojun_9) | 作成中 |
-
-
+| Kubode | | | Android |  | |
+| ムッチョ | | | iOS |  | |
+| ぬま | | | Android |  | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
