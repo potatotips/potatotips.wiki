@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/299247/
 | Kenichi Kambara |  カンバラ　ケンイチ| Deep Dive into RTL on Flutter Apps (Short ver.)| Android | [@korodroid](https://twitter.com/korodroid) | |
 | coffeegyunyu |ヒュウガ |ちゃんと栄養をとろう | iOS | [@coffeegyunyu](https://twitter.com/coffeegyunyu) |[Speaker Deck](https://speakerdeck.com/coe/about-healthkit-nutrition) |
 | gyamoto | ぎあもと | 実践 脱Modifier.composed | Android | [@farundorl](https://twitter.com/farundorl) | [Speaker Deck](https://speakerdeck.com/gya/lets-modifier-dot-node) |
-| ojun | おじゅん | if式とSwitch式によるSwiftUIのプレビューエラー対策 | iOS | [@ojun_9](https://twitter.com/ojun_9) | 作成中 |
+| ojun | おじゅん | if式とSwitch式によるSwiftUIのプレビューエラー対策 | iOS | [@ojun_9](https://twitter.com/ojun_9) | [Speaker Deck](https://speakerdeck.com/ojun9/if-shi-to-switch-shi-niyoru-swiftui-nopurebiyueradui-ce) |
 | Kubode | くぼで | Compose Shadow Alternative | Android | [@swiz_ard](https://twitter.com/swiz_ard) | [Speaker Deck](https://speakerdeck.com/kubode/compose-shadow-alternative) |
 | ムッチョ | | | iOS |  | |
 | ぬま | | | Android |  | |
