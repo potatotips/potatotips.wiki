@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/307311/
 | tsuboyan | | | iOS | | |
 | umsys_ | | | Android | | |
 | tatsuya_hayashi_752 | | | iOS | | |
-Kenichi | Kambara | | | Android | | |
+| Kenichi Kambara | | | Android | | |
 | fumiyasac | | | iOS | | |
 | tomorrowkey | | | Android | | |
 
