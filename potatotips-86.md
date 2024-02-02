@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/307311/
 |------|-----|------|------|------|------|
 | akkie76 | | | iOS | | |
 | Kubode | | | Android | | |
-| yuu | | | iOS | | |
+| yuu | うえちょ/上原悠暉 | HealthKit と Motion&Fitness の許可状態で四苦八苦した話（仮） | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
 | mthiroshi | | | Android | | |
 | tsuboyan | つぼやん/大坪 敦 | LiveActivity 対応した話 (仮) | iOS | [@tsuboyan5](https://twitter.com/tsuboyan5) | 準備中 |
 | umsys_ | | | Android | | |
