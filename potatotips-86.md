@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/307311/
 | Kubode | | | Android | | |
 | yuu | | | iOS | | |
 | mthiroshi | | | Android | | |
-| tsuboyan | つぼやん/大坪 敦 | LiveActivity 対応した話 (仮) | iOS | @tsuboyan5 |  |
+| tsuboyan | つぼやん/大坪 敦 | LiveActivity 対応した話 (仮) | iOS | [@tsuboyan5](https://twitter.com/tsuboyan5) | 準備中 |
 | umsys_ | | | Android | | |
 | tatsuya_hayashi_752 | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
