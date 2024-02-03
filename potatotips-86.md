@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/307311/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| akkie76 | | | iOS | | |
+| akkie76 | アッキー | はじめてのObservation | iOS | [@akkie76](https://twitter.com/akkiee76) | 準備中 |
 | Kubode | | | Android | | |
 | yuu | うえちょ/上原悠暉 | HealthKit と Motion&Fitness の許可状態で四苦八苦した話（仮） | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
 | mthiroshi | | | Android | | |
