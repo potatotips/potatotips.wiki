@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/307311/
 | tatsuya_hayashi_752 | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
 | fumiyasac | | | iOS | | |
-| tomorrowkey | | | Android | | |
+| tomorrowkey | とぅもろうきー / 山下 智樹 | Strong Skipping Mode をはじめよう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 
 
 
