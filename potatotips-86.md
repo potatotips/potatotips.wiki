@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/307311/
 |------|-----|------|------|------|------|
 | akkie76 | アッキー | はじめてのObservation（仮） | iOS | [@akkie76](https://twitter.com/akkiee76) | 準備中 |
 | Kubode | | | Android | | |
-| yuu | uetyo / 上原悠暉 | HealthKit と Motion&Fitness の許可状態で四苦八苦した話（仮） | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
+| yuu | uetyo / 上原悠暉 | HealthKit と CoreMotion の許可状態で四苦八苦した話（仮） | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
 | mthiroshi | ムトウヒロシ / 武藤寛 | flutter_secure_storage と Android バックアップ設定の注意点  | Android | [@mthiroshi_4o](https://twitter.com/mthiroshi_4o) | 準備中 |
 | tsuboyan | つぼやん/大坪 敦 | LiveActivity 対応した話 (仮) | iOS | [@tsuboyan5](https://twitter.com/tsuboyan5) | 準備中 |
 | umsys_ | 内山雅由 | Gemini APIを使ってAIアプリを作ってみた話 | Android | [@umsys_](https://twitter.com/umsys_) | 準備中 |
