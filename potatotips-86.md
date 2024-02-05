@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/307311/
 | tsuboyan | つぼやん/大坪 敦 | LiveActivity 対応した話 (仮) | iOS | [@tsuboyan5](https://twitter.com/tsuboyan5) | 準備中 |
 | umsys_ | | | Android | | |
 | tatsuya_hayashi_752 | 林達也 | SwiftLint にコントリビュートする | iOS | [@_swiftty](https://twitter.com/_swiftty) | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | かんばら けんいち| UX Improvements on Flutter Apps Part 1| Android | [@korodroid](https://twitter.com/korodroid) | |
 | fumiyasac | ふみや/酒井文也 | Overviewing　TCA v1.7 & Back and forth with MVVM | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | tomorrowkey | とぅもろうきー / 山下 智樹 | Strong Skipping Mode をはじめよう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 
