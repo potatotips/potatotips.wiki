@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/307311/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| akkie76 | アッキー | はじめてのObservation（仮） | iOS | [@akkie76](https://twitter.com/akkiee76) | 準備中 |
+| akkie76 | アッキー | Observationではじめる値監視 | iOS | [@akkie76](https://twitter.com/akkiee76) | [SpeakerDeck](https://speakerdeck.com/akkie76/observationdehazimeruzhi-jian-shi) |
 | Kubode | | | Android | | |
 | yuu | uetyo / 上原悠暉 | HealthKit と CoreMotion の許可状態で四苦八苦した話（仮） | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
 | mthiroshi | ムトウヒロシ / 武藤寛 | flutter_secure_storage と Android バックアップ設定の注意点  | Android | [@mthiroshi_4o](https://twitter.com/mthiroshi_4o) | 準備中 |
