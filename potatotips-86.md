@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/307311/
 | umsys_ | 内山雅由 | Gemini APIを使ってAIアプリを作ってみた話 | Android | [@umsys_](https://twitter.com/umsys_) | 準備中 |
 | tatsuya_hayashi_752 | 林達也 | SwiftLint にコントリビュートする | iOS | [@_swiftty](https://twitter.com/_swiftty) | |
 | Kenichi Kambara | かんばら けんいち| UX Improvements on Flutter Apps Part 1| Android | [@korodroid](https://twitter.com/korodroid) | |
-| fumiyasac | ふみや/酒井文也 | Overviewing　TCA v1.7 & Back and forth with MVVM | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
+| fumiyasac | ふみや/酒井文也 | Overviewing TCA v1.7 & Back and forth with MVVM | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | WIP |
 | tomorrowkey | とぅもろうきー / 山下 智樹 | Strong Skipping Mode をはじめよう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 
 
