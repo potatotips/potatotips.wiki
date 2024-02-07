@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/307311/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | akkie76 | アッキー | Observationではじめる値監視 | iOS | [@akkie76](https://twitter.com/akkiee76) | [SpeakerDeck](https://speakerdeck.com/akkie76/observationdehazimeruzhi-jian-shi) |
-| Kubode | くぼで | K2への完全移行結果 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | 準備中 |
+| Kubode | くぼで | K2への完全移行結果 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | [SpeakerDeck](https://speakerdeck.com/kubode/results-of-complete-migration-to-k2) |
 | yuu | uetyo / 上原悠暉 | HealthKit と CoreMotion の権限で四苦八苦した話 | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
 | mthiroshi | ムトウヒロシ / 武藤寛 | flutter_secure_storage と Android バックアップ設定の注意点  | Android | [@mthiroshi_4o](https://twitter.com/mthiroshi_4o) | 準備中 |
 | tsuboyan | つぼやん/大坪 敦 | Live Activity でアプリの利用体験を向上させよう！ | iOS | [@tsuboyan5](https://twitter.com/tsuboyan5) | 準備中 |
