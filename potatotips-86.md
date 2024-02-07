@@ -24,6 +24,7 @@ https://potatotips.connpass.com/event/307311/
 | Kenichi Kambara | かんばら けんいち| UX Improvements on Flutter Apps Part 1| Android | [@korodroid](https://twitter.com/korodroid) | |
 | fumiyasac | ふみや/酒井文也 | Overviewing TCA v1.7 & Back and forth with MVVM | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [資料はこちら](https://speakerdeck.com/fumiyasac0921/overviewing-tca-v1-dot-7-and-back-and-forth-with-mvvm) |
 | tomorrowkey | とぅもろうきー / 山下 智樹 | Strong Skipping Mode をはじめよう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
+| yoshitaka | ヨシタカ | SwiftDataのiCloud対応 | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | |
 
 
 
