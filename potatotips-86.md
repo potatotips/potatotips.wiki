@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/307311/
 | yuu | uetyo / 上原悠暉 | HealthKit と CoreMotion の権限で四苦八苦した話 | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
 | mthiroshi | ムトウヒロシ / 武藤寛 | flutter_secure_storage と Android バックアップ設定の注意点  | Android | [@mthiroshi_4o](https://twitter.com/mthiroshi_4o) | 準備中 |
 | tsuboyan | つぼやん/大坪 敦 | Live Activity でアプリの利用体験を向上させよう！ | iOS | [@tsuboyan5](https://twitter.com/tsuboyan5) | 準備中 |
-| umsys_ | 内山雅由 | Gemini APIを使ってAIアプリを作ってみた話 | Android | [@umsys_](https://twitter.com/umsys_) | 準備中 |
+| umsys_ | うちやままさよし/内山雅由 | Gemini APIを使ってみよう | Android | [@umsys_](https://twitter.com/umsys_) | 準備中 |
 | tatsuya_hayashi_752 | 林達也 | SwiftLint にコントリビュートする | iOS | [@_swiftty](https://twitter.com/_swiftty) | |
 | Kenichi Kambara | かんばら けんいち| UX Improvements on Flutter Apps Part 1| Android | [@korodroid](https://twitter.com/korodroid) | |
 | fumiyasac | ふみや/酒井文也 | Overviewing TCA v1.7 & Back and forth with MVVM | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [資料はこちら](https://speakerdeck.com/fumiyasac0921/overviewing-tca-v1-dot-7-and-back-and-forth-with-mvvm) |
