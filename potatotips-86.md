@@ -24,7 +24,7 @@ https://potatotips.connpass.com/event/307311/
 | tatsuya_hayashi_752 | 林達也 | SwiftLint にコントリビュートする | iOS | [@_swiftty](https://twitter.com/_swiftty) | [SpeakerDeck](https://speakerdeck.com/swiftty/swiftlint-nikontorihiyutosuru) |
 | Kenichi Kambara | かんばら けんいち| UX Improvements on Flutter Apps Part 1| Android | [@korodroid](https://twitter.com/korodroid) | |
 | fumiyasac | ふみや/酒井文也 | Overviewing TCA v1.7 & Back and forth with MVVM | iOS | [@fumiyasac](https://twitter.com/fumiyasac) | [資料はこちら](https://speakerdeck.com/fumiyasac0921/overviewing-tca-v1-dot-7-and-back-and-forth-with-mvvm) |
-| tomorrowkey | とぅもろうきー / 山下 智樹 | Strong Skipping Mode をはじめよう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
+| tomorrowkey | とぅもろうきー / 山下 智樹 | Strong Skipping Mode をはじめよう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | [SpeakerDeck](https://speakerdeck.com/tomorrowkey/strong-skipping-modewohazimeyou) |
 
 
 
