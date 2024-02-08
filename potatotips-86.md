@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/307311/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| yoshitaka | ヨシタカ | SwiftDataのiCloud対応 | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | |
+| yoshitaka | ヨシタカ | SwiftDataのiCloud対応 | iOS | [@os_yoshi](https://twitter.com/os_yoshi) | [資料](https://www.docswell.com/s/4109190/Z6Y22X-2024-02-08-093659)|
 | akkie76 | アッキー | Observationではじめる値監視 | iOS | [@akkie76](https://twitter.com/akkiee76) | [SpeakerDeck](https://speakerdeck.com/akkie76/observationdehazimeruzhi-jian-shi) |
 | Kubode | くぼで | K2への完全移行結果 | Android | [@swiz_ard](https://twitter.com/swiz_ard) | [SpeakerDeck](https://speakerdeck.com/kubode/results-of-complete-migration-to-k2) |
 | yuu | uetyo / 上原悠暉 | HealthKit と CoreMotion の権限で四苦八苦した話 | iOS | [@psnzbss](https://twitter.com/psnzbss) | 準備中 |
