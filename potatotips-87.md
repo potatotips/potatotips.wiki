@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/313875/
 | yoppie_x | よっぴー / 前田欣耶 | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| |
 | sugiy | | | iOS | | |
 | tomorrowkey | | | Android | | |
-| Haruhiko Takada | | | iOS | | |
+| 高田 晴彦 | タカダ ハルヒコ | Kotlin Multiplatform の SKIE を導入したら iOS アプリのビルド時間を増やしてしまったので減らしたい話 | iOS | [@tfandkusu](https://twitter.com/tfandkusu) | |
 | Kenichi Kambara | | | Android | | |
 
 
