@@ -14,8 +14,17 @@ https://potatotips.connpass.com/event/313875/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
+| NOT A HOTEL 発表者 | | | iOS | | |
+| NOT A HOTEL 発表者 | | | Android | | |
+| toshi0383 | | | iOS | | |
+| akkie76 | | | Android | | |
+| hiragram | | | iOS | | |
+| yoppie_x | | | Android | | |
+| sugiy | | | iOS | | |
+| tomorrowkey | | | Android | | |
+| Haruhiko Takada | | | iOS | | |
+| Kenichi Kambara | | | Android | | |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
