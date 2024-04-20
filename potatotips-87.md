@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/313875/
 | toshi0383 | | | iOS | | |
 | akkie76 | | | Android | | |
 | hiragram | | | iOS | | |
-| yoppie_x | | | Android | | |
+| yoppie_x | よっぴー / 前田欣耶 | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| |
 | sugiy | | | iOS | | |
 | tomorrowkey | | | Android | | |
 | Haruhiko Takada | | | iOS | | |
