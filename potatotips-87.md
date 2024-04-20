@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/313875/
 |------|-----|------|------|------|------|
 | NOT A HOTEL 発表者 | | | iOS | | |
 | NOT A HOTEL 発表者 | | | Android | | |
-| toshi0383 | | | iOS | | |
+| toshi0383 | としゼロサンハチサン | Custom Layout in SwiftUI sizeThatFits編 | iOS | [@toshi0383](https://twitter.com/toshi0383) | |
 | akkie76 | | | Android | | |
 | hiragram | | | iOS | | |
 | yoppie_x | よっぴー / 前田欣耶 | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| |
