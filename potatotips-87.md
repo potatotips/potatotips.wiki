@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/313875/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| NOT A HOTEL 発表者 | | | iOS | | |
+| 東原 与生 | yoki | （仮）NOT A HOTEL と App Clip | iOS | | |
 | 池永 健一 | イケナガ ケンイチ | ML Kit Document Scannerを導入してみた | Android | | |
 | toshi0383 | としゼロサンハチサン | Custom Layout in SwiftUI sizeThatFits編 | iOS | [@toshi0383](https://twitter.com/toshi0383) | |
 | akkie76 | アッキー | Android15の新機能（仮） | Android | | |
