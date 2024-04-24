@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/313875/
 | sugiy | | | iOS | | |
 | tomorrowkey | | | Android | | |
 | 高田 晴彦 | タカダ ハルヒコ | Kotlin Multiplatform の SKIE を導入したら iOS アプリのビルド時間を増やしてしまったので減らしたい話 | iOS | [@tfandkusu](https://twitter.com/tfandkusu) | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | かんばら けんいち| UX Improvements on Flutter Apps Part 3| Android | [@korodroid](https://twitter.com/korodroid) | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
