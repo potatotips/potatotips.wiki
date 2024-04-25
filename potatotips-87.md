@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/313875/
 | 池永 健一 | イケナガ ケンイチ | ML Kit Document Scannerを導入してみた | Android | [@pikehachi](https://twitter.com/pikehachi) | |
 | toshi0383 | としゼロサンハチサン | Sheets API使ってみた | iOS | [@toshi0383](https://twitter.com/toshi0383) | |
 | akkie76 | アッキー | App Targeting Android 15 Overview | Android | | |
-| hiragram | ひらぐらむ | | iOS | XcodeCloudをチームに導入して何がどうなったか | [@hiragram](https://twitter.com/hiragram) |
+| hiragram | ひらぐらむ |　XcodeCloudをチームに導入して何がどうなったか | iOS | [@hiragram](https://twitter.com/hiragram) |  |
 | yoppie_x | よっぴー / 前田欣耶 | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| |
 | sugiy | | | iOS | | |
 | tomorrowkey | トゥモローキー | Gradle Build Scanを使ってビルドのことを知ろう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
