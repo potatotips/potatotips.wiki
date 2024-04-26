@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/313875/
 | yoppie_x | よっぴー | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| [Speaker Deck](https://speakerdeck.com/yoppie/ampertofleetwoshi-tutaandroidapuri)　|
 | sugiy | すぎー | SwiftUIで本のUIにチャレンジしてみた！ | iOS | [@u5_03](https://twitter.com/u5_03) | [SlideShare](https://www.slideshare.net/slideshow/swiftuiuipotatotips-87-iosandroidtips-20240426-in-not-a-hotel/267547086), [Blog](https://ulog.sugiy.com/swiftui-book-ui-challenge/) |
 | tomorrowkey | トゥモローキー | Gradle Build Scanを使ってビルドのことを知ろう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | [Speaker Deck](https://speakerdeck.com/tomorrowkey/gradle-build-scanwoshi-tutebirudonokotowozhi-rou-potatotips-number-87) |
-| 高田 晴彦 | タカダ ハルヒコ | Kotlin Multiplatform の SKIE を導入したら iOS アプリのビルド時間を増やしてしまったので減らしたい話 | iOS | [@tfandkusu](https://twitter.com/tfandkusu) | |
+| 高田 晴彦 | タカダ ハルヒコ | Kotlin Multiplatform の SKIE を導入したら iOS アプリのビルド時間を増やしてしまったので減らしたい話 | iOS | [@tfandkusu](https://twitter.com/tfandkusu) | [Slide](https://www.docswell.com/s/tfandkusu/K1JDJ8-SKIE) |
 | Kenichi Kambara | かんばら けんいち| UX Improvements on Flutter Apps Part 3| Android | [@korodroid](https://twitter.com/korodroid) | |
 
 
