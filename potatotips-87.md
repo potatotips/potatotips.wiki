@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/313875/
 | toshi0383 | としゼロサンハチサン | Sheets API使ってみた | iOS | [@toshi0383](https://twitter.com/toshi0383) | |
 | akkie76 | あっきー | App Targeting Android 15 Overview | Android | | [Speaker Deck](https://speakerdeck.com/akkie76/app-targeting-android-15-overview?slide=8) |
 | hiragram | ひらぐらむ | XcodeCloudをチームに導入して何がどうなったか | iOS | [@hiragram](https://twitter.com/hiragram) |  |
-| yoppie_x | よっぴー / 前田欣耶 | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| [Speaker Deck](https://speakerdeck.com/yoppie/ampertofleetwoshi-tutaandroidapuri)　|
+| yoppie_x | よっぴー | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| [Speaker Deck](https://speakerdeck.com/yoppie/ampertofleetwoshi-tutaandroidapuri)　|
 | sugiy | すぎー | SwiftUIで本のUIにチャレンジしてみた！ | iOS | [@u5_03](https://twitter.com/u5_03) | [SlideShare](https://www.slideshare.net/slideshow/swiftuiuipotatotips-87-iosandroidtips-20240426-in-not-a-hotel/267547086) |
 | tomorrowkey | トゥモローキー | Gradle Build Scanを使ってビルドのことを知ろう | Android | [@tomorrowkey](https://twitter.com/tomorrowkey) | |
 | 高田 晴彦 | タカダ ハルヒコ | Kotlin Multiplatform の SKIE を導入したら iOS アプリのビルド時間を増やしてしまったので減らしたい話 | iOS | [@tfandkusu](https://twitter.com/tfandkusu) | |
