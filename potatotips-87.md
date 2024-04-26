@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/313875/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| 東原 与生 | yoki | （仮）NOT A HOTEL と App Clip | iOS | | |
+| 東原 与生 | yoki | （仮）NOT A HOTELアプリでApp Clipを試してみた | iOS | | |
 | 池永 健一 | イケナガ ケンイチ | ML Kit Document Scannerを導入してみた | Android | [@pikehachi](https://twitter.com/pikehachi) | |
 | toshi0383 | としゼロサンハチサン | Sheets API使ってみた | iOS | [@toshi0383](https://twitter.com/toshi0383) | |
 | akkie76 | アッキー | App Targeting Android 15 Overview | Android | | |
