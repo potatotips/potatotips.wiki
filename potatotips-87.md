@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/313875/
 | 東原 与生 | yoki | （仮）NOT A HOTELアプリでApp Clipを試してみた | iOS | | |
 | 池永 健一 | イケナガ ケンイチ | ML Kit Document Scannerを導入してみた | Android | [@pikehachi](https://twitter.com/pikehachi) | |
 | toshi0383 | としゼロサンハチサン | Sheets API使ってみた | iOS | [@toshi0383](https://twitter.com/toshi0383) | |
-| akkie76 | アッキー | App Targeting Android 15 Overview | Android | | |
+| akkie76 | あっきー | App Targeting Android 15 Overview | Android | | [Speaker Deck](https://speakerdeck.com/akkie76/app-targeting-android-15-overview?slide=8) |
 | hiragram | ひらぐらむ | XcodeCloudをチームに導入して何がどうなったか | iOS | [@hiragram](https://twitter.com/hiragram) |  |
 | yoppie_x | よっぴー / 前田欣耶 | AmperとFleetを使ったAndroidアプリ　| Android | [@yoppie_x](https://twitter.com/yoppie_x)　| |
 | sugiy | | | iOS | | |
