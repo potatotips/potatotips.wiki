@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/313875/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | 東原 与生 | yoki | NOT A HOTELアプリApp Clip化チャレンジ | iOS | | |
-| 池永 健一 | イケナガ ケンイチ | ML Kit Document Scannerを導入してみた | Android | [@pikehachi](https://twitter.com/pikehachi) | |
+| 池永 健一 | イケナガ ケンイチ | ML Kit Document Scannerを導入してみた | Android | [@pikehachi](https://twitter.com/pikehachi) | https://speakerdeck.com/pike8/introduce-ml-kit-document-scanner |
 | toshi0383 | としゼロサンハチサン | Sheets API使ってみた | iOS | [@toshi0383](https://twitter.com/toshi0383) |[Speaker Deck](https://speakerdeck.com/toshi0383/sheets-apishi-tutemita) |
 | akkie76 | あっきー | App Targeting Android 15 Overview | Android | | [Speaker Deck](https://speakerdeck.com/akkie76/app-targeting-android-15-overview?slide=8) |
 | hiragram | ひらぐらむ | XcodeCloudをチームに導入して何がどうなったか | iOS | [@hiragram](https://twitter.com/hiragram) |  |
