@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/320867/
 | ojun |||iOS ||
 | fumiyasac ||| iOS ||
 | しみず ||| Android ||
-| Haruhiko Takada ||| Android ||
+| 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) |
 | kako_351 ||| Android ||
 | ひなりん / Hina Nakahira ||| Android ||
 
