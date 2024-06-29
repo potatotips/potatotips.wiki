@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/320867/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | yamaken ||| iOS ||
-| akkiee76 | あっきー | WWDC2024現地参戦してきました！ |iOS |  | |
+| akkiee76 | あっきー | Translation API Overview |iOS |  | |
 | ojun |||iOS ||
 | fumiyasac ||| iOS ||
 | しみず ||| Android ||
