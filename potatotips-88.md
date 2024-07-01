@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/320867/
 | fumiyasac | | | iOS | | |
 | ひなりん / Hina Nakahira | | | Android | | |
 | ojun | | | iOS | | |
-| kako_351 | | | Android | | |
+| kako_351 | かこ | Play Billing Library 7.0.0 変更点まとめ | Android | [@kako_351](https://twitter.com/kako_351) | |
 
 
 
