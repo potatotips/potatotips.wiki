@@ -14,6 +14,8 @@ https://potatotips.connpass.com/event/320867/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
+| 主催枠 | | | iOS | | |
+| 主催枠 | | | Android | | |
 | akkiee76 | あっきー | Translation API Overview |iOS |  | |
 | 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
 | yamaken | | | iOS | | |
