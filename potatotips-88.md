@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/320867/
 | 主催枠 | | | Android | | |
 | akkiee76 | あっきー | Translation API Overview |iOS |  | |
 | 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
-| yamaken | | | iOS | | |
+| yamaken | やまけん| 意外と知らないXcodeの機能 | iOS | | |
 | しみず | | | Android | | |
 | fumiyasac | | | iOS | | |
 | ひなりん / Hina Nakahira | | | Android | | |
