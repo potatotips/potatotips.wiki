@@ -14,14 +14,16 @@ https://potatotips.connpass.com/event/320867/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| yamaken ||| iOS ||
 | akkiee76 | あっきー | Translation API Overview |iOS |  | |
-| ojun |||iOS ||
-| fumiyasac ||| iOS ||
-| しみず ||| Android ||
-| 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) |
-| kako_351 ||| Android ||
-| ひなりん / Hina Nakahira ||| Android ||
+| 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
+| yamaken | | | iOS | | |
+| しみず | | | Android | | |
+| fumiyasac | | | iOS | | |
+| ひなりん / Hina Nakahira | | | Android | | |
+| ojun | | | iOS | | |
+| kako_351 | | | Android | | |
+
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
