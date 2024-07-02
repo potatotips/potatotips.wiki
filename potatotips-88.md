@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/320867/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| 主催枠 | | | iOS | | |
+| nekowen | ネコウェン　| | iOS | [@n3k0w3n](https://x.com/n3k0w3n) | |
 | 主催枠 | やまとん | | Android | [@day_craft](https://twitter.com/day_craft)| |
 | akkiee76 | あっきー | Translation API Overview |iOS |  | |
 | 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
