@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/320867/
 | akkiee76 | あっきー | Translation API Overview |iOS |  | |
 | 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
 | yamaken | やまけん| Xcodeの意外と知られてない機能 | iOS | [@yamakentoc](https://x.com/yamakentoc) | |
-| しみず | | | Android | Kotlin Multiplatformでのリソース共有について | [omooooori432](https://x.com/omooooori432) |
+| しみず | りょぴ | Kotlin Multiplatformでのリソース共有について | Android | [omooooori432](https://x.com/omooooori432) | |
 | fumiyasac | | | iOS | | |
 | ひなりん / Hina Nakahira | | | Android | | |
 | ojun | | | iOS | | |
