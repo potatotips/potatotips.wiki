@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/320867/
 | 高田 晴彦|タカダ ハルヒコ| ユーザ行動分析のためのイベント送信における iOS / Android 間の実装差異を防ぐオーバーレイデバッグ表示機能の紹介 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
 | yamaken | やまけん| Xcodeの意外と知られてない機能 | iOS | [@yamakentoc](https://x.com/yamakentoc) | |
 | しみず | りょぴ | Kotlin Multiplatformでのリソース共有について | Android | [omooooori432](https://x.com/omooooori432) | https://www.slideshare.net/slideshow/kotlin-multiplatform-potatotips-88-ios-android-tips-2024-07-04/270064247 |
-| fumiyasac | | | iOS | | |
+| fumiyasac |　ふみや | swift-testingはじめました | iOS | [@fumiyasac](https://x.com/fumiyasac) | [登壇資料]　(https://speakerdeck.com/fumiyasac0921/nimblekaranozhi-kihuan-enozui-chu-no-bu) |
 | ひなりん / Hina Nakahira | | | Android | | |
 | ojun | | | iOS | | |
 | kako_351 | かこ | Play Billing Library 7.0.0 変更点まとめ | Android | [@kako_351](https://twitter.com/kako_351) | |
