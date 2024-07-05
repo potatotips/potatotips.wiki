@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/320867/
 | しみず | りょぴ | Kotlin Multiplatformでのリソース共有について | Android | [omooooori432](https://x.com/omooooori432) | [登壇資料](https://www.slideshare.net/slideshow/kotlin-multiplatform-potatotips-88-ios-android-tips-2024-07-04/270064247) |
 | fumiyasac |ふみや　| swift-testingはじめました | iOS | [@fumiyasac](https://x.com/fumiyasac) | [登壇資料](https://speakerdeck.com/fumiyasac0921/nimblekaranozhi-kihuan-enozui-chu-no-bu) |
 | ひなりん / Hina Nakahira | | | Android | | |
-| ojun | Xcode 16の`PreviewModifier`と`@Previewable`を活用した効率的なプレビュー環境の構築 | [@ojun_9](https://twitter.com/ojun_9) | iOS | | |
+| ojun | おじゅん | Xcode 16の`PreviewModifier`と`@Previewable`を活用した効率的なプレビュー環境の構築 | iOS | [@ojun_9](https://twitter.com/ojun_9) | |
 | kako_351 | かこ | Play Billing Library 7.0.0 変更点まとめ | Android | [@kako_351](https://twitter.com/kako_351) | |
 
 
