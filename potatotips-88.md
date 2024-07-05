@@ -23,7 +23,7 @@ https://potatotips.connpass.com/event/320867/
 | fumiyasac |ふみや　| swift-testingはじめました | iOS | [@fumiyasac](https://x.com/fumiyasac) | [登壇資料](https://speakerdeck.com/fumiyasac0921/nimblekaranozhi-kihuan-enozui-chu-no-bu) |
 | ひなりん / Hina Nakahira |ひなりん|KMPでもRetrofitっぽくAPI通信がしたい！ | Android |[@soleil_colza_](https://x.com/soleil_colza_)| |
 | ojun | おじゅん | Xcode 16の`PreviewModifier`と`@Previewable`を活用した効率的なプレビュー環境の構築 | iOS | [@ojun_9](https://twitter.com/ojun_9) | |
-| kako_351 | かこ | Play Billing Library 7.0.0 変更点まとめ | Android | [@kako_351](https://twitter.com/kako_351) | |
+| kako_351 | かこ | Play Billing Library 7.0.0 変更点まとめ | Android | [@kako_351](https://twitter.com/kako_351) | [登壇資料](https://speakerdeck.com/kako351/play-billing-library-7-dot-0-0-bian-geng-dian-matome-at-potatotips-number-88) |
 
 
 
