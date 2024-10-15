@@ -16,6 +16,7 @@ https://potatotips.connpass.com/event/331173/
 |------|-----|------|------|------|------|
 | foo | フー | ぼくのLT | iOS | @example | |
 | dsxsxsxs | デスクス | SwiftSyntaxでUIKitとSwiftUIの使用率を完璧に計測できちゃう件について | iOS | @dsxsxsxs | WIP |
+| dokozon0 |どこぞの |どこぞのLT | iOS | @dokozon0| |
 | bar | やまだ | やまだのLT | Android |  | |
 | トニオ | とにお | Android 15 でアクションバー表示時にステータスバーが白くなってしまう問題について | Android | @tonionagauzzi | 作成中 |
 
