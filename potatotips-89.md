@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/331173/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
+| Sugiy | すぎー | Kanagawa.swiftのWebページをIgniteで作ってみた！ | iOS | [@u5_03](https://twitter.com/u5_03) | [Kanagawa.swiftのWebページをIgniteで作ってみた！](https://ulog.sugiy.com/ignite-kanagawa-swift/) |
 | dsxsxsxs | デスクス | SwiftSyntaxでUIKitとSwiftUIの使用率を完璧に計測できちゃう件について | iOS | @dsxsxsxs | WIP |
 | dokozon0 |どこぞの |どこぞのLT | iOS | @dokozon0| |
 | くどかい |くどかい | | iOS | @kudokai00 | wip |
