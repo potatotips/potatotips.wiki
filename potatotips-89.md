@@ -21,6 +21,7 @@ https://potatotips.connpass.com/event/331173/
 | トニオ | とにお | Android 15 でアクションバー表示時にステータスバーが白くなってしまう問題について | Android | @tonionagauzzi | 作成中 |
 | tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | WIP |
 |まっつ|まっつ|Figma APIつかってみた|Android|@mattukouta|WIP|
+|yamaken|やまけん|Pathのあまり知られてない部分を知る|iOS|@yamakentoc|WIP|
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
