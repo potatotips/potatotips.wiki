@@ -15,14 +15,15 @@ https://potatotips.connpass.com/event/331173/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Sugiy | すぎー | Kanagawa.swiftのWebページをIgniteで作ってみた！ | iOS | [@u5_03](https://twitter.com/u5_03) | [Kanagawa.swiftのWebページをIgniteで作ってみた！](https://ulog.sugiy.com/ignite-kanagawa-swift/) |
-| dsxsxsxs | デスクス | SwiftSyntaxでUIKitとSwiftUIの使用率を完璧に計測できちゃう件について | iOS | @dsxsxsxs | WIP |
-| dokozon0 |どこぞの | Cursorでアプリ創ってみよ | iOS | @dokozon0| |
-| くどかい |くどかい | Universal Linksの実装方法と陥りがちな罠 | iOS | @kudokai00 | wip |
-|yamaken|やまけん|Pathのあまり知られてない部分を知る|iOS|@yamakentoc|WIP|
 | トニオ | とにお | Android 15 でアクションバー表示時にステータスバーが白くなってしまう問題について | Android | @tonionagauzzi | 作成中 |
-| tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | WIP |
+| dsxsxsxs | デスクス | SwiftSyntaxでUIKitとSwiftUIの使用率を完璧に計測できちゃう件について | iOS | @dsxsxsxs | WIP |
 |まっつ|まっつ|Figma APIつかってみた|Android|@mattukouta|WIP|
+| dokozon0 |どこぞの | Cursorでアプリ創ってみよ | iOS | @dokozon0| |
+| tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | WIP |
+|yamaken|やまけん|Pathのあまり知られてない部分を知る|iOS|@yamakentoc|WIP|
 |rmakiyama|まきやま|KMPプロジェクトのDI事例|Android|@_rmakiyama|WIP|
+| くどかい |くどかい | Universal Linksの実装方法と陥りがちな罠 | iOS | @kudokai00 | wip |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
