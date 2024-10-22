@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/331173/
 | tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | WIP |
 |yamaken|やまけん|Pathのあまり知られてない部分を知る|iOS|@yamakentoc|WIP|
 |rmakiyama|まきやま|KMPプロジェクトのDI事例|Android|@_rmakiyama|WIP|
-| くどかい |くどかい | Universal Linksの実装方法と陥りがちな罠 | iOS | @kudokai00 | wip |
+| くどかい |くどかい | Universal Linksの実装方法と陥りがちな罠 | iOS | [@kudokai00](https://x.com/kudokai00) | [Universal Linksの実装方法と陥りがちな罠](https://speakerdeck.com/kaitokudou/universal-linksnoshi-zhuang-fang-fa-toxian-rigatinamin) |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
