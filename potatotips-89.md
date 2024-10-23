@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/331173/
 | dsxsxsxs | デスクス | SwiftSyntaxでUIKitとSwiftUIの使用率を完璧に計測できちゃう件について | iOS | @dsxsxsxs | WIP |
 |まっつ|まっつ|Figma APIつかってみた|Android|@mattukouta|WIP|
 | dokozon0 |どこぞの | Cursorでアプリ創ってみよ | iOS | @dokozon0| |
-| tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | ["ちゃんと"アクセシビリティ対応してみた](https://www.slideshare.net/secret/v6B5fqEGZuUhdL) |
+| tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | ["ちゃんと"アクセシビリティ対応してみた](https://speakerdeck.com/tepi/tiyantoakusesibiriteidui-ying-sitemita) |
 |yamaken|やまけん|Pathのあまり知られてない部分を知る|iOS|@yamakentoc|WIP|
 |rmakiyama|まきやま|KMPプロジェクトのDI事例|Android|@_rmakiyama|WIP|
 | くどかい |くどかい | Universal Linksの実装方法と陥りがちな罠 | iOS | [@kudokai00](https://x.com/kudokai00) | [Universal Linksの実装方法と陥りがちな罠](https://speakerdeck.com/kaitokudou/universal-linksnoshi-zhuang-fang-fa-toxian-rigatinamin) |
