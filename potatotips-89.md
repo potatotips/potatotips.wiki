@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/331173/
 | トニオ | とにお | Android 15 でアクションバー表示時にステータスバーが白くなってしまう問題について | Android | @tonionagauzzi | 作成中 |
 | dsxsxsxs | デスクス | SwiftSyntaxでUIKitとSwiftUIの使用率を完璧に計測できちゃう件について | iOS | @dsxsxsxs | WIP |
 |まっつ|まっつ|Figma APIつかってみた|Android|@mattukouta|WIP|
-| dokozon0 |どこぞの | Cursorでアプリ創ってみよ | iOS | @dokozon0| |
+| dokozon0 |どこぞの| Cursorでアプリ創ってみよ | iOS | @dokozon0|[Cursorでアプリ創ってみよ！](https://speakerdeck.com/dokozon0/cursordeapurichuang-ro)|
 | tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | ["ちゃんと"アクセシビリティ対応してみた](https://speakerdeck.com/tepi/tiyantoakusesibiriteidui-ying-sitemita) |
 |yamaken|やまけん|Pathのあまり知られてない部分を知る|iOS|@yamakentoc|WIP|
 |rmakiyama|まきやま|KMPプロジェクトのDI事例|Android|@_rmakiyama|WIP|
