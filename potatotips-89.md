@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/331173/
 | dokozon0 |どこぞの| Cursorでアプリ創ってみよ | iOS | [@dokozon0](https://twitter.com/dokozon0)|[Cursorでアプリ創ってみよ！](https://speakerdeck.com/dokozon0/cursordeapurichuang-ro)|
 | tepi | てぴ | "ちゃんと"アクセシビリティ対応やってみた | Android |  | ["ちゃんと"アクセシビリティ対応してみた](https://speakerdeck.com/tepi/tiyantoakusesibiriteidui-ying-sitemita) |
 |yamaken|やまけん|Pathのあまり知られてない部分を知る|iOS|@yamakentoc|WIP|
-|rmakiyama|まきやま|KMPプロジェクトでマニュアルDIを使う選択|Android|[@_rmakiyama](https://x.com/_rmakiyama)|WIP|
+|rmakiyama|まきやま|KMPプロジェクトでマニュアルDIを使う選択|Android|[@_rmakiyama](https://x.com/_rmakiyama)|[KMPプロジェクトでマニュアルDIを使う選択](https://speakerdeck.com/rmakiyama/manual-dependency-injection-in-kmp)|
 | くどかい |くどかい | Universal Linksの実装方法と陥りがちな罠 | iOS | [@kudokai00](https://x.com/kudokai00) | [Universal Linksの実装方法と陥りがちな罠](https://speakerdeck.com/kaitokudou/universal-linksnoshi-zhuang-fang-fa-toxian-rigatinamin) |
 
 
