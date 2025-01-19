@@ -16,6 +16,8 @@ https://potatotips.connpass.com/event/341264/
 |------|-----|------|------|------|------|
 | foo | フー | ぼくのLT | iOS | @example | |
 | bar | やまだ | やまだのLT | Android |  | |
+| 高田 晴彦 | タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → ネイティブ → Flutter になってしまう場合の技術選定事例 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
