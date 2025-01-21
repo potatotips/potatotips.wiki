@@ -14,9 +14,13 @@ https://potatotips.connpass.com/event/341264/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
 | 高田 晴彦 | タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → ネイティブ → Flutter になってしまう場合の技術選定事例 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
+| hiragram | | | iOS | | |
+| fumiyasac | | | Android | | |
+| takuya_osawa | | | iOS | | |
+| shirataki | | | Android | | |
+| 佐藤タケシ | | | iOS | | |
+
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
