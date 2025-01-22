@@ -20,8 +20,7 @@ https://potatotips.connpass.com/event/341264/
 | takuya_osawa | オオサワ タクヤ | SwiftUIで単方向アーキテクチャを導入して得られた成果 | iOS |[t_osawa_009](https://x.com/t_osawa_009) | |
 | shirataki | | | Android | | |
 | 佐藤タケシ | | | iOS | | |
-
-
+| yamaken | | | iOS | | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
