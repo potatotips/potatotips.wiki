@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/341264/
 | hiragram | | | iOS | | |
 | fumiyasac | | | Android | | |
 | takuya_osawa | オオサワ タクヤ | SwiftUIで単方向アーキテクチャを導入して得られた成果 | iOS |[t_osawa_009](https://x.com/t_osawa_009) | |
-| shirataki | シラタキ | 9-patchで画像の一部分を伸縮させる | Android | | |
+| shirataki | シラタキ | 9-patchで画像の一部分を伸縮させる | Android | [shirataki707](https://x.com/shirataki707) | |
 | 佐藤タケシ | サトウ タケシ|まさかのバグ！SwiftUIプレビューでハマった国際化対応の落とし穴 | iOS |[hatakenokakashi](https://x.com/hatakenokakashi) | |
 | yamaken | | | iOS | | |
 
