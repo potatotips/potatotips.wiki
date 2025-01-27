@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/341264/
 | takuya_osawa | オオサワ タクヤ | SwiftUIで単方向アーキテクチャを導入して得られた成果 | iOS |[t_osawa_009](https://x.com/t_osawa_009) | |
 | shirataki | シラタキ | 9-patchで画像の一部分を伸縮させる | Android | [shirataki707](https://x.com/shirataki707) | |
 | 佐藤タケシ | サトウ タケシ|まさかのバグ！SwiftUIプレビューでハマった国際化対応の落とし穴 | iOS |[hatakenokakashi](https://x.com/hatakenokakashi) | |
-| yamaken | | | iOS | | |
+| yamaken | ヤマケン | マルチプラットフォーム系はSkipで良さそうな話 | iOS | [@yamakentoc](https://x.com/yamakentoc) | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
