@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/341264/
 |------|-----|------|------|------|------|
 | 高田 晴彦 | タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → ネイティブ → Flutter になってしまう場合の技術選定事例 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
 | hiragram | ヒラグラム | iOSアプリの定期リリースとそのための自動化で得られた効果 | iOS | [hiragram](https://x.com/hiragram) | |
-| fumiyasac | フミヤ | iOS/Android間でUI実装を近づけるヒントと道標 | Android | [fumiyasac](https://x.com/fumiyasac) | |
+| fumiyasac | フミヤ | iOS/Android間でUI実装を近づけるヒントと道標 | Android | [fumiyasac](https://x.com/fumiyasac) | [iOS/Android間でUI実装を近づけるヒントと道標](https://speakerdeck.com/fumiyasac0921/androidjian-deuishi-zhuang-wojin-dukeruhintotodao-biao) |
 | takuya_osawa | オオサワ タクヤ | SwiftUIで単方向アーキテクチャを導入して得られた成果 | iOS |[t_osawa_009](https://x.com/t_osawa_009) | [SwiftUIで単方向アーキテクチャを導入して得られた成果](https://speakerdeck.com/takuyaosawa/swiftuitedan-fang-xiang-akitekutiyawodao-ru-sitede-raretacheng-guo) |
 | Kuu | くぅ | DevContainerでリモートビルドの夢を見たかった...(スポンサーLT) | Android | [fumiya-kume](https://x.com/fumiya-kume) | |
 | shirataki | シラタキ | 9-patchで画像の一部分を伸縮させる | Android | [shirataki707](https://x.com/shirataki707) | |
