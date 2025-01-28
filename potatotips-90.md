@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/341264/
 | hiragram | ヒラグラム | iOSアプリの定期リリースとそのための自動化で得られた効果 | iOS | [hiragram](https://x.com/hiragram) | |
 | fumiyasac | フミヤ | iOS/Android間でUI実装を近づけるヒントと道標 | Android | [fumiyasac](https://x.com/fumiyasac) | |
 | takuya_osawa | オオサワ タクヤ | SwiftUIで単方向アーキテクチャを導入して得られた成果 | iOS |[t_osawa_009](https://x.com/t_osawa_009) | |
-| Kuu | くぅ | DevContainerでリモートビルドの夢を見たかった... | Android | [fumiya-kume](https://x.com/fumiya-kume) | |
+| Kuu | くぅ | DevContainerでリモートビルドの夢を見たかった...(スポンサーLT) | Android | [fumiya-kume](https://x.com/fumiya-kume) | |
 | shirataki | シラタキ | 9-patchで画像の一部分を伸縮させる | Android | [shirataki707](https://x.com/shirataki707) | |
 | 佐藤タケシ | サトウ タケシ|まさかのバグ！SwiftUIプレビューでハマった国際化対応の落とし穴 | iOS |[hatakenokakashi](https://x.com/hatakenokakashi) | |
 | tofu |  | （直前でのご参加でしたので間に合えばで是非ご発表お願いします） | Android | |
