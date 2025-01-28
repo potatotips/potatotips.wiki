@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/341264/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | 高田 晴彦 | タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → ネイティブ → Flutter になってしまう場合の技術選定事例 | Android | [@tfandkusu](https://x.com/tfandkusu) | |
-| hiragram | | | iOS | | |
+| hiragram | ヒラグラム | iOSアプリの定期リリースとそのための自動化で得られた効果 | iOS | [hiragram](https://x.com/hiragram) | |
 | fumiyasac | フミヤ | iOS/Android間でUI実装を近づけるヒントと道標 | Android | [fumiyasac](https://x.com/fumiyasac) | |
 | takuya_osawa | オオサワ タクヤ | SwiftUIで単方向アーキテクチャを導入して得られた成果 | iOS |[t_osawa_009](https://x.com/t_osawa_009) | |
 | shirataki | シラタキ | 9-patchで画像の一部分を伸縮させる | Android | [shirataki707](https://x.com/shirataki707) | |
