@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/341264/
 | takuya_osawa | オオサワ タクヤ | SwiftUIで単方向アーキテクチャを導入して得られた成果 | iOS |[t_osawa_009](https://x.com/t_osawa_009) | [SwiftUIで単方向アーキテクチャを導入して得られた成果](https://speakerdeck.com/takuyaosawa/swiftuitedan-fang-xiang-akitekutiyawodao-ru-sitede-raretacheng-guo) |
 | Kuu | くぅ | DevContainerでリモートビルドの夢を見たかった...(スポンサーLT) | Android | [fumiya-kume](https://x.com/fumiya-kume) | |
 | shirataki | シラタキ | 9-patchで画像の一部分を伸縮させる | Android | [shirataki707](https://x.com/shirataki707) | |
-| 佐藤タケシ | サトウ タケシ|まさかのバグ！SwiftUIプレビューでハマった国際化対応の落とし穴 | iOS |[hatakenokakashi](https://x.com/hatakenokakashi) | |
+| 佐藤タケシ | サトウ タケシ|まさかのバグ！SwiftUIプレビューでハマった国際化対応の落とし穴 | iOS |[hatakenokakashi](https://x.com/hatakenokakashi) |[まさかのバグ！SwiftUIプレビューでハマった国際化対応の落とし穴](https://speakerdeck.com/satotakeshi/masakanobagu-swiftuipurebiyudehamatutaguo-ji-hua-dui-ying-noluo-tosixue) |
 | tofu |  | （直前でのご参加でしたので間に合えばで是非ご発表お願いします） | Android | |
 | yamaken | ヤマケン | マルチプラットフォーム系はSkipで良さそうな話 | iOS | [@yamakentoc](https://x.com/yamakentoc) | |
 
