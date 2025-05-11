@@ -14,6 +14,7 @@ https://potatotips.connpass.com/event/353344/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
+| かっくん | かっくん | 【仮】空間写真を分解してみた | iOS | fromkk | TBD |
 | foo | フー | ぼくのLT | iOS | @example | |
 | bar | やまだ | やまだのLT | Android |  | |
 
