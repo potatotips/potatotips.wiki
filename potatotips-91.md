@@ -15,8 +15,14 @@ https://potatotips.connpass.com/event/353344/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | かっくん | かっくん | 【仮】空間写真を分解してみた | iOS | fromkk | TBD |
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
+| Kuu / Sushi | | | Android | | |
+| startaiyo0104 | | | iOS | | |
+| 古川守加 | | | Android | | |
+| hiragram | | | iOS | | |
+| tammy | | | Android | | |
+| fumiyasac | | | iOS | | |
+| iseebi | | | Android | | |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
