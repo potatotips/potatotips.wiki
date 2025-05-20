@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/353344/
 | Kuu / Sushi | | | Android | | |
 | startaiyo0104 | | | iOS | | |
 | 古川守加 | | | Android | | |
-| hiragram | | | iOS | | |
+| hiragram | ヒラグラム | Vibe Codingでアプリを作る(できたらCopilot for Xcodeの話もする) | iOS | @hiragram | TBD |
 | tammy | | | Android | | |
 | fumiyasac | | | iOS | | |
 | iseebi | | | Android | | |
