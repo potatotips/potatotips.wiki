@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/353344/
 | hiragram | ヒラグラム | Vibe Codingでアプリを作る(できたらCopilot for Xcodeの話もする) | iOS | @hiragram | TBD |
 | tammy | | | Android | | |
 | fumiyasac | | | iOS | | |
-| iseebi | | | Android | | |
+| iseebi | いせえび | Introduction of Aizome - 多言語対応とスタイル適用を両立する書式付き文字列ライブラリ | Android | iseebi | TBD |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
