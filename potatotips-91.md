@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/353344/
 |------|-----|------|------|------|------|
 | かっくん | かっくん | 【仮】空間写真を分解してみた | iOS | fromkk | TBD |
 | Kuu / Sushi | | | Android | | |
-| startaiyo0104 | | | iOS | | |
+| startaiyo0104 | どい　しょうたろう | 愛が深すぎてアプリ化してしまった話 | iOS | @doiDoi0104 | TBD |
 | 古川守加 | ふるかわ　もか | デベロッパーアカウントが 吹き飛んだ話 | Android | @hayashidamoka | TBD |
 | hiragram | ヒラグラム | Vibe Codingでアプリを作る(できたらCopilot for Xcodeの話もする) | iOS | @hiragram | TBD |
 | tammy | | | Android | | |
