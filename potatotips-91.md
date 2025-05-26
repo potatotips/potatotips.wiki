@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/353344/
 | 古川守加 | ふるかわ　もか | デベロッパーアカウントが 吹き飛んだ話 | Android | @hayashidamoka | TBD |
 | hiragram | ヒラグラム | Vibe Codingでアプリを作る(できたらCopilot for Xcodeの話もする) | iOS | @hiragram | TBD |
 | tammy | | | Android | | |
-| fumiyasac | | | iOS | | |
+| fumiyasac | ふみや | iOS/Androidで無限循環Carousel表現を考えてみる | iOS | @fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/androiddewu-xian-xun-huan-carouselbiao-xian-wokao-etemiru) |
 | iseebi | いせえび | Introduction of Aizome - 多言語対応とスタイル適用を両立する書式付き文字列ライブラリ | Android | iseebi | TBD |
 
 
