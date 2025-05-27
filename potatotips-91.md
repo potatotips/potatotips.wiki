@@ -19,9 +19,9 @@ https://potatotips.connpass.com/event/353344/
 | startaiyo0104 | どい　しょうたろう | 愛が深すぎてアプリ化してしまった話 | iOS | @doiDoi0104 | TBD |
 | 古川守加 | ふるかわ　もか | デベロッパーアカウントが 吹き飛んだ話 | Android | @hayashidamoka | TBD |
 | hiragram | ヒラグラム | Vibe Codingでアプリを作る(できたらCopilot for Xcodeの話もする) | iOS | @hiragram | TBD |
-| tammy | | | Android | | |
-| fumiyasac | ふみや | iOS/Androidで無限循環Carousel表現を考えてみる | iOS | @fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/androiddewu-xian-xun-huan-carouselbiao-xian-wokao-etemiru) |
 | iseebi | いせえび | Introduction of Aizome - 多言語対応とスタイル適用を両立する書式付き文字列ライブラリ | Android | iseebi | TBD |
+| fumiyasac | ふみや | iOS/Androidで無限循環Carousel表現を考えてみる | iOS | @fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/androiddewu-xian-xun-huan-carouselbiao-xian-wokao-etemiru) |
+| | | | Android | | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
