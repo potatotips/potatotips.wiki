@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/353344/
 | Kuu / Sushi |くう | Task for Devin, Task for Cursor | Android | | |
 | startaiyo0104 | どい　しょうたろう | 愛が深すぎてアプリ化してしまった話 | iOS | @doiDoi0104 | |
 | 古川守加 | ふるかわ　もか | デベロッパーアカウントが 吹き飛んだ話 | Android | @hayashidamoka | |
-| hiragram | ヒラグラム | Vibe Codingでアプリを作る | iOS | @hiragram | https://speakerdeck.com/hiragram/iosapurikai-fa-mollmdezi-dong-yun-zhuan-suru |
+| hiragram | ヒラグラム | Vibe Codingでアプリを作る | iOS | @hiragram | [ここ](https://speakerdeck.com/hiragram/iosapurikai-fa-mollmdezi-dong-yun-zhuan-suru) |
 | iseebi | いせえび | Introduction of Aizome - 多言語対応とスタイル適用を両立する書式付き文字列ライブラリ | Android | @iseebi | |
 | fumiyasac | ふみや | iOS/Androidで無限循環Carousel表現を考えてみる | iOS | @fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/androiddewu-xian-xun-huan-carouselbiao-xian-wokao-etemiru) |
 | tokorom | ところ | CursorでアプリをBuild/Lint | - | @tokorom | https://speakerdeck.com/tokorom/lint |
