@@ -15,8 +15,7 @@ https://potatotips.connpass.com/event/353344/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | かっくん | かっくん | 【仮】空間写真を分解してみた | iOS | @fromkk | |
-| Kuu / Sushi |くう | Task for Devin, Task for Cursor
- | Android | | |
+| Kuu / Sushi |くう | Task for Devin, Task for Cursor | Android | | |
 | startaiyo0104 | どい　しょうたろう | 愛が深すぎてアプリ化してしまった話 | iOS | @doiDoi0104 | |
 | 古川守加 | ふるかわ　もか | デベロッパーアカウントが 吹き飛んだ話 | Android | @hayashidamoka | |
 | hiragram | ヒラグラム | Vibe Codingでアプリを作る(できたらCopilot for Xcodeの話もする) | iOS | @hiragram | |
