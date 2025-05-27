@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/353344/
 | hiragram | ヒラグラム | Vibe Codingでアプリを作る(できたらCopilot for Xcodeの話もする) | iOS | @hiragram | TBD |
 | iseebi | いせえび | Introduction of Aizome - 多言語対応とスタイル適用を両立する書式付き文字列ライブラリ | Android | iseebi | TBD |
 | fumiyasac | ふみや | iOS/Androidで無限循環Carousel表現を考えてみる | iOS | @fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/androiddewu-xian-xun-huan-carouselbiao-xian-wokao-etemiru) |
-| | | | Android | | |
+| tokorom | | | iOS/Android | | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
