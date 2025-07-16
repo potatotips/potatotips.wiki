@@ -14,6 +14,7 @@ https://potatotips.connpass.com/event/358217/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
+| tkc | | | Android | | |
 | てぃー | | | iOS | | |
 | tomorrowkey | | | Android | | |
 | shou_glass | | | iOS | | |
