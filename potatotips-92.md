@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/358217/
 | てぃー | | | iOS | | |
 | tomorrowkey | | | Android | | |
 | shou_glass | | | iOS | | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | カンバラ　ケンイチ| Integrating Quick Settings Tiles  into Your Android App | Android | [@korodroid](https://x.com/korodroid)| |
 | y.imajo | | | iOS | | |
 | どくぴー | | | Android | | |
 | Takeshi Tanaka | | | iOS | | |
