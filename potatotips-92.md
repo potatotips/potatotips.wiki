@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/358217/
 | shou_glass | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Integrating Quick Settings Tiles  into Your Android App | Android | [@korodroid](https://x.com/korodroid)| |
 | y.imajo | イマジョウ | | iOS | [@yimajo](https://x.com/yimajo) | |
-| どくぴー | | | Android | | |
+| どくぴー | | Gemini in Android Studio's Agent modeを使ってみる | Android | [@e10dokup](https://x.com/e10dokup) | |
 | Takeshi Tanaka | | | iOS | | |
 
 
