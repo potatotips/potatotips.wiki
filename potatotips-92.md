@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/358217/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | tkc | | | Android | | |
-| てぃー | | | iOS | | |
+| てぃー | | Swift macrosの入門ハードルは意外と低いかも | iOS | [@Tsato1128](https://x.com/tsato1128) | |
 | tomorrowkey | トゥモローキー | AI協同時代にモバイルエンジニアが準備するべき開発環境の話 | Android | [@tomorrowkey](https://x.com/tomorrowkey) | |
 | shou_glass | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Integrating Quick Settings Tiles  into Your Android App | Android | [@korodroid](https://x.com/korodroid)| |
