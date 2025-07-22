@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/358217/
 | Kenichi Kambara | カンバラ　ケンイチ| Integrating Quick Settings Tiles  into Your Android App | Android | [@korodroid](https://x.com/korodroid)| |
 | y.imajo | イマジョウ | | iOS | [@yimajo](https://x.com/yimajo) | |
 | どくぴー | | 16KB Page Size対応を乗り切る | Android | [@e10dokup](https://x.com/e10dokup) | |
-| Takeshi Tanaka | | | iOS | | |
+| Takeshi Tanaka | TT | 「1日の睡眠」のはかり方 (HealthKit編) | iOS | [@p0dee](https://x.com/p0dee) | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
