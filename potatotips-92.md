@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/358217/
 |------|-----|------|------|------|------|
 | tkc | | | Android | | |
 | てぃー | | | iOS | | |
-| tomorrowkey | | | Android | | |
+| tomorrowkey | トゥモローキー | AI協同時代にモバイルエンジニアが準備するべき開発環境の話 | Android | [@tomorrowkey](https://x.com/tomorrowkey) | |
 | shou_glass | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Integrating Quick Settings Tiles  into Your Android App | Android | [@korodroid](https://x.com/korodroid)| |
 | y.imajo | イマジョウ | | iOS | [@yimajo](https://x.com/yimajo) | |
