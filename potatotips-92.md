@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/358217/
 | tomorrowkey | トゥモローキー | AI協同時代にモバイルエンジニアが備えるべき開発環境の話 | Android | [@tomorrowkey](https://x.com/tomorrowkey) | |
 | shou_glass | | | iOS | | |
 | Kenichi Kambara | カンバラ　ケンイチ| Integrating Quick Settings Tiles  into Your Android App | Android | [@korodroid](https://x.com/korodroid)| |
-| y.imajo | イマジョウ | | iOS | [@yimajo](https://x.com/yimajo) | |
+| y.imajo | イマジョウ | 11年かかってやっとVibe Codingに時代が追いつきましたね | iOS | [@yimajo](https://x.com/yimajo) | |
 | どくぴー | | 16KB Page Size対応を乗り切る | Android | [@e10dokup](https://x.com/e10dokup) | |
 | Takeshi Tanaka | TT（ティティ） | 「1日の睡眠」のはかり方 (HealthKit編) | iOS | [@p0dee](https://x.com/p0dee) | |
 
