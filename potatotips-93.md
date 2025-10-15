@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/367192/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| babykazunoko | ベイビーカズノコ | 非公開・非表示アプリのストアページアクセスについて | iOS | https://x.com/babykazunoko | |
+| babykazunoko | ベイビーカズノコ | 非公開・非表示アプリのストアページアクセスについて | iOS | [@babykazunoko](https://x.com/babykazunoko) | |
 | CardsEditor | | | Android | | |
 | kazumalab | | | iOS | | |
 | Kurogoma4D | | | Android | | |
