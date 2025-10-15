@@ -14,9 +14,14 @@ https://potatotips.connpass.com/event/367192/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
 | babykazunoko | ベイビーカズノコ | 非公開・非表示アプリのストアページアクセスについて | iOS | https://x.com/babykazunoko | |
+| CardsEditor | | | Android | | |
+| kazumalab | | | iOS | | |
+| Kurogoma4D | | | Android | | |
+| かむい | | | iOS | | |
+| cffYoHa | | | Android | | |
+| take | | | iOS | | |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
