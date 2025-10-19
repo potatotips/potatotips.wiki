@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/367192/
 | Kurogoma4D | | | Android | | |
 | かむい | | | iOS | | |
 | cffYoHa | | | Android | | |
-| take | タケ | 🍅ポモドーロタイマー作成記🍅 プリント基板設計入門からEmbedded Swiftによる実装まで | iOS | @mui_z_ | |
+| take | タケ | 🍅ポモドーロタイマー作成記🍅 プリント基板設計入門からEmbedded Swiftによる実装まで | iOS | [@mui_z_](https://x.com/mui_z_) | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
