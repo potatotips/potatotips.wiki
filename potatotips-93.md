@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/367192/
 | Jonny | ジョニー | Real-Time Countdown Wigdet | iOS | [@devjonny_](https://x.com/devjonny_) | |
 | kyu |  |  | Android |  | |
 | babykazunoko | ベイビーカズノコ | 非公開・非表示アプリのストアページアクセスについて | iOS | [@babykazunoko](https://x.com/babykazunoko) | |
-| CardsEditor | | | Android | | |
+| CardsEditor | とっしー | 土壇場でEdge-to-Edge対応する方法 | Android | [@cardseditor](https://x.com/cardseditor) | |
 | kazumalab | カズマラボ | 位置情報アプリで実用しているCoreLocationバッテリー節約術 | iOS | [@kazumalab](https://x.com/kazumalab) | |
 | Kurogoma4D | クロゴマフォーディー | Deferred Deep Linkに必要な技術を理解する | Android | [@Krgm4D](https://x.com/Krgm4D) | |
 | かむい | | | iOS | | |
