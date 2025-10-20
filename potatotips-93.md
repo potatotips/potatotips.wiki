@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/367192/
 | babykazunoko | ベイビーカズノコ | 非公開・非表示アプリのストアページアクセスについて | iOS | [@babykazunoko](https://x.com/babykazunoko) | |
 | CardsEditor | | | Android | | |
 | kazumalab | カズマラボ | 位置情報アプリで実用しているCoreLocationバッテリー節約術 | iOS | [@kazumalab](https://x.com/kazumalab) | |
-| Kurogoma4D | | | Android | | |
+| Kurogoma4D | クロゴマフォーディー | Deferred Deep Linkに必要な技術を理解する | Android | [@Krgm4D](https://x.com/Krgm4D) | |
 | かむい | | | iOS | | |
 | cffYoHa | ヨウハ | 土掘るHaptics | Android |[@cffYoHa](https://x.com/cffYoHa) | |
 | take | タケ | 🍅ポモドーロタイマー作成記🍅 プリント基板設計入門からEmbedded Swiftによる実装まで | iOS | [@mui_z_](https://x.com/mui_z_) | |
