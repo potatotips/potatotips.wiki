@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/367192/
 | kazumalab | カズマラボ | CLLocationのバッテリー節約術 | iOS | [@kazumalab](https://x.com/kazumalab) | |
 | Kurogoma4D | | | Android | | |
 | かむい | | | iOS | | |
-| cffYoHa | | | Android | | |
+| cffYoHa | ヨウハ | 土掘るHaptics | Android |[@cffYoHa](https://x.com/cffYoHa) | |
 | take | タケ | 🍅ポモドーロタイマー作成記🍅 プリント基板設計入門からEmbedded Swiftによる実装まで | iOS | [@mui_z_](https://x.com/mui_z_) | |
 
 
