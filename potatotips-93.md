@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/367192/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | Jonny | ジョニー | Real-Time Countdown Wigdet | iOS | [@devjonny_](https://x.com/devjonny_) | |
-| Kyu |  |  | Android |  | |
+| kyu |  |  | Android |  | |
 | babykazunoko | ベイビーカズノコ | 非公開・非表示アプリのストアページアクセスについて | iOS | [@babykazunoko](https://x.com/babykazunoko) | |
 | CardsEditor | | | Android | | |
 | kazumalab | | | iOS | | |
