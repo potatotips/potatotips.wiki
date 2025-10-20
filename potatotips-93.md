@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/367192/
 | kyu |  |  | Android |  | |
 | babykazunoko | ベイビーカズノコ | 非公開・非表示アプリのストアページアクセスについて | iOS | [@babykazunoko](https://x.com/babykazunoko) | |
 | CardsEditor | | | Android | | |
-| kazumalab | | | iOS | | |
+| kazumalab | カズマラボ | CLLocationのバッテリー節約術 | iOS | [@kazumalab](https://x.com/kazumalab) | |
 | Kurogoma4D | | | Android | | |
 | かむい | | | iOS | | |
 | cffYoHa | | | Android | | |
