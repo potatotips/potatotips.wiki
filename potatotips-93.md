@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/367192/
 | kazumalab | カズマラボ | 位置情報アプリで実用しているCoreLocationバッテリー節約術 | iOS | [@kazumalab](https://x.com/kazumalab) | |
 | Kurogoma4D | クロゴマフォーディー | Deferred Deep Linkに必要な技術を理解する | Android | [@Krgm4D](https://x.com/Krgm4D) | https://k4d-potatotips93.netlify.app |
 | かむい | | App Store Connect API/Understanding webhook eventws(WIP) | iOS | [@kamui_project](https://x.com/kamui_project) |  |
-| cffYoHa | ヨウハ | 土掘るHaptics | Android |[@cffYoHa](https://x.com/cffYoHa) | |
+| cffYoHa | ヨウハ | 土掘るHaptics | Android |[@cffYoHa](https://x.com/cffYoHa) |[スライド](https://speakerdeck.com/cffyoha/tu-jue-ruhaptics) |
 | take | タケ | 🍅ポモドーロタイマー作成記🍅 プリント基板設計入門からEmbedded Swiftによる実装まで | iOS | [@mui_z_](https://x.com/mui_z_) | |
 
 
