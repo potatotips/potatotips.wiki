@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/367192/
 | CardsEditor | とっしー | 土壇場でEdge-to-Edge対応する方法 | Android | [@cardseditor](https://x.com/cardseditor) | [スライド](https://docs.google.com/presentation/d/1c5WneVUbgrYPkTAlTbhg-4VhF2ZKsi6MEAGvqe3bEug/edit?usp=sharing) |
 | kazumalab | カズマラボ | 位置情報アプリで実用しているCoreLocationバッテリー節約術 | iOS | [@kazumalab](https://x.com/kazumalab) | |
 | Kurogoma4D | クロゴマフォーディー | Deferred Deep Linkに必要な技術を理解する | Android | [@Krgm4D](https://x.com/Krgm4D) | https://k4d-potatotips93.netlify.app |
-| かむい | | | iOS | | |
+| かむい | | | iOS | [@kamui_project](https://x.com/kamui_project) | App Store Connect API/Understanding webhook eventws(WIP) |
 | cffYoHa | ヨウハ | 土掘るHaptics | Android |[@cffYoHa](https://x.com/cffYoHa) | |
 | take | タケ | 🍅ポモドーロタイマー作成記🍅 プリント基板設計入門からEmbedded Swiftによる実装まで | iOS | [@mui_z_](https://x.com/mui_z_) | |
 
