@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/367192/
 |------|-----|------|------|------|------|
 | Jonny | ジョニー | Real-Time Countdown Wigdet | iOS | [@devjonny_](https://x.com/devjonny_) | |
 | kyu | キュウ | Androidにグラフ描画の公式APIがないので、Vicoを使ってみた | Android |  | |
-| babykazunoko | ベイビーカズノコ | 配信停止/非表示アプリのストアページアクセスについて | iOS | [@babykazunoko](https://x.com/babykazunoko) | |
+| babykazunoko | ベイビーカズノコ | 配信停止/非表示アプリのストアページアクセスについて | iOS | [@babykazunoko](https://x.com/babykazunoko) | https://speakerdeck.com/babykazunoko/pei-xin-ting-zhi-fei-biao-shi-apurinosutoapeziakusesunituite |
 | CardsEditor | とっしー | 土壇場でEdge-to-Edge対応する方法 | Android | [@cardseditor](https://x.com/cardseditor) | [スライド](https://docs.google.com/presentation/d/1c5WneVUbgrYPkTAlTbhg-4VhF2ZKsi6MEAGvqe3bEug/edit?usp=sharing) |
 | kazumalab | カズマラボ | 位置情報アプリで実用しているCoreLocationバッテリー節約術 | iOS | [@kazumalab](https://x.com/kazumalab) | |
 | Kurogoma4D | クロゴマフォーディー | Deferred Deep Linkに必要な技術を理解する | Android | [@Krgm4D](https://x.com/Krgm4D) | https://k4d-potatotips93.netlify.app |
