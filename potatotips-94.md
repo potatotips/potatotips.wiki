@@ -14,9 +14,15 @@ https://potatotips.connpass.com/event/376432/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
-| bar | やまだ | やまだのLT | Android |  | |
+| y.imajo | | | iOS | | |
+| Kurogoma4D | | | Android | | |
+| ooba | | | iOS | | |
 | wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | Android |  | |
+| hiragram | | | iOS | | |
+| fumiyasac | | | Android | | |
+| 湯川 昇平 | | | iOS | | |
+| tomorrowkey | | | Android | | |
+
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
 - 発表者名にはconnpassのアカウント名を記載していますので必要に応じてご変更ください
