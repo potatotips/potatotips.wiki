@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/376432/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| y.imajo | イマジョウ | OSSとなったswift-buildでXcodeのビルドを差し替えられるため自分でXcodeを直せる時代になってる  | iOS | https://x.com/yimajo | |
+| y.imajo | イマジョウ | OSSとなったswift-buildでXcodeのビルドを差し替えられるため自分でXcodeを直せる時代になっている  | iOS | https://x.com/yimajo | |
 | Kurogoma4D | | | Android | | |
 | ooba | | | iOS | | |
 | wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | AndroidとiOS |  | |
