@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/376432/
 | y.imajo | | | iOS | | |
 | Kurogoma4D | | | Android | | |
 | ooba | | | iOS | | |
-| wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | Android |  | |
+| wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | AndroidとiOS |  | |
 | hiragram | | | iOS | | |
 | fumiyasac | | | Android | | |
 | 湯川 昇平 | | | iOS | | |
