@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/376432/
 |------|-----|------|------|------|------|
 | y.imajo | イマジョウ | OSSとなったswift-buildでXcodeのビルドを差し替えられるため自分でXcodeを直せる時代になっている  | iOS | https://x.com/yimajo | |
 | Kurogoma4D | | | Android | | |
-| ooba | | | iOS | | |
+| ooba | オオバ | 5分で慣れるVariadic Generics | iOS | https://x.com/ooba | |
 | wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | AndroidとiOS |  | |
 | hiragram | | | iOS | | |
 | fumiyasac | | | Android | | |
