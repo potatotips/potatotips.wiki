@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/376432/
 | hiragram | | | iOS | | |
 | fumiyasac | | | Android | | |
 | 湯川 昇平 | | | iOS | | |
-| tomorrowkey | | | Android | | |
+| tomorrowkey | トゥモロウキー | BiDiってなんだ？ | Android | https://x.com/tomorrowkey | |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
