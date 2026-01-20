@@ -14,6 +14,7 @@ https://potatotips.connpass.com/event/376432/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
+| oka | オカ | 会社紹介  |  | https://x.com/norinori_oka | |
 | y.imajo | イマジョウ | OSSとなったswift-buildでXcodeのビルドを差し替えられるため自分でXcodeを直せる時代になっている  | iOS | https://x.com/yimajo | |
 | Kurogoma4D | クロゴマフォーディー | Jetpack Composeでキーボードを作る | Android | https://x.com/Kurogoma4D | |
 | ooba | オオバ | 5分で慣れるVariadic Generics | iOS | https://x.com/ooba | |
