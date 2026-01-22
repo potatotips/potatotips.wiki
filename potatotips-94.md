@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/376432/
 | Kurogoma4D | クロゴマフォーディー | Jetpack Composeでキーボードを作る | Android | https://x.com/Kurogoma4D | |
 | ooba | オオバ | 5分で慣れるVariadic Generics | iOS | https://x.com/ooba | |
 | wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | AndroidとiOS |  | |
-| hiragram | | | iOS | | |
+| hiragram | ヒラグラム | PrefireでXcode Previewをスナップショットテストにする | iOS |　https://x.com/hiragram | |
 | fumiyasac | サカイ | Riverpod3.xで実現する実践的UI実装 | Android | https://x.com/fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/riverpod3-dot-xdeshi-xian-surushi-jian-de-uishi-zhuang) |
 | 湯川 昇平 | | | iOS | | |
 | tomorrowkey | トゥモロウキー | BiDiってなんだ？ | Android | https://x.com/tomorrowkey | |
