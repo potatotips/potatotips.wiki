@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/376432/
 | ooba | オオバ | 5分で慣れるVariadic Generics | iOS | https://x.com/ooba | |
 | wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | AndroidとiOS |  | |
 | hiragram | | | iOS | | |
-| fumiyasac | | | Android | | |
+| fumiyasac | サカイ | Riverpod3.xで実現する実践的UI実装 | Android | https://x.com/fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/riverpod3-dot-xdeshi-xian-surushi-jian-de-uishi-zhuang) |
 | 湯川 昇平 | | | iOS | | |
 | tomorrowkey | トゥモロウキー | BiDiってなんだ？ | Android | https://x.com/tomorrowkey | |
 
