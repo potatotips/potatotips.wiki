@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/376432/
 |------|-----|------|------|------|------|
 | oka | オカ | YOUTRUSTの紹介  |  | https://x.com/norinori_oka | |
 | y.imajo | イマジョウ | OSSとなったswift-buildでXcodeのビルドを差し替えられるため自分でXcodeを直せる時代になっている  | iOS | https://x.com/yimajo | |
-| Kurogoma4D | クロゴマフォーディー | Jetpack Composeでキーボードを作る | Android | https://x.com/Kurogoma4D | |
+| Kurogoma4D | クロゴマフォーディー | Skipが完全無料・オープンソースになったらしい | Android | https://x.com/Kurogoma4D | |
 | ooba | オオバ | 5分で慣れるVariadic Generics | iOS | https://x.com/ooba | |
 | wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | AndroidとiOS |  | |
 | hiragram | ヒラグラム | PrefireでXcode Previewをスナップショットテストにする | iOS |　https://x.com/hiragram | |
