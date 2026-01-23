@@ -22,7 +22,7 @@ https://potatotips.connpass.com/event/376432/
 | hiragram | ヒラグラム | VRTと真面目に向き合う | iOS |https://x.com/hiragram |[SpeakerDeck](https://speakerdeck.com/hiragram/vrttozhen-mian-mu-nixiang-kihe-u)|
 | fumiyasac | サカイ | Riverpod3.xで実現する実践的UI実装 | Android | https://x.com/fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/riverpod3-dot-xdeshi-xian-surushi-jian-de-uishi-zhuang) |
 | 湯川 昇平 | ショウヘイ|iOS単語アプリと課金実装の壁+賞金300万円×7ハッカソン | iOS |https://x.com/Perk_sh | |
-| tomorrowkey | トゥモロウキー | BiDiってなんだ？ | Android | https://x.com/tomorrowkey | |
+| tomorrowkey | トゥモロウキー | BiDiってなんだ？ | Android | https://x.com/tomorrowkey | [登壇資料](https://speakerdeck.com/tomorrowkey/biditutenanda) |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
