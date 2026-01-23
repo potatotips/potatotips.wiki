@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/376432/
 | wf9a5m75 | かっちゃん | 地図アプリ開発のメッチャ簡単にするSDK | AndroidとiOS |  | |
 | hiragram | ヒラグラム | VRTと真面目に向き合う | iOS |https://x.com/hiragram |[SpeakerDeck](https://speakerdeck.com/hiragram/vrttozhen-mian-mu-nixiang-kihe-u)|
 | fumiyasac | サカイ | Riverpod3.xで実現する実践的UI実装 | Android | https://x.com/fumiyasac | [登壇資料](https://speakerdeck.com/fumiyasac0921/riverpod3-dot-xdeshi-xian-surushi-jian-de-uishi-zhuang) |
-| 湯川 昇平 | | | iOS | | |
+| 湯川 昇平 | ショウヘイ|iOS単語アプリと課金実装の壁+賞金300万円×7ハッカソン | iOS |https://x.com/Perk_sh | |
 | tomorrowkey | トゥモロウキー | BiDiってなんだ？ | Android | https://x.com/tomorrowkey | |
 
 
