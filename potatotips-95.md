@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/389026/
 |------|-----|------|------|------|------|
 | treastrain / Tanaka Ryoga | | | iOS | | |
 | RIO | | | Android | | |
-| trickart | | | iOS | | |
+| trickart | トリックアート | AlarmKitで明後日起きれるアラームアプリを作る | iOS | @trickart4121 | |
 | CardsEditor | | | Android | | |
 | Kazuki Shirai | | | iOS | | |
 | Haruhiko Takada |タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → Native → Flutter となってしまう場合のリリース後課題と対応事例| Android | [tfandkusu](https://x.com/tfandkusu) | |
