@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/389026/
 | trickart | | | iOS | | |
 | CardsEditor | | | Android | | |
 | Kazuki Shirai | | | iOS | | |
-| Haruhiko Takada | | | Android | | |
+| Haruhiko Takada |タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → Native → Flutter となってしまう場合のリリース後課題と対応事例| Android | [tfandkusu](https://x.com/tfandkusu) | |
 | 湯川 昇平 | | | iOS | | |
 | kumamo_tone | | | Android | | |
 
