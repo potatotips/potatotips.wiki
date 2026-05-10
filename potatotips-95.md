@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/389026/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| treastrain / Tanaka Ryoga | | | iOS | | |
+| treastrain / Tanaka Ryoga | タナカリョウガ | | iOS | [@treastrain](https://x.com/treastrain) | |
 | RIO | | | Android | | |
 | trickart | トリックアート | AlarmKitで明後日起きれるアラームアプリを作る | iOS | @trickart4121 | |
 | CardsEditor | | | Android | | |
