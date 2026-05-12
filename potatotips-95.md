@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/389026/
 | RIO | | | Android | | |
 | trickart | トリックアート | AlarmKitで明後日起きれるアラームアプリを作る | iOS | @trickart4121 | |
 | CardsEditor | とっしー | Androidで録音機能を実装するときに考えること | Android | [@cardseditor](https://x.com/cardseditor) | |
-| Kazuki Shirai | 白井一輝 | SpeechTranscriber + AIによる文字起こし機能 | iOS | | |
+| Kazuki Shirai | 白井一輝 | SpeechTranscriber + AIによる文字起こし機能 | iOS | [@Kazuki_Swift](https://x.com/Kazuki_Swift) | |
 | Haruhiko Takada |タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → Native → Flutter となってしまう場合のリリース後課題と対応事例| Android | [tfandkusu](https://x.com/tfandkusu) | |
 | 湯川 昇平 | | | iOS | | |
 | kumamo_tone | | | Android | | |
