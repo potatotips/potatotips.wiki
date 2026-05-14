@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/389026/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | treastrain / Tanaka Ryoga | タナカリョウガ | Swift Sequence の便利 API 再発見 | iOS | [@treastrain](https://x.com/treastrain) | [SpeakerDeck](https://speakerdeck.com/treastrain/rediscovering-useful-swift-sequence-apis) |
-| RIO | リオ | UaaL×Androidアプリのメモリ計測 — Memory Profilerの先へ | Android | | |
+| RIO | リオ | UaaL×Androidアプリのメモリ計測 — Memory Profilerの先へ | Android | [@rioX432](https://x.com/rioX432) | |
 | trickart | トリックアート | AlarmKitで明後日起きれるアラームアプリを作る | iOS | @trickart4121 | |
 | CardsEditor | とっしー | Androidで録音機能を実装するときに考えること | Android | [@cardseditor](https://x.com/cardseditor) | |
 | Kazuki Shirai | 白井一輝 | SpeechTranscriber + AIによる文字起こし機能 | iOS | [@Kazuki_Swift](https://x.com/Kazuki_Swift) | |
