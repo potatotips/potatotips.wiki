@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/389026/
 | CardsEditor | とっしー | Androidで録音機能を実装するときに考えること | Android | [@cardseditor](https://x.com/cardseditor) | |
 | Kazuki Shirai | 白井一輝 | SpeechTranscriber + AIによる文字起こし機能 | iOS | [@Kazuki_Swift](https://x.com/Kazuki_Swift) | |
 | Haruhiko Takada |タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → Native → Flutter となってしまう場合のリリース後課題と対応事例| Android | [tfandkusu](https://x.com/tfandkusu) | |
-| 湯川 昇平 | | | iOS | | |
+| 湯川 昇平 |RevenueCatの課金実装で詰まったところと解決策 | | iOS |@Perk_sh | |
 | kumamo_tone | くまもとーん | アプリブロック機能のつくりかたと、AIとHTMLの不合理な相性の良さについて| Android | [@kumamo_tone](https://x.com/kumamo_tone)| Speaker Deck |
 
 
