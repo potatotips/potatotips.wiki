@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/389026/
 | Kazuki Shirai | 白井一輝 | SpeechTranscriber + AIによる文字起こし機能 | iOS | [@Kazuki_Swift](https://x.com/Kazuki_Swift) | |
 | Haruhiko Takada |タカダ ハルヒコ | Flutter の Add-to-app でナビゲーションスタックが Flutter → Native → Flutter となってしまう場合のリリース後課題と対応事例| Android | [tfandkusu](https://x.com/tfandkusu) | |
 | 湯川 昇平 | ユカワショウヘイ　| RevenueCatの課金実装で詰まったところと解決策 | iOS | [@Perk_sh](https://x.com/Perk_sh) | |
-| kumamo_tone | くまもとーん | アプリブロック機能のつくりかたと、AIとHTMLの不合理な相性の良さについて| Android | [@kumamo_tone](https://x.com/kumamo_tone)| Speaker Deck |
+| kumamo_tone | くまもとーん | アプリブロック機能のつくりかたと、AIとHTMLの不合理な相性の良さについて| Android | [@kumamo_tone](https://x.com/kumamo_tone)| [SpeakerDeck](https://speakerdeck.com/kumamotone/ahurihurotukuji-neng-notukurikatato-aitohtmlnobu-he-li-naxiang-xing-noliang-sanituite-slidev) |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
