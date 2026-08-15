@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/400003/
 |------|-----|------|------|------|------|
 | y.imajo | | | iOS | | |
 | shihochan | | | Android | | |
-| tai2 | | | iOS | | |
+| tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | |
 | kokiko | | | Android | | |
 | Kurogoma4D | | | iOS | | |
 | Kenichi Kambara | | | Android | | |
