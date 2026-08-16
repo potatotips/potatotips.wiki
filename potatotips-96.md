@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/400003/
 | shihochan | | | Android | | |
 | tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | |
 | kokiko | | | Android | | |
-| Kurogoma4D | | | iOS | | |
+| Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
 | Kenichi Kambara | | | Android | | |
 | Kanta Oikawa | | | iOS | | |
 | fumiyasac | | | Android | | |
