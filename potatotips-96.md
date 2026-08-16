@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/400003/
 | kokiko | | | Android | | |
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
 | Kenichi Kambara | | | Android | | |
-| Kanta Oikawa | かんたっきー |  | iOS | @kanta_cky | |
+| Kanta Oikawa | かんたっきー | 2027年のMetricKit | iOS | @kanta_cky | |
 | fumiyasac | | | Android | | |
 
 
