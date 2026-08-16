@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/400003/
 | kokiko | | | Android | | |
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
 | Kenichi Kambara | | | Android | | |
-| Kanta Oikawa | | | iOS | | |
+| Kanta Oikawa | かんたっきー | VisionとFoundation Modelsで実現する冷蔵庫在庫管理 | iOS | @kanta_cky | |
 | fumiyasac | | | Android | | |
 
 
