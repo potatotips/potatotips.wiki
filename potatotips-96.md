@@ -15,7 +15,7 @@ https://potatotips.connpass.com/event/400003/
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
 | y.imajo | イマジョウ | 片田舎のおっさん、Swift Buildのダイアモンド問題解決の不具合修正PRを出すが、解決方法がキャッシュしないようにすることであり、ビルド時間が伸びると言われてマージされないので高速化もする | iOS | @yimajo | |
-| shihochan | | | Android | | |
+| shihochan | しほちゃん | レビュー履歴をAIに食わせて、Compose移行を加速する | Android | @shihochan_jp | |
 | tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | |
 | kokiko | | | Android | | |
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
