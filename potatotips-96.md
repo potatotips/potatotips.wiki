@@ -19,7 +19,7 @@ https://potatotips.connpass.com/event/400003/
 | tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | |
 | kokiko | | | Android | | |
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
-| Kenichi Kambara | | | Android | | |
+| Kenichi Kambara | かんばら　けんいち| 検討中で後日更新します！| Android | [@korodroid](https://x.com/korodroid) | |
 | Kanta Oikawa | かんたっきー | 2027年のMetricKit | iOS | @kanta_cky | |
 | fumiyasac | | | Android | | |
 
