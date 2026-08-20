@@ -17,7 +17,7 @@ https://potatotips.connpass.com/event/400003/
 | y.imajo | イマジョウ | 片田舎のおっさん、Swift Buildのダイアモンド問題解決の不具合修正PRを出すが、解決方法がキャッシュしないようにすることであり、ビルド時間が伸びると言われてマージされないので高速化もする | iOS | @yimajo | |
 | shihochan | しほちゃん | レビュー履歴をAIに食わせて、Compose移行を加速する | Android | @shihochan_jp | |
 | tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | |
-| kokiko | こきこ | Android skills に学ぶ | Android | | |
+| kokiko | こきこ | Android skills に学ぶ | Android | @pecopecokurupa | |
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
 | Kenichi Kambara | かんばら　けんいち| Give Your AI Agent the Flutter Playbook| Android | [@korodroid](https://x.com/korodroid) | |
 | Kanta Oikawa | かんたっきー | 2027年のMetricKit | iOS | [@kanta_cky](https://x.com/kanta_cky) | https://speakerdeck.com/kantacky/potatotips-96 |
