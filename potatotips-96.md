@@ -18,7 +18,7 @@ https://potatotips.connpass.com/event/400003/
 | shihochan | しほちゃん | レビュー履歴をAIに食わせて、Compose移行を加速する | Android | @shihochan_jp | |
 | tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | |
 | kokiko | こきこ | Android skills に学ぶ | Android | @pecopecokurupa | |
-| Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
+| Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | https://kurogoma4d.github.io/slides/icon-composer/ |
 | Kenichi Kambara | かんばら　けんいち| Give Your AI Agent the Flutter Playbook| Android | [@korodroid](https://x.com/korodroid) | |
 | Kanta Oikawa | かんたっきー | 2027年のMetricKit | iOS | [@kanta_cky](https://x.com/kanta_cky) | https://speakerdeck.com/kantacky/potatotips-96 |
 | fumiyasac | ふみや | Flutter × BLE Centralを自前Pluginで実装する設計パターン | Android | [@fumiyasac](https://x.com/fumiyasac) | [登壇資料](https://speakerdeck.com/bitkey/building-custom-flutter-ble-central-plugins) |
