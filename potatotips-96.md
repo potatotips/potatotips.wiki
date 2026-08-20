@@ -21,7 +21,7 @@ https://potatotips.connpass.com/event/400003/
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
 | Kenichi Kambara | かんばら　けんいち| Give Your AI Agent the Flutter Playbook| Android | [@korodroid](https://x.com/korodroid) | |
 | Kanta Oikawa | かんたっきー | 2027年のMetricKit | iOS | [@kanta_cky](https://x.com/kanta_cky) | https://speakerdeck.com/kantacky/potatotips-96 |
-| fumiyasac | | | Android | | |
+| fumiyasac | ふみや | Flutter × BLE Centralを自前Pluginで実装する設計パターン | Android | [@fumiyasac](https://x.com/fumiyasac) | [登壇資料](https://speakerdeck.com/bitkey/building-custom-flutter-ble-central-plugins) |
 
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
