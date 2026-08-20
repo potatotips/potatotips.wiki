@@ -16,7 +16,7 @@ https://potatotips.connpass.com/event/400003/
 |------|-----|------|------|------|------|
 | y.imajo | イマジョウ | 片田舎のおっさん、Swift Buildのダイアモンド問題解決の不具合修正PRを出すが、解決方法がキャッシュしないようにすることであり、ビルド時間が伸びると言われてマージされないので高速化もする | iOS | @yimajo | |
 | shihochan | しほちゃん | レビュー履歴をAIに食わせて、Compose移行を加速する | Android | @shihochan_jp | |
-| tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | |
+| tai2 | むとう | 音声トリガーのアクションをDIでE2Eテストする | iOS | | https://speakerdeck.com/tai2/onsei-toriga-no-akushon-o-di-de-e2e-tesuto-suru?slide=9 |
 | kokiko | こきこ | Android skills に学ぶ | Android | [@pecopecokurupa](https://x.com/pecopecokurupa) | https://speakerdeck.com/kokiko/android-skills-ni-manabu |
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | https://kurogoma4d.github.io/slides/icon-composer/ |
 | Kenichi Kambara | かんばら　けんいち| Give Your AI Agent the Flutter Playbook| Android | [@korodroid](https://x.com/korodroid) | |
