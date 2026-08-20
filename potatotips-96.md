@@ -20,7 +20,7 @@ https://potatotips.connpass.com/event/400003/
 | kokiko | こきこ | Android skills に学ぶ | Android | | |
 | Kurogoma4D | クロゴマフォーディー | Icon Composer は何をしているのか | iOS | @Kurogoma4D | |
 | Kenichi Kambara | かんばら　けんいち| Give Your AI Agent the Flutter Playbook| Android | [@korodroid](https://x.com/korodroid) | |
-| Kanta Oikawa | かんたっきー | 2027年のMetricKit | iOS | @kanta_cky | |
+| Kanta Oikawa | かんたっきー | 2027年のMetricKit | iOS | [@kanta_cky](https://x.com/kanta_cky) | https://speakerdeck.com/kantacky/potatotips-96 |
 | fumiyasac | | | Android | | |
 
 
