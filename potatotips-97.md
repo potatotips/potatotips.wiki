@@ -14,7 +14,7 @@ https://potatotips.connpass.com/event/367192/
 
 | 発表者 | ヨミガナ（or 呼称/本名など） | LTタイトル | 区分 | Twitterアカウント（あれば） | 発表資料URL（あれば） |   
 |------|-----|------|------|------|------|
-| foo | フー | ぼくのLT | iOS | @example | |
+| デスクス | デスクス | RxSwiftを完全に剥がしたら、果たしてどれだけ幸せになれたのか？ | iOS | [@dsxsxsxs](https://x.com/dsxsxsxs)| |
 | bar | やまだ | やまだのLT | Android |  | |
 
 - 発表者の方は「ヨミガナ（or 呼称/本名など）」「LTタイトル」などに記入をお願い致します。
